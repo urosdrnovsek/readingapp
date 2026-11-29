@@ -29,9 +29,10 @@ let originCard: string | undefined;
 let current: Passage | undefined;
 let structure: ReturnType<typeof readStructure> | undefined;
 let sentence = 0;
+let completed = false;
 let guide = false;
 let toolsOpen = false;
-let selecting = false;
+let highlighting: 'word' | 'range' | undefined;
 let startWord = 0;
 let endWord = 0;
 let awaitingEnd = false;
@@ -64,7 +65,13 @@ const speech = createSpeech(status => {
 });
 
 const activeData = () => guestData ?? data;
-const t = (message: Message) => strings[message][activeData().interfaceLanguage === 'sl' ? 1 : 0];
+const interfaceLanguage = () => activeData().interfaceLanguage ?? 'en';
+const defaultPassageLanguage = () => activeData().passageLanguage ?? interfaceLanguage();
+const t = (message: Message) => strings[message][interfaceLanguage() === 'sl' ? 1 : 0];
+const passagePlurals = { en: new Intl.PluralRules('en'), sl: new Intl.PluralRules('sl') };
+const passageForms: Partial<Record<Intl.LDMLPluralRule, Message>> = {
+  one: 'passageOne', two: 'passageTwo', few: 'passageFew', other: 'passageOther',
+};
 const heading = () => app.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true });
 const option = (value: string, label: string, selected: string) =>
   `<option value="${escape(value)}"${value === selected ? ' selected' : ''}>${escape(label)}</option>`;
@@ -96,7 +103,7 @@ function setPreferences(next: Preferences) {
 }
 
 function saveBookmark() {
-  if (!current || !structure?.sentences[sentence]) return;
+  if (completed || !current || !structure?.sentences[sentence]) return;
   const range = structure.sentences[sentence];
   const saved = activeData().bookmark;
   if (saved?.key === current.key && saved.sentence.start === range.start && saved.sentence.version === current.version) return;
@@ -130,33 +137,30 @@ function route() {
 
 function openPassage(key: string) {
   if (!byKey.has(key)) return;
-  libraryScroll = window.scrollY;
-  originCard = key;
+  if (!current) {
+    libraryScroll = window.scrollY;
+    originCard = key;
+  }
   history.pushState(null, '', '#read/' + key);
   showRoute();
 }
 
-function closePassage(finished = false) {
-  if (finished && current) {
-    if (activeData().bookmark?.key === current.key) {
-      delete activeData().bookmark;
-      persist();
-    }
-  }
+function closePassage() {
   history.replaceState(null, '', location.pathname + location.search);
-  showRoute(finished);
+  showRoute();
 }
 
-function showRoute(finished = false) {
+function showRoute(sessionChanged = false) {
   speech.stop();
   listenOpen = false;
   cancelAnimationFrame(scrollFrame);
   scrollFrame = 0;
   const previous = current;
-  if (!finished) saveBookmark();
+  if (!sessionChanged) saveBookmark();
   current = route();
   structure = current && readStructure(current);
-  guide = selecting = toolsOpen = awaitingEnd = false;
+  completed = guide = toolsOpen = awaitingEnd = false;
+  highlighting = undefined;
   paintOpen = !!current && !preferences.plain;
   drawingEnabled = quickListening = false;
   quickMessage = undefined;
@@ -191,7 +195,7 @@ function render() {
   measureDock.disconnect();
   measureInk.disconnect();
   stroke = undefined;
-  document.documentElement.lang = activeData().interfaceLanguage ?? 'en';
+  document.documentElement.lang = interfaceLanguage();
   document.title = current ? `${current.title} · ${t('brand')}` : t('brand');
   app.dataset.view = current ? 'reader' : 'library';
   app.innerHTML = `${current ? '' : `<header class="site-header">
@@ -207,6 +211,8 @@ function render() {
   <main id="main">${current ? renderReader(current) : renderLibrary()}</main>
   <dialog id="settings-dialog" aria-labelledby="settings-title"></dialog>
   <dialog id="highlights-dialog" aria-labelledby="highlights-title"></dialog>
+  <dialog id="level-dialog" aria-labelledby="level-title"></dialog>
+  <dialog id="voice-dialog" aria-labelledby="voice-title"></dialog>
   `;
   updateStatus();
   if (current) {
@@ -247,17 +253,20 @@ function renderLibrary() {
         <div class="theme-reset" hidden>${button('clearTheme', 'allThemes', 'button quiet')}</div>
         <button class="button shelf-favourites" data-action="favourites" aria-pressed="false">${icon('heart')} ${t('favourites')}</button>
       </div>
+      <div class="filters">
+        <label class="library-filter">${t('passageLanguage')}<select id="language">${Object.entries(languages).map(([code, label]) => option(code, label, language)).join('')}</select></label>
+        <div class="library-filter level-filter">
+          <div class="level-filter-heading"><label for="level">${t('level')}</label>${button('level-examples', 'levelExamples', 'text-button')}</div>
+          <select id="level">${option('', t('allLevels'), level)}${[1, 2, 3, 4, 5].map(item => option(String(item), `${t('level')} ${item}`, level)).join('')}</select>
+        </div>
+        <label>${t('search')}<span class="search-input">${icon('search')}<input type="search" id="search" value="${escape(favouritesOnly ? favouriteSearch : search)}" placeholder="${t('search')}"></span></label>
+      </div>
       <ul class="picture-shelf" aria-label="${t('theme')}">
         ${themes.map(item => `<li><button class="picture-card ${item}" data-action="theme-picture" data-theme="${item}" aria-pressed="false">
           <img src="${import.meta.env.BASE_URL}pictures/${item}.webp" width="480" height="480" alt="" draggable="false">
           <span>${t(item)}</span>
         </button></li>`).join('')}
       </ul>
-      <div class="filters">
-        <label class="library-filter">${t('passageLanguage')}<select id="language">${Object.entries(languages).map(([code, label]) => option(code, label, language)).join('')}</select></label>
-        <label class="library-filter">${t('level')}<select id="level">${option('', t('allLevels'), level)}${[1, 2, 3, 4, 5].map(item => option(String(item), `${t('level')} ${item}`, level)).join('')}</select></label>
-        <label>${t('search')}<span class="search-input">${icon('search')}<input type="search" id="search" value="${escape(favouritesOnly ? favouriteSearch : search)}" placeholder="${t('search')}"></span></label>
-      </div>
       <div id="results"></div><div id="more" class="more"></div>
     </section>
     ${storageError ? `<p role="status">${t('storageUnavailable')}</p>` : ''}
@@ -290,7 +299,8 @@ function renderResults() {
     card.setAttribute('aria-pressed', String(card.dataset.theme === theme));
   });
   app.querySelector<HTMLElement>('.theme-reset')!.hidden = favouritesOnly || !theme;
-  app.querySelector('#result-count')!.textContent = `${matching.length} ${t('allPassages').toLocaleLowerCase()}`;
+  const plural = passagePlurals[interfaceLanguage()].select(matching.length);
+  app.querySelector('#result-count')!.textContent = `${matching.length} ${t(passageForms[plural] ?? 'passageOther')}`;
   results.innerHTML = matching.length
     ? `<ul class="cards">${matching.slice(0, pageLimit).map(p => `<li>
       <button class="card" data-action="open" data-card data-key="${escape(p.key)}">
@@ -312,6 +322,27 @@ function renderResults() {
     title.lang = language;
     title.textContent = featured.title;
   }
+}
+
+function showLevelExamples() {
+  const dialog = app.querySelector<HTMLDialogElement>('#level-dialog')!;
+  const samplePassages = passages.filter(passage => passage.language === language);
+  const sentences = new Intl.Segmenter(language, { granularity: 'sentence' });
+  const takeExcerpt = (body: string) => [...sentences.segment(body)].slice(0, 2).map(part => part.segment).join('').trim();
+  const shown = new Set<string>();
+  dialog.innerHTML = `<h2 id="level-title">${t('levelExamples')}</h2>
+    <p>${t('levelHelp')}</p>
+    <ol class="level-examples">${[1, 2, 3, 4, 5].map(number => {
+      const candidates = samplePassages.filter(passage => passage.level === number);
+      const preferred = candidates.filter(passage => passage.theme === theme);
+      const excerpts = [...new Set([...preferred, ...candidates])].map(passage => takeExcerpt(passage.body));
+      const excerpt = excerpts.find(text => !shown.has(text)) ?? excerpts[0];
+      if (!excerpt) return '';
+      shown.add(excerpt);
+      return `<li><strong>${t('level')} ${number}</strong><p lang="${language}">${escape(excerpt)}</p>
+        <button type="button" class="button" data-action="pick-level" data-level="${number}">${t('showLevel').replace('{level}', String(number))}</button></li>`;
+    }).join('')}</ol>${button('close', 'close')}`;
+  dialog.showModal();
 }
 
 function favouriteButton(passage: Passage) {
@@ -358,6 +389,7 @@ function renderReader(passage: Passage) {
         </div>
         ${prompt ? `<details class="story-prompt"><summary>${t('tryPrompt')}</summary>
           <p lang="${passage.language}">${escape(prompt)}</p>${button('prompt-draw', 'drawIt', 'button primary')}</details>` : ''}
+        <div class="reading-end" id="reading-end">${renderReadingEnd(passage)}</div>
         <div class="sketch" id="sketch">
           <p id="sketch-label" tabindex="-1">${t('drawHere')}</p>
           <div class="ink-paper sketch-paper">
@@ -369,6 +401,38 @@ function renderReader(passage: Passage) {
     <div id="paint-dock" class="paint-dock"><div id="paint-controls"></div><div id="range-tools" hidden></div></div>
     <span id="paint-status" class="sr-only" role="status"></span>
   </div>`;
+}
+
+function renderReadingEnd(passage: Passage) {
+  if (!completed) return button('finish', 'finish');
+  const sameLevel = passages.filter(item => item.language === passage.language && item.level === passage.level);
+  const index = sameLevel.indexOf(passage);
+  const following = [...sameLevel.slice(index + 1), ...sameLevel.slice(0, index)];
+  const next = following.find(item => item.theme === passage.theme) ?? following[0];
+  return `<h2 tabindex="-1">${t('finished')}</h2>
+    <div class="inline-actions">
+      ${next ? `<button type="button" class="button primary" data-action="open" data-key="${escape(next.key)}">${t('readAnother')}</button>` : ''}
+      ${button('read-again', 'readAgain')}
+    </div>`;
+}
+
+function finishReading() {
+  if (!current || completed) return;
+  completed = true;
+  if (activeData().bookmark?.key === current.key) {
+    delete activeData().bookmark;
+    persist();
+  }
+  speech.stop();
+  drawingEnabled = listenOpen = quickListening = false;
+  highlighting = undefined;
+  quickMessage = undefined;
+  stroke = undefined;
+  refreshControls();
+  refreshPassage();
+  const end = app.querySelector('#reading-end')!;
+  end.innerHTML = renderReadingEnd(current);
+  end.querySelector('h2')?.focus();
 }
 
 function wordRange(first: number, last: number): Span | undefined {
@@ -398,13 +462,13 @@ function refreshPassage() {
   reader.style.setProperty('--word-spacing', `${preferences.wordSpacing}em`);
   const marksOnPage = resolvedMarks(current, structure.words);
   const body = app.querySelector<HTMLElement>('#passage')!;
-  body.classList.toggle('is-selecting', selecting);
+  body.classList.toggle('is-selecting', !!highlighting);
   body.dataset.ink = paintColour;
   body.innerHTML = passageMarkup(current, structure, {
-    preferences, wordTargets: selecting || (listenOpen && listenMode === 'word'), marks: marksOnPage,
-    pending: selecting ? wordRange(startWord, endWord) : undefined, guide: guide && !preferences.plain ? sentence : -1,
+    preferences, wordTargets: !!highlighting || (listenOpen && listenMode === 'word'), marks: marksOnPage,
+    pending: highlighting === 'range' ? wordRange(startWord, endWord) : undefined, guide: guide && !preferences.plain ? sentence : -1,
   });
-  const drawing = paintOpen && drawingEnabled && !selecting && !preferences.plain;
+  const drawing = paintOpen && drawingEnabled && !preferences.plain;
   reader.dataset.drawing = String(drawing);
   const sketch = app.querySelector<HTMLElement>('#sketch')!;
   sketch.hidden = preferences.plain || (!drawing && !inkStrokes().some(item => item.surface === 'sketch' && item.colour !== 'eraser'));
@@ -439,8 +503,8 @@ function refreshControls() {
   if (!structure) return;
   refreshPaintControls();
   const range = app.querySelector<HTMLElement>('#range-tools')!;
-  range.hidden = !selecting;
-  if (selecting) {
+  range.hidden = highlighting !== 'range';
+  if (highlighting === 'range') {
     range.innerHTML = `<p>${t('selectWords')}</p><div class="endpoints">${endpoint('first', 'firstWord')}${endpoint('last', 'lastWord')}</div>
       <output id="pending-quote" aria-live="polite" lang="${current!.language}"></output>
       <div class="inline-actions">${button('save', 'save', 'button primary')}${button('cancel', 'cancel')}</div>`;
@@ -463,6 +527,7 @@ function renderListening(passage: Passage) {
     <div class="tools-heading"><h2 id="listen-title" tabindex="-1">${t('listen')}</h2>
       <button class="button quiet" data-action="listen" aria-label="${t('close')}">${icon('close')}</button></div>
     <p id="listen-status" role="status"></p>
+    <div id="listen-setup" hidden>${button('voice-help', 'voiceSetup')}</div>
     <div id="listen-options" hidden>
       <p>${t('tapToListen')}</p>
       <div class="listen-settings">
@@ -522,6 +587,7 @@ function refreshListening() {
   const status = panel.querySelector('#listen-status')!;
   const message = available ? (playback === 'error' ? t('voiceError') : '') : t('voiceUnavailable');
   if (status.textContent !== message) status.textContent = message;
+  panel.querySelector<HTMLElement>('#listen-setup')!.hidden = available;
   panel.querySelector<HTMLElement>('#listen-options')!.hidden = !available;
   const wordMode = listenMode === 'word';
   const span = wordMode ? structure.words[listenWord] : structure.sentences[sentence];
@@ -546,7 +612,7 @@ function toggleListening() {
   quickMessage = undefined;
   listenOpen = !listenOpen;
   if (listenOpen) {
-    selecting = false;
+    highlighting = undefined;
     drawingEnabled = false;
     stroke = undefined;
     resetListeningTarget();
@@ -594,11 +660,15 @@ function speakSpan(span: Span, sentenceIndex?: number) {
 function refreshQuickListen() {
   const control = controlFor('quick-listen');
   if (!control || !current) return;
-  const name = playback === 'playing' && quickListening ? 'stop' : 'listen';
-  const label = control.querySelector('span')!;
+  const speaking = playback === 'playing' && quickListening;
+  const name = speaking ? 'stop' : 'listen';
+  const unavailable = !speaking && !speech.voiceFor(current.language);
+  const label = control.querySelector('.quick-listen-label')!;
   if (label.textContent !== t(name)) label.textContent = t(name);
+  control.querySelector<HTMLElement>('.voice-badge')!.hidden = !unavailable;
+  if (unavailable) control.setAttribute('aria-label', `${t(name)} · ${t('noVoice')}`);
+  else control.removeAttribute('aria-label');
   const status = app.querySelector('#quick-listen-status')!;
-  if (quickMessage === 'voiceUnavailable' && speech.voiceFor(current.language)) quickMessage = undefined;
   const message = quickMessage ? t(quickMessage) : '';
   if (status.textContent !== message) status.textContent = message;
 }
@@ -610,22 +680,41 @@ function quickListen() {
     speech.stop();
     return;
   }
+  if (!speech.voiceFor(current.language)) {
+    showVoiceHelp();
+    return;
+  }
   speech.stop();
-  drawingEnabled = selecting = listenOpen = false;
+  drawingEnabled = listenOpen = false;
+  highlighting = undefined;
   stroke = undefined;
   quickListening = true;
-  if (!speech.voiceFor(current.language)) quickMessage = 'voiceUnavailable';
   refreshControls();
   refreshPassage();
   const span = structure.sentences[sentence];
-  if (span && !quickMessage) {
+  if (span) {
     speakSpan(span, sentence);
     showSentence();
   }
 }
 
+function showVoiceHelp() {
+  if (!current) return;
+  const dialog = app.querySelector<HTMLDialogElement>('#voice-dialog')!;
+  const platforms: [string, Message][] = [
+    [t('voiceAppleMobile'), 'voiceAppleMobileSteps'], ['Android', 'voiceAndroidSteps'],
+    ['Mac', 'voiceMacSteps'], ['Windows', 'voiceWindowsSteps'], ['Chromebook', 'voiceChromeSteps'],
+  ];
+  dialog.innerHTML = `<h2 id="voice-title">${t('voiceSetup')}</h2>
+    <p>${t('voiceSetupIntro')} <strong lang="${current.language}">${escape(languages[current.language])}</strong></p>
+    <div class="voice-platforms">${platforms.map(([label, steps]) => `<details><summary>${label}</summary><p>${t(steps)}</p></details>`).join('')}</div>
+    <p>${t('voiceSetupAfter')}</p>${button('close', 'close', 'button primary')}`;
+  dialog.showModal();
+}
+
 function renderPaintControls() {
-  const quick = `<button class="button quick-listen" data-action="quick-listen">${icon('listen')} <span>${t('listen')}</span></button>`;
+  const quick = `<button class="button quick-listen" data-action="quick-listen">${icon('listen')}
+    <span class="quick-listen-copy"><span class="quick-listen-label">${t('listen')}</span><small class="voice-badge" hidden>${t('noVoice')}</small></span></button>`;
   const status = '<p id="quick-listen-status" class="quick-listen-status" role="status"></p>';
   if (!paintOpen) {
     return `<div class="paint-mode-bar"><button class="button paint-launch" data-action="paint" aria-expanded="false" aria-controls="paint-controls">
@@ -636,6 +725,7 @@ function renderPaintControls() {
     <div class="paint-mode-bar"><div class="paint-mode-switch">
       <button class="button" data-action="mode-read" aria-pressed="true">${t('readMode')}</button>
       <button class="button" data-action="mode-draw" aria-pressed="false">${t('drawMode')}</button>
+      <button class="button" data-action="mode-highlight" aria-pressed="false">${t('highlight')}</button>
     </div>${quick}</div>
     <div class="paint-swatches">
       ${paintColours.map(colour => `<button class="swatch ink-${colour}" data-action="colour" data-colour="${colour}"
@@ -645,7 +735,8 @@ function renderPaintControls() {
     </div>
     <button class="button quiet paint-undo" data-action="undo-paint" aria-label="${t('undo')}" title="${t('undo')}" hidden>${icon('undo')}</button>
   </div>
-  <p class="sr-only" id="paint-hint"></p>${status}`;
+  <div class="paint-tap-hint sr-only"><span id="paint-hint"></span>
+    <button type="button" class="text-button" data-action="highlight" aria-controls="range-tools" hidden>${t('chooseWords')}</button></div>${status}`;
 }
 
 function refreshPaintControls() {
@@ -657,23 +748,28 @@ function refreshPaintControls() {
   }
   refreshQuickListen();
   if (!paintOpen) return;
-  const editing = drawingEnabled || selecting;
+  const editing = drawingEnabled || !!highlighting;
   dock.dataset.editing = String(editing);
   controls.querySelector<HTMLButtonElement>('.paint-eraser')!.hidden = !editing;
   controls.querySelector<HTMLButtonElement>('.paint-undo')!.hidden = !editing;
-  controlFor('mode-read')?.setAttribute('aria-pressed', String(!drawingEnabled));
+  controlFor('mode-read')?.setAttribute('aria-pressed', String(!editing));
   controlFor('mode-draw')?.setAttribute('aria-pressed', String(drawingEnabled));
+  controlFor('mode-highlight')?.setAttribute('aria-pressed', String(!!highlighting));
   controls.querySelectorAll<HTMLButtonElement>('[data-colour]').forEach(swatch => {
-    swatch.setAttribute('aria-pressed', String((drawingEnabled || selecting) && swatch.dataset.colour === paintColour));
+    swatch.setAttribute('aria-pressed', String(editing && swatch.dataset.colour === paintColour));
   });
-  controls.querySelector('#paint-hint')!.textContent = t(!drawingEnabled ? 'readHint' : paintColour === 'eraser' ? 'eraseHint' : 'paintHint');
+  const hint = controls.querySelector('#paint-hint')!;
+  hint.parentElement!.classList.toggle('sr-only', highlighting !== 'word');
+  controls.querySelector<HTMLButtonElement>('[data-action="highlight"]')!.hidden = highlighting !== 'word';
+  const erasing = paintColour === 'eraser';
+  hint.textContent = t(highlighting ? (erasing ? 'eraseWordHint' : 'highlightHint') : drawingEnabled ? (erasing ? 'eraseHint' : 'paintHint') : 'readHint');
   controlFor('undo-paint')?.setAttribute('aria-disabled', String(!undoStack.length));
 }
 
 function togglePaint() {
   paintOpen = !paintOpen;
   drawingEnabled = false;
-  selecting = false;
+  highlighting = undefined;
   stroke = undefined;
   if (paintOpen) {
     speech.stop();
@@ -689,7 +785,7 @@ function togglePaint() {
 
 function changeDrawingMode(enabled: boolean) {
   drawingEnabled = enabled;
-  selecting = false;
+  highlighting = undefined;
   stroke = undefined;
   if (enabled) {
     speech.stop();
@@ -749,7 +845,7 @@ function paintRange(range: Span) {
 
 function chooseColour(colour: InkColour) {
   paintColour = colour;
-  if (selecting) {
+  if (highlighting) {
     refreshPaintControls();
     refreshPassage();
   } else changeDrawingMode(true);
@@ -764,7 +860,7 @@ function endpoint(name: string, label: Message) {
 }
 
 function refreshWords() {
-  if (!structure || !current || !selecting) return;
+  if (!structure || !current || highlighting !== 'range') return;
   function wordAt(index: number) {
     const word = structure!.words[index];
     return word ? current!.body.slice(word.start, word.end) : '';
@@ -787,26 +883,29 @@ function changeEndpoint(first: boolean, delta: number) {
   app.querySelector(`[data-word="${first ? startWord : endWord}"]`)?.scrollIntoView({ block: 'nearest' });
 }
 
-function setHighlight(on: boolean) {
-  selecting = on && !!structure?.words.length;
+function setHighlight(mode?: 'word' | 'range') {
+  highlighting = structure?.words.length ? mode : undefined;
   awaitingEnd = false;
-  if (selecting) {
+  if (highlighting) {
     paintOpen = true;
+    if (drawingEnabled && paintColour === 'eraser') paintColour = 'sun';
     speech.stop();
     quickListening = false;
     quickMessage = undefined;
     drawingEnabled = false;
     stroke = undefined;
-    if (listenOpen) {
-      listenOpen = false;
-    }
+    listenOpen = false;
     const from = structure!.sentences[sentence]?.start ?? 0;
     startWord = endWord = Math.max(0, structure!.words.findIndex(word => word.start >= from));
     if (preferences.plain) setPreferences({ ...preferences, plain: false });
+    if (toolsOpen) {
+      toolsOpen = false;
+      renderTools();
+    }
   }
   refreshControls();
   refreshPassage();
-  (selecting ? controlFor('first-1') : controlFor('mode-read'))?.focus({ preventScroll: true });
+  controlFor(highlighting === 'range' ? 'first-1' : 'mode-highlight')?.focus({ preventScroll: true });
 }
 
 function showHighlights() {
@@ -845,7 +944,7 @@ function renderTools() {
     <div class="panel-actions">
       <button class="button" data-action="listen" aria-controls="listen-tools" aria-expanded="${listenOpen}">${icon('listen')} ${t('listen')}</button>
       <button class="button" data-action="guide" aria-pressed="${guide && !preferences.plain}">${icon('guide')} ${t('guide')}</button>
-      <button class="button" data-action="highlight" aria-controls="range-tools" aria-expanded="${selecting}">${t('chooseWords')}</button>
+      <button class="button" data-action="highlight" aria-controls="range-tools" aria-expanded="${highlighting === 'range'}">${t('chooseWords')}</button>
       ${button('highlights', 'highlights')}
     </div>
     <div class="tool-preview"><p id="cue-sample" lang="${current!.language}"></p></div>
@@ -870,18 +969,18 @@ function renderTools() {
       <label>${t('tint')}<select data-preference="tint">${(['paper','cream','mint'] as const).map(tint => option(tint,t(tint),preferences.tint)).join('')}</select></label>
     </fieldset>
     <div class="panel-actions"><button class="button" data-action="plain" aria-pressed="${preferences.plain}">${t('plain')}</button>
-      ${button('settings', 'settings')}${guestData ? button('endGuest', 'endGuest') : ''}
-      ${button('finish', 'finish', 'button primary')}</div>`;
+      ${button('settings', 'settings')}${guestData ? button('endGuest', 'endGuest') : ''}</div>`;
   refreshPassage();
 }
 
 function showSettings() {
   const dialog = app.querySelector<HTMLDialogElement>('#settings-dialog')!;
   dialog.innerHTML = `<h2 id="settings-title">${t('settings')}</h2>
-    <label>${t('interfaceLanguage')}<select id="interface-language">
-      ${option('en', 'English', activeData().interfaceLanguage ?? 'en')}
-      ${option('sl', 'Slovenščina', activeData().interfaceLanguage ?? 'en')}
+    <label>${t('interfaceLanguage')}<select id="interface-language" aria-describedby="language-help">
+      ${option('en', 'English', interfaceLanguage())}
+      ${option('sl', 'Slovenščina', interfaceLanguage())}
     </select></label>
+    <p id="language-help">${t('languageHelp')}</p>
     <div class="settings-actions">${guestData ? button('endGuest', 'endGuest') : button('guest', 'guest')}
       ${guestData ? '' : button('clearData', 'clearData')}</div>
     <p>${t(offline)}</p>
@@ -905,7 +1004,7 @@ app.addEventListener('pointerdown', event => {
     dockTap = { pointer: event.pointerId, control };
     return;
   }
-  if (!drawingEnabled || selecting || preferences.plain || stroke || !(target instanceof HTMLCanvasElement)) return;
+  if (!drawingEnabled || preferences.plain || stroke || !(target instanceof HTMLCanvasElement)) return;
   const surface = target.dataset.inkSurface as InkSurface;
   if (!surface) return;
   const ink: InkStroke = { surface, colour: paintColour, points: [] };
@@ -959,7 +1058,7 @@ function newSession(guest: boolean) {
   if (guest) saveBookmark();
   guestData = guest ? { ...emptyData(), interfaceLanguage: data.interfaceLanguage } : undefined;
   preferences = { ...defaults, ...activeData().preferences };
-  language = activeData().passageLanguage ?? 'en';
+  language = defaultPassageLanguage();
   resetFilters();
   favouritesOnly = false;
   favouriteSearch = '';
@@ -980,13 +1079,18 @@ app.addEventListener('click', event => {
   }
   if (!control) {
     const word = target.closest<HTMLElement>('[data-word]');
-    if (selecting && word) {
+    if (highlighting && word) {
       const index = Number(word.dataset.word);
-      if (awaitingEnd) endWord = index;
-      else startWord = endWord = index;
-      awaitingEnd = !awaitingEnd;
-      refreshWords();
-      refreshPassage();
+      if (highlighting === 'word') {
+        const range = structure?.words[index];
+        if (range) paintRange(range);
+      } else {
+        if (awaitingEnd) endWord = index;
+        else startWord = endWord = index;
+        awaitingEnd = !awaitingEnd;
+        refreshWords();
+        refreshPassage();
+      }
     } else if (canListen() && target.closest('#passage') && window.getSelection()?.isCollapsed !== false) {
       const node = listenMode === 'word' ? word : target.closest<HTMLElement>('[data-sentence]');
       if (node) {
@@ -1030,7 +1134,8 @@ app.addEventListener('click', event => {
       app.querySelector<HTMLButtonElement>(`[data-theme="${previous}"]`)?.focus();
       break;
     }
-    case 'finish': closePassage(true); break;
+    case 'finish': finishReading(); break;
+    case 'read-again': showRoute(); break;
     case 'tools':
       toolsOpen = !toolsOpen;
       renderTools();
@@ -1040,7 +1145,9 @@ app.addEventListener('click', event => {
     case 'paint': togglePaint(); break;
     case 'mode-read': changeDrawingMode(false); break;
     case 'mode-draw': changeDrawingMode(true); break;
+    case 'mode-highlight': setHighlight(highlighting ? undefined : 'word'); break;
     case 'quick-listen': quickListen(); break;
+    case 'voice-help': showVoiceHelp(); break;
     case 'prompt-draw': {
       changeDrawingMode(true);
       const label = app.querySelector<HTMLElement>('#sketch-label');
@@ -1049,12 +1156,8 @@ app.addEventListener('click', event => {
       break;
     }
     case 'colour': chooseColour(control.dataset.colour as InkColour); break;
-    case 'highlight':
-      toolsOpen = false;
-      renderTools();
-      setHighlight(!selecting);
-      break;
-    case 'cancel': setHighlight(false); break;
+    case 'highlight': setHighlight('range'); break;
+    case 'cancel': setHighlight(); break;
     case 'listen':
       toggleListening();
       toolsOpen = false;
@@ -1086,7 +1189,7 @@ app.addEventListener('click', event => {
       const span = wordRange(startWord, endWord);
       if (!current || !span) break;
       paintRange(span);
-      setHighlight(false);
+      setHighlight();
       break;
     }
     case 'highlights': showHighlights(); break;
@@ -1124,7 +1227,8 @@ app.addEventListener('click', event => {
     }
     case 'plain':
       if (!preferences.plain) {
-        paintOpen = selecting = drawingEnabled = false;
+        paintOpen = drawingEnabled = false;
+        highlighting = undefined;
         stroke = undefined;
       }
       setPreferences({ ...preferences, plain: !preferences.plain });
@@ -1133,6 +1237,16 @@ app.addEventListener('click', event => {
       refreshPassage();
       break;
     case 'settings': showSettings(); break;
+    case 'level-examples': showLevelExamples(); break;
+    case 'pick-level': {
+      const select = app.querySelector<HTMLSelectElement>('#level')!;
+      select.value = level = control.dataset.level!;
+      pageLimit = PAGE_SIZE;
+      renderResults();
+      control.closest('dialog')?.close();
+      select.focus({ preventScroll: true });
+      break;
+    }
     case 'close':
       control.closest('dialog')?.close();
       break;
@@ -1205,14 +1319,20 @@ app.addEventListener('change', event => {
       persist();
       break;
     case 'level': level = input.value; break;
-    case 'interface-language':
+    case 'interface-language': {
       activeData().interfaceLanguage = input.value as 'en' | 'sl';
+      const next = defaultPassageLanguage();
+      if (language !== next) {
+        language = next;
+        pageLimit = PAGE_SIZE;
+      }
       persist();
       render();
       if (toolsOpen) renderTools();
       showSettings();
       app.querySelector<HTMLSelectElement>('#interface-language')?.focus();
       return;
+    }
     case 'extra-letter': {
       const letter = input.value.trim().normalize('NFC');
       const grapheme = new Intl.Segmenter(current?.language, { granularity: 'grapheme' });
@@ -1242,7 +1362,7 @@ app.addEventListener('change', event => {
 
 window.addEventListener('popstate', () => showRoute());
 window.addEventListener('scroll', () => {
-  if (!current || guide || selecting || stroke || listenOpen || scrollFrame || performance.now() < ignoreScrollUntil) return;
+  if (!current || completed || guide || highlighting || stroke || listenOpen || scrollFrame || performance.now() < ignoreScrollUntil) return;
   scrollFrame = requestAnimationFrame(() => {
     scrollFrame = 0;
     const viewportLine = Math.min(innerHeight * .3, Math.max(100, innerHeight - 100));
@@ -1294,7 +1414,7 @@ async function init() {
     storageError = true;
   }
   preferences = { ...defaults, ...data.preferences };
-  language = data.passageLanguage ?? 'en';
+  language = defaultPassageLanguage();
   showRoute();
   void enableOffline();
 }
