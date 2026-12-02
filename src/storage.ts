@@ -6,6 +6,7 @@ export type Bookmark = { key: string; sentence: Anchor };
 export type ReadingData = {
   preferences?: Preferences;
   bookmark?: Bookmark;
+  completed?: Record<string, number>;
   highlights: Record<string, Highlight[]>;
   ink?: Record<string, InkStroke[]>;
   favourites?: string[];
@@ -14,6 +15,22 @@ export type ReadingData = {
 };
 
 export const emptyData = (): ReadingData => ({ highlights: {} });
+
+const guestKey = 'reading-room-guest';
+
+export function loadGuestSession(): ReadingData | undefined {
+  try {
+    const saved = sessionStorage.getItem(guestKey);
+    return saved ? { ...emptyData(), ...JSON.parse(saved) } : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+export function saveGuestSession(value?: ReadingData) {
+  if (value) sessionStorage.setItem(guestKey, JSON.stringify(value));
+  else sessionStorage.removeItem(guestKey);
+}
 
 function openStore() {
   return new Promise<IDBDatabase>((resolve, reject) => {
@@ -41,6 +58,7 @@ export async function loadStore() {
         transaction.objectStore('reading').put(value, 'data');
         transaction.oncomplete = () => resolve();
         transaction.onabort = () => reject(transaction.error);
+        transaction.commit?.();
       });
     },
   };

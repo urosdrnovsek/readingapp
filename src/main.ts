@@ -1,10 +1,10 @@
 import './style.css';
 import { byKey, languages, loadLibrary, passages, themes, type Language, type Passage, type Theme } from './content';
 import { defaults, escape, locate, makeAnchor, paintColours, passageMarkup, readStructure, repaint, type Highlight, type PaintColour, type Preferences, type Span } from './reading';
-import { emptyData, loadStore, type ReadingData } from './storage';
+import { emptyData, loadGuestSession, loadStore, saveGuestSession, type ReadingData } from './storage';
 import { strings, type Message } from './strings';
 import { icon } from './icons';
-import { createSpeech, speechRates, type SpeechRate } from './speech';
+import { createSpeech, speechRates, type SpeechRate, type SpeechStatus } from './speech';
 import { appendInkPoint, renderInkCanvas, type InkColour, type InkStroke, type InkSurface } from './drawing';
 import pictureData from './passage-pictures.json';
 import { storyPrompts } from './prompts';
@@ -38,6 +38,7 @@ let endWord = 0;
 let awaitingEnd = false;
 let paintOpen = false;
 let drawingEnabled = false;
+let drawHintTimer: number | undefined;
 let paintColour: InkColour = 'sun';
 let stroke: { pointer: number; canvas: HTMLCanvasElement; ink: InkStroke } | undefined;
 let inkFrame = 0;
@@ -51,20 +52,25 @@ let listenOpen = false;
 let listenMode: 'word' | 'sentence' = 'sentence';
 let listenWord = 0;
 let hasPlayed = false;
-let playback: 'idle' | 'playing' | 'error' = 'idle';
+let playback: SpeechStatus = 'idle';
 let speakingSentence: number | undefined;
 let quickListening = false;
 let quickMessage: Message | undefined;
 const speech = createSpeech(status => {
   playback = status;
-  if (status !== 'playing') speakingSentence = undefined;
-  if (status === 'error' && quickListening) quickMessage = 'voiceError';
+  if (status === 'idle' || status === 'error') speakingSentence = undefined;
+  if (status === 'error' && quickListening) {
+    quickListening = false;
+    quickMessage = 'voiceError';
+  }
   refreshListening();
   refreshQuickListen();
   updateListeningTarget();
 });
 
 const activeData = () => guestData ?? data;
+const isCompleted = (passage: Passage) => activeData().completed?.[passage.key] === passage.version;
+const readingHistory = () => guestData ? { readingGuest: true } : null;
 const interfaceLanguage = () => activeData().interfaceLanguage ?? 'en';
 const defaultPassageLanguage = () => activeData().passageLanguage ?? interfaceLanguage();
 const t = (message: Message) => strings[message][interfaceLanguage() === 'sl' ? 1 : 0];
@@ -89,7 +95,11 @@ const measureDock = new ResizeObserver(([entry]) => {
 const measureInk = new ResizeObserver(scheduleInkRender);
 
 function persist() {
-  if (!guestData) database?.save(data).catch(() => {
+  if (guestData) {
+    try { saveGuestSession(guestData); } catch { storageError = true; }
+    return;
+  }
+  return database?.save(data).catch(() => {
     storageError = true;
     updateStatus();
   });
@@ -118,6 +128,7 @@ function showSentence(behavior: ScrollBehavior = 'instant') {
 
 function changeSentence(offset: number) {
   if (!structure) return;
+  quickListening = false;
   speech.stop();
   sentence = Math.max(0, Math.min(structure.sentences.length - 1, sentence + offset));
   resetListeningTarget();
@@ -141,12 +152,12 @@ function openPassage(key: string) {
     libraryScroll = window.scrollY;
     originCard = key;
   }
-  history.pushState(null, '', '#read/' + key);
+  history.pushState(readingHistory(), '', '#read/' + key);
   showRoute();
 }
 
 function closePassage() {
-  history.replaceState(null, '', location.pathname + location.search);
+  history.replaceState(readingHistory(), '', location.pathname + location.search);
   showRoute();
 }
 
@@ -157,12 +168,17 @@ function showRoute(sessionChanged = false) {
   scrollFrame = 0;
   const previous = current;
   if (!sessionChanged) saveBookmark();
+  if (guestData && !history.state?.readingGuest) history.replaceState(readingHistory(), '');
+  if (!guestData && history.state?.readingGuest) history.replaceState(null, '', location.pathname + location.search);
   current = route();
   structure = current && readStructure(current);
-  completed = guide = toolsOpen = awaitingEnd = false;
+  completed = !!current && isCompleted(current);
+  guide = toolsOpen = awaitingEnd = false;
   highlighting = undefined;
   paintOpen = !!current && !preferences.plain;
   drawingEnabled = quickListening = false;
+  window.clearTimeout(drawHintTimer);
+  drawHintTimer = undefined;
   quickMessage = undefined;
   if (paintColour === 'eraser') paintColour = 'sun';
   stroke = undefined;
@@ -233,18 +249,13 @@ function updateStatus() {
 }
 
 function renderLibrary() {
-  const saved = activeData().bookmark;
-  const continuation = saved && byKey.get(saved.key);
-  const featured = continuation ?? (language === 'en'
-    ? byKey.get('en/animal_facts_weaverbird_1')! : passages.find(p => p.language === language)!);
   return `<div class="library-wrap">
     <section class="hero" aria-labelledby="welcome">
       <div class="hero-copy">
         <h1 id="welcome" tabindex="-1">${t('heroTitle')}</h1>
-        <div class="inline-actions"><button class="button primary" data-action="open" data-key="${escape(featured.key)}"
-          id="start-reading">${t(continuation ? 'resume' : 'start')}</button>
+        <div class="inline-actions"><button class="button primary" data-action="open" id="start-reading">${t('start')}</button>
         <button class="button surprise" data-action="surprise">${icon('stories')} ${t('surprise')}</button></div>
-        <span class="featured-title" lang="${featured.language}" id="featured-title">${escape(featured.title)}</span>
+        <span class="featured-title" id="featured-title" hidden></span>
       </div>
       <div class="hero-art" aria-hidden="true"></div>
     </section>
@@ -273,18 +284,20 @@ function renderLibrary() {
   </div>`;
 }
 
+function searchText(value: string, locale: Language) {
+  return value.trim().toLocaleLowerCase(locale).normalize('NFD').replace(/\p{M}/gu, '');
+}
+
 function matchingPassages() {
   if (favouritesOnly) {
-    const query = favouriteSearch.trim().normalize('NFC');
     return favourites().flatMap(key => {
       const passage = byKey.get(key);
-      return passage && passage.title.normalize('NFC').toLocaleLowerCase(passage.language)
-        .includes(query.toLocaleLowerCase(passage.language)) ? [passage] : [];
+      return passage && searchText(passage.title, passage.language).includes(searchText(favouriteSearch, passage.language)) ? [passage] : [];
     });
   }
-  const needle = search.trim().normalize('NFC').toLocaleLowerCase(language);
+  const needle = searchText(search, language);
   return passages.filter(p => p.language === language && (!theme || p.theme === theme) &&
-    (!level || String(p.level) === level) && p.title.normalize('NFC').toLocaleLowerCase(language).includes(needle));
+    (!level || String(p.level) === level) && searchText(p.title, language).includes(needle));
 }
 
 function renderResults() {
@@ -315,13 +328,18 @@ function renderResults() {
       ? `<div class="empty"><p>${t('noFavourites')}</p></div>`
       : `<div class="empty"><p>${t('noResults')}</p>${button('clearFilters', 'clearFilters')}</div>`;
   app.querySelector('#more')!.innerHTML = matching.length > pageLimit ? button('more', 'more') : '';
-  if (!activeData().bookmark) {
-    const featured = language === 'en' ? byKey.get('en/animal_facts_weaverbird_1')! : passages.find(p => p.language === language)!;
-    app.querySelector<HTMLButtonElement>('#start-reading')!.dataset.key = featured.key;
-    const title = app.querySelector<HTMLSpanElement>('#featured-title')!;
-    title.lang = language;
-    title.textContent = featured.title;
-  }
+  const unread = matching.filter(passage => !isCompleted(passage));
+  const continuation = unread.find(passage => passage.key === activeData().bookmark?.key);
+  const defaultStory = !favouritesOnly && unread.find(passage => passage.key === 'en/animal_facts_weaverbird_1');
+  const featured = continuation || defaultStory || unread[0] || matching[0];
+  const start = app.querySelector<HTMLButtonElement>('#start-reading')!;
+  start.disabled = !featured;
+  start.dataset.key = featured?.key ?? '';
+  start.textContent = t(continuation ? 'resume' : 'start');
+  const title = app.querySelector<HTMLSpanElement>('#featured-title')!;
+  title.hidden = !featured;
+  title.lang = featured?.language ?? '';
+  title.textContent = featured?.title ?? '';
 }
 
 function showLevelExamples() {
@@ -373,6 +391,7 @@ function renderReader(passage: Passage) {
   return `<div class="reader-wrap">
     <div class="reader-nav">
       <button class="button" data-action="library">${icon('back')} ${t('library')}</button>
+      ${guestData ? `<span class="guest-status">${t('guest')}</span>` : ''}
       <div class="reader-nav-actions">${favouriteButton(passage)}
         <button class="button" id="toggle-tools" data-action="tools" aria-controls="reader-tools" aria-expanded="false">${icon('settings')} ${t('tools')}</button>
       </div>
@@ -383,6 +402,7 @@ function renderReader(passage: Passage) {
         <div class="reader-title"><h1 tabindex="-1" lang="${passage.language}">${escape(passage.title)}</h1>${picture}</div>
         <div id="guide-tools" hidden></div>
         ${renderListening(passage)}
+        <section id="range-tools" aria-label="${t('chooseWords')}" hidden></section>
         <div class="ink-paper">
           <p class="passage-body" id="passage" lang="${passage.language}"></p>
           <canvas class="ink-layer" data-ink-surface="text" aria-hidden="true"></canvas>
@@ -398,7 +418,7 @@ function renderReader(passage: Passage) {
         </div>
       </article>
     </div>
-    <div id="paint-dock" class="paint-dock"><div id="paint-controls"></div><div id="range-tools" hidden></div></div>
+    <div id="paint-dock" class="paint-dock"><div id="paint-controls"></div></div>
     <span id="paint-status" class="sr-only" role="status"></span>
   </div>`;
 }
@@ -416,13 +436,15 @@ function renderReadingEnd(passage: Passage) {
     </div>`;
 }
 
-function finishReading() {
+async function finishReading() {
   if (!current || completed) return;
+  const passage = current;
   completed = true;
+  (activeData().completed ??= {})[current.key] = current.version;
   if (activeData().bookmark?.key === current.key) {
     delete activeData().bookmark;
-    persist();
   }
+  const saved = persist();
   speech.stop();
   drawingEnabled = listenOpen = quickListening = false;
   highlighting = undefined;
@@ -431,7 +453,9 @@ function finishReading() {
   refreshControls();
   refreshPassage();
   const end = app.querySelector('#reading-end')!;
-  end.innerHTML = renderReadingEnd(current);
+  await saved;
+  if (!end.isConnected || !completed) return;
+  end.innerHTML = renderReadingEnd(passage);
   end.querySelector('h2')?.focus();
 }
 
@@ -505,9 +529,10 @@ function refreshControls() {
   const range = app.querySelector<HTMLElement>('#range-tools')!;
   range.hidden = highlighting !== 'range';
   if (highlighting === 'range') {
-    range.innerHTML = `<p>${t('selectWords')}</p><div class="endpoints">${endpoint('first', 'firstWord')}${endpoint('last', 'lastWord')}</div>
-      <output id="pending-quote" aria-live="polite" lang="${current!.language}"></output>
-      <div class="inline-actions">${button('save', 'save', 'button primary')}${button('cancel', 'cancel')}</div>`;
+    range.innerHTML = `<p>${t('selectWords')}</p>
+      <div class="range-row"><div class="endpoints">${endpoint('first', 'firstWord')}${endpoint('last', 'lastWord')}</div>
+      <div class="inline-actions">${button('save', 'save', 'button primary')}${button('cancel', 'cancel')}</div></div>
+      <output class="sr-only" id="pending-quote" aria-live="polite" lang="${current!.language}"></output>`;
     refreshWords();
   }
   const guideTools = app.querySelector<HTMLElement>('#guide-tools')!;
@@ -657,12 +682,44 @@ function speakSpan(span: Span, sentenceIndex?: number) {
   speech.play(current.body.slice(span.start, span.end).trim(), current.language, preferences.speechRate);
 }
 
+function playNextSentence() {
+  if (!current || !structure || !quickListening) return;
+  const span = structure.sentences[sentence];
+  speakingSentence = sentence;
+  saveBookmark();
+  const started = speech.play(current.body.slice(span.start, span.end), current.language, preferences.speechRate, () => {
+    if (quickListening && structure && sentence + 1 < structure.sentences.length) {
+      sentence += 1;
+      playNextSentence();
+    } else {
+      quickListening = false;
+      refreshQuickListen();
+    }
+  });
+  if (!started) {
+    quickListening = false;
+    speakingSentence = undefined;
+    refreshQuickListen();
+    updateListeningTarget();
+    return;
+  }
+  const line = app.querySelector('.speaking-sentence')?.getBoundingClientRect();
+  const toolbar = app.querySelector('#paint-dock')?.getBoundingClientRect().top ?? innerHeight;
+  if (line && (line.top < 12 || line.bottom > toolbar - 12)) showSentence();
+  const position = app.querySelector('#sentence-position');
+  if (position) {
+    app.querySelector('.guided')?.classList.remove('guided');
+    app.querySelector('.speaking-sentence')?.classList.add('guided');
+    position.textContent = `${t('sentence')} ${sentence + 1} / ${structure.sentences.length}`;
+  }
+}
+
 function refreshQuickListen() {
   const control = controlFor('quick-listen');
   if (!control || !current) return;
-  const speaking = playback === 'playing' && quickListening;
-  const name = speaking ? 'stop' : 'listen';
-  const unavailable = !speaking && !speech.voiceFor(current.language);
+  const name = quickListening && playback === 'playing' ? 'pause'
+    : quickListening && playback === 'paused' ? 'resumeListen' : 'listen';
+  const unavailable = !quickListening && !speech.voiceFor(current.language);
   const label = control.querySelector('.quick-listen-label')!;
   if (label.textContent !== t(name)) label.textContent = t(name);
   control.querySelector<HTMLElement>('.voice-badge')!.hidden = !unavailable;
@@ -674,10 +731,14 @@ function refreshQuickListen() {
 }
 
 function quickListen() {
-  if (!current || !structure) return;
+  if (!current || !structure?.sentences.length) return;
   quickMessage = undefined;
-  if (playback === 'playing' && quickListening) {
-    speech.stop();
+  if (quickListening && playback === 'playing') {
+    speech.pause();
+    return;
+  }
+  if (quickListening && playback === 'paused') {
+    speech.resume();
     return;
   }
   if (!speech.voiceFor(current.language)) {
@@ -691,11 +752,7 @@ function quickListen() {
   quickListening = true;
   refreshControls();
   refreshPassage();
-  const span = structure.sentences[sentence];
-  if (span) {
-    speakSpan(span, sentence);
-    showSentence();
-  }
+  playNextSentence();
 }
 
 function showVoiceHelp() {
@@ -736,7 +793,8 @@ function renderPaintControls() {
     <button class="button quiet paint-undo" data-action="undo-paint" aria-label="${t('undo')}" title="${t('undo')}" hidden>${icon('undo')}</button>
   </div>
   <div class="paint-tap-hint sr-only"><span id="paint-hint"></span>
-    <button type="button" class="text-button" data-action="highlight" aria-controls="range-tools" hidden>${t('chooseWords')}</button></div>${status}`;
+    <button type="button" class="text-button" data-action="highlight" aria-controls="range-tools" hidden>${t('chooseWords')}</button>
+    <button type="button" class="text-button" data-action="range-controls" aria-controls="range-tools" hidden>${t('selectionControls')}</button></div>${status}`;
 }
 
 function refreshPaintControls() {
@@ -759,8 +817,11 @@ function refreshPaintControls() {
     swatch.setAttribute('aria-pressed', String(editing && swatch.dataset.colour === paintColour));
   });
   const hint = controls.querySelector('#paint-hint')!;
-  hint.parentElement!.classList.toggle('sr-only', highlighting !== 'word');
+  const drawingHint = drawingEnabled && drawHintTimer !== undefined;
+  hint.parentElement!.classList.toggle('sr-only', !highlighting && !drawingHint);
+  hint.classList.toggle('sr-only', highlighting === 'range');
   controls.querySelector<HTMLButtonElement>('[data-action="highlight"]')!.hidden = highlighting !== 'word';
+  controls.querySelector<HTMLButtonElement>('[data-action="range-controls"]')!.hidden = highlighting !== 'range';
   const erasing = paintColour === 'eraser';
   hint.textContent = t(highlighting ? (erasing ? 'eraseWordHint' : 'highlightHint') : drawingEnabled ? (erasing ? 'eraseHint' : 'paintHint') : 'readHint');
   controlFor('undo-paint')?.setAttribute('aria-disabled', String(!undoStack.length));
@@ -772,6 +833,7 @@ function togglePaint() {
   highlighting = undefined;
   stroke = undefined;
   if (paintOpen) {
+    quickListening = false;
     speech.stop();
     listenOpen = false;
     if (preferences.plain) setPreferences({ ...preferences, plain: false });
@@ -784,6 +846,13 @@ function togglePaint() {
 }
 
 function changeDrawingMode(enabled: boolean) {
+  if (enabled && !drawingEnabled) {
+    window.clearTimeout(drawHintTimer);
+    drawHintTimer = window.setTimeout(() => {
+      drawHintTimer = undefined;
+      if (current) refreshPaintControls();
+    }, 4200);
+  }
   drawingEnabled = enabled;
   highlighting = undefined;
   stroke = undefined;
@@ -905,7 +974,17 @@ function setHighlight(mode?: 'word' | 'range') {
   }
   refreshControls();
   refreshPassage();
-  controlFor(highlighting === 'range' ? 'first-1' : 'mode-highlight')?.focus({ preventScroll: true });
+  if (highlighting === 'range') focusRangeControls();
+  else controlFor('mode-highlight')?.focus({ preventScroll: true });
+}
+
+function focusRangeControls() {
+  controlFor('first-1')?.focus({ preventScroll: true });
+  const range = app.querySelector('#range-tools')!;
+  const toolbarTop = app.querySelector('#paint-dock')!.getBoundingClientRect().top;
+  const roomForText = Math.min(110, innerHeight / 4);
+  const block = range.getBoundingClientRect().bottom + roomForText > toolbarTop ? 'start' : 'nearest';
+  range.scrollIntoView({ block });
 }
 
 function showHighlights() {
@@ -1055,8 +1134,12 @@ app.addEventListener('pointercancel', cancelStroke);
 app.addEventListener('lostpointercapture', cancelStroke);
 
 function newSession(guest: boolean) {
-  if (guest) saveBookmark();
+  if (guest) {
+    saveBookmark();
+    persist();
+  }
   guestData = guest ? { ...emptyData(), interfaceLanguage: data.interfaceLanguage } : undefined;
+  try { saveGuestSession(guestData); } catch { storageError = true; }
   preferences = { ...defaults, ...activeData().preferences };
   language = defaultPassageLanguage();
   resetFilters();
@@ -1064,7 +1147,7 @@ function newSession(guest: boolean) {
   favouriteSearch = '';
   libraryScroll = 0;
   originCard = undefined;
-  history.replaceState(null, '', location.pathname + location.search);
+  history.replaceState(readingHistory(), '', location.pathname + location.search);
   showRoute(true);
 }
 
@@ -1134,8 +1217,15 @@ app.addEventListener('click', event => {
       app.querySelector<HTMLButtonElement>(`[data-theme="${previous}"]`)?.focus();
       break;
     }
-    case 'finish': finishReading(); break;
-    case 'read-again': showRoute(); break;
+    case 'finish': void finishReading(); break;
+    case 'read-again': {
+      const read = activeData().completed;
+      if (current && read) {
+        delete read[current.key];
+        showRoute();
+      }
+      break;
+    }
     case 'tools':
       toolsOpen = !toolsOpen;
       renderTools();
@@ -1157,6 +1247,7 @@ app.addEventListener('click', event => {
     }
     case 'colour': chooseColour(control.dataset.colour as InkColour); break;
     case 'highlight': setHighlight('range'); break;
+    case 'range-controls': focusRangeControls(); break;
     case 'cancel': setHighlight(); break;
     case 'listen':
       toggleListening();
@@ -1362,9 +1453,10 @@ app.addEventListener('change', event => {
 
 window.addEventListener('popstate', () => showRoute());
 window.addEventListener('scroll', () => {
-  if (!current || completed || guide || highlighting || stroke || listenOpen || scrollFrame || performance.now() < ignoreScrollUntil) return;
+  if (!current || completed || guide || highlighting || stroke || listenOpen || quickListening || scrollFrame || performance.now() < ignoreScrollUntil) return;
   scrollFrame = requestAnimationFrame(() => {
     scrollFrame = 0;
+    if (quickListening) return;
     const viewportLine = Math.min(innerHeight * .3, Math.max(100, innerHeight - 100));
     const visible = [...app.querySelectorAll<HTMLElement>('[data-sentence]')].find(el => el.getBoundingClientRect().bottom > viewportLine);
     if (!visible) return;
@@ -1413,7 +1505,8 @@ async function init() {
   } catch {
     storageError = true;
   }
-  preferences = { ...defaults, ...data.preferences };
+  guestData = loadGuestSession();
+  preferences = { ...defaults, ...activeData().preferences };
   language = defaultPassageLanguage();
   showRoute();
   void enableOffline();
