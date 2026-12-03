@@ -17,6 +17,7 @@ export type Preferences = {
   underline: boolean;
   font: 'Andika' | 'Lexend' | 'System';
   fontSize: number;
+  fontSizeBeforeLarger?: number;
   lineHeight: number;
   letterSpacing: number;
   wordSpacing: number;

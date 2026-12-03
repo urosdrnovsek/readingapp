@@ -11,6 +11,7 @@ import { storyPrompts } from './prompts';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const PAGE_SIZE = 12;
+const LARGE_TEXT_SIZE = 32;
 let data = emptyData();
 let guestData: ReadingData | undefined;
 let database: Awaited<ReturnType<typeof loadStore>> | undefined;
@@ -24,8 +25,10 @@ let search = '';
 let pageLimit = PAGE_SIZE;
 let favouritesOnly = false;
 let favouriteSearch = '';
+let filtersOpen = false;
 let libraryScroll = 0;
 let originCard: string | undefined;
+let fromStoryPick = false;
 let current: Passage | undefined;
 let structure: ReturnType<typeof readStructure> | undefined;
 let sentence = 0;
@@ -70,6 +73,8 @@ const speech = createSpeech(status => {
 
 const activeData = () => guestData ?? data;
 const isCompleted = (passage: Passage) => activeData().completed?.[passage.key] === passage.version;
+const bdLetters = ['b', 'd'];
+const hasBDCues = () => bdLetters.every(letter => preferences.letters.includes(letter));
 const readingHistory = () => guestData ? { readingGuest: true } : null;
 const interfaceLanguage = () => activeData().interfaceLanguage ?? 'en';
 const defaultPassageLanguage = () => activeData().passageLanguage ?? interfaceLanguage();
@@ -88,6 +93,7 @@ const favourites = () => activeData().favourites ?? [];
 const inkKey = (passage: Passage) => `${passage.key}/${passage.version}`;
 const inkStrokes = () => current ? activeData().ink?.[inkKey(current)] ?? [] : [];
 const passagePictures: Record<string, string> = pictureData;
+const thumbnail = (passage: Passage) => `${import.meta.env.BASE_URL}thumbnails/${encodeURIComponent(passagePictures[passage.key])}.webp`;
 const colourLabels: Record<PaintColour, Message> = { sun: 'sun', rose: 'rose', mint: 'mintInk', sky: 'sky', lilac: 'lilac' };
 const measureDock = new ResizeObserver(([entry]) => {
   app.style.setProperty('--dock-height', `${entry.target.getBoundingClientRect().height}px`);
@@ -146,11 +152,12 @@ function route() {
   }
 }
 
-function openPassage(key: string) {
+function openPassage(key: string, storyPick = false) {
   if (!byKey.has(key)) return;
   if (!current) {
     libraryScroll = window.scrollY;
     originCard = key;
+    fromStoryPick = storyPick;
   }
   history.pushState(readingHistory(), '', '#read/' + key);
   showRoute();
@@ -201,8 +208,10 @@ function showRoute(sessionChanged = false) {
   } else {
     window.scrollTo(0, previous ? libraryScroll : 0);
     if (previous && originCard) {
-      const card = [...app.querySelectorAll<HTMLButtonElement>('[data-card]')].find(item => item.dataset.key === originCard);
-      (card ?? app.querySelector<HTMLButtonElement>('.hero button'))?.focus({ preventScroll: true });
+      const selector = fromStoryPick ? '.story-pick' : '[data-card]';
+      const card = [...app.querySelectorAll<HTMLButtonElement>(selector)].find(item => item.dataset.key === originCard);
+      const fallback = fromStoryPick ? app.querySelector<HTMLButtonElement>('.story-picks:not([hidden]) .story-pick') : null;
+      (card ?? fallback ?? app.querySelector<HTMLButtonElement>('.hero button'))?.focus({ preventScroll: true });
     }
   }
 }
@@ -259,12 +268,21 @@ function renderLibrary() {
       </div>
       <div class="hero-art" aria-hidden="true"></div>
     </section>
+    <section class="story-picks" aria-labelledby="story-picks-title" hidden>
+      <h2 id="story-picks-title">${t('storyPicks')}</h2>
+      <ul id="story-picks"></ul>
+    </section>
     <section aria-labelledby="browse" class="collection">
-      <div class="section-title"><h2 id="browse">${t('browse')}</h2><span id="result-count" aria-live="polite"></span>
+      <div class="section-title"><h2 id="browse">${t('browse')}</h2><span id="result-count" aria-live="polite"></span></div>
+      <div class="library-actions">
+        <button class="button filter-toggle" data-action="filters" aria-controls="library-filters" aria-expanded="${filtersOpen}">
+          ${icon('settings')}<span class="sr-only" id="filter-label">${t('filters')}</span><span id="filter-summary"></span>
+          <span class="filter-chevron" aria-hidden="true"></span>
+        </button>
         <div class="theme-reset" hidden>${button('clearTheme', 'allThemes', 'button quiet')}</div>
         <button class="button shelf-favourites" data-action="favourites" aria-pressed="false">${icon('heart')} ${t('favourites')}</button>
       </div>
-      <div class="filters">
+      <div class="filters" id="library-filters"${filtersOpen ? '' : ' hidden'}>
         <label class="library-filter">${t('passageLanguage')}<select id="language">${Object.entries(languages).map(([code, label]) => option(code, label, language)).join('')}</select></label>
         <div class="library-filter level-filter">
           <div class="level-filter-heading"><label for="level">${t('level')}</label>${button('level-examples', 'levelExamples', 'text-button')}</div>
@@ -300,6 +318,29 @@ function matchingPassages() {
     (!level || String(p.level) === level) && searchText(p.title, language).includes(needle));
 }
 
+function renderStoryPicks(matching: Passage[], featured?: Passage) {
+  const shelf = app.querySelector<HTMLElement>('.story-picks')!;
+  shelf.hidden = favouritesOnly || !featured;
+  if (!featured || favouritesOnly) return;
+  const picks = [featured];
+  const addPicks = (differentTheme: boolean) => {
+    for (const passage of matching) {
+      if (picks.length === 3) break;
+      if (picks.some(pick => pick.title === passage.title || passagePictures[pick.key] === passagePictures[passage.key]
+        || (differentTheme && pick.theme === passage.theme))) continue;
+      picks.push(passage);
+    }
+  };
+  addPicks(true);
+  addPicks(false);
+  app.querySelector('#story-picks')!.innerHTML = picks.map(passage => `<li>
+    <button class="story-pick" data-action="open" data-key="${escape(passage.key)}">
+      <img src="${thumbnail(passage)}" width="144" height="144" alt="">
+      <span class="story-pick-copy"><strong lang="${passage.language}">${escape(passage.title)}</strong>
+        <span>${t('level')} ${passage.level}</span></span>
+    </button></li>`).join('');
+}
+
 function renderResults() {
   const results = app.querySelector<HTMLDivElement>('#results');
   if (!results) return;
@@ -312,12 +353,17 @@ function renderResults() {
     card.setAttribute('aria-pressed', String(card.dataset.theme === theme));
   });
   app.querySelector<HTMLElement>('.theme-reset')!.hidden = favouritesOnly || !theme;
+  const filterSummary = app.querySelector<HTMLElement>('#filter-summary')!;
+  app.querySelector<HTMLElement>('#filter-label')!.textContent = favouritesOnly ? '' : t('filters');
+  const activeSearch = (favouritesOnly ? favouriteSearch : search).trim();
+  filterSummary.innerHTML = `${favouritesOnly ? t('searchFavourites')
+    : `<span lang="${language}">${escape(languages[language])}</span> · ${level ? `${t('level')} ${level}` : t('allLevels')}`}${activeSearch ? ` · ${escape(activeSearch)}` : ''}`;
   const plural = passagePlurals[interfaceLanguage()].select(matching.length);
   app.querySelector('#result-count')!.textContent = `${matching.length} ${t(passageForms[plural] ?? 'passageOther')}`;
   results.innerHTML = matching.length
     ? `<ul class="cards">${matching.slice(0, pageLimit).map(p => `<li>
       <button class="card" data-action="open" data-card data-key="${escape(p.key)}">
-        <img class="passage-thumb" src="${import.meta.env.BASE_URL}thumbnails/${encodeURIComponent(passagePictures[p.key])}.webp" width="144" height="144" loading="lazy" alt="">
+        <img class="passage-thumb" src="${thumbnail(p)}" width="144" height="144" loading="lazy" alt="">
         <span class="card-content">
           <strong lang="${p.language}">${escape(p.title)}</strong>
           <span>${t('level')} ${p.level} <span aria-hidden="true">·</span> ${t('aboutMinutes').replace('{minutes}', String(p.readingMinutes))}
@@ -332,6 +378,7 @@ function renderResults() {
   const continuation = unread.find(passage => passage.key === activeData().bookmark?.key);
   const defaultStory = !favouritesOnly && unread.find(passage => passage.key === 'en/animal_facts_weaverbird_1');
   const featured = continuation || defaultStory || unread[0] || matching[0];
+  renderStoryPicks([...unread, ...matching.filter(isCompleted)], featured);
   const start = app.querySelector<HTMLButtonElement>('#start-reading')!;
   start.disabled = !featured;
   start.dataset.key = featured?.key ?? '';
@@ -385,9 +432,7 @@ function toggleFavourite(control: HTMLButtonElement) {
 
 function renderReader(passage: Passage) {
   const prompt = storyPrompts[passage.key];
-  const picture = passage.key === 'en/animal_facts_weaverbird_1'
-    ? `<img class="passage-illustration" src="${import.meta.env.BASE_URL}pictures/woven-nest.webp" width="480" height="480" alt="${t('wovenNestPicture')}">`
-    : '';
+  const pictureAlt = passage.key === 'en/animal_facts_weaverbird_1' ? t('wovenNestPicture') : '';
   return `<div class="reader-wrap">
     <div class="reader-nav">
       <button class="button" data-action="library">${icon('back')} ${t('library')}</button>
@@ -399,7 +444,8 @@ function renderReader(passage: Passage) {
     <div class="reader-layout">
       <aside id="reader-tools" aria-label="${t('tools')}" hidden></aside>
       <article class="reader" id="reader">
-        <div class="reader-title"><h1 tabindex="-1" lang="${passage.language}">${escape(passage.title)}</h1>${picture}</div>
+        <div class="reader-title"><h1 tabindex="-1" lang="${passage.language}">${escape(passage.title)}</h1>
+          <img class="passage-illustration" src="${thumbnail(passage)}" width="144" height="144" alt="${pictureAlt}"></div>
         <div id="guide-tools" hidden></div>
         ${renderListening(passage)}
         <section id="range-tools" aria-label="${t('chooseWords')}" hidden></section>
@@ -430,8 +476,12 @@ function renderReadingEnd(passage: Passage) {
   const following = [...sameLevel.slice(index + 1), ...sameLevel.slice(0, index)];
   const next = following.find(item => item.theme === passage.theme) ?? following[0];
   return `<h2 tabindex="-1">${t('finished')}</h2>
-    <div class="inline-actions">
-      ${next ? `<button type="button" class="button primary" data-action="open" data-key="${escape(next.key)}">${t('readAnother')}</button>` : ''}
+    <div class="inline-actions reading-next-actions">
+      ${next ? `<button type="button" class="button next-story" data-action="open" data-key="${escape(next.key)}">
+        <img src="${thumbnail(next)}" width="144" height="144" loading="lazy" alt="">
+        <span class="next-story-copy"><span>${t('readAnother')}</span><strong lang="${next.language}">${escape(next.title)}</strong></span>
+        ${icon('arrow')}
+      </button>` : ''}
       ${button('read-again', 'readAgain')}
     </div>`;
 }
@@ -521,6 +571,7 @@ function refreshPassage() {
   }
   const position = app.querySelector('#sentence-position');
   if (position) position.textContent = `${t('sentence')} ${sentence + 1} / ${structure.sentences.length}`;
+  if (toolsOpen) syncQuickSupports();
 }
 
 function refreshControls() {
@@ -1013,6 +1064,32 @@ function slider(name: 'fontSize' | 'lineHeight' | 'letterSpacing' | 'wordSpacing
       aria-labelledby="${name}-label" aria-valuetext="${preferences[name]}${unit}"></label>`;
 }
 
+function syncQuickSupports() {
+  const panel = app.querySelector<HTMLElement>('#reader-tools')!;
+  const pressed = {
+    'larger-text': preferences.fontSize >= LARGE_TEXT_SIZE,
+    'quick-syllables': !preferences.plain && preferences.syllables,
+    'quick-bd': !preferences.plain && hasBDCues(),
+    plain: preferences.plain,
+  };
+  for (const [action, enabled] of Object.entries(pressed)) {
+    panel.querySelector(`[data-action="${action}"]`)?.setAttribute('aria-pressed', String(enabled));
+  }
+  const fontSize = panel.querySelector<HTMLInputElement>('[data-preference="fontSize"]');
+  if (fontSize && fontSize.valueAsNumber !== preferences.fontSize) {
+    const formattedSize = `${preferences.fontSize} px`;
+    fontSize.value = String(preferences.fontSize);
+    fontSize.setAttribute('aria-valuetext', formattedSize);
+    panel.querySelector('#fontSize-value')!.textContent = formattedSize;
+  }
+  const syllables = panel.querySelector<HTMLInputElement>('[data-preference="syllables"]');
+  if (syllables) syllables.checked = preferences.syllables;
+  for (const letter of bdLetters) {
+    const cue = panel.querySelector<HTMLInputElement>(`[data-letter="${letter}"]`);
+    if (cue) cue.checked = preferences.letters.includes(letter);
+  }
+}
+
 function renderTools() {
   const panel = app.querySelector<HTMLElement>('#reader-tools')!;
   panel.hidden = !toolsOpen;
@@ -1020,6 +1097,9 @@ function renderTools() {
   if (!toolsOpen) return;
   panel.innerHTML = `<div class="tools-heading"><h2>${t('tools')}</h2>
     <button class="button quiet" data-action="tools" aria-label="${t('close')}">${icon('close')}</button></div>
+    <div class="quick-supports" role="group" aria-label="${t('quickSupports')}">
+      ${button('larger-text', 'largerText')}${button('quick-syllables', 'syllableColours')}${button('quick-bd', 'bdHelp')}
+    </div>
     <div class="panel-actions">
       <button class="button" data-action="listen" aria-controls="listen-tools" aria-expanded="${listenOpen}">${icon('listen')} ${t('listen')}</button>
       <button class="button" data-action="guide" aria-pressed="${guide && !preferences.plain}">${icon('guide')} ${t('guide')}</button>
@@ -1145,6 +1225,7 @@ function newSession(guest: boolean) {
   resetFilters();
   favouritesOnly = false;
   favouriteSearch = '';
+  filtersOpen = false;
   libraryScroll = 0;
   originCard = undefined;
   history.replaceState(readingHistory(), '', location.pathname + location.search);
@@ -1187,7 +1268,7 @@ app.addEventListener('click', event => {
   if (control.getAttribute('aria-disabled') === 'true') return;
   switch (action) {
     case 'library': if (current) closePassage(); else window.scrollTo(0, 0); break;
-    case 'open': if (control.dataset.key) openPassage(control.dataset.key); break;
+    case 'open': if (control.dataset.key) openPassage(control.dataset.key, control.classList.contains('story-pick')); break;
     case 'favourite': toggleFavourite(control); break;
     case 'favourites':
       favouritesOnly = !favouritesOnly;
@@ -1217,6 +1298,11 @@ app.addEventListener('click', event => {
       app.querySelector<HTMLButtonElement>(`[data-theme="${previous}"]`)?.focus();
       break;
     }
+    case 'filters':
+      filtersOpen = !filtersOpen;
+      control.setAttribute('aria-expanded', String(filtersOpen));
+      app.querySelector<HTMLElement>('#library-filters')!.hidden = !filtersOpen;
+      break;
     case 'finish': void finishReading(); break;
     case 'read-again': {
       const read = activeData().completed;
@@ -1316,6 +1402,20 @@ app.addEventListener('click', event => {
       }
       break;
     }
+    case 'larger-text':
+      setPreferences(preferences.fontSize >= LARGE_TEXT_SIZE
+        ? { ...preferences, fontSize: preferences.fontSizeBeforeLarger ?? defaults.fontSize, fontSizeBeforeLarger: undefined }
+        : { ...preferences, fontSize: LARGE_TEXT_SIZE, fontSizeBeforeLarger: preferences.fontSize });
+      break;
+    case 'quick-syllables':
+      setPreferences({ ...preferences, syllables: preferences.plain || !preferences.syllables, plain: false });
+      break;
+    case 'quick-bd': {
+      const letters = !preferences.plain && hasBDCues() ? preferences.letters.filter(letter => !bdLetters.includes(letter))
+        : [...new Set([...preferences.letters, ...bdLetters])];
+      setPreferences({ ...preferences, letters, plain: false });
+      break;
+    }
     case 'plain':
       if (!preferences.plain) {
         paintOpen = drawingEnabled = false;
@@ -1355,6 +1455,7 @@ app.addEventListener('click', event => {
         favouriteSearch = '';
         pageLimit = PAGE_SIZE;
       } else resetFilters();
+      filtersOpen = true;
       render();
       app.querySelector<HTMLInputElement>('#search')?.focus();
       break;
@@ -1385,6 +1486,7 @@ app.addEventListener('input', event => {
     app.querySelector(`#${key}-value`)!.textContent = value;
     input.setAttribute('aria-valuetext', value);
     preferences = { ...preferences, [key]: input.valueAsNumber };
+    if (key === 'fontSize') delete preferences.fontSizeBeforeLarger;
     activeData().preferences = preferences;
     refreshPassage();
     window.clearTimeout(settingTimer);
