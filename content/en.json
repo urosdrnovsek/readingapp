@@ -2008,6 +2008,1672 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "stories_paper_boat_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "The Paper Boat",
+      "body": "It is raining. Mia puts on her yellow raincoat and pink boots. She runs out to a big puddle. Mia puts a paper boat on the water. The rain taps on the boat. The boat floats. Mia laughs.",
+      "syllable_body": "It is rain|ing. Mi|a puts on her yel|low rain|coat and pink boots. She runs out to a big pud|dle. Mi|a puts a pa|per boat on the wa|ter. The rain taps on the boat. The boat floats. Mi|a laughs.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_dragon_kite_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "The Dragon Kite",
+      "body": "Mia has a blue kite. It looks like a dragon. The wind is strong today. The kite flies up high. Then it gets stuck in a tree! Mia runs to the tree. “Come down, little dragon!” she calls.",
+      "syllable_body": "Mi|a has a blue kite. It looks like a drag|on. The wind is strong to|day. The kite flies up high. Then it gets stuck in a tree! Mi|a runs to the tree. “Come down, lit|tle drag|on!” she calls.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cat_backpack_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "The Cat and the Backpack",
+      "body": "It is time for school. Mia’s purple backpack is ready by the door. But Smoky the cat has other plans. He rubs his head on the backpack and purrs. Mia crouches down and smiles. “You want me to stay, don’t you?” she says. “I’ll be home this afternoon, Smoky. Then we can play.”",
+      "syllable_body": "It is time for school. Mi|a’s pur|ple back|pack is read|y by the door. But Smo|ky the cat has oth|er plans. He rubs his head on the back|pack and purrs. Mi|a crouch|es down and smiles. “You want me to stay, don’t you?” she says. “I’ll be home this af|ter|noon, Smo|ky. Then we can play.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_smiling_kite_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "A Kite with a Smile",
+      "body": "Mia made a kite with Dad. It is blue and has a smiling face. Its tail has little blue bows. Now Mia is in the meadow. She holds the kite up high and waits for the wind. Here it comes! Mia lets go, and the kite starts to climb into the sky.",
+      "syllable_body": "Mi|a made a kite with Dad. It is blue and has a smil|ing face. Its tail has lit|tle blue bows. Now Mi|a is in the mead|ow. She holds the kite up high and waits for the wind. Here it comes! Mi|a lets go, and the kite starts to climb in|to the sky.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_note_in_book_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "A Note in the Book",
+      "body": "Mia has read the library book about the planets three times. Tomorrow she has to take it back, and she feels a little sad. Her cat is asleep, and Mia sits at her desk by the window. The full moon shines over the houses. Mia takes a pen and a piece of blue paper. She wants to write a note for the next reader. “Dear reader,” she writes, “this book is the best! On page twelve you can find out what Saturn’s rings are made of. When you finish, look at the Moon. Love, Mia.” Then she slips the note between the pages.",
+      "syllable_body": "Mi|a has read the li|brar|y book a|bout the plan|ets three times. To|mor|row she has to take it back, and she feels a lit|tle sad. Her cat is a|sleep, and Mi|a sits at her desk by the win|dow. The full moon shines o|ver the hous|es. Mi|a takes a pen and a piece of blue pa|per. She wants to write a note for the next read|er. “Dear read|er,” she writes, “this book is the best! On page twelve you can find out what Sat|urn’s rings are made of. When you fin|ish, look at the Moon. Love, Mi|a.” Then she slips the note be|tween the pag|es.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_grandpa_rescue_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Grandpa to the Rescue",
+      "body": "Mia was flying her dragon kite when the string slipped out of her hand. The wind carried the kite across the meadow, and it got stuck high up in a tree. Mia ran to get Grandpa. Grandpa is tall, but the kite was even higher. He stood on his toes and reached up. Mia held her breath. Carefully, Grandpa pulled the yellow ribbon free from the branches. “Here’s your dragon,” he said with a smile. “Next time, wrap the string around your hand.” Mia nodded and hugged her kite.",
+      "syllable_body": "Mi|a was fly|ing her drag|on kite when the string slipped out of her hand. The wind car|ried the kite a|cross the mead|ow, and it got stuck high up in a tree. Mi|a ran to get Grand|pa. Grand|pa is tall, but the kite was e|ven high|er. He stood on his toes and reached up. Mi|a held her breath. Care|ful|ly, Grand|pa pulled the yel|low rib|bon free from the branch|es. “Here’s your drag|on,” he said with a smile. “Next time, wrap the string a|round your hand.” Mi|a nod|ded and hugged her kite.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_basket_mrs_rose_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "A Basket for Mrs Rose",
+      "body": "This autumn, the old apple tree in Mia’s garden was full of fruit. There were red apples and yellow ones, far more than the family could eat. “Mrs Rose next door loves apples,” said Mum, “but she can’t climb a ladder any more.” So Mia had an idea.\n\nShe chose the best apples and put them in a basket on a red and white cloth. Then she picked a few sprigs of mint, because they smelled so fresh. With the basket in both hands, she walked to the house next door and rang the bell.\n\nWhen Mrs Rose opened the door, she pressed her hands to her heart. “Are these really for me?” she asked. Her grey cat peeked out from behind her apron. “Thank you, Mia! Come back on Sunday, and we’ll bake an apple pie together.”",
+      "syllable_body": "This au|tumn, the old ap|ple tree in Mi|a’s gar|den was full of fruit. There were red ap|ples and yel|low ones, far more than the fam|i|ly could eat. “Mrs Rose next door loves ap|ples,” said Mum, “but she can’t climb a lad|der an|y more.” So Mi|a had an i|de|a.\n\nShe chose the best ap|ples and put them in a bas|ket on a red and white cloth. Then she picked a few sprigs of mint, be|cause they smelled so fresh. With the bas|ket in both hands, she walked to the house next door and rang the bell.\n\nWhen Mrs Rose o|pened the door, she pressed her hands to her heart. “Are these real|ly for me?” she asked. Her grey cat peeked out from be|hind her a|pron. “Thank you, Mi|a! Come back on Sun|day, and we’ll bake an ap|ple pie to|geth|er.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_grandma_postcards_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Grandma’s Chest of Postcards",
+      "body": "Every summer, Tom spent a week with Grandma in her little house by the sea. On the last afternoon, Grandma took an old wooden chest down from the shelf. It had a brass lock, and she opened it with a tiny key that she wore on a ribbon.\n\nThe chest was full of postcards. Some were old and brown at the edges. “I have kept a card from every place I’ve visited,” said Grandma. She held one up. It showed a little town by the sea, with a tall bell tower and white houses. “This is where I went on my first trip. I was twelve, and I travelled there by boat with my aunt.”\n\nTom rested his chin on his hands and listened to her stories until the sun went down. Before bed, he made Grandma a promise: wherever he went, he would send her a postcard for the chest.",
+      "syllable_body": "Ev|ery sum|mer, Tom spent a week with Grand|ma in her lit|tle house by the sea. On the last af|ter|noon, Grand|ma took an old wood|en chest down from the shelf. It had a brass lock, and she o|pened it with a ti|ny key that she wore on a rib|bon.\n\nThe chest was full of post|cards. Some were old and brown at the edg|es. “I have kept a card from ev|ery place I’ve vis|it|ed,” said Grand|ma. She held one up. It showed a lit|tle town by the sea, with a tall bell tow|er and white hous|es. “This is where I went on my first trip. I was twelve, and I trav|elled there by boat with my aunt.”\n\nTom rest|ed his chin on his hands and lis|tened to her sto|ries un|til the sun went down. Be|fore bed, he made Grand|ma a prom|ise: wher|ev|er he went, he would send her a post|card for the chest.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_blue_bus_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "The Blue Bus",
+      "body": "Tom’s teacher had given the class a special task: “Find out how people travelled when your grandparents were young.” So on Saturday, Tom went to see Grandma.\n\nGrandma smiled and fetched her old wooden travel box. She spread a map across the table and took out a photo of a pale blue bus parked by the sea. “When I was a girl, we didn’t have a car,” she said. “Every summer my family took this bus to the seaside. The trip took a whole day, because the bus stopped in every village along the way. People carried baskets of bread and cheese, and sometimes everyone sang together.”\n\nShe traced the road on the map with her finger, over the mountains and down to the coast. Then she picked up a small shell. “I found this on the beach on our very first morning. I’ve kept it for over sixty years.”\n\nOn Monday, Tom stood in front of his class with the photo, the map and the shell. When he finished, everyone wanted to know more about the blue bus.",
+      "syllable_body": "Tom’s teach|er had giv|en the class a spe|cial task: “Find out how peo|ple trav|elled when your grand|par|ents were young.” So on Sat|ur|day, Tom went to see Grand|ma.\n\nGrand|ma smiled and fetched her old wood|en trav|el box. She spread a map a|cross the ta|ble and took out a pho|to of a pale blue bus parked by the sea. “When I was a girl, we didn’t have a car,” she said. “Ev|ery sum|mer my fam|i|ly took this bus to the sea|side. The trip took a whole day, be|cause the bus stopped in ev|ery vil|lage a|long the way. Peo|ple car|ried bas|kets of bread and cheese, and some|times ev|ery|one sang to|geth|er.”\n\nShe traced the road on the map with her fin|ger, o|ver the moun|tains and down to the coast. Then she picked up a small shell. “I found this on the beach on our ver|y first morn|ing. I’ve kept it for o|ver six|ty years.”\n\nOn Mon|day, Tom stood in front of his class with the pho|to, the map and the shell. When he fin|ished, ev|ery|one want|ed to know more a|bout the blue bus.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_yellow_field_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Above the Yellow Field",
+      "body": "On the first warm Saturday in spring, Mia and her little brother Tom rode their bikes to the edge of the village. Behind the last houses, the fields were bright yellow with flowering rapeseed. It was the perfect place to fly their new blue kite.\n\nAt first, everything went well. The wind lifted the kite high, and its long yellow tail danced in the sky. But then a strong gust pulled it sideways, and before Tom could do anything, the kite dived into a little tree at the edge of the field.\n\n“It’s stuck!” cried Tom. The kite hung at the top of the branches, just out of reach. Mia stood on her toes and caught the end of the tail. Tom pulled a branch down gently so that the kite would not tear. Slowly, together, they worked it free. It had only one small scratch.\n\n“Let’s go further from the trees this time,” said Mia. They walked out along the path between the yellow fields, and soon the kite was flying again, higher than ever.",
+      "syllable_body": "On the first warm Sat|ur|day in spring, Mi|a and her lit|tle broth|er Tom rode their bikes to the edge of the vil|lage. Be|hind the last hous|es, the fields were bright yel|low with flow|er|ing rape|seed. It was the per|fect place to fly their new blue kite.\n\nAt first, ev|ery|thing went well. The wind lift|ed the kite high, and its long yel|low tail danced in the sky. But then a strong gust pulled it side|ways, and be|fore Tom could do an|y|thing, the kite dived in|to a lit|tle tree at the edge of the field.\n\n“It’s stuck!” cried Tom. The kite hung at the top of the branch|es, just out of reach. Mi|a stood on her toes and caught the end of the tail. Tom pulled a branch down gen|tly so that the kite would not tear. Slow|ly, to|geth|er, they worked it free. It had on|ly one small scratch.\n\n“Let’s go fur|ther from the trees this time,” said Mi|a. They walked out a|long the path be|tween the yel|low fields, and soon the kite was fly|ing a|gain, high|er than ev|er.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_dolphins_sea_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Dolphins in the Sea",
+      "body": "Dolphins live in the sea. They swim fast with their strong tails. A dolphin can jump high out of the water. Splash! Dolphins breathe air. They often come up to the top. They like to swim with their friends.",
+      "syllable_body": "Dol|phins live in the sea. They swim fast with their strong tails. A dol|phin can jump high out of the wa|ter. Splash! Dol|phins breathe air. They of|ten come up to the top. They like to swim with their friends.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hidden_octopus_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Where Is the Octopus?",
+      "body": "An octopus lives in the sea. It has eight long arms. This octopus hides between the rocks. Its skin looks just like the stones. A fish swims by. It does not see the octopus!",
+      "syllable_body": "An oc|to|pus lives in the sea. It has eight long arms. This oc|to|pus hides be|tween the rocks. Its skin looks just like the stones. A fish swims by. It does not see the oc|to|pus!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_dolphin_pod_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "A Pod of Dolphins",
+      "body": "Dolphins live together in groups called pods. The dolphins in a pod swim, hunt and play together. Look at them jump and splash! Under the water, two dolphins touch each other. Dolphins often rub against each other to stay good friends. Dolphins are not fish. They breathe air, so they must come up to the surface again and again.",
+      "syllable_body": "Dol|phins live to|geth|er in groups called pods. The dol|phins in a pod swim, hunt and play to|geth|er. Look at them jump and splash! Un|der the wa|ter, two dol|phins touch each oth|er. Dol|phins of|ten rub a|gainst each oth|er to stay good friends. Dol|phins are not fish. They breathe air, so they must come up to the sur|face a|gain and a|gain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_octopus_arms_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Eight Busy Arms",
+      "body": "An octopus has eight arms. Each arm has many round suckers. With its suckers, an octopus can hold on tight. It can pick up a shell or pull it open. The suckers can even taste! When an octopus touches a crab, it knows at once that it is food. Then the crab must run fast.",
+      "syllable_body": "An oc|to|pus has eight arms. Each arm has man|y round suck|ers. With its suck|ers, an oc|to|pus can hold on tight. It can pick up a shell or pull it o|pen. The suck|ers can e|ven taste! When an oc|to|pus touch|es a crab, it knows at once that it is food. Then the crab must run fast.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_young_dolphin_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "The Young Dolphin Learns to Hunt",
+      "body": "A baby dolphin is called a calf. It drinks its mother’s milk and stays close to her for several years. From its mother, the calf learns how to find food.\n\nDolphins hunt with sound. A dolphin makes quick clicking noises. The clicks travel through the water and bounce off fish, rocks and other things. The dolphin listens to the echoes. They tell it where the fish are, how big they are and which way they are swimming. Even in dark or muddy water, a dolphin can find its dinner this way.",
+      "syllable_body": "A ba|by dol|phin is called a calf. It drinks its moth|er’s milk and stays close to her for sev|er|al years. From its moth|er, the calf learns how to find food.\n\nDol|phins hunt with sound. A dol|phin makes quick click|ing nois|es. The clicks trav|el through the wa|ter and bounce off fish, rocks and oth|er things. The dol|phin lis|tens to the ech|oes. They tell it where the fish are, how big they are and which way they are swim|ming. E|ven in dark or mud|dy wa|ter, a dol|phin can find its din|ner this way.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_chameleon_eyes_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "The Chameleon’s Clever Eyes",
+      "body": "A chameleon sits very still on a branch. It holds on with its feet and curls its tail around the wood. Its eyes are special. Each eye can move on its own, so the chameleon can look forwards with one eye and backwards with the other. It can see almost all around itself without turning its head.\n\nSuddenly, a fly comes close. Both eyes turn towards it. Then the chameleon shoots out its long, sticky tongue. In less than a second, the fly is caught! A chameleon’s tongue can be longer than its whole body.",
+      "syllable_body": "A cha|me|le|on sits ver|y still on a branch. It holds on with its feet and curls its tail a|round the wood. Its eyes are spe|cial. Each eye can move on its own, so the cha|me|le|on can look for|wards with one eye and back|wards with the oth|er. It can see al|most all a|round it|self with|out turn|ing its head.\n\nSud|den|ly, a fly comes close. Both eyes turn to|wards it. Then the cha|me|le|on shoots out its long, stick|y tongue. In less than a sec|ond, the fly is caught! A cha|me|le|on’s tongue can be long|er than its whole bod|y.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_dolphin_blowhole_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Breathing Through the Top of the Head",
+      "body": "A dolphin breathes through a hole on the top of its head, called a blowhole. When a dolphin comes up, it blows out the old air with a loud puff. Sometimes you can see a little fountain of water. Then it quickly breathes in fresh air and closes the blowhole tightly before it dives again. A dolphin can hold its breath for several minutes.\n\nBut how can a dolphin sleep if it has to keep breathing? It rests one half of its brain at a time. The other half stays awake, so the dolphin swims slowly and still comes up for air.\n\nUnder the water, a dolphin finds food with sound. It sends out clicks and listens to the echoes that come back. Even a fish hiding behind a rock cannot escape!",
+      "syllable_body": "A dol|phin breathes through a hole on the top of its head, called a blow|hole. When a dol|phin comes up, it blows out the old air with a loud puff. Some|times you can see a lit|tle foun|tain of wa|ter. Then it quick|ly breathes in fresh air and clos|es the blow|hole tight|ly be|fore it dives a|gain. A dol|phin can hold its breath for sev|er|al min|utes.\n\nBut how can a dol|phin sleep if it has to keep breath|ing? It rests one half of its brain at a time. The oth|er half stays a|wake, so the dol|phin swims slow|ly and still comes up for air.\n\nUn|der the wa|ter, a dol|phin finds food with sound. It sends out clicks and lis|tens to the ech|oes that come back. E|ven a fish hid|ing be|hind a rock can|not es|cape!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_octopus_den_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "The Octopus at Home",
+      "body": "An octopus needs a safe home. It finds a cave between the rocks or a hole under a stone and turns it into its den. Some octopuses even pile up shells and pebbles at the door, like a little wall.\n\nDuring the day, the octopus often rests in its den and watches the world with its big eyes. When it gets dark, it goes out to hunt crabs, shrimps and clams. If a hungry fish comes too close, the octopus squirts a cloud of dark ink. While the fish is confused, the octopus shoots away.\n\nA mother octopus lays her eggs inside the den. She guards them for weeks, cleans them and blows fresh water over them until the tiny babies hatch.",
+      "syllable_body": "An oc|to|pus needs a safe home. It finds a cave be|tween the rocks or a hole un|der a stone and turns it in|to its den. Some oc|to|pus|es e|ven pile up shells and peb|bles at the door, like a lit|tle wall.\n\nDur|ing the day, the oc|to|pus of|ten rests in its den and watch|es the world with its big eyes. When it gets dark, it goes out to hunt crabs, shrimps and clams. If a hun|gry fish comes too close, the oc|to|pus squirts a cloud of dark ink. While the fish is con|fused, the oc|to|pus shoots a|way.\n\nA moth|er oc|to|pus lays her eggs in|side the den. She guards them for weeks, cleans them and blows fresh wa|ter o|ver them un|til the ti|ny ba|bies hatch.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_three_hearts_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Eight Arms, Three Hearts",
+      "body": "The octopus is one of the strangest animals in the sea. It has eight arms and about two thousand suckers, which it uses to grab, hold and even taste things. Its body is soft and has no bones at all. Only its beak is hard, so an octopus can squeeze through any gap that is bigger than its beak. Inside its body, there are three hearts. Two of them pump blood through the gills, and the third pumps it around the rest of the body. Its blood is not red, but blue!\n\nAn octopus can also change the colour of its skin in less than a second. It turns brown, spotty or pale to match the sand and stones around it. It can even make its skin bumpy, like a rock covered in seaweed. Octopuses are very clever, too. In aquariums, they have learned to unscrew the lid of a jar to get a crab out. Some have even escaped from their tanks at night! If an octopus loses an arm, a new one slowly grows back. Most octopuses live for only one or two years.",
+      "syllable_body": "The oc|to|pus is one of the strang|est an|i|mals in the sea. It has eight arms and a|bout two thou|sand suck|ers, which it us|es to grab, hold and e|ven taste things. Its bod|y is soft and has no bones at all. On|ly its beak is hard, so an oc|to|pus can squeeze through an|y gap that is big|ger than its beak. In|side its bod|y, there are three hearts. Two of them pump blood through the gills, and the third pumps it a|round the rest of the bod|y. Its blood is not red, but blue!\n\nAn oc|to|pus can al|so change the col|our of its skin in less than a sec|ond. It turns brown, spot|ty or pale to match the sand and stones a|round it. It can e|ven make its skin bum|py, like a rock cov|ered in sea|weed. Oc|to|pus|es are ver|y clev|er, too. In a|quar|i|ums, they have learned to un|screw the lid of a jar to get a crab out. Some have e|ven es|caped from their tanks at night! If an oc|to|pus los|es an arm, a new one slow|ly grows back. Most oc|to|pus|es live for on|ly one or two years.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_puffin_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "The Puffin and Its Fish",
+      "body": "The Atlantic puffin is a small seabird with a black back, a white tummy and bright orange feet. In spring and summer, its big beak is striped with orange, yellow and grey, which is why people sometimes call it the clown of the sea. In winter, the bright outer part of the beak falls off, and the beak becomes smaller and duller.\n\nPuffins spend most of the year far out at sea. In spring, they come back to rocky islands and cliffs in the north, for example in Iceland, Norway and Scotland. There, a puffin pair digs a burrow in the grassy ground and lays a single egg. When the chick hatches, both parents fly out to catch fish for it. A puffin can carry ten or more small fish in its beak at once. Under the water, it uses its wings to swim, as if it were flying. In the air, a puffin beats its wings very fast, up to four hundred times a minute. Many puffins come back to the same burrow every year, often with the same partner.",
+      "syllable_body": "The At|lan|tic puf|fin is a small sea|bird with a black back, a white tum|my and bright or|ange feet. In spring and sum|mer, its big beak is striped with or|ange, yel|low and grey, which is why peo|ple some|times call it the clown of the sea. In win|ter, the bright out|er part of the beak falls off, and the beak be|comes small|er and dul|ler.\n\nPuf|fins spend most of the year far out at sea. In spring, they come back to rock|y is|lands and cliffs in the north, for ex|am|ple in Ice|land, Nor|way and Scot|land. There, a puf|fin pair digs a bur|row in the gras|sy ground and lays a sin|gle egg. When the chick hatch|es, both par|ents fly out to catch fish for it. A puf|fin can car|ry ten or more small fish in its beak at once. Un|der the wa|ter, it us|es its wings to swim, as if it were fly|ing. In the air, a puf|fin beats its wings ver|y fast, up to four hun|dred times a min|ute. Man|y puf|fins come back to the same bur|row ev|ery year, of|ten with the same part|ner.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hedgehog_night_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "A Hedgehog at Night",
+      "body": "It is night in the garden. The moon is up. A hedgehog wakes up and looks for food. It sniffs the ground. Here is a beetle! And there is a worm. The other hedgehog is still asleep.",
+      "syllable_body": "It is night in the gar|den. The moon is up. A hedge|hog wakes up and looks for food. It sniffs the ground. Here is a beet|le! And there is a worm. The oth|er hedge|hog is still a|sleep.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fox_on_log_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "The Fox on the Log",
+      "body": "A red fox walks along a log. It has a long, bushy tail with a white tip. Its big ears hear every sound. In winter the fox sleeps in the snow. It wraps its warm tail around its nose.",
+      "syllable_body": "A red fox walks a|long a log. It has a long, bush|y tail with a white tip. Its big ears hear ev|ery sound. In win|ter the fox sleeps in the snow. It wraps its warm tail a|round its nose.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hedgehog_rolls_up_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "The Hedgehog Rolls Up",
+      "body": "One night a hedgehog is looking for snails. Suddenly a fox comes along. The hedgehog is scared, so it rolls up into a tight ball. Now only its sharp spines are showing. The fox sniffs the ball and pokes it with its paw. Ouch, that hurts! The fox gives up and walks away. Soon the hedgehog unrolls and goes back to its snails.",
+      "syllable_body": "One night a hedge|hog is look|ing for snails. Sud|den|ly a fox comes a|long. The hedge|hog is scared, so it rolls up in|to a tight ball. Now on|ly its sharp spines are show|ing. The fox sniffs the ball and pokes it with its paw. Ouch, that hurts! The fox gives up and walks a|way. Soon the hedge|hog un|rolls and goes back to its snails.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fox_tail_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "The Fox and Its Tail",
+      "body": "A fox’s tail is long and bushy, and it has a white tip. It can be as long as your arm! When the fox runs and jumps, its tail helps it keep its balance. Foxes also wave their tails to show other foxes how they feel. On cold days the fox curls up and covers its nose with its soft tail.",
+      "syllable_body": "A fox’s tail is long and bush|y, and it has a white tip. It can be as long as your arm! When the fox runs and jumps, its tail helps it keep its bal|ance. Fox|es al|so wave their tails to show oth|er fox|es how they feel. On cold days the fox curls up and cov|ers its nose with its soft tail.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hedgehog_garden_friend_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Friend of the Garden",
+      "body": "Mia and Tom often see a hedgehog in their garden in the evening. It snuffles under the bushes and eats snails, slugs, worms and beetles. Mum says it is a real friend of the garden, because it eats the slugs before they can eat the lettuce.\n\nThe children want the hedgehog to stay. They make a small gap at the bottom of the fence, so it can go from garden to garden. In a quiet corner they pile up leaves and sticks. The hedgehog can sleep there all winter. They also put out a shallow dish of water. Never give a hedgehog milk, because it makes it ill.",
+      "syllable_body": "Mi|a and Tom of|ten see a hedge|hog in their gar|den in the eve|ning. It snuf|fles un|der the bush|es and eats snails, slugs, worms and bee|tles. Mum says it is a real friend of the gar|den, be|cause it eats the slugs be|fore they can eat the let|tuce.\n\nThe chil|dren want the hedge|hog to stay. They make a small gap at the bot|tom of the fence, so it can go from gar|den to gar|den. In a qui|et cor|ner they pile up leaves and sticks. The hedge|hog can sleep there all win|ter. They al|so put out a shal|low dish of wa|ter. Nev|er give a hedge|hog milk, be|cause it makes it ill.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fox_goes_hunting_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "The Fox Goes Hunting",
+      "body": "When the sun sets, the fox leaves its den and sets off across the meadow. Lights are coming on in the village, but the fox stays near the forest. It walks slowly and quietly. Suddenly it stops and turns its ears. It can hear a mouse rustling in the grass.\n\nThe fox crouches low. Then it jumps high into the air and lands on the mouse with its front paws. Foxes can even catch mice under the snow in this way. But a fox does not only eat meat. On the way home it also eats some juicy blueberries.",
+      "syllable_body": "When the sun sets, the fox leaves its den and sets off a|cross the mead|ow. Lights are com|ing on in the vil|lage, but the fox stays near the for|est. It walks slow|ly and qui|et|ly. Sud|den|ly it stops and turns its ears. It can hear a mouse rus|tling in the grass.\n\nThe fox crouch|es low. Then it jumps high in|to the air and lands on the mouse with its front paws. Fox|es can e|ven catch mice un|der the snow in this way. But a fox does not on|ly eat meat. On the way home it al|so eats some jui|cy blue|ber|ries.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hedgehog_night_traveller_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "The Night Traveller",
+      "body": "A hedgehog is a real night traveller. While we are asleep, it may walk one or two kilometres, from garden to garden, looking for food. That is a long way for an animal with such short legs!\n\nA hedgehog cannot see very well, but it has an excellent nose and very good ears. It can smell a beetle hiding under the leaves or a worm deep in the soil. As it searches, it snuffles and grunts so loudly that you can sometimes hear it in the dark.\n\nIn summer the mother hedgehog has her babies in a nest of leaves and grass. Usually there are four or five of them. They are born with soft white spines, so they do not hurt their mother. Soon darker, harder spines grow. When the babies are about a month old, they follow their mother on their first night walk.",
+      "syllable_body": "A hedge|hog is a real night trav|el|ler. While we are a|sleep, it may walk one or two kil|o|me|tres, from gar|den to gar|den, look|ing for food. That is a long way for an an|i|mal with such short legs!\n\nA hedge|hog can|not see ver|y well, but it has an ex|cel|lent nose and ver|y good ears. It can smell a beet|le hid|ing un|der the leaves or a worm deep in the soil. As it search|es, it snuf|fles and grunts so loud|ly that you can some|times hear it in the dark.\n\nIn sum|mer the moth|er hedge|hog has her ba|bies in a nest of leaves and grass. U|su|al|ly there are four or five of them. They are born with soft white spines, so they do not hurt their moth|er. Soon dark|er, hard|er spines grow. When the ba|bies are a|bout a month old, they fol|low their moth|er on their first night walk.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fox_at_home_everywhere_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "At Home Everywhere",
+      "body": "The red fox lives in more places than any other wild meat-eater on Earth. You can find it in forests and fields, high in the mountains, on cold northern coasts and in hot, dry lands. Some foxes even live in big cities, among houses, parks and railway lines.\n\nHow can one animal live in so many places? The answer is simple: a fox eats almost anything. It hunts mice, rabbits and birds, and it steals eggs from nests. It also eats beetles, worms, apples, cherries and berries. In the city it looks for leftovers in rubbish bins and gardens.\n\nFoxes are also clever and careful. A city fox learns when the streets are quiet and comes out at night, when most people are asleep. When a fox finds more food than it can eat, it hides the rest and comes back for it later.",
+      "syllable_body": "The red fox lives in more plac|es than an|y oth|er wild meat-eat|er on Earth. You can find it in for|ests and fields, high in the moun|tains, on cold north|ern coasts and in hot, dry lands. Some fox|es e|ven live in big cit|ies, a|mong hous|es, parks and rail|way lines.\n\nHow can one an|i|mal live in so man|y plac|es? The an|swer is sim|ple: a fox eats al|most an|y|thing. It hunts mice, rab|bits and birds, and it steals eggs from nests. It al|so eats bee|tles, worms, ap|ples, cher|ries and ber|ries. In the cit|y it looks for left|o|vers in rub|bish bins and gar|dens.\n\nFox|es are al|so clev|er and care|ful. A cit|y fox learns when the streets are qui|et and comes out at night, when most peo|ple are a|sleep. When a fox finds more food than it can eat, it hides the rest and comes back for it la|ter.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fox_senses_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "The Fox’s Super Senses",
+      "body": "How does a fox find its food, even on a dark night? It uses its senses, and they are much sharper than ours. The most important are its ears. They are large and can turn in different directions, a bit like satellite dishes. A fox can hear a mouse squeak a long way off. It can even hear a mouse scratching under the snow. Then it listens carefully, jumps high and dives head first into the snow. Some scientists have noticed that foxes catch more mice when they jump towards the north-east. Perhaps they can feel the Earth’s magnetic field, like a built-in compass, but nobody knows for sure yet.\n\nThe fox’s nose is also excellent. It smells mice, birds, beetles and berries, and it smells other foxes too. Foxes mark their home with their scent. Long whiskers help the fox feel its way in the dark, and its eyes see well when there is very little light. If you shine a torch at a fox at night, its eyes glow.",
+      "syllable_body": "How does a fox find its food, e|ven on a dark night? It us|es its sens|es, and they are much sharp|er than ours. The most im|por|tant are its ears. They are large and can turn in dif|fer|ent di|rec|tions, a bit like sat|el|lite dish|es. A fox can hear a mouse squeak a long way off. It can e|ven hear a mouse scratch|ing un|der the snow. Then it lis|tens care|ful|ly, jumps high and dives head first in|to the snow. Some sci|en|tists have no|ticed that fox|es catch more mice when they jump to|wards the north-east. Per|haps they can feel the Earth’s mag|net|ic field, like a built-in com|pass, but no|bod|y knows for sure yet.\n\nThe fox’s nose is al|so ex|cel|lent. It smells mice, birds, bee|tles and ber|ries, and it smells oth|er fox|es too. Fox|es mark their home with their scent. Long whis|kers help the fox feel its way in the dark, and its eyes see well when there is ver|y lit|tle light. If you shine a torch at a fox at night, its eyes glow.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_bears_long_winter_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "The Bears’ Long Winter",
+      "body": "Outside, the snow is deep and the river is half frozen. But in a den under the roots of a big tree, a brown bear and her two cubs are fast asleep. In autumn the bear ate and ate: berries, nuts, apples, roots and anything else she could find. She grew very fat, because all winter she will not eat or drink anything at all. Her body lives on the fat she has stored. Her heart beats much more slowly than in summer, and she breathes only a few times a minute. But her body stays quite warm, and if something disturbs her, she can wake up.\n\nThe cubs were born here in the middle of winter. At first they were tiny, blind and almost without fur, and each one weighed less than half a kilo. While their mother dozes, they drink her rich milk and grow quickly. When spring comes and the snow starts to melt, the family leaves the den. By then the cubs are strong enough to follow their mother into the forest.",
+      "syllable_body": "Out|side, the snow is deep and the riv|er is half fro|zen. But in a den un|der the roots of a big tree, a brown bear and her two cubs are fast a|sleep. In au|tumn the bear ate and ate: ber|ries, nuts, ap|ples, roots and an|y|thing else she could find. She grew ver|y fat, be|cause all win|ter she will not eat or drink an|y|thing at all. Her bod|y lives on the fat she has stored. Her heart beats much more slow|ly than in sum|mer, and she breathes on|ly a few times a min|ute. But her bod|y stays quite warm, and if some|thing dis|turbs her, she can wake up.\n\nThe cubs were born here in the mid|dle of win|ter. At first they were ti|ny, blind and al|most with|out fur, and each one weighed less than half a ki|lo. While their moth|er doz|es, they drink her rich milk and grow quick|ly. When spring comes and the snow starts to melt, the fam|i|ly leaves the den. By then the cubs are strong e|nough to fol|low their moth|er in|to the for|est.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_elephant_walk_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "A Walk with Mum",
+      "body": "Three elephants walk across the dry grass. The baby walks close to its mum. Mum is big and has long white tusks. The baby has no tusks yet. Elephants always stay together with their family.",
+      "syllable_body": "Three el|e|phants walk a|cross the dry grass. The ba|by walks close to its mum. Mum is big and has long white tusks. The ba|by has no tusks yet. El|e|phants al|ways stay to|geth|er with their fam|i|ly.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_penguin_dives_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "The Penguin Dives In",
+      "body": "The penguins stand on the ice. One penguin jumps into the cold water with a big splash. Under the water it is fast. It flaps its wings like a bird in the sky. It is looking for fish for lunch.",
+      "syllable_body": "The pen|guins stand on the ice. One pen|guin jumps in|to the cold wa|ter with a big splash. Un|der the wa|ter it is fast. It flaps its wings like a bird in the sky. It is look|ing for fish for lunch.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_otter_stone_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "The Otter and Its Stone",
+      "body": "A sea otter floats on its back in the sea. It uses its tummy as a table. On its tummy lies a flat stone. The otter bangs a shell against the stone until it cracks open. Then it eats the soft animal inside. Under each front leg the otter has a pocket of loose skin. There it keeps its favourite stone!",
+      "syllable_body": "A sea ot|ter floats on its back in the sea. It us|es its tum|my as a ta|ble. On its tum|my lies a flat stone. The ot|ter bangs a shell a|gainst the stone un|til it cracks o|pen. Then it eats the soft an|i|mal in|side. Un|der each front leg the ot|ter has a pock|et of loose skin. There it keeps its fa|vour|ite stone!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_dancing_bee_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "The Dancing Bee",
+      "body": "A honeybee has found a flower full of sweet nectar. She drinks as much as she can and flies home to the hive. But how can she tell the other bees where the flowers are? She does a dance! She runs in a figure of eight and waggles her body. The dance shows the way. Soon many bees are flying to the meadow.",
+      "syllable_body": "A hon|ey|bee has found a flow|er full of sweet nec|tar. She drinks as much as she can and flies home to the hive. But how can she tell the oth|er bees where the flow|ers are? She does a dance! She runs in a fig|ure of eight and wag|gles her bod|y. The dance shows the way. Soon man|y bees are fly|ing to the mead|ow.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_small_strong_ants_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Small but Strong",
+      "body": "Ants are tiny, but they are very strong. An ant can carry a leaf much bigger than itself. Ants live together in an anthill. Inside there are lots of rooms. In one room the ants look after the eggs. In another they store seeds and food. Every ant has a job, and they all work together.",
+      "syllable_body": "Ants are ti|ny, but they are ver|y strong. An ant can car|ry a leaf much big|ger than it|self. Ants live to|geth|er in an ant|hill. In|side there are lots of rooms. In one room the ants look af|ter the eggs. In an|oth|er they store seeds and food. Ev|ery ant has a job, and they all work to|geth|er.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_owl_hunting_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "The Owl Goes Hunting",
+      "body": "It is night in the forest. An owl flies out of its hole in an old tree. It lands on a branch and listens. A mouse is rustling in the leaves! The owl spreads its wings and swoops down. But the mouse is quick. It slips into a hole under the tree roots just in time. The owl flies back to its branch. It will wait for another chance.",
+      "syllable_body": "It is night in the for|est. An owl flies out of its hole in an old tree. It lands on a branch and lis|tens. A mouse is rus|tling in the leaves! The owl spreads its wings and swoops down. But the mouse is quick. It slips in|to a hole un|der the tree roots just in time. The owl flies back to its branch. It will wait for an|oth|er chance.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_ant_farmers_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Ant Farmers",
+      "body": "In the warm forests of Central and South America live leafcutter ants. With their sharp jaws they cut pieces out of leaves. Then they carry them home in a long line, holding them high like little green flags.\n\nBut the ants do not eat the leaves. Deep underground, they chew them into a soft mush. On this mush grows a white fungus, and the fungus is the ants’ food. So leafcutter ants are farmers! Tiny ants often ride on top of the leaves. They guard the carriers from flies that want to lay eggs on them.",
+      "syllable_body": "In the warm for|ests of Cen|tral and South A|mer|i|ca live leaf|cut|ter ants. With their sharp jaws they cut piec|es out of leaves. Then they car|ry them home in a long line, hold|ing them high like lit|tle green flags.\n\nBut the ants do not eat the leaves. Deep un|der|ground, they chew them in|to a soft mush. On this mush grows a white fun|gus, and the fun|gus is the ants’ food. So leaf|cut|ter ants are farm|ers! Ti|ny ants of|ten ride on top of the leaves. They guard the car|riers from flies that want to lay eggs on them.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_silent_barn_owl_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "The Silent Owl",
+      "body": "The barn owl hunts at night, when it is almost completely dark. Its round, flat face is shaped like a heart. The face works like a funnel: it catches even the quietest sounds and sends them to the owl’s ears. So the owl can hear a mouse moving in the grass.\n\nIts feathers have soft, fringed edges, so it flies without a sound. The mouse does not hear it coming. An owl cannot move its eyes. Instead it turns its whole head. It can turn it so far that it can look behind its back.",
+      "syllable_body": "The barn owl hunts at night, when it is al|most com|plete|ly dark. Its round, flat face is shaped like a heart. The face works like a fun|nel: it catch|es e|ven the qui|et|est sounds and sends them to the owl’s ears. So the owl can hear a mouse mov|ing in the grass.\n\nIts feath|ers have soft, fringed edg|es, so it flies with|out a sound. The mouse does not hear it com|ing. An owl can|not move its eyes. In|stead it turns its whole head. It can turn it so far that it can look be|hind its back.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_learning_trunk_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Learning to Use a Trunk",
+      "body": "A baby elephant has a trunk from the day it is born, but at first it has no idea what to do with it. The trunk wobbles and swings about. Sometimes the calf trips over it, and sometimes it sucks it, just like a baby sucks its thumb.\n\nTo drink, a young calf kneels down at the water and drinks with its mouth. Little by little it watches the grown-ups and copies them. It practises picking up sticks, pulling grass and squirting water. It takes many months before the calf can use its trunk well.\n\nA grown elephant’s trunk is amazingly strong and clever. It can hold about eight litres of water, pull down a branch and pick up a single leaf. Elephants also use their trunks to hug. When a calf is scared, its mother wraps her trunk around it.",
+      "syllable_body": "A ba|by el|e|phant has a trunk from the day it is born, but at first it has no i|de|a what to do with it. The trunk wob|bles and swings a|bout. Some|times the calf trips o|ver it, and some|times it sucks it, just like a ba|by sucks its thumb.\n\nTo drink, a young calf kneels down at the wa|ter and drinks with its mouth. Lit|tle by lit|tle it watch|es the grown-ups and cop|ies them. It prac|tis|es pick|ing up sticks, pull|ing grass and squirt|ing wa|ter. It takes man|y months be|fore the calf can use its trunk well.\n\nA grown el|e|phant’s trunk is a|maz|ing|ly strong and clev|er. It can hold a|bout eight li|tres of wa|ter, pull down a branch and pick up a sin|gle leaf. El|e|phants al|so use their trunks to hug. When a calf is scared, its moth|er wraps her trunk a|round it.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_turtle_beach_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "A Long Way to the Sea",
+      "body": "On a warm night, a big sea turtle swims to a quiet beach. Scientists think that she comes back to the same beach where she hatched many years ago. Slowly she crawls up the sand, far from the waves. With her back flippers she digs a deep hole and lays about a hundred eggs, round and white like ping-pong balls. Then she covers them with sand and returns to the sea. She never sees her babies.\n\nThe warm sand keeps the eggs warm for about two months. The temperature even decides whether the babies will be girls or boys. When the eggs hatch, the tiny turtles dig their way up together, usually at night. Then they hurry towards the brightest part of the sky, which is normally the moonlit sea. Lights from houses and streets can confuse them, so on many beaches people switch off their lights at nesting time. In the sea, fish, crabs and birds are waiting. Only a few of the little turtles will ever grow up. But the ones that do may one day come back to this same beach to lay their own eggs.",
+      "syllable_body": "On a warm night, a big sea tur|tle swims to a qui|et beach. Sci|en|tists think that she comes back to the same beach where she hatched man|y years a|go. Slow|ly she crawls up the sand, far from the waves. With her back flip|pers she digs a deep hole and lays a|bout a hun|dred eggs, round and white like ping-pong balls. Then she cov|ers them with sand and re|turns to the sea. She nev|er sees her ba|bies.\n\nThe warm sand keeps the eggs warm for a|bout two months. The tem|per|a|ture e|ven de|cides wheth|er the ba|bies will be girls or boys. When the eggs hatch, the ti|ny tur|tles dig their way up to|geth|er, u|su|al|ly at night. Then they hur|ry to|wards the bright|est part of the sky, which is nor|mal|ly the moon|lit sea. Lights from hous|es and streets can con|fuse them, so on man|y beach|es peo|ple switch off their lights at nest|ing time. In the sea, fish, crabs and birds are wait|ing. On|ly a few of the lit|tle tur|tles will ev|er grow up. But the ones that do may one day come back to this same beach to lay their own eggs.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_iron_tower_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "The Iron Tower in Paris",
+      "body": "The children stand by the river in Paris. A boat sails past. Behind it they can see a very tall tower. It is the Eiffel Tower. It is made of iron. You can go right up to the top!",
+      "syllable_body": "The chil|dren stand by the riv|er in Par|is. A boat sails past. Be|hind it they can see a ver|y tall tow|er. It is the Eif|fel Tow|er. It is made of i|ron. You can go right up to the top!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_sydney_sails_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Sails by the Sea",
+      "body": "This is the Sydney Opera House in Australia. Its white roofs look like the sails of a boat. Inside, people listen to music. Behind it is a big bridge. A green and yellow ferry crosses the water.",
+      "syllable_body": "This is the Syd|ney Op|er|a House in Aus|tra|lia. Its white roofs look like the sails of a boat. In|side, peo|ple lis|ten to mu|sic. Be|hind it is a big bridge. A green and yel|low fer|ry cross|es the wa|ter.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_tower_sparkles_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "The Tower Sparkles",
+      "body": "Tom is in Paris with Mum and Dad. It is late in the evening, and the Eiffel Tower is glowing with golden light. Suddenly thousands of little lights begin to twinkle all over it. “Look, it’s sparkling!” shouts Tom. Dad says the tower sparkles like this for a few minutes every hour after dark. Tom wishes they could stay all night.",
+      "syllable_body": "Tom is in Par|is with Mum and Dad. It is late in the eve|ning, and the Eif|fel Tow|er is glow|ing with gold|en light. Sud|den|ly thou|sands of lit|tle lights be|gin to twin|kle all o|ver it. “Look, it’s spar|kling!” shouts Tom. Dad says the tow|er spar|kles like this for a few min|utes ev|ery hour af|ter dark. Tom wish|es they could stay all night.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_giants_causeway_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "The Giant’s Causeway",
+      "body": "On the coast of Northern Ireland, thousands of stone columns stand side by side. Most of them have six sides, like the cells of a honeycomb. They were made long ago, when hot lava cooled down and cracked. But an old story says something else. It says a giant built them as a path across the sea!",
+      "syllable_body": "On the coast of North|ern Ire|land, thou|sands of stone col|umns stand side by side. Most of them have six sides, like the cells of a hon|ey|comb. They were made long a|go, when hot la|va cooled down and cracked. But an old sto|ry says some|thing else. It says a gi|ant built them as a path a|cross the sea!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_cherry_blossom_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Under the Cherry Trees",
+      "body": "It is spring in Japan, and the cherry trees are covered in pink flowers. Families sit on blankets under the trees and have a picnic. Petals float down like snow. Far away you can see Mount Fuji, a mountain with a white top. A very fast train speeds across a bridge. It is one of the fastest trains in the world!",
+      "syllable_body": "It is spring in Ja|pan, and the cher|ry trees are cov|ered in pink flow|ers. Fam|i|lies sit on blan|kets un|der the trees and have a pic|nic. Pet|als float down like snow. Far a|way you can see Mount Fu|ji, a moun|tain with a white top. A ver|y fast train speeds a|cross a bridge. It is one of the fast|est trains in the world!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_galapagos_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "The Tortoise Islands",
+      "body": "Far out in the Pacific Ocean, about a thousand kilometres from South America, lie the Galápagos Islands. They were made by volcanoes, and many animals there live nowhere else on Earth.\n\nThe most famous are the giant tortoises. They can weigh more than two hundred kilograms and live for over a hundred years. In old Spanish, a tortoise was called a galápago, and that is how the islands got their name. On the black rocks by the sea you can also see marine iguanas. They are the only lizards in the world that swim in the sea and eat seaweed.",
+      "syllable_body": "Far out in the Pa|cif|ic O|cean, a|bout a thou|sand kil|o|me|tres from South A|mer|i|ca, lie the Ga|lá|pa|gos Is|lands. They were made by vol|ca|noes, and man|y an|i|mals there live no|where else on Earth.\n\nThe most fa|mous are the gi|ant tor|tois|es. They can weigh more than two hun|dred kil|o|grams and live for o|ver a hun|dred years. In old Span|ish, a tor|toise was called a ga|lá|pa|go, and that is how the is|lands got their name. On the black rocks by the sea you can al|so see ma|rine i|gua|nas. They are the on|ly liz|ards in the world that swim in the sea and eat sea|weed.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_eiffel_plan_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Mr Eiffel’s Plan",
+      "body": "In 1889 Paris held a great world fair, and the city wanted something that nobody had ever seen before. Gustave Eiffel’s company drew a plan for an iron tower three hundred metres tall.\n\nThe workers needed about two years to build it. They fitted together more than eighteen thousand iron pieces and held them with millions of small metal pins called rivets. When the tower was finished, it was the tallest building in the world. Crowds came to see it, and many people climbed the stairs to look down over the roofs of Paris.",
+      "syllable_body": "In 1889 Par|is held a great world fair, and the cit|y want|ed some|thing that no|bod|y had ev|er seen be|fore. Gus|tave Eif|fel’s com|pa|ny drew a plan for an i|ron tow|er three hun|dred me|tres tall.\n\nThe work|ers need|ed a|bout two years to build it. They fit|ted to|geth|er more than eight|een thou|sand i|ron piec|es and held them with mil|lions of small met|al pins called riv|ets. When the tow|er was fin|ished, it was the tall|est build|ing in the world. Crowds came to see it, and man|y peo|ple climbed the stairs to look down o|ver the roofs of Par|is.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_angkor_wat_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Towers at Sunrise",
+      "body": "In the north of Cambodia, in South-East Asia, stands Angkor Wat. It was built about nine hundred years ago as a temple, and it is the largest temple in the world. Its five towers are shaped like lotus buds, the flowers that grow in the ponds around it.\n\nThe temple is surrounded by a wide moat full of water, like a castle. Its stone walls are covered with carvings of gods, dancers, animals and great battles. For a long time the forest grew around it, but people never forgot it.\n\nToday Angkor Wat is so important to Cambodia that it is shown on the country’s flag. Many visitors get up very early to watch the sun rise behind the towers and see them mirrored in the still water of the pond.",
+      "syllable_body": "In the north of Cam|bo|di|a, in South-East A|sia, stands Ang|kor Wat. It was built a|bout nine hun|dred years a|go as a tem|ple, and it is the larg|est tem|ple in the world. Its five tow|ers are shaped like lo|tus buds, the flow|ers that grow in the ponds a|round it.\n\nThe tem|ple is sur|round|ed by a wide moat full of wa|ter, like a cas|tle. Its stone walls are cov|ered with carv|ings of gods, danc|ers, an|i|mals and great bat|tles. For a long time the for|est grew a|round it, but peo|ple nev|er for|got it.\n\nTo|day Ang|kor Wat is so im|por|tant to Cam|bo|di|a that it is shown on the coun|try’s flag. Man|y vis|i|tors get up ver|y ear|ly to watch the sun rise be|hind the tow|ers and see them mir|rored in the still wa|ter of the pond.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_slovenia_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Beautiful Slovenia",
+      "body": "Slovenia is a small country in the middle of Europe, between the Alps and the Adriatic Sea. It has only about two million people, but it has a bit of everything: high mountains, green forests, rivers, caves and a short stretch of coast.\n\nIn the Alps, ibex climb the rocky slopes and edelweiss grows between the stones. The highest mountain is Triglav, which means three heads. You can even see it on the Slovenian flag. More than half of the country is covered with forest.\n\nThe capital, Ljubljana, has a castle on a hill and a river with many bridges. Its symbol is a dragon. By the sea lies the little town of Piran, with red roofs and a tall bell tower right next to the water.",
+      "syllable_body": "Slo|ve|ni|a is a small coun|try in the mid|dle of Eu|rope, be|tween the Alps and the A|dri|at|ic Sea. It has on|ly a|bout two mil|lion peo|ple, but it has a bit of ev|ery|thing: high moun|tains, green for|ests, riv|ers, caves and a short stretch of coast.\n\nIn the Alps, i|bex climb the rock|y slopes and e|del|weiss grows be|tween the stones. The high|est moun|tain is Tri|glav, which means three heads. You can e|ven see it on the Slo|ve|ni|an flag. More than half of the coun|try is cov|ered with for|est.\n\nThe cap|i|tal, Ljub|lja|na, has a cas|tle on a hill and a riv|er with man|y bridg|es. Its sym|bol is a drag|on. By the sea lies the lit|tle town of Pi|ran, with red roofs and a tall bell tow|er right next to the wa|ter.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_tower_nobody_wanted_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "The Tower Nobody Wanted",
+      "body": "When workers began to build the Eiffel Tower in 1887, many people in Paris were not pleased at all. Some famous artists wrote an angry letter to the newspaper. They said the tall iron tower would be ugly and useless, and that it would spoil their beautiful city. Others were afraid it might fall down.\n\nThe tower was only meant to stand for twenty years, and then it would be taken apart. But Gustave Eiffel wanted to save it. He let scientists use it for experiments, and soon an antenna was placed on the top. From up there, radio signals could travel much further than before. The tower had become too useful to pull down.\n\nToday it is hard to imagine Paris without it. Millions of visitors climb it every year. Every seven years it gets a new coat of paint, and painters brush on about sixty tonnes of it by hand. On hot summer days the iron expands, and the tower grows by up to fifteen centimetres!",
+      "syllable_body": "When work|ers be|gan to build the Eif|fel Tow|er in 1887, man|y peo|ple in Par|is were not pleased at all. Some fa|mous art|ists wrote an an|gry let|ter to the news|pa|per. They said the tall i|ron tow|er would be ug|ly and use|less, and that it would spoil their beau|ti|ful cit|y. Oth|ers were a|fraid it might fall down.\n\nThe tow|er was on|ly meant to stand for twen|ty years, and then it would be tak|en a|part. But Gus|tave Eif|fel want|ed to save it. He let sci|en|tists use it for ex|per|i|ments, and soon an an|ten|na was placed on the top. From up there, ra|di|o sig|nals could trav|el much fur|ther than be|fore. The tow|er had be|come too use|ful to pull down.\n\nTo|day it is hard to i|mag|ine Par|is with|out it. Mil|lions of vis|i|tors climb it ev|ery year. Ev|ery sev|en years it gets a new coat of paint, and pain|ters brush on a|bout six|ty tonnes of it by hand. On hot sum|mer days the i|ron ex|pands, and the tow|er grows by up to fif|teen cen|ti|me|tres!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_gondola_ride_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "A Ride in a Gondola",
+      "body": "Mia and Tom are in Venice. They sit in a black boat called a gondola. The gondolier stands at the back and rows. He wears a striped shirt and a straw hat. The boat glides under a white bridge.",
+      "syllable_body": "Mi|a and Tom are in Ven|ice. They sit in a black boat called a gon|do|la. The gon|do|lier stands at the back and rows. He wears a striped shirt and a straw hat. The boat glides un|der a white bridge.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_spring_is_here_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Spring Is Here",
+      "body": "Spring is here! The snow has melted. Snowdrops and crocuses push up from the ground. A robin sings in the tree. A butterfly flies over the grass. A little rabbit hops out to look around.",
+      "syllable_body": "Spring is here! The snow has melt|ed. Snow|drops and cro|cus|es push up from the ground. A rob|in sings in the tree. A but|ter|fly flies o|ver the grass. A lit|tle rab|bit hops out to look a|round.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_not_only_sand_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Not Only Sand",
+      "body": "When we think of the Sahara, we think of sand. Here you can see huge orange dunes. But most of the Sahara is not sand at all! It is covered with stones, gravel and bare rock. There are even high mountains. A lizard warms itself on a stone, and a lonely tree gives a little shade.",
+      "syllable_body": "When we think of the Sa|ha|ra, we think of sand. Here you can see huge or|ange dunes. But most of the Sa|ha|ra is not sand at all! It is cov|ered with stones, grav|el and bare rock. There are e|ven high moun|tains. A liz|ard warms it|self on a stone, and a lone|ly tree gives a lit|tle shade.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rain_wakes_desert_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Rain Wakes the Desert",
+      "body": "In the desert it hardly ever rains. The ground is dry and brown. But tiny seeds are waiting in the soil. They can wait for years! One day it rains at last. Puddles form between the stones. A few days later, the desert is covered in yellow, white and purple flowers. Soon they make new seeds for the next rain.",
+      "syllable_body": "In the des|ert it hard|ly ev|er rains. The ground is dry and brown. But ti|ny seeds are wait|ing in the soil. They can wait for years! One day it rains at last. Pud|dles form be|tween the stones. A few days la|ter, the des|ert is cov|ered in yel|low, white and pur|ple flow|ers. Soon they make new seeds for the next rain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_gondola_secret_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "The Secret of the Gondola",
+      "body": "A gondola is a narrow boat, about eleven metres long. For hundreds of years, the gondolas of Venice have been painted black. Each one is built by hand from about two hundred and eighty pieces of wood.\n\nLook closely, and you will see that a gondola is not quite straight. Its left side is wider than its right side. That is no mistake! The gondolier rows with one oar, on one side only. Because one side is a little wider, the boat does not turn in circles but glides straight ahead.\n\nUnder the houses beside the canal you can see thick wooden poles. The whole city stands on them.",
+      "syllable_body": "A gon|do|la is a nar|row boat, a|bout e|lev|en me|tres long. For hun|dreds of years, the gon|do|las of Ven|ice have been paint|ed black. Each one is built by hand from a|bout two hun|dred and eight|y piec|es of wood.\n\nLook close|ly, and you will see that a gon|do|la is not quite straight. Its left side is wid|er than its right side. That is no mis|take! The gon|do|lier rows with one oar, on one side on|ly. Be|cause one side is a lit|tle wid|er, the boat does not turn in cir|cles but glides straight a|head.\n\nUn|der the hous|es be|side the ca|nal you can see thick wood|en poles. The whole cit|y stands on them.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_desert_oasis_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Water in the Desert",
+      "body": "Sand and rocks stretch as far as you can see. Then, suddenly, there is a pool of clear blue water, with tall palm trees all around it. This green island in the desert is called an oasis.\n\nHow can there be water where it almost never rains? Deep under the sand there is water that fell as rain long, long ago. In some places it rises to the surface and makes a spring or a pool. Date palms love these places. Their sweet, sticky dates hang in big bunches. In the shade of the palms, other plants can grow too, and travellers stop here to rest.",
+      "syllable_body": "Sand and rocks stretch as far as you can see. Then, sud|den|ly, there is a pool of clear blue wa|ter, with tall palm trees all a|round it. This green is|land in the des|ert is called an o|a|sis.\n\nHow can there be wa|ter where it al|most nev|er rains? Deep un|der the sand there is wa|ter that fell as rain long, long a|go. In some plac|es it ris|es to the sur|face and makes a spring or a pool. Date palms love these plac|es. Their sweet, stick|y dates hang in big bunch|es. In the shade of the palms, oth|er plants can grow too, and trav|el|lers stop here to rest.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_sahara_travellers_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Travellers of the Sahara",
+      "body": "For hundreds of years, the Tuareg people have travelled across the Sahara with their camels. Many of them wear long, loose robes, and the men wrap a long cloth around their heads and faces. It keeps out the burning sun and the sand that the wind blows into their eyes.\n\nThe camel is the perfect animal for the desert. Its wide, soft feet do not sink into the sand. Long eyelashes protect its eyes, and it can close its nostrils in a sandstorm. Many people think its hump is full of water, but it is really full of fat. When food is hard to find, the camel lives on this fat. And when it finally reaches water, a thirsty camel can drink a whole bathtub of water in about ten minutes!\n\nAt the oasis, the travellers rest under the palms. A fennec fox with enormous ears watches them from the rocks.",
+      "syllable_body": "For hun|dreds of years, the Tu|a|reg peo|ple have trav|elled a|cross the Sa|ha|ra with their cam|els. Man|y of them wear long, loose robes, and the men wrap a long cloth a|round their heads and fac|es. It keeps out the burn|ing sun and the sand that the wind blows in|to their eyes.\n\nThe cam|el is the per|fect an|i|mal for the des|ert. Its wide, soft feet do not sink in|to the sand. Long eye|lash|es pro|tect its eyes, and it can close its nos|trils in a sand|storm. Man|y peo|ple think its hump is full of wa|ter, but it is real|ly full of fat. When food is hard to find, the cam|el lives on this fat. And when it fi|nal|ly reach|es wa|ter, a thirst|y cam|el can drink a whole bath|tub of wa|ter in a|bout ten min|utes!\n\nAt the o|a|sis, the trav|el|lers rest un|der the palms. A fen|nec fox with e|nor|mous ears watch|es them from the rocks.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_bees_winter_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Bees in Winter",
+      "body": "When winter comes, most insects hide away until spring. But honeybees stay in their hive all winter, and they have a clever way to keep warm.\n\nThe bees crowd together in a tight ball, with the queen safe in the middle. Then they shiver. They move the strong muscles they use for flying, but they keep their wings still. This makes heat. In the middle of the ball it stays as warm as a summer day, even when there is snow outside. The bees on the outside are colder, so they take turns. Every now and then they push their way into the middle to warm up, and others move out.\n\nAll this shivering is hard work, so the bees need food. They eat the honey they stored in summer. Snug in their hive, they wait for spring, when the flowers will bloom again.",
+      "syllable_body": "When win|ter comes, most in|sects hide a|way un|til spring. But hon|ey|bees stay in their hive all win|ter, and they have a clev|er way to keep warm.\n\nThe bees crowd to|geth|er in a tight ball, with the queen safe in the mid|dle. Then they shiv|er. They move the strong mus|cles they use for fly|ing, but they keep their wings still. This makes heat. In the mid|dle of the ball it stays as warm as a sum|mer day, e|ven when there is snow out|side. The bees on the out|side are cold|er, so they take turns. Ev|ery now and then they push their way in|to the mid|dle to warm up, and oth|ers move out.\n\nAll this shiv|er|ing is hard work, so the bees need food. They eat the hon|ey they stored in sum|mer. Snug in their hive, they wait for spring, when the flow|ers will bloom a|gain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_building_pyramids_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "How the Pyramids Were Built",
+      "body": "About four and a half thousand years ago, the Egyptians began to build huge pyramids in the desert beside the River Nile. The biggest one, the Great Pyramid, is made of more than two million stone blocks. Many of them weigh as much as a car.\n\nHow did people move such heavy stones without lorries or cranes? Teams of workers tied ropes around a block and pulled it on a wooden sledge. An old Egyptian picture shows a man pouring water onto the sand in front of the sledge. Wet sand is firmer, so the sledge slides much more easily. Some stones came from far away and were carried down the Nile on boats. To get the blocks higher and higher, the builders probably used long ramps, but nobody knows exactly how.\n\nThe workers were not slaves, as people used to think. They lived in a village near the pyramids, and they got bread and other food for their work. For almost four thousand years, the Great Pyramid was the tallest building in the world.",
+      "syllable_body": "A|bout four and a half thou|sand years a|go, the E|gyp|tians be|gan to build huge pyr|a|mids in the des|ert be|side the Riv|er Nile. The big|gest one, the Great Pyr|a|mid, is made of more than two mil|lion stone blocks. Man|y of them weigh as much as a car.\n\nHow did peo|ple move such heav|y stones with|out lor|ries or cranes? Teams of work|ers tied ropes a|round a block and pulled it on a wood|en sledge. An old E|gyp|tian pic|ture shows a man pour|ing wa|ter on|to the sand in front of the sledge. Wet sand is firm|er, so the sledge slides much more eas|i|ly. Some stones came from far a|way and were car|ried down the Nile on boats. To get the blocks high|er and high|er, the build|ers prob|ab|ly used long ramps, but no|bod|y knows ex|act|ly how.\n\nThe work|ers were not slaves, as peo|ple used to think. They lived in a vil|lage near the pyr|a|mids, and they got bread and oth|er food for their work. For al|most four thou|sand years, the Great Pyr|a|mid was the tall|est build|ing in the world.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_life_in_clouds_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Life in the Clouds",
+      "body": "Machu Picchu was built by the Inca more than five hundred years ago, high in the Andes mountains of Peru. Its builders had many problems to solve. The mountainsides were far too steep for fields, so the Inca built terraces: wide green steps held up by stone walls. On them they grew maize and potatoes. Under each terrace lay layers of stones and gravel, so the rain could drain away and the soil would not slide down the mountain.\n\nPeru often has earthquakes, so the Inca built their walls to lean slightly inwards. Even the doors and windows are narrower at the top than at the bottom. That made the buildings much stronger.\n\nLlamas helped the Inca too. They carried loads along the mountain paths, and their soft wool was made into warm clothes. The Inca had no writing like ours. Instead, they kept records with knotted strings. The colours of the strings and the knots stood for numbers and other information.",
+      "syllable_body": "Ma|chu Pic|chu was built by the In|ca more than five hun|dred years a|go, high in the An|des moun|tains of Pe|ru. Its build|ers had man|y pro|blems to solve. The moun|tain|sides were far too steep for fields, so the In|ca built ter|rac|es: wide green steps held up by stone walls. On them they grew maize and po|ta|toes. Un|der each ter|race lay lay|ers of stones and grav|el, so the rain could drain a|way and the soil would not slide down the moun|tain.\n\nPe|ru of|ten has earth|quakes, so the In|ca built their walls to lean slight|ly in|wards. E|ven the doors and win|dows are nar|row|er at the top than at the bot|tom. That made the build|ings much strong|er.\n\nLla|mas helped the In|ca too. They car|ried loads a|long the moun|tain paths, and their soft wool was made in|to warm clothes. The In|ca had no writ|ing like ours. In|stead, they kept re|cords with knot|ted strings. The col|ours of the strings and the knots stood for num|bers and oth|er in|for|ma|tion.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_leaf_walk_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "A Walk in the Leaves",
+      "body": "It is autumn, and Mia goes for a walk with her dog. Red and yellow leaves fall from the trees. They rustle under her boots. The dog jumps into a big pile of leaves. Whoosh, the leaves fly everywhere!",
+      "syllable_body": "It is au|tumn, and Mi|a goes for a walk with her dog. Red and yel|low leaves fall from the trees. They rus|tle un|der her boots. The dog jumps in|to a big pile of leaves. Whoosh, the leaves fly ev|ery|where!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_one_tree_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "One Tree, Four Seasons",
+      "body": "In spring the tree is full of pink flowers. In summer it has thick green leaves. In autumn the leaves turn orange and fall. In winter the branches are bare and covered with snow. Then spring comes again.",
+      "syllable_body": "In spring the tree is full of pink flow|ers. In sum|mer it has thick green leaves. In au|tumn the leaves turn or|ange and fall. In win|ter the branch|es are bare and cov|ered with snow. Then spring comes a|gain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_water_travels_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Water Travels",
+      "body": "The sun warms the sea. Some of the water rises into the sky. Up high, it makes a cloud. The cloud grows grey and heavy, and rain falls on the mountains. A river carries the water back to the sea.",
+      "syllable_body": "The sun warms the sea. Some of the wa|ter ris|es in|to the sky. Up high, it makes a cloud. The cloud grows grey and heav|y, and rain falls on the moun|tains. A riv|er car|ries the wa|ter back to the sea.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_leaf_carpet_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "A Carpet of Leaves",
+      "body": "In summer a leaf is green. In autumn it turns yellow, then orange, then red. At last it turns brown and falls to the ground. Soon there is a soft, crunchy carpet under the tree. Beetles, worms and even hedgehogs hide under it. Slowly the leaves rot and become new soil. Next year it will help the tree to grow.",
+      "syllable_body": "In sum|mer a leaf is green. In au|tumn it turns yel|low, then or|ange, then red. At last it turns brown and falls to the ground. Soon there is a soft, crunch|y carp|et un|der the tree. Bee|tles, worms and e|ven hedge|hogs hide un|der it. Slow|ly the leaves rot and be|come new soil. Next year it will help the tree to grow.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_apple_tree_year_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "The Apple Tree’s Year",
+      "body": "In spring the apple tree is covered in white and pink blossoms. Bees fly from flower to flower. In summer, tiny green apples grow where the flowers were. By autumn the apples are big, red and sweet, and a squirrel comes to look for food. In winter the tree rests. Its buds sleep under the snow until spring.",
+      "syllable_body": "In spring the ap|ple tree is cov|ered in white and pink blos|soms. Bees fly from flow|er to flow|er. In sum|mer, ti|ny green ap|ples grow where the flow|ers were. By au|tumn the ap|ples are big, red and sweet, and a squir|rel comes to look for food. In win|ter the tree rests. Its buds sleep un|der the snow un|til spring.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_drop_journey_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "A Drop’s Long Journey",
+      "body": "A little drop of water lives in the sea. One sunny day it gets warm and rises into the air. High up it cools down and becomes a drop again, inside a cloud. Then it falls as rain on a mountain. It rushes down a waterfall and along a river, all the way back to the sea. The water in your glass may once have been drunk by a dinosaur!",
+      "syllable_body": "A lit|tle drop of wa|ter lives in the sea. One sun|ny day it gets warm and ris|es in|to the air. High up it cools down and be|comes a drop a|gain, in|side a cloud. Then it falls as rain on a moun|tain. It rush|es down a wa|ter|fall and a|long a riv|er, all the way back to the sea. The wa|ter in your glass may once have been drunk by a di|no|saur!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_red_or_yellow_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Red or Yellow?",
+      "body": "Why do some trees turn golden yellow in autumn, while others turn bright red?\n\nThe yellow and orange colours are in the leaf all summer long. They are just hidden under the green. When the green fades in autumn, they can finally be seen.\n\nRed is different. Some trees, like many maples, make new red colour in autumn. They make the most red when the days are sunny and the nights are cold, but not freezing. After an autumn like that, the forest glows like fire. After a grey, rainy autumn, the colours are not so bright. And at the very end, every leaf turns brown.",
+      "syllable_body": "Why do some trees turn gold|en yel|low in au|tumn, while oth|ers turn bright red?\n\nThe yel|low and or|ange col|ours are in the leaf all sum|mer long. They are just hid|den un|der the green. When the green fades in au|tumn, they can fi|nal|ly be seen.\n\nRed is dif|fer|ent. Some trees, like man|y ma|ples, make new red col|our in au|tumn. They make the most red when the days are sun|ny and the nights are cold, but not freez|ing. Af|ter an au|tumn like that, the for|est glows like fire. Af|ter a grey, rain|y au|tumn, the col|ours are not so bright. And at the ver|y end, ev|ery leaf turns brown.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_wheel_year_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "The Wheel of the Year",
+      "body": "The year goes round like a wheel, and each season lasts about three months. In Europe, each one starts on a special day.\n\nSpring starts around the twentieth of March. On that day, day and night are about the same length. The swallows come back from Africa.\n\nSummer starts around the twenty-first of June. It is the longest day of the year, and the sun sets very late.\n\nAutumn starts around the twenty-third of September. Once again, day and night are equally long.\n\nWinter starts around the twenty-first of December. It is the shortest day of the year. But from then on, every day is a little longer, and the wheel turns towards spring again.",
+      "syllable_body": "The year goes round like a wheel, and each sea|son lasts a|bout three months. In Eu|rope, each one starts on a spe|cial day.\n\nSpring starts a|round the twen|tieth of March. On that day, day and night are a|bout the same length. The swal|lows come back from Af|ri|ca.\n\nSum|mer starts a|round the twen|ty-first of June. It is the long|est day of the year, and the sun sets ver|y late.\n\nAu|tumn starts a|round the twen|ty-third of Sep|tem|ber. Once a|gain, day and night are e|qual|ly long.\n\nWin|ter starts a|round the twen|ty-first of De|cem|ber. It is the short|est day of the year. But from then on, ev|ery day is a lit|tle long|er, and the wheel turns to|wards spring a|gain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_animals_year_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Animals Through the Year",
+      "body": "In spring the swallows come home. They have flown thousands of kilometres from Africa. They build nests of mud and soon feed their hungry chicks. Rabbits nibble the fresh green grass.\n\nIn summer the meadows are full of flowers. Butterflies drink sweet nectar, and the young animals grow quickly.\n\nIn autumn the swallows fly back to Africa, because there will soon be no insects to catch. The squirrel gets ready in its own way. It buries nuts and acorns in lots of different places. It does not remember them all, and some of the forgotten nuts grow into new trees!\n\nIn winter food is hard to find. The fox has grown a thick winter coat. When it sleeps in the snow, it curls up and wraps its bushy tail over its nose like a warm scarf. The owl sits quietly in a tree, its soft feathers fluffed up against the cold.",
+      "syllable_body": "In spring the swal|lows come home. They have flown thou|sands of kil|o|me|tres from Af|ri|ca. They build nests of mud and soon feed their hun|gry chicks. Rab|bits nib|ble the fresh green grass.\n\nIn sum|mer the mead|ows are full of flow|ers. But|ter|flies drink sweet nec|tar, and the young an|i|mals grow quick|ly.\n\nIn au|tumn the swal|lows fly back to Af|ri|ca, be|cause there will soon be no in|sects to catch. The squir|rel gets read|y in its own way. It bur|ies nuts and a|corns in lots of dif|fer|ent plac|es. It does not re|mem|ber them all, and some of the for|got|ten nuts grow in|to new trees!\n\nIn win|ter food is hard to find. The fox has grown a thick win|ter coat. When it sleeps in the snow, it curls up and wraps its bush|y tail o|ver its nose like a warm scarf. The owl sits qui|et|ly in a tree, its soft feath|ers fluffed up a|gainst the cold.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_trees_let_go_5",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 5,
+      "title": "Why Trees Let Go",
+      "body": "Every autumn, a big tree drops thousands of leaves. Isn’t that a waste? Why doesn’t it keep them, like a pine tree keeps its needles?\n\nA leaf is thin and soft, and it loses a lot of water into the air. In winter the ground is often frozen, so the roots cannot drink. A tree full of leaves would dry out. Heavy snow on all those leaves could also break its branches.\n\nSo the tree gets ready. First it pulls back the useful things from its leaves and stores them in its branches and roots for next year. That is when the leaves change colour. Then it grows a thin wall where each leaf stalk meets the twig. The leaf is cut off and falls in the slightest breeze, and the little wound is already sealed.\n\nLook closely at a bare twig, and you will see small buds. Next year’s leaves are already folded up inside them, waiting for spring. Pine needles are narrow and covered with a layer of wax, so they hardly lose any water and can stay on all winter.",
+      "syllable_body": "Ev|ery au|tumn, a big tree drops thou|sands of leaves. Isn’t that a waste? Why doesn’t it keep them, like a pine tree keeps its need|les?\n\nA leaf is thin and soft, and it los|es a lot of wa|ter in|to the air. In win|ter the ground is of|ten fro|zen, so the roots can|not drink. A tree full of leaves would dry out. Heav|y snow on all those leaves could al|so break its branch|es.\n\nSo the tree gets read|y. First it pulls back the use|ful things from its leaves and stores them in its branch|es and roots for next year. That is when the leaves change col|our. Then it grows a thin wall where each leaf stalk meets the twig. The leaf is cut off and falls in the slight|est breeze, and the lit|tle wound is al|read|y sealed.\n\nLook close|ly at a bare twig, and you will see small buds. Next year’s leaves are al|read|y fold|ed up in|side them, wait|ing for spring. Pine need|les are nar|row and cov|ered with a lay|er of wax, so they hard|ly lose an|y wa|ter and can stay on all win|ter.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_salmon_jump_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "The Jumping Salmon",
+      "body": "A big salmon swims up the river. The water rushes down over the rocks. The salmon does not give up. It jumps high out of the water and over the waterfall. It is going home to the stream where it was born.",
+      "syllable_body": "A big sal|mon swims up the riv|er. The wa|ter rush|es down o|ver the rocks. The sal|mon does not give up. It jumps high out of the wa|ter and o|ver the wa|ter|fall. It is go|ing home to the stream where it was born.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_day_night_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Day and Night",
+      "body": "The Earth spins round like a ball. One side faces the Sun, and there it is day. The other side is dark, and there it is night. As the Earth turns, night becomes day again.",
+      "syllable_body": "The Earth spins round like a ball. One side fac|es the Sun, and there it is day. The oth|er side is dark, and there it is night. As the Earth turns, night be|comes day a|gain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_northern_lights_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Lights in the Sky",
+      "body": "Far in the north, the winter nights are long and dark. But sometimes the sky starts to glow. Green and purple ribbons of light wave and dance above the snow. These are the northern lights. Tiny bits from the Sun fly towards the Earth and make the air high above us shine. An arctic fox sits on a rock and looks up at the sky.",
+      "syllable_body": "Far in the north, the win|ter nights are long and dark. But some|times the sky starts to glow. Green and pur|ple rib|bons of light wave and dance a|bove the snow. These are the north|ern lights. Ti|ny bits from the Sun fly to|wards the Earth and make the air high a|bove us shine. An arc|tic fox sits on a rock and looks up at the sky.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_paper_bridge_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "A Bridge of Paper",
+      "body": "Can a sheet of paper hold coins? Put two books a little apart and lay a flat sheet of paper across the gap. Put one coin on it. The paper bends and the coin falls! Now fold the paper back and forth into a zigzag, like a fan. Lay it across the gap again. This time it can hold a whole pile of coins. The folds make the paper stiff and strong.",
+      "syllable_body": "Can a sheet of pa|per hold coins? Put two books a lit|tle a|part and lay a flat sheet of pa|per a|cross the gap. Put one coin on it. The pa|per bends and the coin falls! Now fold the pa|per back and forth in|to a zig|zag, like a fan. Lay it a|cross the gap a|gain. This time it can hold a whole pile of coins. The folds make the pa|per stiff and strong.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_snow_to_river_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "From Snow to River",
+      "body": "In winter, it does not rain on high mountains, it snows. Thick layers of snow pile up on the peaks, and the water stays there, frozen, for months.\n\nIn spring the sun gets stronger and the snow begins to melt. Tiny streams of water trickle down the slopes. They join together into brooks, the brooks join into rivers, and the rivers grow wider and wider. The water tumbles over waterfalls and winds through valleys until it reaches the sea.\n\nThat is why many rivers are fullest in spring and early summer. The snow on the mountains is like a giant water tank that slowly empties when the weather gets warm.",
+      "syllable_body": "In win|ter, it does not rain on high moun|tains, it snows. Thick lay|ers of snow pile up on the peaks, and the wa|ter stays there, fro|zen, for months.\n\nIn spring the sun gets strong|er and the snow be|gins to melt. Ti|ny streams of wa|ter trick|le down the slopes. They join to|geth|er in|to brooks, the brooks join in|to riv|ers, and the riv|ers grow wid|er and wid|er. The wa|ter tum|bles o|ver wa|ter|falls and winds through val|leys un|til it reach|es the sea.\n\nThat is why man|y riv|ers are full|est in spring and ear|ly sum|mer. The snow on the moun|tains is like a gi|ant wa|ter tank that slow|ly emp|ties when the weath|er gets warm.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_changing_moon_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "The Changing Moon",
+      "body": "Mia and Tom sit on a hill with their dog and look at the Moon. Last week it was a thin crescent. Tonight it is round and bright.\n\nThe Moon does not really change its shape. It does not even make its own light. It shines because the Sun lights it up, like a torch shining on a ball. The Moon travels around the Earth, and as it moves, we see more or less of its sunny side. When we see all of it, there is a full moon. When we see none of it, there is a new moon. The whole journey takes about a month.\n\nLong ago, dinosaurs looked up at this same Moon.",
+      "syllable_body": "Mi|a and Tom sit on a hill with their dog and look at the Moon. Last week it was a thin cres|cent. To|night it is round and bright.\n\nThe Moon does not real|ly change its shape. It does not e|ven make its own light. It shines be|cause the Sun lights it up, like a torch shin|ing on a ball. The Moon trav|els a|round the Earth, and as it moves, we see more or less of its sun|ny side. When we see all of it, there is a full moon. When we see none of it, there is a new moon. The whole jour|ney takes a|bout a month.\n\nLong a|go, di|no|saurs looked up at this same Moon.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_water_cycle_home_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "The Water Cycle at Home",
+      "body": "You do not need to go to the sea to see the water cycle. You can watch it at home!\n\nAfter a rain shower there is a puddle on the pavement. When the sun comes out, the puddle gets smaller and smaller, and by the evening it has disappeared. The water has not vanished. It has turned into invisible vapour and floated up into the air, just like water from the sea.\n\nNow take a glass of very cold water out of the fridge and leave it on the table. After a few minutes, the outside of the glass is covered in tiny drops. They do not come from inside the glass! There is always some vapour in the air. When it touches the cold glass, it cools down and turns back into drops of water. High in the sky, the same thing happens when clouds form.\n\nSo the water in a puddle may soon be part of a cloud, then rain, then a river.",
+      "syllable_body": "You do not need to go to the sea to see the wa|ter cy|cle. You can watch it at home!\n\nAf|ter a rain show|er there is a pud|dle on the pave|ment. When the sun comes out, the pud|dle gets small|er and small|er, and by the eve|ning it has dis|ap|peared. The wa|ter has not van|ished. It has turned in|to in|vis|i|ble va|pour and float|ed up in|to the air, just like wa|ter from the sea.\n\nNow take a glass of ver|y cold wa|ter out of the fridge and leave it on the ta|ble. Af|ter a few min|utes, the out|side of the glass is cov|ered in ti|ny drops. They do not come from in|side the glass! There is al|ways some va|pour in the air. When it touch|es the cold glass, it cools down and turns back in|to drops of wa|ter. High in the sky, the same thing hap|pens when clouds form.\n\nSo the wa|ter in a pud|dle may soon be part of a cloud, then rain, then a riv|er.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_your_heart_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Your Busy Heart",
+      "body": "Put your hand on the left side of your chest and keep very still. Can you feel a gentle thump, thump? That is your heart.\n\nYour heart is a strong muscle, about the size of your fist. It works like a pump. With every beat it pushes blood through long, thin tubes all around your body, from the top of your head to the tips of your toes. The blood carries oxygen from your lungs and food from your meals to every part of you, and your muscles need both to work.\n\nYour heart beats about a hundred thousand times every day, even when you are fast asleep. When you run or play, your muscles need more oxygen, so your heart beats faster. After a race you can feel it pounding! You can help your heart stay strong by moving a lot and eating fruit and vegetables.",
+      "syllable_body": "Put your hand on the left side of your chest and keep ver|y still. Can you feel a gen|tle thump, thump? That is your heart.\n\nYour heart is a strong mus|cle, a|bout the size of your fist. It works like a pump. With ev|ery beat it push|es blood through long, thin tubes all a|round your bod|y, from the top of your head to the tips of your toes. The blood car|ries ox|y|gen from your lungs and food from your meals to ev|ery part of you, and your mus|cles need both to work.\n\nYour heart beats a|bout a hun|dred thou|sand times ev|ery day, e|ven when you are fast a|sleep. When you run or play, your mus|cles need more ox|y|gen, so your heart beats fast|er. Af|ter a race you can feel it pound|ing! You can help your heart stay strong by mov|ing a lot and eat|ing fruit and veg|e|ta|bles.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_why_sky_blue_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Why Is the Sky Blue?",
+      "body": "On a sunny day, Tom lies on the grass and looks up. The sky is bright blue. In the evening, when the sun goes down over the lake, the sky turns orange, pink and red. How can the same sky have such different colours?\n\nSunlight looks white, but it is really a mixture of all the colours of the rainbow. When it reaches the Earth, it has to pass through the air. Air is made of tiny particles, far too small to see. They bounce the light around, but not all colours equally. Blue light is bounced around much more than red or orange light. So blue light is scattered all over the sky and reaches our eyes from every direction. That is why the whole sky looks blue.\n\nIn the evening the sun is low. Its light has to travel a much longer way through the air to reach us. On the way, most of the blue light is bounced away to the sides. Only the orange and red light is left, and it paints the sky in warm colours. On the Moon there is no air at all, so even in the daytime the sky is black.",
+      "syllable_body": "On a sun|ny day, Tom lies on the grass and looks up. The sky is bright blue. In the eve|ning, when the sun goes down o|ver the lake, the sky turns or|ange, pink and red. How can the same sky have such dif|fer|ent col|ours?\n\nSun|light looks white, but it is real|ly a mix|ture of all the col|ours of the rain|bow. When it reach|es the Earth, it has to pass through the air. Air is made of ti|ny par|ti|cles, far too small to see. They bounce the light a|round, but not all col|ours e|qual|ly. Blue light is bounced a|round much more than red or or|ange light. So blue light is scat|tered all o|ver the sky and reach|es our eyes from ev|ery di|rec|tion. That is why the whole sky looks blue.\n\nIn the eve|ning the sun is low. Its light has to trav|el a much long|er way through the air to reach us. On the way, most of the blue light is bounced a|way to the sides. On|ly the or|ange and red light is left, and it paints the sky in warm col|ours. On the Moon there is no air at all, so e|ven in the day|time the sky is black.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_precious_water_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Precious Water",
+      "body": "From space, the Earth looks blue, because water covers most of it. So why do people say that we must not waste water?\n\nImagine that all the water on Earth would fit into a hundred buckets. Ninety-seven of them would be full of salty sea water. We cannot drink it, and plants on land cannot use it. Two more buckets would be frozen in ice at the North and South Poles and in glaciers high in the mountains. That leaves less than one bucket for all the people, animals and plants on land. It is the fresh water in rivers, lakes and deep underground.\n\nLuckily, the water cycle keeps making fresh water for us. When the sun warms the sea, only the water rises into the air. The salt stays behind in the sea. So the clouds that form are made of fresh water, and so are the rain and snow that fall from them. It fills our rivers and lakes again and again.\n\nBut the rain does not fall equally everywhere, and in some places there is very little. That is why it is good to turn off the tap while you brush your teeth.",
+      "syllable_body": "From space, the Earth looks blue, be|cause wa|ter cov|ers most of it. So why do peo|ple say that we must not waste wa|ter?\n\nI|mag|ine that all the wa|ter on Earth would fit in|to a hun|dred buck|ets. Nine|ty-sev|en of them would be full of salt|y sea wa|ter. We can|not drink it, and plants on land can|not use it. Two more buck|ets would be fro|zen in ice at the North and South Poles and in gla|ciers high in the moun|tains. That leaves less than one buck|et for all the peo|ple, an|i|mals and plants on land. It is the fresh wa|ter in riv|ers, lakes and deep un|der|ground.\n\nLuck|i|ly, the wa|ter cy|cle keeps mak|ing fresh wa|ter for us. When the sun warms the sea, on|ly the wa|ter ris|es in|to the air. The salt stays be|hind in the sea. So the clouds that form are made of fresh wa|ter, and so are the rain and snow that fall from them. It fills our riv|ers and lakes a|gain and a|gain.\n\nBut the rain does not fall e|qual|ly ev|ery|where, and in some plac|es there is ver|y lit|tle. That is why it is good to turn off the tap while you brush your teeth.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_out_of_egg_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Out of the Egg",
+      "body": "Mia is at Grandma’s farm. An egg lies in the straw. Tap, tap, the shell cracks open. A little yellow chick looks out. Mia and Grandma both smile.",
+      "syllable_body": "Mi|a is at Grand|ma’s farm. An egg lies in the straw. Tap, tap, the shell cracks o|pen. A lit|tle yel|low chick looks out. Mi|a and Grand|ma both smile.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_enormous_turnip_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "The Enormous Turnip",
+      "body": "Grandpa has a huge turnip. He pulls and pulls, but it will not come out. Grandma pulls Grandpa. Mia pulls Grandma. The dog and the cat help too. Pop, out comes the turnip, and everyone laughs!",
+      "syllable_body": "Grand|pa has a huge tur|nip. He pulls and pulls, but it will not come out. Grand|ma pulls Grand|pa. Mi|a pulls Grand|ma. The dog and the cat help too. Pop, out comes the tur|nip, and ev|ery|one laughs!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_safe_and_warm_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Safe and Warm",
+      "body": "Outside it is still raining. But inside it is warm and cosy. The little grey kitten has drunk a whole bowl of milk. Now it lies on a soft blue blanket with paw prints on it. Mia strokes its head very gently. The kitten closes its eyes and purrs. Its new toy mouse will have to wait until tomorrow.",
+      "syllable_body": "Out|side it is still rain|ing. But in|side it is warm and co|sy. The lit|tle grey kit|ten has drunk a whole bowl of milk. Now it lies on a soft blue blan|ket with paw prints on it. Mi|a strokes its head ver|y gen|tly. The kit|ten clos|es its eyes and purrs. Its new toy mouse will have to wait un|til to|mor|row.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_firefly_dark_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "The Firefly Who Was Afraid of the Dark",
+      "body": "Lily the firefly was afraid of the dark. Every evening she hid under a big leaf. One night she heard a small voice. “I’m lost,” said a little beetle. “I can’t see the path to my home.” Lily wanted to help. She flew out, and her tail began to glow. Now the path was bright! Lily took the beetle all the way to his round door. She was not afraid any more.",
+      "syllable_body": "Li|ly the fire|fly was a|fraid of the dark. Ev|ery eve|ning she hid un|der a big leaf. One night she heard a small voice. “I’m lost,” said a lit|tle beet|le. “I can’t see the path to my home.” Li|ly want|ed to help. She flew out, and her tail be|gan to glow. Now the path was bright! Li|ly took the beet|le all the way to his round door. She was not a|fraid an|y more.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_under_bench_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "The Kitten Under the Bench",
+      "body": "Mia was walking home from school in the rain. Just in front of her house, she heard a tiny meow. She looked around and found a little grey kitten under the wooden bench. It was soaking wet and shivering with cold.\n\n“Poor thing,” Mia whispered. She took off her warm blue jumper and wrapped the kitten in it, so that only its head peeped out. The kitten looked up at her with big green eyes. It did not try to run away.\n\nMia carried it carefully up the steps to the front door. “Mum!” she called. “Look who I found!”",
+      "syllable_body": "Mi|a was walk|ing home from school in the rain. Just in front of her house, she heard a ti|ny me|ow. She looked a|round and found a lit|tle grey kit|ten un|der the wood|en bench. It was soak|ing wet and shiv|er|ing with cold.\n\n“Poor thing,” Mi|a whis|pered. She took off her warm blue jump|er and wrapped the kit|ten in it, so that on|ly its head peeped out. The kit|ten looked up at her with big green eyes. It did not try to run a|way.\n\nMi|a car|ried it care|ful|ly up the steps to the front door. “Mum!” she called. “Look who I found!”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_whispering_shell_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "The Whispering Shell",
+      "body": "Mia found a big striped shell on the beach. Dad said, “Hold it to your ear.” Mia did, and she heard a soft whoosh, like waves far away. “The shell remembers the sea!” she cried.\n\nDad smiled at her. “It is a lovely idea,” he said. “But really, the shell catches the sounds around you, like the wind and the waves and people talking. The sounds bounce around inside it and make that whooshing noise. You can even hear it in a cup.”\n\nAt home, Mia held a cup to her ear. Dad was right. But at night, she put the shell under her pillow anyway, just in case it had a secret to tell.",
+      "syllable_body": "Mi|a found a big striped shell on the beach. Dad said, “Hold it to your ear.” Mi|a did, and she heard a soft whoosh, like waves far a|way. “The shell re|mem|bers the sea!” she cried.\n\nDad smiled at her. “It is a love|ly i|de|a,” he said. “But real|ly, the shell catch|es the sounds a|round you, like the wind and the waves and peo|ple talk|ing. The sounds bounce a|round in|side it and make that whoosh|ing noise. You can e|ven hear it in a cup.”\n\nAt home, Mi|a held a cup to her ear. Dad was right. But at night, she put the shell un|der her pil|low an|y|way, just in case it had a se|cret to tell.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_new_friend_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "A New Friend",
+      "body": "I was small, I was grey, and I was very, very wet. The rain had been falling all day, and I was hiding under a bench in the street. Everyone hurried past under their umbrellas. Nobody saw me. My fur was cold, my tummy was empty, and I did not know where to go.\n\nThen two black boots stopped right in front of me. A girl in a yellow raincoat crouched down and looked under the bench. “Hello, little one,” she said softly. I wanted to run, but her voice was so kind that I stayed. She reached out her hands, slowly, and lifted me up. Her raincoat was wet, but inside it was warm, and I could hear her heart beating.\n\nHer name is Mia. That evening she gave me warm milk and a soft blanket in a basket. Now I sleep there every night, and when Mia comes home from school, I run to the door to meet her. I have a home, and I have a friend.",
+      "syllable_body": "I was small, I was grey, and I was ver|y, ver|y wet. The rain had been fall|ing all day, and I was hid|ing un|der a bench in the street. Ev|ery|one hur|ried past un|der their um|brel|las. No|bod|y saw me. My fur was cold, my tum|my was emp|ty, and I did not know where to go.\n\nThen two black boots stopped right in front of me. A girl in a yel|low rain|coat crouched down and looked un|der the bench. “Hel|lo, lit|tle one,” she said soft|ly. I want|ed to run, but her voice was so kind that I stayed. She reached out her hands, slow|ly, and lift|ed me up. Her rain|coat was wet, but in|side it was warm, and I could hear her heart beat|ing.\n\nHer name is Mi|a. That eve|ning she gave me warm milk and a soft blan|ket in a bas|ket. Now I sleep there ev|ery night, and when Mi|a comes home from school, I run to the door to meet her. I have a home, and I have a friend.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_lantern_walk_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "The Lantern Walk",
+      "body": "On a cool autumn evening, the whole school went on a lantern walk along the river. Mia carried a glass jar covered in paper stars. Her little brother Tom had a round lantern with a blue moon on it. Little lights glowed inside them, and the dry leaves crunched under everyone’s feet.\n\nHalfway to the old bridge, Tom’s lantern suddenly went dark. He shook it, but the light would not come back on. Tom’s lip began to wobble. “Now I haven’t got a lantern,” he said quietly.\n\nMia thought for a moment. Then she held out her star jar. “Let’s carry mine together,” she said. Tom put his hand on the stick next to hers, and they walked on side by side.\n\nWhen they reached the bridge, everyone stopped to sing. Tom looked up and gasped. Above the church tower hung a big, round, golden moon. “Look, Mia!” he whispered. “That’s the biggest lantern of all!”",
+      "syllable_body": "On a cool au|tumn eve|ning, the whole school went on a lan|tern walk a|long the riv|er. Mi|a car|ried a glass jar cov|ered in pa|per stars. Her lit|tle broth|er Tom had a round lan|tern with a blue moon on it. Lit|tle lights glowed in|side them, and the dry leaves crunch|ed un|der ev|ery|one’s feet.\n\nHalf|way to the old bridge, Tom’s lan|tern sud|den|ly went dark. He shook it, but the light would not come back on. Tom’s lip be|gan to wob|ble. “Now I hav|en’t got a lan|tern,” he said qui|et|ly.\n\nMi|a thought for a mo|ment. Then she held out her star jar. “Let’s car|ry mine to|geth|er,” she said. Tom put his hand on the stick next to hers, and they walked on side by side.\n\nWhen they reached the bridge, ev|ery|one stopped to sing. Tom looked up and gasped. A|bove the church tow|er hung a big, round, gold|en moon. “Look, Mi|a!” he whis|pered. “That’s the big|gest lan|tern of all!”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_summer_at_grandmas_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Summer at Grandma’s",
+      "body": "The little chick that hatched in the barn soon had a name. Mia called it Sunny, because it was as yellow as the sun. From the very first day, Sunny thought that Mia was its mother. Wherever Mia went, Sunny ran after her on its tiny legs, peeping loudly.\n\nIt followed her across the farmyard, past the proud rooster on the fence and the white ducks by the pond. It even followed her to the meadow, where the cows looked down at it in surprise. When Mia sat on the step to eat her bread, Sunny climbed onto her shoe and fell asleep.\n\nGrandma laughed. “Chicks follow the first animal they see,” she explained. “For Sunny, that was you.”\n\nThe summer weeks flew by. Sunny grew bigger, and its soft yellow fluff slowly turned into white feathers. On the last day, Mia’s eyes were full of tears. “Sunny will be happy here with the other hens,” said Grandma gently. “And next summer, she will be waiting for you.”",
+      "syllable_body": "The lit|tle chick that hatched in the barn soon had a name. Mi|a called it Sun|ny, be|cause it was as yel|low as the sun. From the ver|y first day, Sun|ny thought that Mi|a was its moth|er. Wher|ev|er Mi|a went, Sun|ny ran af|ter her on its ti|ny legs, peep|ing loud|ly.\n\nIt fol|lowed her a|cross the farm|yard, past the proud roost|er on the fence and the white ducks by the pond. It e|ven fol|lowed her to the mead|ow, where the cows looked down at it in sur|prise. When Mi|a sat on the step to eat her bread, Sun|ny climbed on|to her shoe and fell a|sleep.\n\nGrand|ma laughed. “Chicks fol|low the first an|i|mal they see,” she ex|plained. “For Sun|ny, that was you.”\n\nThe sum|mer weeks flew by. Sun|ny grew big|ger, and its soft yel|low fluff slow|ly turned in|to white feath|ers. On the last day, Mi|a’s eyes were full of tears. “Sun|ny will be hap|py here with the oth|er hens,” said Grand|ma gen|tly. “And next sum|mer, she will be wait|ing for you.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_counting_stars_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "The Boy Who Counted Stars",
+      "body": "On the last night of the holidays, Grandpa took Tom up the ladder onto the roof of the old barn. The dog came too and curled up beside them on the warm wooden tiles.\n\nThen Tom looked up. He had never seen so many stars! In the city there were only a few, but here the sky was full of them. “I’m going to count them all,” he said. “One, two, three…” By the time he reached a hundred and twelve, he had lost his place.\n\nGrandpa chuckled. “On a clear night like this, far from city lights, you can see a few thousand stars,” he said. “But there are many more that are too far away for our eyes. That pale, cloudy stripe is the Milky Way. It is made of more stars than anyone could ever count.”\n\nSuddenly a bright streak shot across the sky. “A shooting star!” cried Tom. “Make a wish,” whispered Grandpa. Tom closed his eyes and wished that they could come back next summer.",
+      "syllable_body": "On the last night of the hol|i|days, Grand|pa took Tom up the lad|der on|to the roof of the old barn. The dog came too and curled up be|side them on the warm wood|en ti|les.\n\nThen Tom looked up. He had nev|er seen so man|y stars! In the cit|y there were on|ly a few, but here the sky was full of them. “I’m go|ing to count them all,” he said. “One, two, three…” By the time he reached a hun|dred and twelve, he had lost his place.\n\nGrand|pa chuck|led. “On a clear night like this, far from cit|y lights, you can see a few thou|sand stars,” he said. “But there are man|y more that are too far a|way for our eyes. That pale, cloud|y stripe is the Milk|y Way. It is made of more stars than an|y|one could ev|er count.”\n\nSud|den|ly a bright streak shot a|cross the sky. “A shoot|ing star!” cried Tom. “Make a wish,” whis|pered Grand|pa. Tom closed his eyes and wished that they could come back next sum|mer.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_little_cloud_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "The Little Cloud",
+      "body": "Mia has a little cloud. It is soft and white, and it can smile. The daisies on the hill are thirsty. Mia holds the cloud over them. Drip, drop, it rains on the flowers. Now the daisies are happy.",
+      "syllable_body": "Mi|a has a lit|tle cloud. It is soft and white, and it can smile. The dai|sies on the hill are thirst|y. Mi|a holds the cloud o|ver them. Drip, drop, it rains on the flow|ers. Now the dai|sies are hap|py.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_night_baking_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Baking at Night",
+      "body": "Tomorrow is Mum’s birthday. When it is dark outside, Mia and Grandma bake a surprise. They mix flour, milk, butter and yeast in a big bowl. Then they roll out the dough and shape little crescents. The dough rests under a cloth while the moon shines in the window. In the morning, the smell of warm crescent rolls wakes Mum up.",
+      "syllable_body": "To|mor|row is Mum’s birth|day. When it is dark out|side, Mi|a and Grand|ma bake a sur|prise. They mix flour, milk, but|ter and yeast in a big bowl. Then they roll out the dough and shape lit|tle cres|cents. The dough rests un|der a cloth while the moon shines in the win|dow. In the morn|ing, the smell of warm cres|cent rolls wakes Mum up.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_glass_sunbeam_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "A Sunbeam in a Glass",
+      "body": "Mia puts a glass of water on the sunny windowsill. Look, a bright, round spot of light appears on the wall! How does that happen? When sunlight passes through the curved glass and the water, it bends. The bent light gathers together into one small, bright spot. If Mia moves the glass, the spot of light moves too. A magnifying glass works in the same way.",
+      "syllable_body": "Mi|a puts a glass of wa|ter on the sun|ny win|dow|sill. Look, a bright, round spot of light ap|pears on the wall! How does that hap|pen? When sun|light pass|es through the curved glass and the wa|ter, it bends. The bent light gath|ers to|geth|er in|to one small, bright spot. If Mi|a moves the glass, the spot of light moves too. A mag|ni|fy|ing glass works in the same way.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_clockwork_robin_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "The Clockwork Robin",
+      "body": "In Grandpa’s attic, Tom found an old metal robin in a box. It had a red chest, golden wings and a tiny key in its back. But when Tom turned the key, nothing happened.\n\n“It hasn’t sung for fifty years,” said Grandpa. “Shall we try to mend it?”\n\nThey spread a towel on the kitchen table. Tom opened a little door in the robin’s side. Inside there were dozens of tiny wheels with teeth, all fitting together. With a thin screwdriver, Tom cleaned off the dust and put one bent wheel back in its place.\n\nThen he turned the key again. Click, click, whirr! The robin lifted its head and began to sing. And outside the window, a real robin sang back.",
+      "syllable_body": "In Grand|pa’s at|tic, Tom found an old met|al rob|in in a box. It had a red chest, gold|en wings and a ti|ny key in its back. But when Tom turned the key, noth|ing hap|pened.\n\n“It hasn’t sung for fif|ty years,” said Grand|pa. “Shall we try to mend it?”\n\nThey spread a tow|el on the kitch|en ta|ble. Tom o|pened a lit|tle door in the rob|in’s side. In|side there were doz|ens of ti|ny wheels with teeth, all fit|ting to|geth|er. With a thin screw|driv|er, Tom cleaned off the dust and put one bent wheel back in its place.\n\nThen he turned the key a|gain. Click, click, whirr! The rob|in lift|ed its head and be|gan to sing. And out|side the win|dow, a real rob|in sang back.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_last_lantern_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "The Last Lantern",
+      "body": "That evening was the lantern festival, and Mia and Tom had made lanterns for the whole family. Only one was still missing its golden star.\n\nTom spread glue on the back of the star and pressed it onto the lantern. But as soon as he let go, the star slid down and fell on the table. They tried again. Plop, it fell off again.\n\n“The paper is too round,” said Mia. She cut a thin strip of gold paper and stuck it across the star like a plaster. This time the star stayed.\n\nThey put a little light inside and stepped back. The lantern glowed red, yellow, green and blue, and the golden star shone at the front. Down by the river, the first lanterns were already moving.",
+      "syllable_body": "That eve|ning was the lan|tern fes|ti|val, and Mi|a and Tom had made lan|terns for the whole fam|i|ly. On|ly one was still miss|ing its gold|en star.\n\nTom spread glue on the back of the star and pressed it on|to the lan|tern. But as soon as he let go, the star slid down and fell on the ta|ble. They tried a|gain. Plop, it fell off a|gain.\n\n“The pa|per is too round,” said Mi|a. She cut a thin strip of gold pa|per and stuck it a|cross the star like a plas|ter. This time the star stayed.\n\nThey put a lit|tle light in|side and stepped back. The lan|tern glowed red, yel|low, green and blue, and the gold|en star shone at the front. Down by the riv|er, the first lan|terns were al|read|y mov|ing.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_shared_garden_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "The Shared Garden",
+      "body": "Behind the blocks of flats there used to be an empty plot, full of weeds and old rubbish. Last spring, the neighbours decided to change it. They cleared it together, built wooden beds and filled them with good soil. Every family got its own bed to look after.\n\nMia chose tomatoes, and her little brother Tom chose lettuce. All summer they watered their plants, pulled out the weeds and watched them grow. Granny Lena from the ground floor showed them how to tie the tomato plants to sticks so they would not fall over. Even Max, the neighbours’ golden dog, came to watch, although he was not allowed to dig.\n\nNow it is harvest day. Dad carries a box of carrots, Tom has an armful of lettuce, and Mia’s basket is full of red tomatoes and green beans. Granny Lena laughs. “Look what we can grow when we work together!” In the evening, everyone sits at one long table and shares a big salad from the garden.",
+      "syllable_body": "Be|hind the blocks of flats there used to be an emp|ty plot, full of weeds and old rub|bish. Last spring, the neigh|bours de|cid|ed to change it. They cleared it to|geth|er, built wood|en beds and filled them with good soil. Ev|ery fam|i|ly got its own bed to look af|ter.\n\nMi|a chose to|ma|toes, and her lit|tle broth|er Tom chose let|tuce. All sum|mer they wa|tered their plants, pulled out the weeds and watched them grow. Gran|ny Le|na from the ground floor showed them how to tie the to|ma|to plants to sticks so they would not fall o|ver. E|ven Max, the neigh|bours’ gold|en dog, came to watch, al|though he was not al|lowed to dig.\n\nNow it is har|vest day. Dad car|ries a box of car|rots, Tom has an arm|ful of let|tuce, and Mi|a’s bas|ket is full of red to|ma|toes and green beans. Gran|ny Le|na laughs. “Look what we can grow when we work to|geth|er!” In the eve|ning, ev|ery|one sits at one long ta|ble and shares a big sal|ad from the gar|den.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_old_house_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "The Old House",
+      "body": "The new house was not new at all. It was more than a hundred years old, and nobody had lived in it for a long time. The electricity was not working yet, so Dad lit an old lantern, and Mia held his hand as they stepped inside.\n\nThe floorboards creaked. Dust danced in the light of the lantern. In the living room, all the furniture was hidden under white sheets. “Ghosts!” Mia giggled. Dad lifted a sheet with a flourish. Underneath stood a big, soft armchair with roses on it.\n\nAt the end of the hall there was a narrow wooden door. Mia turned the cold brass handle. The door opened with a long squeak, and behind it was a small room with a round window. In the corner, something stood under a sheet. Mia pulled it off. It was an old wooden rocking horse with a red saddle and a long white mane.\n\n“Dad,” said Mia, “I think this is my room.”",
+      "syllable_body": "The new house was not new at all. It was more than a hun|dred years old, and no|bod|y had lived in it for a long time. The e|lec|tric|i|ty was not work|ing yet, so Dad lit an old lan|tern, and Mi|a held his hand as they stepped in|side.\n\nThe floor|boards creaked. Dust danced in the light of the lan|tern. In the liv|ing room, all the fur|ni|ture was hid|den un|der white sheets. “Ghosts!” Mi|a gig|gled. Dad lift|ed a sheet with a flour|ish. Un|der|neath stood a big, soft arm|chair with ro|ses on it.\n\nAt the end of the hall there was a nar|row wood|en door. Mi|a turned the cold brass han|dle. The door o|pened with a long squeak, and be|hind it was a small room with a round win|dow. In the cor|ner, some|thing stood un|der a sheet. Mi|a pulled it off. It was an old wood|en rock|ing horse with a red sad|dle and a long white mane.\n\n“Dad,” said Mi|a, “I think this is my room.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_first_morning_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "The First Morning",
+      "body": "On their first morning in the old house, Mia woke up early. It was cold, and the house was very quiet. She took her teddy bear and went to find Dad. He was crouching by the big window in the kitchen, looking out at the bare trees.\n\nMia looked around. The wallpaper was peeling off the walls, the floor was worn, and the old table wobbled when she touched it. “Dad,” she whispered, “this house looks sad.”\n\nDad put his arm around her. “Houses get sad when nobody lives in them for a long time,” he said. “But we live here now. We will paint the walls, mend the table and plant flowers by the door. You’ll see.”\n\nJust then the sun rose above the trees. Its light shone through the glass of water on the windowsill, and a small golden spot of light appeared on the wall. It trembled and sparkled like a tiny star.\n\n“Look!” said Mia. “The house is winking at us.” Dad laughed. And for the first time, the old kitchen felt a little bit warmer.",
+      "syllable_body": "On their first morn|ing in the old house, Mi|a woke up ear|ly. It was cold, and the house was ver|y qui|et. She took her ted|dy bear and went to find Dad. He was crouch|ing by the big win|dow in the kitch|en, look|ing out at the bare trees.\n\nMi|a looked a|round. The wall|pa|per was peel|ing off the walls, the floor was worn, and the old ta|ble wob|bled when she touched it. “Dad,” she whis|pered, “this house looks sad.”\n\nDad put his arm a|round her. “Hous|es get sad when no|bod|y lives in them for a long time,” he said. “But we live here now. We will paint the walls, mend the ta|ble and plant flow|ers by the door. You’ll see.”\n\nJust then the sun rose a|bove the trees. Its light shone through the glass of wa|ter on the win|dow|sill, and a small gold|en spot of light ap|peared on the wall. It trem|bled and spar|kled like a ti|ny star.\n\n“Look!” said Mi|a. “The house is wink|ing at us.” Dad laughed. And for the first time, the old kitch|en felt a lit|tle bit warm|er.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

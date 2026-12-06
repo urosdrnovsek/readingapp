@@ -9,7 +9,7 @@ const pictures = await readJson('src/passage-pictures.json');
 const thumbnailFiles = new Set(await readdir(new URL('public/thumbnails/', root)));
 const themes = ['stories', 'animal_facts', 'around_the_world', 'amazing_science', 'nature_seasons'];
 const source = process.argv[2];
-const revision = process.argv[3] ?? '5504627c69f04c27b9f6c56dee509792cf5920d6';
+const revision = process.argv[3] ?? '3e0f36e17374fb6cef29afa9cc8c412a44915e72';
 const readSource = path => execFileSync('git', ['show', `${revision}:${path}`], {
   cwd: source, encoding: 'utf8',
 });

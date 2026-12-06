@@ -1277,6 +1277,1672 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "stories_barcuta_hartie_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Bărcuța de hârtie",
+      "body": "Plouă. Ana își pune pelerina galbenă și cizmele roz de cauciuc. Aleargă afară, la o baltă mare. Pune pe apă o bărcuță de hârtie. Picăturile de ploaie cad pe bărcuță. Bărcuța plutește mai departe. Ana râde.",
+      "syllable_body": "Plo|uă. A|na își pu|ne pe|le|ri|na gal|be|nă și ciz|me|le roz de cau|ciuc. A|lear|gă a|fa|ră, la o bal|tă ma|re. Pu|ne pe a|pă o băr|cu|ță de hâr|ti|e. Pi|că|tu|ri|le de ploa|ie cad pe băr|cu|ță. Băr|cu|ța plu|teș|te mai de|par|te. A|na râ|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_zmeul_dragon_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Zmeul-dragon",
+      "body": "Ana are un zmeu albastru. Arată ca un dragon. Azi bate un vânt puternic. Zmeul zboară sus de tot. Apoi se agață într-un copac! Ana aleargă la copac. „Coboară, micuțule dragon!” strigă ea.",
+      "syllable_body": "A|na a|re un zmeu al|bas|tru. A|ra|tă ca un dra|gon. Azi ba|te un vânt pu|ter|nic. Zme|ul zboa|ră sus de tot. A|poi se a|ga|ță într-un co|pac! A|na a|lear|gă la co|pac. „Co|boa|ră, mi|cu|țu|le dra|gon!” stri|gă ea.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_motanul_ghiozdanul_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Motanul și ghiozdanul",
+      "body": "E dimineață și Ana trebuie să plece la școală. Ghiozdanul ei mov așteaptă lângă ușă. Dar motanul Fum are alte planuri. Își freacă capul de ghiozdan și toarce. Ana se lasă pe vine și zâmbește. „Vrei să rămân acasă, nu-i așa?” îi spune ea. „Mă întorc după-amiază, Fum. Apoi ne jucăm.”",
+      "syllable_body": "E di|mi|nea|ță și A|na tre|bu|ie să ple|ce la școa|lă. Ghioz|da|nul ei mov aș|teap|tă lân|gă u|șă. Dar mo|ta|nul Fum a|re al|te pla|nuri. Își frea|că ca|pul de ghioz|dan și toar|ce. A|na se la|să pe vi|ne și zâm|beș|te. „Vrei să ră|mân a|ca|să, nu-i a|șa?” îi spu|ne ea. „Mă în|torc du|pă-a|mia|ză, Fum. A|poi ne ju|căm.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_zmeul_zambitor_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Zmeul care zâmbește",
+      "body": "Ana a făcut un zmeu împreună cu tata. E albastru și are o față zâmbitoare. Pe coadă are funde mici, albastre. Acum Ana e pe pajiște. Ține zmeul sus și așteaptă vântul. Iată-l că vine! Ana dă drumul zmeului, iar el începe să urce spre cer.",
+      "syllable_body": "A|na a fă|cut un zmeu îm|pre|u|nă cu ta|ta. E al|bas|tru și a|re o fa|ță zâm|bi|toa|re. Pe coa|dă a|re fun|de mici, al|bas|tre. A|cum A|na e pe pa|jiș|te. Ți|ne zme|ul sus și aș|teap|tă vân|tul. Ia|tă-l că vi|ne! A|na dă dru|mul zme|u|lui, iar el în|ce|pe să ur|ce spre cer.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_biletel_in_carte_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Un bilețel în carte",
+      "body": "Ana a citit de trei ori cartea despre planete pe care a împrumutat-o de la bibliotecă. Mâine trebuie s-o înapoieze și asta o întristează puțin. Pisica ei doarme deja, dar Ana stă încă la birou, lângă fereastră. Luna plină strălucește deasupra caselor. Ana ia un pix și o foaie albastră. Vrea să scrie un bilețel pentru următorul cititor. „Dragă cititorule”, scrie ea, „cartea asta e grozavă! La pagina doisprezece afli din ce sunt făcute inelele lui Saturn. Când termini, uită-te la Lună. Cu drag, Ana.” Apoi pune bilețelul între pagini.",
+      "syllable_body": "A|na a ci|tit de trei ori car|tea des|pre pla|ne|te pe ca|re a îm|pru|mu|tat-o de la bi|bli|o|te|că. Mâi|ne tre|bu|ie s-o î|na|po|ie|ze și as|ta o în|tris|tea|ză pu|țin. Pi|si|ca ei doar|me de|ja, dar A|na stă în|că la bi|rou, lân|gă fe|reas|tră. Lu|na pli|nă stră|lu|ceș|te dea|su|pra ca|se|lor. A|na ia un pix și o foa|ie al|bas|tră. Vrea să scri|e un bi|le|țel pen|tru ur|mă|to|rul ci|ti|tor. „Dra|gă ci|ti|to|ru|le”, scri|e ea, „car|tea as|ta e gro|za|vă! La pa|gi|na dois|pre|ze|ce afli din ce sunt fă|cu|te i|ne|le|le lui Sa|turn. Când ter|mini, ui|tă-te la Lu|nă. Cu drag, A|na.” A|poi pu|ne bi|le|țe|lul în|tre pa|gini.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_bunicul_ajutor_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Bunicul vine în ajutor",
+      "body": "Ana își înălța zmeul în formă de dragon când sfoara i-a scăpat din mână. Vântul a dus zmeul peste pajiște, iar el s-a agățat sus, într-un copac. Ana a fugit să-l cheme pe bunicul. Bunicul e înalt, dar zmeul era și mai sus. S-a ridicat pe vârfuri și a întins brațele. Ana și-a ținut respirația. Cu grijă, bunicul a desprins panglica galbenă din crengi. „Poftim dragonul tău”, a spus el zâmbind. „Data viitoare, înfășoară sfoara în jurul mâinii.” Ana a dat din cap și și-a strâns zmeul în brațe.",
+      "syllable_body": "A|na își î|năl|ța zme|ul în for|mă de dra|gon când sfoa|ra i-a scă|pat din mâ|nă. Vân|tul a dus zme|ul pes|te pa|jiș|te, iar el s-a a|gă|țat sus, într-un co|pac. A|na a fu|git să-l che|me pe bu|ni|cul. Bu|ni|cul e î|nalt, dar zme|ul e|ra și mai sus. S-a ri|di|cat pe vâr|furi și a în|tins bra|țe|le. A|na și-a ți|nut res|pi|ra|ți|a. Cu gri|jă, bu|ni|cul a des|prins pan|gli|ca gal|be|nă din crengi. „Pof|tim dra|go|nul tău”, a spus el zâm|bind. „Da|ta vi|i|toa|re, în|fă|șoa|ră sfoa|ra în ju|rul mâi|nii.” A|na a dat din cap și și-a strâns zme|ul în bra|țe.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cos_tanti_viorica_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Un coș pentru tanti Viorica",
+      "body": "În toamna aceasta, mărul cel bătrân din grădina Anei era plin de fructe. Erau mere roșii și galbene, mult mai multe decât putea mânca familia. „Vecina noastră, tanti Viorica, iubește merele”, a spus mama, „dar nu se mai poate urca pe scară.” Atunci Ana a avut o idee.\n\nA ales cele mai frumoase mere și le-a pus într-un coș, pe un șervet în carouri roșii și albe. A mai rupt câteva fire de mentă, pentru că miroseau atât de proaspăt. Cu coșul în ambele mâini, s-a dus la casa vecină și a sunat la ușă.\n\nCând tanti Viorica a deschis ușa, și-a dus mâinile la piept. „Chiar sunt pentru mine?” a întrebat ea. Din spatele șorțului s-a ivit capul motanului ei cenușiu. „Mulțumesc, Ana! Vino duminică și facem împreună o plăcintă cu mere.”",
+      "syllable_body": "În toam|na a|ceas|ta, mă|rul cel bă|trân din gră|di|na A|nei e|ra plin de fruc|te. E|rau me|re ro|șii și gal|be|ne, mult mai mul|te de|cât pu|tea mân|ca fa|mi|li|a. „Ve|ci|na noas|tră, tan|ti Vi|o|ri|ca, iu|beș|te me|re|le”, a spus ma|ma, „dar nu se mai poa|te ur|ca pe sca|ră.” A|tunci A|na a a|vut o i|de|e.\n\nA a|les ce|le mai fru|moa|se me|re și le-a pus într-un coș, pe un șer|vet în ca|rouri ro|șii și al|be. A mai rupt câ|te|va fi|re de men|tă, pen|tru că mi|ro|seau a|tât de proas|păt. Cu co|șul în am|be|le mâini, s-a dus la ca|sa ve|ci|nă și a su|nat la u|șă.\n\nCând tan|ti Vi|o|ri|ca a des|chis u|șa, și-a dus mâi|ni|le la piept. „Chiar sunt pen|tru mi|ne?” a în|tre|bat ea. Din spa|te|le șor|țu|lui s-a i|vit ca|pul mo|ta|nu|lui ei ce|nu|șiu. „Mul|țu|mesc, A|na! Vi|no du|mi|ni|că și fa|cem îm|pre|u|nă o plă|cin|tă cu me|re.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cufarul_cu_vederi_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Cufărul cu vederi",
+      "body": "În fiecare vară, Andrei petrecea o săptămână la bunica, în căsuța ei de lângă mare. În ultima după-amiază, bunica a luat de pe raft un cufăr vechi de lemn. Avea o încuietoare de alamă, iar bunica l-a deschis cu o cheiță mică, pe care o purta la gât, pe o panglică.\n\nCufărul era plin de vederi. Unele erau vechi și îngălbenite pe margini. „Am păstrat o vedere din fiecare loc pe care l-am vizitat”, a spus bunica. A ridicat una. Pe ea se vedea un orășel de lângă mare, cu o clopotniță înaltă și case albe. „Acolo am mers în prima mea călătorie. Aveam doisprezece ani și am mers cu vaporul, împreună cu mătușa mea.”\n\nAndrei și-a sprijinit bărbia în palme și i-a ascultat poveștile până la apusul soarelui. Înainte de culcare, i-a făcut bunicii o promisiune: oriunde avea să meargă, avea să-i trimită o vedere pentru cufăr.",
+      "syllable_body": "În fi|e|ca|re va|ră, An|drei pe|tre|cea o săp|tă|mâ|nă la bu|ni|ca, în că|su|ța ei de lân|gă ma|re. În ul|ti|ma du|pă-a|mia|ză, bu|ni|ca a lu|at de pe raft un cu|făr vechi de lemn. A|vea o în|cu|ie|toa|re de a|la|mă, iar bu|ni|ca l-a des|chis cu o chei|ță mi|că, pe ca|re o pur|ta la gât, pe o pan|gli|că.\n\nCu|fă|rul e|ra plin de ve|deri. U|ne|le e|rau vechi și în|găl|be|ni|te pe mar|gini. „Am păs|trat o ve|de|re din fi|e|ca|re loc pe ca|re l-am vi|zi|tat”, a spus bu|ni|ca. A ri|di|cat u|na. Pe ea se ve|dea un o|ră|șel de lân|gă ma|re, cu o clo|pot|ni|ță î|nal|tă și ca|se al|be. „A|co|lo am mers în pri|ma mea că|lă|to|ri|e. A|veam dois|pre|ze|ce ani și am mers cu va|po|rul, îm|pre|u|nă cu mă|tu|șa mea.”\n\nAn|drei și-a spri|ji|nit băr|bi|a în pal|me și i-a as|cul|tat po|veș|ti|le pâ|nă la a|pu|sul soa|re|lui. Î|na|in|te de cul|ca|re, i-a fă|cut bu|ni|cii o pro|mi|siu|ne: o|ri|un|de a|vea să mear|gă, a|vea să-i tri|mi|tă o ve|de|re pen|tru cu|făr.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_autobuzul_albastru_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Autobuzul albastru",
+      "body": "Doamna învățătoare le dăduse copiilor o temă deosebită: „Aflați cum călătoreau oamenii când bunicii voștri erau tineri.” Așa că, sâmbătă, Andrei a mers la bunica.\n\nBunica a zâmbit și a adus cutia ei veche de lemn, plină de amintiri din călătorii. A întins o hartă pe masă și a scos o fotografie cu un autobuz albastru deschis, oprit lângă mare. „Când eram mică, nu aveam mașină”, a povestit ea. „În fiecare vară, familia mea mergea la mare cu autobuzul acesta. Drumul dura o zi întreagă, pentru că autobuzul oprea în fiecare sat. Oamenii aveau la ei coșuri cu pâine și brânză, iar uneori cântau cu toții.”\n\nCu degetul, a urmărit drumul pe hartă, peste munți și până jos, la țărm. Apoi a luat o scoică mică. „Am găsit-o pe plajă în prima dimineață. O păstrez de peste șaizeci de ani.”\n\nLuni, Andrei a stat în fața clasei cu fotografia, harta și scoica. Când a terminat, toți colegii au vrut să afle mai multe despre autobuzul albastru.",
+      "syllable_body": "Doam|na în|vă|ță|toa|re le dă|du|se co|pi|i|lor o te|mă de|o|se|bi|tă: „A|flați cum că|lă|to|reau oa|me|nii când bu|ni|cii voștri e|rau ti|neri.” A|șa că, sâm|bă|tă, An|drei a mers la bu|ni|ca.\n\nBu|ni|ca a zâm|bit și a a|dus cu|ti|a ei ve|che de lemn, pli|nă de a|min|tiri din că|lă|to|rii. A în|tins o har|tă pe ma|să și a scos o fo|to|gra|fi|e cu un au|to|buz al|bas|tru des|chis, o|prit lân|gă ma|re. „Când e|ram mi|că, nu a|veam ma|și|nă”, a po|ves|tit ea. „În fi|e|ca|re va|ră, fa|mi|li|a mea mer|gea la ma|re cu au|to|bu|zul a|ces|ta. Dru|mul du|ra o zi în|trea|gă, pen|tru că au|to|bu|zul o|prea în fi|e|ca|re sat. Oa|me|nii a|veau la ei co|șuri cu pâi|ne și brân|ză, iar u|ne|ori cân|tau cu to|ții.”\n\nCu de|ge|tul, a ur|mă|rit dru|mul pe har|tă, pes|te munți și pâ|nă jos, la țărm. A|poi a lu|at o scoi|că mi|că. „Am gă|sit-o pe pla|jă în pri|ma di|mi|nea|ță. O păs|trez de pes|te șai|zeci de ani.”\n\nLuni, An|drei a stat în fa|ța cla|sei cu fo|to|gra|fi|a, har|ta și scoi|ca. Când a ter|mi|nat, toți co|le|gii au vrut să a|fle mai mul|te des|pre au|to|bu|zul al|bas|tru.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_campul_galben_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Deasupra câmpului galben",
+      "body": "În prima sâmbătă caldă de primăvară, Ana și frățiorul ei, Andrei, au mers cu bicicletele până la marginea satului. Dincolo de ultimele case, câmpurile erau galbene de la rapița înflorită. Era locul perfect pentru noul lor zmeu albastru.\n\nLa început, totul a mers bine. Vântul a ridicat zmeul sus de tot, iar coada lui lungă și galbenă dansa pe cer. Dar deodată, o rafală puternică l-a tras într-o parte și, înainte ca Andrei să poată face ceva, zmeul a căzut într-un copăcel de la marginea câmpului.\n\n„S-a agățat!” a strigat Andrei. Zmeul atârna sus, printre crengi, puțin prea sus ca să-l poată ajunge. Ana s-a ridicat pe vârfuri și a prins capătul cozii. Andrei a tras ușor o creangă în jos, ca zmeul să nu se rupă. Încet, împreună, l-au eliberat. Avea doar o zgârietură mică.\n\n„De data asta, hai să ne îndepărtăm de copaci”, a spus Ana. Au pornit pe cărarea dintre câmpurile galbene și, în curând, zmeul zbura din nou, mai sus ca oricând.",
+      "syllable_body": "În pri|ma sâm|bă|tă cal|dă de pri|mă|va|ră, A|na și fră|ți|o|rul ei, An|drei, au mers cu bi|ci|cle|te|le pâ|nă la mar|gi|nea sa|tu|lui. Din|co|lo de ul|ti|me|le ca|se, câm|pu|ri|le e|rau gal|be|ne de la ra|pi|ța în|flo|ri|tă. E|ra lo|cul per|fect pen|tru no|ul lor zmeu al|bas|tru.\n\nLa în|ce|put, to|tul a mers bi|ne. Vân|tul a ri|di|cat zme|ul sus de tot, iar coa|da lui lun|gă și gal|be|nă dan|sa pe cer. Dar de|o|da|tă, o ra|fa|lă pu|ter|ni|că l-a tras într-o par|te și, î|na|in|te ca An|drei să poa|tă fa|ce ce|va, zme|ul a că|zut într-un co|pă|cel de la mar|gi|nea câm|pu|lui.\n\n„S-a a|gă|țat!” a stri|gat An|drei. Zme|ul a|târ|na sus, prin|tre crengi, pu|țin prea sus ca să-l poa|tă a|jun|ge. A|na s-a ri|di|cat pe vâr|furi și a prins ca|pă|tul co|zii. An|drei a tras u|șor o crean|gă în jos, ca zme|ul să nu se ru|pă. În|cet, îm|pre|u|nă, l-au e|li|be|rat. A|vea doar o zgâ|ri|e|tu|ră mi|că.\n\n„De da|ta as|ta, hai să ne în|de|păr|tăm de co|paci”, a spus A|na. Au por|nit pe că|ra|rea din|tre câm|pu|ri|le gal|be|ne și, în cu|rând, zme|ul zbu|ra din nou, mai sus ca o|ri|când.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfinii_mare_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Delfinii din mare",
+      "body": "Delfinii trăiesc în mare. Înoată repede cu coada lor puternică. Un delfin poate sări sus din apă. Pleosc! Delfinii respiră aer. De aceea ies des la suprafață. Le place să înoate cu prietenii lor.",
+      "syllable_body": "Del|fi|nii tră|iesc în ma|re. Î|noa|tă re|pe|de cu coa|da lor pu|ter|ni|că. Un del|fin poa|te sări sus din a|pă. Ple|osc! Del|fi|nii res|pi|ră a|er. De a|cee|a ies des la su|pra|fa|ță. Le pla|ce să î|noa|te cu pri|e|te|nii lor.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_caracatita_ascunsa_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Unde este caracatița?",
+      "body": "Caracatița trăiește în mare. Are opt brațe lungi. Caracatița aceasta se ascunde printre stânci. Pielea ei arată ca pietrele. Un pește trece pe lângă ea. Nu vede caracatița!",
+      "syllable_body": "Ca|ra|ca|ti|ța tră|ieș|te în ma|re. A|re opt bra|țe lungi. Ca|ra|ca|ti|ța a|ceas|ta se as|cun|de prin|tre stânci. Pie|lea ei a|ra|tă ca pie|tre|le. Un peș|te tre|ce pe lân|gă ea. Nu ve|de ca|ra|ca|ti|ța!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_grup_delfini_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Un grup de delfini",
+      "body": "Delfinii trăiesc împreună, în grupuri. În grup, ei înoată, vânează și se joacă. Uite cum sar și stropesc! Sub apă, doi delfini se ating. Delfinii se freacă des unul de altul și așa rămân prieteni buni. Delfinii nu sunt pești. Ei respiră aer, așa că trebuie să iasă iar și iar la suprafață.",
+      "syllable_body": "Del|fi|nii tră|iesc îm|pre|u|nă, în gru|puri. În grup, ei î|noa|tă, vâ|nea|ză și se joa|că. Ui|te cum sar și stro|pesc! Sub a|pă, doi del|fini se a|ting. Del|fi|nii se frea|că des u|nul de al|tul și a|șa ră|mân pri|e|teni buni. Del|fi|nii nu sunt pești. Ei res|pi|ră a|er, a|șa că tre|bu|ie să ia|să iar și iar la su|pra|fa|ță.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_caracatita_brate_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Opt brațe pricepute",
+      "body": "Caracatița are opt brațe. Pe fiecare braț are multe ventuze rotunde. Cu ventuzele, caracatița se poate prinde foarte bine. Poate ridica o scoică sau o poate deschide. Ventuzele pot chiar să simtă gustul! Când caracatița atinge un crab, știe imediat că este mâncare. Atunci crabul trebuie să fugă repede.",
+      "syllable_body": "Ca|ra|ca|ti|ța a|re opt bra|țe. Pe fi|e|ca|re braț a|re mul|te ven|tu|ze ro|tun|de. Cu ven|tu|ze|le, ca|ra|ca|ti|ța se poa|te prin|de foar|te bi|ne. Poa|te ri|di|ca o scoi|că sau o poa|te des|chi|de. Ven|tu|ze|le pot chiar să sim|tă gus|tul! Când ca|ra|ca|ti|ța a|tin|ge un crab, ști|e i|me|di|at că es|te mân|ca|re. A|tunci cra|bul tre|bu|ie să fu|gă re|pe|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfinul_tanar_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Delfinul cel tânăr învață să vâneze",
+      "body": "Puiul de delfin bea laptele mamei lui și stă aproape de ea câțiva ani. De la mama lui învață cum să găsească hrană.\n\nDelfinii vânează cu ajutorul sunetelor. Delfinul scoate niște clicuri foarte rapide. Sunetele străbat apa și se lovesc de pești, de stânci și de alte lucruri. Apoi delfinul ascultă ecoul. Așa află unde sunt peștii, cât de mari sunt și în ce direcție înoată. În felul acesta, își găsește hrana chiar și în apa întunecată sau tulbure.",
+      "syllable_body": "Pu|iul de del|fin bea lap|te|le ma|mei lui și stă a|proa|pe de ea câ|ți|va ani. De la ma|ma lui în|va|ță cum să gă|seas|că hra|nă.\n\nDel|fi|nii vâ|nea|ză cu a|ju|to|rul su|ne|te|lor. Del|fi|nul scoa|te niș|te cli|curi foar|te ra|pi|de. Su|ne|te|le stră|bat a|pa și se lo|vesc de pești, de stânci și de al|te lu|cruri. A|poi del|fi|nul as|cul|tă e|co|ul. A|șa a|flă un|de sunt peș|tii, cât de mari sunt și în ce di|rec|ți|e î|noa|tă. În fe|lul a|ces|ta, își gă|seș|te hra|na chiar și în a|pa în|tu|ne|ca|tă sau tul|bu|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_cameleonul_ochi_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Ochii cameleonului",
+      "body": "Cameleonul stă nemișcat pe o creangă. Se ține cu picioarele și își încolăcește coada în jurul crengii. Ochii lui sunt deosebiți. Fiecare ochi se poate mișca singur, așa că cameleonul poate privi înainte cu un ochi și înapoi cu celălalt. Vede aproape tot ce este în jurul lui fără să întoarcă capul.\n\nDeodată, o muscă se apropie. Amândoi ochii se întorc spre ea. Apoi cameleonul își aruncă limba lungă și lipicioasă. În mai puțin de o secundă, musca este prinsă! Limba unui cameleon poate fi mai lungă decât tot corpul lui.",
+      "syllable_body": "Ca|me|le|o|nul stă ne|miș|cat pe o crean|gă. Se ți|ne cu pi|cioa|re|le și își în|co|lă|ceș|te coa|da în ju|rul cren|gii. O|chii lui sunt de|o|se|biți. Fi|e|ca|re ochi se poa|te miș|ca sin|gur, a|șa că ca|me|le|o|nul poa|te privi î|na|in|te cu un ochi și î|na|poi cu ce|lă|lalt. Ve|de a|proa|pe tot ce es|te în ju|rul lui fă|ră să în|toar|că ca|pul.\n\nDe|o|da|tă, o mus|că se a|pro|pi|e. A|mân|doi o|chii se în|torc spre ea. A|poi ca|me|le|o|nul își a|run|că lim|ba lun|gă și li|pi|cioa|să. În mai pu|țin de o se|cun|dă, mus|ca es|te prin|să! Lim|ba u|nui ca|me|le|on poa|te fi mai lun|gă de|cât tot cor|pul lui.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfin_respiratie_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Respirația prin creștetul capului",
+      "body": "Delfinul respiră printr-o gaură aflată în creștetul capului. Când iese la suprafață, dă afară aerul vechi cu un pufăit puternic. Uneori se vede o mică fântână de apă. Apoi trage repede aer proaspăt în piept și închide bine gaura, înainte să se scufunde din nou. Un delfin își poate ține respirația câteva minute.\n\nDar cum doarme un delfin, dacă trebuie să respire mereu? El lasă să se odihnească doar câte o jumătate a creierului. Cealaltă jumătate rămâne trează, așa că delfinul înoată încet și tot iese să respire.\n\nSub apă, delfinul își găsește hrana cu ajutorul sunetelor. Scoate clicuri și ascultă ecoul care se întoarce. Nici măcar un pește ascuns după o stâncă nu-i scapă!",
+      "syllable_body": "Del|fi|nul res|pi|ră printr-o ga|u|ră a|fla|tă în creș|te|tul ca|pu|lui. Când ie|se la su|pra|fa|ță, dă a|fa|ră a|e|rul vechi cu un pu|fă|it pu|ter|nic. U|ne|ori se ve|de o mi|că fân|tâ|nă de a|pă. A|poi tra|ge re|pe|de a|er proas|păt în piept și în|chi|de bi|ne ga|u|ra, î|na|in|te să se scu|fun|de din nou. Un del|fin își poa|te ți|ne res|pi|ra|ți|a câ|te|va mi|nu|te.\n\nDar cum doar|me un del|fin, da|că tre|bu|ie să res|pi|re me|reu? El la|să să se o|dih|neas|că doar câ|te o ju|mă|ta|te a cre|ie|ru|lui. Cea|lal|tă ju|mă|ta|te ră|mâ|ne trea|ză, a|șa că del|fi|nul î|noa|tă în|cet și tot ie|se să res|pi|re.\n\nSub a|pă, del|fi|nul își gă|seș|te hra|na cu a|ju|to|rul su|ne|te|lor. Scoa|te cli|curi și as|cul|tă e|co|ul ca|re se în|toar|ce. Nici mă|car un peș|te as|cuns du|pă o stân|că nu-i sca|pă!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_caracatita_acasa_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Caracatița acasă",
+      "body": "Caracatița are nevoie de o casă sigură. Își caută o peșteră între stânci sau o gaură sub o piatră și își face acolo vizuina. Unele caracatițe adună chiar scoici și pietricele la intrare, ca un mic zid.\n\nZiua, caracatița se odihnește adesea în vizuină și privește în jur cu ochii ei mari. Când se întunecă, pleacă la vânătoare de crabi, creveți și scoici. Dacă un pește flămând se apropie prea mult, caracatița împroașcă un nor de cerneală neagră. Cât timp peștele nu vede nimic, caracatița fuge repede.\n\nMama caracatiță își depune ouăle în vizuină. Săptămâni la rând le păzește, le curăță și suflă apă proaspătă peste ele, până când ies puii cei mititei.",
+      "syllable_body": "Ca|ra|ca|ti|ța a|re ne|vo|ie de o ca|să si|gu|ră. Își ca|u|tă o peș|te|ră în|tre stânci sau o ga|u|ră sub o pia|tră și își fa|ce a|co|lo vi|zui|na. U|ne|le ca|ra|ca|ti|țe a|du|nă chiar scoici și pie|tri|ce|le la in|tra|re, ca un mic zid.\n\nZi|ua, ca|ra|ca|ti|ța se o|dih|neș|te a|de|sea în vi|zu|i|nă și pri|veș|te în jur cu o|chii ei mari. Când se în|tu|ne|că, plea|că la vâ|nă|toa|re de crabi, cre|veți și scoici. Da|că un peș|te flă|mând se a|pro|pi|e prea mult, ca|ra|ca|ti|ța îm|proaș|că un nor de cer|nea|lă nea|gră. Cât timp peș|te|le nu ve|de ni|mic, ca|ra|ca|ti|ța fu|ge re|pe|de.\n\nMa|ma ca|ra|ca|ti|ță își de|pu|ne o|uă|le în vi|zu|i|nă. Săp|tă|mâni la rând le pă|zeș|te, le cu|ră|ță și su|flă a|pă proas|pă|tă pes|te e|le, pâ|nă când ies pu|ii cei mi|ti|tei.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_trei_inimi_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Opt brațe și trei inimi",
+      "body": "Caracatița este unul dintre cele mai ciudate animale din mare. Are opt brațe și aproape două mii de ventuze, cu care apucă, ține și chiar gustă lucrurile. Fiecare ventuză se poate mișca separat. Corpul ei este moale și nu are niciun os. Doar ciocul îi este tare, așa că o caracatiță se poate strecura prin orice crăpătură mai mare decât ciocul ei. În corpul ei bat trei inimi. Două pompează sângele prin branhii, iar a treia îl trimite în restul corpului. Sângele ei nu este roșu, ci albastru!\n\nCaracatița își poate schimba culoarea pielii în mai puțin de o secundă. Devine maro, pătată sau palidă, ca nisipul și pietrele din jurul ei. Își poate face chiar pielea zgrunțuroasă, ca o piatră acoperită cu alge. Caracatițele sunt și foarte deștepte. În acvarii, au învățat să deșurubeze capacul unui borcan ca să scoată crabul dinăuntru. Unele au evadat chiar noaptea din bazinul lor! Dacă o caracatiță își pierde un braț, îi crește încet altul nou. Cele mai multe caracatițe trăiesc doar unul sau doi ani.",
+      "syllable_body": "Ca|ra|ca|ti|ța es|te u|nul din|tre ce|le mai ciu|da|te a|ni|ma|le din ma|re. A|re opt bra|țe și a|proa|pe do|uă mii de ven|tu|ze, cu ca|re a|pu|că, ți|ne și chiar gus|tă lu|cru|ri|le. Fi|e|ca|re ven|tu|ză se poa|te miș|ca se|pa|rat. Cor|pul ei es|te moa|le și nu a|re ni|ciun os. Doar cio|cul îi es|te ta|re, a|șa că o ca|ra|ca|ti|ță se poa|te stre|cu|ra prin o|ri|ce cră|pă|tu|ră mai ma|re de|cât cio|cul ei. În cor|pul ei bat trei i|nimi. Do|uă pom|pea|ză sân|ge|le prin bran|hii, iar a tre|ia îl tri|mi|te în res|tul cor|pu|lui. Sân|ge|le ei nu es|te ro|șu, ci al|bas|tru!\n\nCa|ra|ca|ti|ța își poa|te schim|ba cu|loa|rea pie|lii în mai pu|țin de o se|cun|dă. De|vi|ne ma|ro, pă|ta|tă sau pa|li|dă, ca ni|si|pul și pie|tre|le din ju|rul ei. Își poa|te fa|ce chiar pie|lea zgrun|țu|roa|să, ca o pia|tră a|co|pe|ri|tă cu al|ge. Ca|ra|ca|ti|țe|le sunt și foar|te deș|tep|te. În ac|va|rii, au în|vă|țat să de|șu|ru|be|ze ca|pa|cul u|nui bor|can ca să scoa|tă cra|bul di|nă|un|tru. U|ne|le au e|va|dat chiar noap|tea din ba|zi|nul lor! Da|că o ca|ra|ca|ti|ță își pier|de un braț, îi creș|te în|cet al|tul nou. Ce|le mai mul|te ca|ra|ca|ti|țe tră|iesc doar u|nul sau doi ani.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pufinul_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Pufinul și peștișorii lui",
+      "body": "Pufinul este o pasăre de mare mică, cu spatele negru, burta albă și picioarele de un portocaliu aprins. Primăvara și vara, ciocul lui mare are dungi portocalii, galbene și gri, de aceea oamenii îi spun uneori clovnul mării. Iarna, partea colorată din exteriorul ciocului cade, iar ciocul devine mai mic și mai șters.\n\nPufinii își petrec cea mai mare parte a anului departe, pe mare. Primăvara se întorc pe insulele stâncoase și pe falezele din nord, de exemplu în Islanda, Norvegia și Scoția. Acolo, fiecare pereche își sapă o vizuină în pământul acoperit cu iarbă și depune un singur ou. Când puiul iese din ou, amândoi părinții prind pește pentru el. Un pufin poate duce în cioc zece peștișori sau chiar mai mulți deodată. Sub apă, înoată cu ajutorul aripilor, ca și cum ar zbura. În aer, bate din aripi foarte repede, de până la patru sute de ori pe minut. Mulți pufini se întorc în fiecare an în aceeași vizuină, adesea cu același partener. Când puiul crește, pleacă singur pe mare, noaptea.",
+      "syllable_body": "Pu|fi|nul es|te o pa|să|re de ma|re mi|că, cu spa|te|le ne|gru, bur|ta al|bă și pi|cioa|re|le de un por|to|ca|liu a|prins. Pri|mă|va|ra și va|ra, cio|cul lui ma|re a|re dungi por|to|ca|lii, gal|be|ne și gri, de a|cee|a oa|me|nii îi spun u|ne|ori clov|nul mă|rii. Iar|na, par|tea co|lo|ra|tă din ex|te|ri|o|rul cio|cu|lui ca|de, iar cio|cul de|vi|ne mai mic și mai șters.\n\nPu|fi|nii își pe|trec cea mai ma|re par|te a a|nu|lui de|par|te, pe ma|re. Pri|mă|va|ra se în|torc pe in|su|le|le stân|coa|se și pe fa|le|ze|le din nord, de e|xem|plu în Is|lan|da, Nor|ve|gi|a și Sco|ți|a. A|co|lo, fi|e|ca|re pe|re|che își sa|pă o vi|zu|i|nă în pă|mân|tul a|co|pe|rit cu iar|bă și de|pu|ne un sin|gur ou. Când pu|iul ie|se din ou, a|mân|doi pă|rin|ții prind peș|te pen|tru el. Un pu|fin poa|te du|ce în cioc ze|ce peș|ti|șori sau chiar mai mulți de|o|da|tă. Sub a|pă, î|noa|tă cu a|ju|to|rul a|ri|pi|lor, ca și cum ar zbu|ra. În a|er, ba|te din a|ripi foar|te re|pe|de, de pâ|nă la pa|tru su|te de ori pe mi|nut. Mulți pu|fini se în|torc în fi|e|ca|re an în a|ce|eași vi|zu|i|nă, a|de|sea cu a|ce|lași par|te|ner. Când pu|iul creș|te, plea|că sin|gur pe ma|re, noap|tea.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_arici_noaptea_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Un arici noaptea",
+      "body": "E noapte în grădină. Luna strălucește. Un arici se trezește și caută mâncare. Adulmecă pământul. Uite un gândac! Și acolo e o râmă. Celălalt arici încă doarme.",
+      "syllable_body": "E noap|te în gră|di|nă. Lu|na stră|lu|ceș|te. Un a|rici se tre|zeș|te și ca|u|tă mân|ca|re. A|dul|me|că pă|mân|tul. Ui|te un gân|dac! Și a|co|lo e o râ|mă. Ce|lă|lalt a|rici în|că doar|me.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_vulpea_trunchi_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Vulpea pe trunchi",
+      "body": "O vulpe merge pe un trunchi de copac. Are o coadă lungă și stufoasă, cu vârful alb. Cu urechile ei mari aude orice zgomot. Iarna, vulpea doarme în zăpadă. Își acoperă botul cu coada ei caldă.",
+      "syllable_body": "O vul|pe mer|ge pe un trunchi de co|pac. A|re o coa|dă lun|gă și stu|foa|să, cu vâr|ful alb. Cu u|re|chi|le ei mari a|u|de o|ri|ce zgo|mot. Iar|na, vul|pea doar|me în ză|pa|dă. Își a|co|pe|ră bo|tul cu coa|da ei cal|dă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_ariciul_ghem_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Ariciul se face ghem",
+      "body": "Într-o noapte, un arici caută melci. Deodată apare o vulpe. Ariciul se sperie și se face ghem. Acum i se văd doar țepii ascuțiți. Vulpea adulmecă ghemul și îl atinge cu laba. Au, ce înțeapă! Vulpea renunță și pleacă. Curând, ariciul iese din ghem și se întoarce la melcii lui.",
+      "syllable_body": "Într-o noap|te, un a|rici ca|u|tă melci. De|o|da|tă a|pa|re o vul|pe. A|ri|ciul se spe|ri|e și se fa|ce ghem. A|cum i se văd doar țe|pii as|cu|țiți. Vul|pea a|dul|me|că ghe|mul și îl a|tin|ge cu la|ba. Au, ce în|țea|pă! Vul|pea re|nun|ță și plea|că. Cu|rând, a|ri|ciul ie|se din ghem și se în|toar|ce la mel|cii lui.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_coada_vulpii_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Coada vulpii",
+      "body": "Coada vulpii este lungă și stufoasă și are vârful alb. Poate fi la fel de lungă ca brațul tău! Când vulpea aleargă și sare, coada o ajută să-și păstreze echilibrul. Cu ajutorul cozii, vulpile le arată altor vulpi cum se simt. În zilele reci, vulpea se face covrig și își acoperă botul cu coada ei moale.",
+      "syllable_body": "Coa|da vul|pii es|te lun|gă și stu|foa|să și a|re vâr|ful alb. Poa|te fi la fel de lun|gă ca bra|țul tău! Când vul|pea a|lear|gă și sa|re, coa|da o a|ju|tă să-și păs|tre|ze e|chi|li|brul. Cu a|ju|to|rul co|zii, vul|pi|le le a|ra|tă al|tor vulpi cum se simt. În zi|le|le reci, vul|pea se fa|ce co|vrig și își a|co|pe|ră bo|tul cu coa|da ei moa|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_arici_prieten_gradina_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Un prieten al grădinii",
+      "body": "Seara, Ana și Andrei văd adesea un arici în grădina lor. Scotocește pe sub tufișuri și mănâncă melci, limacși, râme și gândaci. Mama spune că e un adevărat prieten al grădinii, pentru că mănâncă limacșii înainte ca ei să mănânce salata.\n\nCopiii vor ca ariciul să rămână. Fac o mică deschizătură în partea de jos a gardului, ca să poată trece dintr-o grădină în alta. Într-un colț liniștit adună o grămadă de frunze și crenguțe. Acolo ariciul poate dormi toată iarna. Îi pun și un vas puțin adânc cu apă. Ariciului nu trebuie să-i dai niciodată lapte, pentru că îi face rău.",
+      "syllable_body": "Sea|ra, A|na și An|drei văd a|de|sea un a|rici în gră|di|na lor. Sco|to|ceș|te pe sub tu|fi|șuri și mă|nân|că melci, li|macși, râ|me și gân|daci. Ma|ma spu|ne că e un a|de|vă|rat pri|e|ten al gră|di|nii, pen|tru că mă|nân|că li|mac|șii î|na|in|te ca ei să mă|nân|ce sa|la|ta.\n\nCo|pi|ii vor ca a|ri|ciul să ră|mâ|nă. Fac o mi|că des|chi|ză|tu|ră în par|tea de jos a gar|du|lui, ca să poa|tă tre|ce dintr-o gră|di|nă în al|ta. Într-un colț li|niș|tit a|du|nă o gră|ma|dă de frun|ze și cren|gu|țe. A|co|lo a|ri|ciul poa|te dormi toa|tă iar|na. Îi pun și un vas pu|țin a|dânc cu a|pă. A|ri|ciu|lui nu tre|bu|ie să-i dai ni|cio|da|tă lap|te, pen|tru că îi fa|ce rău.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_vulpea_vanatoare_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Vulpea pleacă la vânătoare",
+      "body": "Când apune soarele, vulpea iese din vizuină și pornește peste pajiște. În sat se aprind luminile, dar vulpea rămâne aproape de pădure. Merge încet și fără zgomot. Deodată se oprește și ciulește urechile. Aude un șoarece foșnind prin iarbă.\n\nVulpea se lipește de pământ. Apoi sare sus în aer și aterizează cu labele din față drept pe șoarece. Așa prind vulpile șoareci chiar și pe sub zăpadă. Dar vulpea nu mănâncă doar carne. Pe drumul spre casă, mai mănâncă și câteva afine zemoase.",
+      "syllable_body": "Când a|pu|ne soa|re|le, vul|pea ie|se din vi|zu|i|nă și por|neș|te pes|te pa|jiș|te. În sat se a|prind lu|mi|ni|le, dar vul|pea ră|mâ|ne a|proa|pe de pă|du|re. Mer|ge în|cet și fă|ră zgo|mot. De|o|da|tă se o|preș|te și ciu|leș|te u|re|chi|le. A|u|de un șoa|re|ce foș|nind prin iar|bă.\n\nVul|pea se li|peș|te de pă|mânt. A|poi sa|re sus în a|er și a|te|ri|zea|ză cu la|be|le din fa|ță drept pe șoa|re|ce. A|șa prind vul|pi|le șoa|reci chiar și pe sub ză|pa|dă. Dar vul|pea nu mă|nân|că doar car|ne. Pe dru|mul spre ca|să, mai mă|nân|că și câ|te|va a|fi|ne ze|moa|se.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_arici_calator_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Călătorul nopții",
+      "body": "Ariciul este un adevărat călător al nopții. În timp ce noi dormim, el poate merge un kilometru sau doi, din grădină în grădină, ca să-și caute hrana. E un drum lung pentru un animal cu picioare atât de scurte!\n\nAriciul nu vede prea bine, dar are un nas excelent și un auz foarte bun. Simte mirosul unui gândac ascuns sub frunze sau al unei râme adânc în pământ. Când caută hrană, pufăie și mormăie atât de tare, încât uneori îl poți auzi în întuneric.\n\nVara, mama arici își naște puii într-un cuib din frunze și iarbă. De obicei sunt patru sau cinci. Puii se nasc cu țepi albi și moi, așa că nu-și rănesc mama. Curând le cresc țepi mai închiși la culoare și mai tari. Când au cam o lună, puii pornesc pentru prima dată cu mama lor la o plimbare de noapte.",
+      "syllable_body": "A|ri|ciul es|te un a|de|vă|rat că|lă|tor al nop|ții. În timp ce noi dor|mim, el poa|te mer|ge un ki|lo|me|tru sau doi, din gră|di|nă în gră|di|nă, ca să-și cau|te hra|na. E un drum lung pen|tru un a|ni|mal cu pi|cioa|re a|tât de scur|te!\n\nA|ri|ciul nu ve|de prea bi|ne, dar a|re un nas ex|ce|lent și un a|uz foar|te bun. Sim|te mi|ro|sul u|nui gân|dac as|cuns sub frun|ze sau al u|nei râ|me a|dânc în pă|mânt. Când ca|u|tă hra|nă, pu|fă|ie și mor|mă|ie a|tât de ta|re, în|cât u|ne|ori îl poți a|u|zi în în|tu|ne|ric.\n\nVa|ra, ma|ma a|rici își naș|te pu|ii într-un cuib din frun|ze și iar|bă. De o|bi|cei sunt pa|tru sau cinci. Pu|ii se nasc cu țepi albi și moi, a|șa că nu-și ră|nesc ma|ma. Cu|rând le cresc țepi mai în|chiși la cu|loa|re și mai tari. Când au cam o lu|nă, pu|ii por|nesc pen|tru pri|ma da|tă cu ma|ma lor la o plim|ba|re de noap|te.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_vulpea_oriunde_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Vulpea se simte acasă oriunde",
+      "body": "Vulpea roșcată trăiește în mai multe locuri decât orice alt animal sălbatic carnivor de pe Pământ. O găsești în păduri și pe câmpuri, sus în munți, pe țărmurile reci din nord și în ținuturi calde și uscate. Unele vulpi trăiesc chiar și în orașe mari, printre case, în parcuri și pe lângă căile ferate.\n\nCum poate un singur animal să trăiască în atât de multe locuri? Răspunsul e simplu: vulpea mănâncă aproape orice. Vânează șoareci, iepuri și păsări și fură ouă din cuiburi. Mănâncă și gândaci, râme, mere, cireșe și fructe de pădure. În oraș caută resturi de mâncare prin tomberoane și grădini.\n\nÎn plus, vulpile sunt istețe și prudente. O vulpe de oraș învață când sunt străzile liniștite și iese noaptea, când majoritatea oamenilor dorm. Dacă găsește mai multă mâncare decât poate mânca, ascunde restul și se întoarce mai târziu după el.",
+      "syllable_body": "Vul|pea roș|ca|tă tră|ieș|te în mai mul|te lo|curi de|cât o|ri|ce alt a|ni|mal săl|ba|tic car|ni|vor de pe Pă|mânt. O gă|sești în pă|duri și pe câm|puri, sus în munți, pe țăr|mu|ri|le reci din nord și în ți|nu|turi cal|de și us|ca|te. U|ne|le vulpi tră|iesc chiar și în o|ra|șe mari, prin|tre ca|se, în par|curi și pe lân|gă că|i|le fe|ra|te.\n\nCum poa|te un sin|gur a|ni|mal să tră|ias|că în a|tât de mul|te lo|curi? Răs|pun|sul e sim|plu: vul|pea mă|nân|că a|proa|pe o|ri|ce. Vâ|nea|ză șoa|reci, ie|puri și pă|sări și fu|ră o|uă din cui|buri. Mă|nân|că și gân|daci, râ|me, me|re, ci|re|șe și fruc|te de pă|du|re. În o|raș ca|u|tă res|turi de mân|ca|re prin tom|be|roa|ne și gră|dini.\n\nÎn plus, vul|pi|le sunt is|te|țe și pru|den|te. O vul|pe de o|raș în|va|ță când sunt stră|zi|le li|niș|ti|te și ie|se noap|tea, când ma|jo|ri|ta|tea oa|me|ni|lor dorm. Da|că gă|seș|te mai mul|tă mân|ca|re de|cât poa|te mân|ca, as|cun|de res|tul și se în|toar|ce mai târ|ziu du|pă el.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_simturile_vulpii_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Simțurile vulpii",
+      "body": "Cum își găsește vulpea hrana, chiar și într-o noapte întunecoasă? Își folosește simțurile, care sunt mult mai ascuțite decât ale noastre. Cele mai importante sunt urechile. Sunt mari și le poate roti în diferite direcții, cam ca pe niște antene parabolice. Vulpea aude chițăitul unui șoarece de foarte departe. Aude chiar și un șoarece care scurmă sub zăpadă. Atunci ascultă atentă, sare sus și se aruncă cu capul înainte în zăpadă. Unii oameni de știință au observat că vulpile prind mai mulți șoareci când sar spre nord-est. Poate că simt câmpul magnetic al Pământului, ca și cum ar avea o busolă în corp, dar încă nu știe nimeni sigur.\n\nȘi nasul vulpii este excelent. Simte mirosul șoarecilor, al păsărilor, al gândacilor și al fructelor de pădure, dar și al altor vulpi. Vulpile își marchează teritoriul cu mirosul lor. Mustățile lungi o ajută să-și găsească drumul pe întuneric, iar ochii ei văd bine chiar și când este foarte puțină lumină. Dacă luminezi noaptea o vulpe cu lanterna, ochii îi strălucesc.",
+      "syllable_body": "Cum își gă|seș|te vul|pea hra|na, chiar și într-o noap|te în|tu|ne|coa|să? Își fo|lo|seș|te sim|țu|ri|le, ca|re sunt mult mai as|cu|ți|te de|cât a|le noas|tre. Ce|le mai im|por|tan|te sunt u|re|chi|le. Sunt mari și le poa|te roti în di|fe|ri|te di|rec|ții, cam ca pe niș|te an|te|ne pa|ra|bo|li|ce. Vul|pea a|u|de chi|ță|i|tul u|nui șoa|re|ce de foar|te de|par|te. A|u|de chiar și un șoa|re|ce ca|re scur|mă sub ză|pa|dă. A|tunci as|cul|tă a|ten|tă, sa|re sus și se a|run|că cu ca|pul î|na|in|te în ză|pa|dă. U|nii oa|meni de ști|in|ță au ob|ser|vat că vul|pi|le prind mai mulți șoa|reci când sar spre nord-est. Poa|te că simt câm|pul mag|ne|tic al Pă|mân|tu|lui, ca și cum ar a|vea o bu|so|lă în corp, dar în|că nu ști|e ni|meni si|gur.\n\nȘi na|sul vul|pii es|te ex|ce|lent. Sim|te mi|ro|sul șoa|re|ci|lor, al pă|să|ri|lor, al gân|da|ci|lor și al fruc|te|lor de pă|du|re, dar și al al|tor vulpi. Vul|pi|le își mar|chea|ză te|ri|to|riul cu mi|ro|sul lor. Mus|tă|ți|le lungi o a|ju|tă să-și gă|seas|că dru|mul pe în|tu|ne|ric, iar o|chii ei văd bi|ne chiar și când es|te foar|te pu|ți|nă lu|mi|nă. Da|că lu|mi|nezi noap|tea o vul|pe cu lan|ter|na, o|chii îi stră|lu|cesc.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_iarna_ursilor_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Iarna lungă a urșilor",
+      "body": "Afară e zăpadă mare, iar râul e pe jumătate înghețat. Dar într-un bârlog sub rădăcinile unui copac mare, o ursoaică și cei doi pui ai ei dorm dus. Toamna, ursoaica a mâncat întruna: fructe de pădure, alune, mere, rădăcini și tot ce a găsit. S-a îngrășat foarte mult, pentru că toată iarna nu va mânca și nu va bea nimic. Corpul ei trăiește din grăsimea adunată. Inima îi bate mult mai rar decât vara și respiră doar de câteva ori pe minut. Totuși, corpul ei rămâne destul de cald, iar dacă o deranjează ceva, se poate trezi.\n\nPuii s-au născut aici, în mijlocul iernii. La început erau mititei, orbi și aproape fără blană, și fiecare cântărea mai puțin de jumătate de kilogram. În timp ce mama lor moțăie, ei îi sug laptele gras și cresc repede. Când vine primăvara și zăpada începe să se topească, familia iese din bârlog. Atunci puii sunt destul de puternici ca să-și urmeze mama prin pădure. În pădurile din Carpați trăiesc foarte mulți urși bruni.",
+      "syllable_body": "A|fa|ră e ză|pa|dă ma|re, iar râ|ul e pe ju|mă|ta|te în|ghe|țat. Dar într-un bâr|log sub ră|dă|ci|ni|le u|nui co|pac ma|re, o ur|soai|că și cei doi pui ai ei dorm dus. Toam|na, ur|soai|ca a mân|cat în|tru|na: fruc|te de pă|du|re, a|lu|ne, me|re, ră|dă|cini și tot ce a gă|sit. S-a în|gră|șat foar|te mult, pen|tru că toa|tă iar|na nu va mân|ca și nu va bea ni|mic. Cor|pul ei tră|ieș|te din gră|si|mea a|du|na|tă. I|ni|ma îi ba|te mult mai rar de|cât va|ra și res|pi|ră doar de câ|te|va ori pe mi|nut. To|tuși, cor|pul ei ră|mâ|ne des|tul de cald, iar da|că o de|ran|jea|ză ce|va, se poa|te trezi.\n\nPu|ii s-au năs|cut a|ici, în mij|lo|cul ier|nii. La în|ce|put e|rau mi|ti|tei, orbi și a|proa|pe fă|ră bla|nă, și fi|e|ca|re cân|tă|rea mai pu|țin de ju|mă|ta|te de ki|lo|gram. În timp ce ma|ma lor mo|ță|ie, ei îi sug lap|te|le gras și cresc re|pe|de. Când vi|ne pri|mă|va|ra și ză|pa|da în|ce|pe să se to|peas|că, fa|mi|li|a ie|se din bâr|log. A|tunci pu|ii sunt des|tul de pu|ter|nici ca să-și ur|me|ze ma|ma prin pă|du|re. În pă|du|ri|le din Car|pați tră|iesc foar|te mulți urși bruni.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_puiul_elefant_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Puiul de elefant",
+      "body": "Trei elefanți merg prin iarba uscată. Puiul de elefant merge lângă mama lui. Mama e mare și are colți lungi și albi. Puiul nu are încă colți. Elefanții stau mereu împreună cu familia lor.",
+      "syllable_body": "Trei e|le|fanți merg prin iar|ba us|ca|tă. Pu|iul de e|le|fant mer|ge lân|gă ma|ma lui. Ma|ma e ma|re și a|re colți lungi și albi. Pu|iul nu a|re în|că colți. E|le|fan|ții stau me|reu îm|pre|u|nă cu fa|mi|li|a lor.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pinguinul_sare_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Pinguinul sare în apă",
+      "body": "Pinguinii stau pe gheață. Un pinguin sare în apa rece și face pleosc. Sub apă înoată foarte repede. Bate din aripi ca o pasăre pe cer. Caută pești pentru prânz.",
+      "syllable_body": "Pin|gui|nii stau pe ghea|ță. Un pin|guin sa|re în a|pa re|ce și fa|ce ple|osc. Sub a|pă î|noa|tă foar|te re|pe|de. Ba|te din a|ripi ca o pa|să|re pe cer. Ca|u|tă pești pen|tru prânz.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_vidra_piatra_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Vidra și piatra ei",
+      "body": "O vidră de mare plutește pe spate. Burta îi servește drept masă. Pe burtă are o piatră plată. Vidra lovește scoica de piatră până când aceasta se sparge. Apoi mănâncă animalul moale dinăuntru. Sub fiecare picior din față, vidra are un buzunar de piele. Acolo își ține piatra preferată!",
+      "syllable_body": "O vi|dră de ma|re plu|teș|te pe spa|te. Bur|ta îi ser|veș|te drept ma|să. Pe bur|tă a|re o pia|tră pla|tă. Vi|dra lo|veș|te scoi|ca de pia|tră pâ|nă când a|ceas|ta se spar|ge. A|poi mă|nân|că a|ni|ma|lul moa|le di|nă|un|tru. Sub fi|e|ca|re pi|cior din fa|ță, vi|dra a|re un bu|zu|nar de pie|le. A|co|lo își ți|ne pia|tra pre|fe|ra|tă!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_albina_danseaza_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Albina care dansează",
+      "body": "O albină a găsit o floare plină de nectar dulce. Bea cât poate de mult și zboară acasă, la stup. Dar cum le spune celorlalte albine unde sunt florile? Începe să danseze! Aleargă în formă de opt și își mișcă burtica dintr-o parte în alta. Dansul le arată drumul. Curând, multe albine zboară spre pajiște.",
+      "syllable_body": "O al|bi|nă a gă|sit o floa|re pli|nă de nec|tar dul|ce. Bea cât poa|te de mult și zboa|ră a|ca|să, la stup. Dar cum le spu|ne ce|lor|lal|te al|bi|ne un|de sunt flo|ri|le? În|ce|pe să dan|se|ze! A|lear|gă în for|mă de opt și își miș|că bur|ti|ca dintr-o par|te în al|ta. Dan|sul le a|ra|tă dru|mul. Cu|rând, mul|te al|bi|ne zboa|ră spre pa|jiș|te.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_furnici_puternice_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Mici, dar puternice",
+      "body": "Furnicile sunt mititele, dar foarte puternice. O furnică poate căra o frunză mult mai mare decât ea. Furnicile trăiesc împreună într-un furnicar. Înăuntru sunt multe cămăruțe. Într-o cămăruță, furnicile au grijă de ouă. În alta păstrează semințe și mâncare. Fiecare furnică are treaba ei și toate muncesc împreună.",
+      "syllable_body": "Fur|ni|ci|le sunt mi|ti|te|le, dar foar|te pu|ter|ni|ce. O fur|ni|că poa|te că|ra o frun|ză mult mai ma|re de|cât ea. Fur|ni|ci|le tră|iesc îm|pre|u|nă într-un fur|ni|car. Î|nă|un|tru sunt mul|te că|mă|ru|țe. Într-o că|mă|ru|ță, fur|ni|ci|le au gri|jă de o|uă. În al|ta păs|trea|ză se|min|țe și mân|ca|re. Fi|e|ca|re fur|ni|că a|re trea|ba ei și toa|te mun|cesc îm|pre|u|nă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_bufnita_vanatoare_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Bufnița la vânătoare",
+      "body": "E noapte în pădure. O bufniță zboară din scorbura unui copac bătrân. Se așază pe o creangă și ascultă. Un șoarece foșnește prin frunze! Bufnița își desface aripile și coboară spre el. Dar șoarecele e iute. Chiar la timp, se strecoară într-o gaură sub rădăcini. Bufnița se întoarce pe creanga ei. Va aștepta o altă ocazie.",
+      "syllable_body": "E noap|te în pă|du|re. O buf|ni|ță zboa|ră din scor|bu|ra u|nui co|pac bă|trân. Se a|șa|ză pe o crean|gă și as|cul|tă. Un șoa|re|ce foș|neș|te prin frun|ze! Buf|ni|ța își des|fa|ce a|ri|pi|le și co|boa|ră spre el. Dar șoa|re|ce|le e iu|te. Chiar la timp, se stre|coa|ră într-o ga|u|ră sub ră|dă|cini. Buf|ni|ța se în|toar|ce pe crean|ga ei. Va aș|tep|ta o al|tă o|ca|zi|e.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_furnici_gradinarite_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Furnicile grădinărițe",
+      "body": "În pădurile calde din America Centrală și America de Sud trăiesc furnicile tăietoare de frunze. Cu fălcile lor ascuțite taie bucăți din frunze. Apoi le duc acasă într-un șir lung, ținându-le sus, ca pe niște stegulețe verzi.\n\nDar furnicile nu mănâncă frunzele. Adânc sub pământ, le mestecă până devin o pastă moale. Pe această pastă crește o ciupercă albă, iar ciuperca este hrana furnicilor. Furnicile tăietoare de frunze sunt adevărate grădinărițe! Pe frunze călătoresc adesea furnici foarte mici. Ele le apără pe furnicile care cară frunzele de muștele care vor să-și depună ouăle pe ele.",
+      "syllable_body": "În pă|du|ri|le cal|de din A|me|ri|ca Cen|tra|lă și A|me|ri|ca de Sud tră|iesc fur|ni|ci|le tă|ie|toa|re de frun|ze. Cu făl|ci|le lor as|cu|ți|te ta|ie bu|căți din frun|ze. A|poi le duc a|ca|să într-un șir lung, ți|nân|du-le sus, ca pe niș|te ste|gu|le|țe verzi.\n\nDar fur|ni|ci|le nu mă|nân|că frun|ze|le. A|dânc sub pă|mânt, le mes|te|că pâ|nă de|vin o pas|tă moa|le. Pe a|ceas|tă pas|tă creș|te o ciu|per|că al|bă, iar ciu|per|ca es|te hra|na fur|ni|ci|lor. Fur|ni|ci|le tă|ie|toa|re de frun|ze sunt a|de|vă|ra|te gră|di|nă|ri|țe! Pe frun|ze că|lă|to|resc a|de|sea fur|nici foar|te mici. E|le le a|pă|ră pe fur|ni|ci|le ca|re ca|ră frun|ze|le de muș|te|le ca|re vor să-și de|pu|nă o|uă|le pe e|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_striga_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Striga, vânătoarea tăcută",
+      "body": "Striga este o bufniță cu fața albă, care vânează noaptea, când e aproape complet întuneric. Fața ei rotundă și turtită are forma unei inimi. Fața funcționează ca o pâlnie: prinde chiar și cele mai slabe sunete și le îndreaptă spre urechi. Așa aude striga un șoarece care se mișcă prin iarbă.\n\nPenele ei au marginile moi și franjurate, așa că zboară fără zgomot. Șoarecele n-o aude venind. Striga nu își poate mișca ochii. În schimb, își întoarce tot capul. Îl poate întoarce atât de mult, încât se uită în spatele ei.",
+      "syllable_body": "Stri|ga es|te o buf|ni|ță cu fa|ța al|bă, ca|re vâ|nea|ză noap|tea, când e a|proa|pe com|plet în|tu|ne|ric. Fa|ța ei ro|tun|dă și tur|ti|tă a|re for|ma u|nei i|nimi. Fa|ța func|țio|nea|ză ca o pâl|ni|e: prin|de chiar și ce|le mai sla|be su|ne|te și le în|dreap|tă spre u|rechi. A|șa a|u|de stri|ga un șoa|re|ce ca|re se miș|că prin iar|bă.\n\nPe|ne|le ei au mar|gi|ni|le moi și fran|ju|ra|te, a|șa că zboa|ră fă|ră zgo|mot. Șoa|re|ce|le n-o a|u|de ve|nind. Stri|ga nu își poa|te miș|ca o|chii. În schimb, își în|toar|ce tot ca|pul. Îl poa|te în|toar|ce a|tât de mult, în|cât se ui|tă în spa|te|le ei.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_puiul_trompa_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Puiul de elefant și trompa lui",
+      "body": "Un pui de elefant are trompă încă de când se naște, dar la început nu știe deloc ce să facă cu ea. Trompa i se bălăngăne încoace și încolo. Uneori puiul se împiedică de ea, iar alteori o suge, așa cum un bebeluș își suge degetul.\n\nCa să bea, puiul îngenunchează lângă apă și bea cu gura. Treptat, se uită la elefanții mari și îi imită. Exersează cum să ridice bețe, să smulgă iarbă și să stropească cu apă. Trec multe luni până când puiul știe să-și folosească bine trompa.\n\nTrompa unui elefant adult este nemaipomenit de puternică și de îndemânatică. În ea încap cam opt litri de apă, poate trage o creangă în jos și poate ridica o singură frunză. Elefanții se îmbrățișează și cu trompa. Când puiul se sperie, mama îl cuprinde cu trompa ei.",
+      "syllable_body": "Un pui de e|le|fant a|re trom|pă în|că de când se naș|te, dar la în|ce|put nu ști|e de|loc ce să fa|că cu ea. Trom|pa i se bă|lăn|gă|ne în|coa|ce și în|co|lo. U|ne|ori pu|iul se îm|pie|di|că de ea, iar al|te|ori o su|ge, a|șa cum un be|be|luș își su|ge de|ge|tul.\n\nCa să bea, pu|iul în|ge|nun|chea|ză lân|gă a|pă și bea cu gu|ra. Trep|tat, se ui|tă la e|le|fan|ții mari și îi i|mi|tă. E|xer|sea|ză cum să ri|di|ce be|țe, să smul|gă iar|bă și să stro|peas|că cu a|pă. Trec mul|te luni pâ|nă când pu|iul ști|e să-și fo|lo|seas|că bi|ne trom|pa.\n\nTrom|pa u|nui e|le|fant a|dult es|te ne|mai|po|me|nit de pu|ter|ni|că și de în|de|mâ|na|ti|că. În ea în|cap cam opt litri de a|pă, poa|te tra|ge o crean|gă în jos și poa|te ri|di|ca o sin|gu|ră frun|ză. E|le|fan|ții se îm|bră|ți|șea|ză și cu trom|pa. Când pu|iul se spe|ri|e, ma|ma îl cu|prin|de cu trom|pa ei.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_testoase_plaja_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Drumul lung spre mare",
+      "body": "Într-o noapte caldă, o broască țestoasă marină uriașă înoată până la o plajă liniștită. Oamenii de știință cred că se întoarce pe aceeași plajă unde a ieșit ea însăși din ou, cu mulți ani în urmă. Cu înotătoarele din spate sapă o groapă adâncă și depune în ea cam o sută de ouă, rotunde și albe ca niște mingi de ping-pong. Apoi le acoperă cu nisip și se întoarce în mare. Nu își va vedea niciodată puii.\n\nNisipul cald ține ouăle la căldură cam două luni. Temperatura hotărăște chiar dacă din ouă vor ieși femele sau masculi. După ce ies din ou, țestoasele mici sapă împreună spre suprafață, de obicei noaptea. Apoi se grăbesc spre partea cea mai luminoasă a cerului, care de obicei este marea luminată de lună. Luminile caselor și ale străzilor le pot încurca, de aceea pe multe plaje oamenii sting luminile în această perioadă. Doar puține țestoase mici vor ajunge mari. Dar cele care reușesc s-ar putea întoarce într-o zi chiar pe această plajă, ca să-și depună propriile ouă.",
+      "syllable_body": "Într-o noap|te cal|dă, o broas|că țes|toa|să ma|ri|nă u|ri|a|șă î|noa|tă pâ|nă la o pla|jă li|niș|ti|tă. Oa|me|nii de ști|in|ță cred că se în|toar|ce pe a|ce|eași pla|jă un|de a ie|șit ea în|săși din ou, cu mulți ani în ur|mă. Cu î|no|tă|toa|re|le din spa|te sa|pă o groa|pă a|dân|că și de|pu|ne în ea cam o su|tă de o|uă, ro|tun|de și al|be ca niș|te mingi de ping-pong. A|poi le a|co|pe|ră cu ni|sip și se în|toar|ce în ma|re. Nu își va ve|dea ni|cio|da|tă pu|ii.\n\nNi|si|pul cald ți|ne o|uă|le la căl|du|ră cam do|uă luni. Tem|pe|ra|tu|ra ho|tă|răș|te chiar da|că din o|uă vor ie|și fe|me|le sau mas|culi. Du|pă ce ies din ou, țes|toa|se|le mici sa|pă îm|pre|u|nă spre su|pra|fa|ță, de o|bi|cei noap|tea. A|poi se gră|besc spre par|tea cea mai lu|mi|noa|să a ce|ru|lui, ca|re de o|bi|cei es|te ma|rea lu|mi|na|tă de lu|nă. Lu|mi|ni|le ca|se|lor și a|le stră|zi|lor le pot în|cur|ca, de a|cee|a pe mul|te pla|je oa|me|nii sting lu|mi|ni|le în a|ceas|tă pe|rioa|dă. Doar pu|ți|ne țes|toa|se mici vor a|jun|ge mari. Dar ce|le ca|re re|u|șesc s-ar pu|tea în|toar|ce într-o zi chiar pe a|ceas|tă pla|jă, ca să-și de|pu|nă pro|pri|i|le o|uă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_turnul_fier_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Turnul de fier",
+      "body": "Copiii stau pe malul râului, la Paris. Trece un vapor. În spate se vede un turn foarte înalt. Este Turnul Eiffel. Este făcut din fier. Poți urca până sus de tot!",
+      "syllable_body": "Co|pi|ii stau pe ma|lul râ|u|lui, la Pa|ris. Tre|ce un va|por. În spa|te se ve|de un turn foar|te î|nalt. Es|te Tur|nul Eif|fel. Es|te fă|cut din fier. Poți ur|ca pâ|nă sus de tot!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_sydney_panze_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Pânze lângă mare",
+      "body": "Aceasta este Opera din Sydney, în Australia. Acoperișurile ei albe seamănă cu niște pânze de corabie. Înăuntru, oamenii ascultă muzică. În spate este un pod mare. Un vapor verde cu galben traversează apa.",
+      "syllable_body": "A|ceas|ta es|te O|pe|ra din Sydney, în Aus|tra|li|a. A|co|pe|ri|șu|ri|le ei al|be sea|mă|nă cu niș|te pân|ze de co|ra|bi|e. Î|nă|un|tru, oa|me|nii as|cul|tă mu|zi|că. În spa|te es|te un pod ma|re. Un va|por ver|de cu gal|ben tra|ver|sea|ză a|pa.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_turnul_sclipeste_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Turnul care sclipește",
+      "body": "Andrei este la Paris cu mama și tata. E târziu, seara, iar Turnul Eiffel strălucește în lumină aurie. Deodată, mii de beculețe încep să sclipească pe tot turnul. „Uitați, sclipește!” strigă Andrei. Tata îi spune că noaptea turnul sclipește așa câteva minute în fiecare oră. Andrei ar vrea să rămână acolo toată noaptea.",
+      "syllable_body": "An|drei es|te la Pa|ris cu ma|ma și ta|ta. E târ|ziu, sea|ra, iar Tur|nul Eif|fel stră|lu|ceș|te în lu|mi|nă a|u|ri|e. De|o|da|tă, mii de be|cu|le|țe în|cep să scli|peas|că pe tot tur|nul. „Ui|tați, scli|peș|te!” stri|gă An|drei. Ta|ta îi spu|ne că noap|tea tur|nul scli|peș|te a|șa câ|te|va mi|nu|te în fi|e|ca|re o|ră. An|drei ar vrea să ră|mâ|nă a|co|lo toa|tă noap|tea.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_drumul_uriasului_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Drumul Uriașului",
+      "body": "Pe coasta Irlandei de Nord, mii de coloane de piatră stau una lângă alta. Cele mai multe au șase laturi, ca celulele unui fagure. S-au format demult, când lava fierbinte s-a răcit și a crăpat. Dar o legendă veche spune altceva. Spune că un uriaș le-a construit ca să-și facă un drum peste mare!",
+      "syllable_body": "Pe coas|ta Ir|lan|dei de Nord, mii de co|loa|ne de pia|tră stau u|na lân|gă al|ta. Ce|le mai mul|te au șa|se la|turi, ca ce|lu|le|le u|nui fa|gu|re. S-au for|mat de|mult, când la|va fier|bin|te s-a ră|cit și a cră|pat. Dar o le|gen|dă ve|che spu|ne alt|ce|va. Spu|ne că un u|ri|aș le-a con|stru|it ca să-și fa|că un drum pes|te ma|re!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_ciresi_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Sub cireșii înfloriți",
+      "body": "În Japonia e primăvară, iar cireșii sunt plini de flori roz. Familiile stau pe pături sub copaci și fac un picnic. Petalele cad ca fulgii de zăpadă. În depărtare se vede muntele Fuji, cu vârful alb. Un tren foarte rapid trece în viteză pe un pod. Este unul dintre cele mai rapide trenuri din lume!",
+      "syllable_body": "În Ja|po|ni|a e pri|mă|va|ră, iar ci|re|șii sunt plini de flori roz. Fa|mi|li|i|le stau pe pă|turi sub co|paci și fac un pic|nic. Pe|ta|le|le cad ca ful|gii de ză|pa|dă. În de|păr|ta|re se ve|de mun|te|le Fuji, cu vâr|ful alb. Un tren foar|te ra|pid tre|ce în vi|te|ză pe un pod. Es|te u|nul din|tre ce|le mai ra|pi|de tre|nuri din lu|me!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_galapagos_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Insulele țestoaselor uriașe",
+      "body": "Departe, în Oceanul Pacific, la aproape o mie de kilometri de America de Sud, se află Insulele Galápagos. S-au format din vulcani, iar multe dintre animalele de acolo nu trăiesc nicăieri altundeva pe Pământ.\n\nCele mai cunoscute sunt țestoasele uriașe. Pot cântări peste două sute de kilograme și pot trăi mai mult de o sută de ani. În spaniola veche, țestoasa se numea galápago, și așa și-au primit insulele numele. Pe stâncile negre de lângă mare se văd și iguane marine. Sunt singurele șopârle din lume care înoată în mare și mănâncă alge.",
+      "syllable_body": "De|par|te, în O|cea|nul Pa|ci|fic, la a|proa|pe o mi|e de ki|lo|metri de A|me|ri|ca de Sud, se a|flă In|su|le|le Ga|lá|pa|gos. S-au for|mat din vul|cani, iar mul|te din|tre a|ni|ma|le|le de a|co|lo nu tră|iesc ni|că|ieri al|tun|de|va pe Pă|mânt.\n\nCe|le mai cu|nos|cu|te sunt țes|toa|se|le u|ri|a|șe. Pot cân|tări pes|te do|uă su|te de ki|lo|gra|me și pot tră|i mai mult de o su|tă de ani. În spa|nio|la ve|che, țes|toa|sa se nu|mea ga|lá|pa|go, și a|șa și-au pri|mit in|su|le|le nu|me|le. Pe stân|ci|le ne|gre de lân|gă ma|re se văd și i|gu|a|ne ma|ri|ne. Sunt sin|gu|re|le șo|pâr|le din lu|me ca|re î|noa|tă în ma|re și mă|nân|că al|ge.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_planul_eiffel_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Planul domnului Eiffel",
+      "body": "În 1889, la Paris a avut loc o mare expoziție universală, iar orașul voia ceva ce nu mai văzuse nimeni până atunci. Firma lui Gustave Eiffel a desenat planul unui turn de fier înalt de trei sute de metri.\n\nMuncitorii au avut nevoie de aproape doi ani ca să-l construiască. Au îmbinat peste optsprezece mii de bucăți de fier și le-au prins cu milioane de nituri mici de metal. Când turnul a fost gata, era cea mai înaltă construcție din lume. Mulțimi de oameni au venit să-l vadă, iar mulți au urcat pe scări ca să privească de sus acoperișurile Parisului.",
+      "syllable_body": "În 1889, la Pa|ris a a|vut loc o ma|re ex|po|zi|ți|e u|ni|ver|sa|lă, iar o|ra|șul vo|ia ce|va ce nu mai vă|zu|se ni|meni pâ|nă a|tunci. Fir|ma lui Gus|ta|ve Eif|fel a de|se|nat pla|nul u|nui turn de fier î|nalt de trei su|te de metri.\n\nMun|ci|to|rii au a|vut ne|vo|ie de a|proa|pe doi ani ca să-l con|stru|ias|că. Au îm|bi|nat pes|te opt|spre|ze|ce mii de bu|căți de fier și le-au prins cu mi|li|oa|ne de ni|turi mici de me|tal. Când tur|nul a fost ga|ta, e|ra cea mai î|nal|tă con|struc|ți|e din lu|me. Mul|țimi de oa|meni au ve|nit să-l va|dă, iar mulți au ur|cat pe scări ca să pri|veas|că de sus a|co|pe|ri|șu|ri|le Pa|ri|su|lui.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_angkor_wat_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Turnuri în zori",
+      "body": "În nordul Cambodgiei, în Asia de Sud-Est, se află Angkor Wat. Templul a fost construit acum aproape nouă sute de ani și este cel mai mare din lume. Cele cinci turnuri ale sale au forma unor boboci de lotus, florile care cresc în iazurile din jur.\n\nTemplul este înconjurat de un șanț lat, plin cu apă, ca un castel. Zidurile lui de piatră sunt acoperite cu sculpturi care înfățișează zei, dansatoare, animale și bătălii mari. Multă vreme, pădurea a crescut în jurul lui, dar oamenii nu l-au uitat niciodată.\n\nAstăzi, Angkor Wat este atât de important pentru Cambodgia, încât apare chiar pe steagul țării. Mulți vizitatori se trezesc foarte devreme ca să vadă cum răsare soarele în spatele turnurilor, care se oglindesc în apa liniștită a iazului.",
+      "syllable_body": "În nor|dul Cam|bod|gi|ei, în A|si|a de Sud-Est, se a|flă Ang|kor Wat. Tem|plul a fost con|stru|it a|cum a|proa|pe no|uă su|te de ani și es|te cel mai ma|re din lu|me. Ce|le cinci tur|nuri a|le sa|le au for|ma u|nor bo|boci de lo|tus, flo|ri|le ca|re cresc în ia|zu|ri|le din jur.\n\nTem|plul es|te în|con|ju|rat de un șanț lat, plin cu a|pă, ca un cas|tel. Zi|du|ri|le lui de pia|tră sunt a|co|pe|ri|te cu sculp|turi ca|re în|fă|ți|șea|ză zei, dan|sa|toa|re, a|ni|ma|le și bă|tă|lii mari. Mul|tă vre|me, pă|du|rea a cres|cut în ju|rul lui, dar oa|me|nii nu l-au ui|tat ni|cio|da|tă.\n\nAs|tăzi, Ang|kor Wat es|te a|tât de im|por|tant pen|tru Cam|bod|gi|a, în|cât a|pa|re chiar pe stea|gul ță|rii. Mulți vi|zi|ta|tori se tre|zesc foar|te de|vre|me ca să va|dă cum ră|sa|re soa|re|le în spa|te|le tur|nu|ri|lor, ca|re se o|glin|desc în a|pa li|niș|ti|tă a ia|zu|lui.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_slovenia_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Frumoasa Slovenie",
+      "body": "Slovenia este o țară mică din mijlocul Europei, între Alpi și Marea Adriatică. Are doar aproximativ două milioane de locuitori, dar are câte puțin din toate: munți înalți, păduri verzi, râuri, peșteri și o bucățică de coastă.\n\nÎn Alpi, caprele negre se cațără pe stânci, iar printre pietre crește floarea de colț. Cel mai înalt munte este Triglav, al cărui nume înseamnă „trei capete”. Apare chiar și pe steagul Sloveniei. Mai mult de jumătate din țară este acoperită de păduri.\n\nCapitala, Ljubljana, are un castel pe un deal și un râu cu multe poduri. Simbolul ei este un dragon. Lângă mare se află orășelul Piran, cu acoperișuri roșii și o clopotniță înaltă chiar lângă apă.",
+      "syllable_body": "Slo|ve|ni|a es|te o ța|ră mi|că din mij|lo|cul Eu|ro|pei, în|tre Alpi și Ma|rea A|dri|a|ti|că. A|re doar a|pro|xi|ma|tiv do|uă mi|li|oa|ne de lo|cui|tori, dar a|re câ|te pu|țin din toa|te: munți î|nalți, pă|duri verzi, râ|uri, peș|teri și o bu|că|ți|că de coas|tă.\n\nÎn Alpi, ca|pre|le ne|gre se ca|ță|ră pe stânci, iar prin|tre pie|tre creș|te floa|rea de colț. Cel mai î|nalt mun|te es|te Tri|glav, al că|rui nu|me în|seam|nă „trei ca|pe|te”. A|pa|re chiar și pe stea|gul Slo|ve|ni|ei. Mai mult de ju|mă|ta|te din ța|ră es|te a|co|pe|ri|tă de pă|duri.\n\nCa|pi|ta|la, Ljub|lja|na, a|re un cas|tel pe un deal și un râu cu mul|te po|duri. Sim|bo|lul ei es|te un dra|gon. Lân|gă ma|re se a|flă o|ră|șe|lul Pi|ran, cu a|co|pe|ri|șuri ro|șii și o clo|pot|ni|ță î|nal|tă chiar lân|gă a|pă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_turnul_nedorit_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Turnul pe care nu-l voia nimeni",
+      "body": "Când muncitorii au început să construiască Turnul Eiffel, în 1887, mulți parizieni nu erau deloc încântați. Câțiva artiști celebri au trimis o scrisoare furioasă la un ziar. Ei spuneau că turnul înalt de fier va fi urât și inutil și că le va strica frumosul oraș. Alții se temeau că s-ar putea prăbuși.\n\nTurnul trebuia să stea în picioare doar douăzeci de ani, iar apoi să fie demontat. Dar Gustave Eiffel voia să-l salveze. I-a lăsat pe oamenii de știință să facă experimente pe el, iar curând în vârf a fost montată o antenă. De acolo, semnalele radio ajungeau mult mai departe decât înainte. Turnul devenise prea folositor ca să fie dărâmat.\n\nAstăzi, e greu să ne imaginăm Parisul fără el. În fiecare an îl vizitează milioane de oameni. La fiecare șapte ani este vopsit din nou, iar zugravii întind cu mâna aproape șaizeci de tone de vopsea. În zilele fierbinți de vară, fierul se dilată, iar turnul crește cu până la cincisprezece centimetri!",
+      "syllable_body": "Când mun|ci|to|rii au în|ce|put să con|stru|ias|că Tur|nul Eif|fel, în 1887, mulți pa|ri|zi|eni nu e|rau de|loc în|cân|tați. Câ|ți|va ar|tiști ce|lebri au tri|mis o scri|soa|re fu|rioa|să la un zi|ar. Ei spu|neau că tur|nul î|nalt de fier va fi u|rât și i|nu|til și că le va stri|ca fru|mo|sul o|raș. Al|ții se te|meau că s-ar pu|tea pră|buși.\n\nTur|nul tre|bu|ia să stea în pi|cioa|re doar do|uă|zeci de ani, iar a|poi să fi|e de|mon|tat. Dar Gus|ta|ve Eif|fel vo|ia să-l sal|ve|ze. I-a lă|sat pe oa|me|nii de ști|in|ță să fa|că ex|pe|ri|men|te pe el, iar cu|rând în vârf a fost mon|ta|tă o an|te|nă. De a|co|lo, sem|na|le|le ra|di|o a|jun|geau mult mai de|par|te de|cât î|na|in|te. Tur|nul de|ve|ni|se prea fo|lo|si|tor ca să fi|e dă|râ|mat.\n\nAs|tăzi, e greu să ne i|ma|gi|năm Pa|ri|sul fă|ră el. În fi|e|ca|re an îl vi|zi|tea|ză mi|li|oa|ne de oa|meni. La fi|e|ca|re șap|te ani es|te vop|sit din nou, iar zu|gra|vii în|tind cu mâ|na a|proa|pe șai|zeci de to|ne de vop|sea. În zi|le|le fier|binți de va|ră, fie|rul se di|la|tă, iar tur|nul creș|te cu pâ|nă la cin|cis|pre|ze|ce cen|ti|metri!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_plimbare_gondola_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "O plimbare cu gondola",
+      "body": "Ana și Andrei sunt la Veneția. Stau într-o barcă neagră care se numește gondolă. Gondolierul stă în picioare în spate și vâslește. Poartă un tricou în dungi și o pălărie de paie. Barca alunecă pe sub un pod alb.",
+      "syllable_body": "A|na și An|drei sunt la Ve|ne|ți|a. Stau într-o bar|că nea|gră ca|re se nu|meș|te gon|do|lă. Gon|do|li|e|rul stă în pi|cioa|re în spa|te și vâs|leș|te. Poar|tă un tri|cou în dungi și o pă|lă|ri|e de pa|ie. Bar|ca a|lu|ne|că pe sub un pod alb.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_a_venit_primavara_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "A venit primăvara",
+      "body": "A venit primăvara! Zăpada s-a topit. Ghioceii și brândușele ies din pământ. Un măcăleandru cântă în copac. Un fluture zboară deasupra ierbii. Un iepuraș iese să se uite în jur.",
+      "syllable_body": "A ve|nit pri|mă|va|ra! Ză|pa|da s-a to|pit. Ghio|ceii și brân|du|șe|le ies din pă|mânt. Un mă|că|lean|dru cân|tă în co|pac. Un flu|tu|re zboa|ră dea|su|pra ier|bii. Un ie|pu|raș ie|se să se ui|te în jur.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_nu_doar_nisip_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Nu doar nisip",
+      "body": "Când ne gândim la Sahara, ne gândim la nisip. Aici vezi dune portocalii uriașe. Dar cea mai mare parte a Saharei nu este deloc nisip! Este acoperită cu pietre, pietriș și stâncă goală. Există chiar și munți înalți. O șopârlă se încălzește pe o piatră, iar un copac singuratic face puțină umbră.",
+      "syllable_body": "Când ne gân|dim la Sa|ha|ra, ne gân|dim la ni|sip. A|ici vezi du|ne por|to|ca|lii u|ri|a|șe. Dar cea mai ma|re par|te a Sa|ha|rei nu es|te de|loc ni|sip! Es|te a|co|pe|ri|tă cu pie|tre, pie|triș și stân|că goa|lă. E|xis|tă chiar și munți î|nalți. O șo|pâr|lă se în|căl|zeș|te pe o pia|tră, iar un co|pac sin|gu|ra|tic fa|ce pu|ți|nă um|bră.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_ploaia_trezeste_desertul_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Ploaia trezește deșertul",
+      "body": "În deșert aproape că nu plouă niciodată. Pământul e uscat și maro. Dar în sol așteaptă semințe mititele. Pot aștepta ani întregi! Într-o zi, în sfârșit, plouă. Între pietre se formează băltoace. După câteva zile, deșertul se umple de flori galbene, albe și mov. Curând, ele fac semințe noi pentru următoarea ploaie.",
+      "syllable_body": "În de|șert a|proa|pe că nu plo|uă ni|cio|da|tă. Pă|mân|tul e us|cat și ma|ro. Dar în sol aș|teap|tă se|min|țe mi|ti|te|le. Pot aș|tep|ta ani în|tregi! Într-o zi, în sfâr|șit, plo|uă. În|tre pie|tre se for|mea|ză băl|toa|ce. Du|pă câ|te|va zi|le, de|șer|tul se um|ple de flori gal|be|ne, al|be și mov. Cu|rând, e|le fac se|min|țe noi pen|tru ur|mă|toa|rea ploa|ie.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_secretul_gondolei_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Secretul gondolei",
+      "body": "Gondola este o barcă îngustă, lungă de aproape unsprezece metri. De sute de ani, gondolele din Veneția sunt vopsite în negru. Fiecare este construită de mână din aproape două sute optzeci de bucăți de lemn.\n\nDacă te uiți atent, vezi că gondola nu este perfect dreaptă. Partea ei stângă este mai lată decât cea dreaptă. Nu e o greșeală! Gondolierul vâslește cu o singură vâslă, doar pe o parte. Pentru că o parte este puțin mai lată, barca nu se învârte în cerc, ci alunecă drept înainte.\n\nSub casele de lângă canal se văd stâlpi groși de lemn. Tot orașul stă pe ei.",
+      "syllable_body": "Gon|do|la es|te o bar|că în|gus|tă, lun|gă de a|proa|pe un|spre|ze|ce metri. De su|te de ani, gon|do|le|le din Ve|ne|ți|a sunt vop|si|te în ne|gru. Fi|e|ca|re es|te con|strui|tă de mâ|nă din a|proa|pe do|uă su|te opt|zeci de bu|căți de lemn.\n\nDa|că te uiți a|tent, vezi că gon|do|la nu es|te per|fect dreap|tă. Par|tea ei stân|gă es|te mai la|tă de|cât cea dreap|tă. Nu e o gre|șea|lă! Gon|do|li|e|rul vâs|leș|te cu o sin|gu|ră vâs|lă, doar pe o par|te. Pen|tru că o par|te es|te pu|țin mai la|tă, bar|ca nu se în|vâr|te în cerc, ci a|lu|ne|că drept î|na|in|te.\n\nSub ca|se|le de lân|gă ca|nal se văd stâlpi groși de lemn. Tot o|ra|șul stă pe ei.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_oaza_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Apă în mijlocul deșertului",
+      "body": "Nisip și stânci cât vezi cu ochii. Apoi, deodată, apare un lac mic cu apă albastră și limpede, înconjurat de palmieri înalți. O astfel de insulă verde în mijlocul deșertului se numește oază.\n\nCum poate exista apă acolo unde aproape că nu plouă? Adânc sub nisip se află apă care a căzut ca ploaie cu foarte mult timp în urmă. În unele locuri, ea urcă la suprafață și formează un izvor sau un lac mic. Curmalii iubesc astfel de locuri. Curmalele lor dulci și lipicioase atârnă în ciorchini mari. La umbra palmierilor cresc și alte plante, iar călătorii se opresc aici să se odihnească.",
+      "syllable_body": "Ni|sip și stânci cât vezi cu o|chii. A|poi, de|o|da|tă, a|pa|re un lac mic cu a|pă al|bas|tră și lim|pe|de, în|con|ju|rat de pal|mi|eri î|nalți. O ast|fel de in|su|lă ver|de în mij|lo|cul de|șer|tu|lui se nu|meș|te oa|ză.\n\nCum poa|te e|xis|ta a|pă a|co|lo un|de a|proa|pe că nu plo|uă? A|dânc sub ni|sip se a|flă a|pă ca|re a că|zut ca ploa|ie cu foar|te mult timp în ur|mă. În u|ne|le lo|curi, ea ur|că la su|pra|fa|ță și for|mea|ză un iz|vor sau un lac mic. Cur|ma|lii iu|besc ast|fel de lo|curi. Cur|ma|le|le lor dulci și li|pi|cioa|se a|târ|nă în cior|chini mari. La um|bra pal|mi|e|ri|lor cresc și al|te plan|te, iar că|lă|to|rii se o|presc a|ici să se o|dih|neas|că.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_calatori_sahara_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Călătorii Saharei",
+      "body": "De sute de ani, tuaregii străbat Sahara cu cămilele lor. Mulți poartă haine lungi și largi, iar bărbații își înfășoară capul și fața cu o bucată lungă de pânză. Așa se apără de soarele arzător și de nisipul pe care vântul li-l suflă în ochi.\n\nCămila este animalul perfect pentru deșert. Tălpile ei late și moi nu se afundă în nisip. Genele lungi îi apără ochii, iar în timpul unei furtuni de nisip își poate închide nările. Mulți cred că cocoașa ei este plină cu apă, dar de fapt este plină cu grăsime. Când hrana e puțină, cămila trăiește din această grăsime. Iar când ajunge în sfârșit la apă, o cămilă însetată poate bea cât o cadă întreagă în aproximativ zece minute!\n\nÎn oază, călătorii se odihnesc sub palmieri. O vulpe fenec cu urechi uriașe îi privește de pe stânci.",
+      "syllable_body": "De su|te de ani, tu|a|re|gii stră|bat Sa|ha|ra cu că|mi|le|le lor. Mulți poar|tă hai|ne lungi și largi, iar băr|ba|ții își în|fă|șoa|ră ca|pul și fa|ța cu o bu|ca|tă lun|gă de pân|ză. A|șa se a|pă|ră de soa|re|le ar|ză|tor și de ni|si|pul pe ca|re vân|tul li-l su|flă în ochi.\n\nCă|mi|la es|te a|ni|ma|lul per|fect pen|tru de|șert. Tăl|pi|le ei la|te și moi nu se a|fun|dă în ni|sip. Ge|ne|le lungi îi a|pă|ră o|chii, iar în tim|pul u|nei fur|tuni de ni|sip își poa|te în|chi|de nă|ri|le. Mulți cred că co|coa|șa ei es|te pli|nă cu a|pă, dar de fapt es|te pli|nă cu gră|si|me. Când hra|na e pu|ți|nă, că|mi|la tră|ieș|te din a|ceas|tă gră|si|me. Iar când a|jun|ge în sfâr|șit la a|pă, o că|mi|lă în|se|ta|tă poa|te bea cât o ca|dă în|trea|gă în a|pro|xi|ma|tiv ze|ce mi|nu|te!\n\nÎn oa|ză, că|lă|to|rii se o|dih|nesc sub pal|mi|eri. O vul|pe fe|nec cu u|rechi u|ri|a|șe îi pri|veș|te de pe stânci.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_albinele_iarna_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Albinele iarna",
+      "body": "Când vine iarna, cele mai multe insecte se ascund până la primăvară. Albinele însă rămân toată iarna în stup și au un truc isteț ca să le fie cald.\n\nSe strâng una lângă alta într-un ghem bine lipit, iar matca stă la adăpost în mijloc. Apoi încep să tremure. Își mișcă mușchii puternici cu care zboară, dar aripile le țin nemișcate. Așa se face căldură. În mijlocul ghemului e cald ca într-o zi de vară, chiar dacă afară e zăpadă. Albinele de pe margine au mai frig, așa că se schimbă pe rând. Din când în când își fac loc spre mijloc ca să se încălzească, iar altele ies spre margine.\n\nAtâta tremurat e o muncă grea, așa că albinele au nevoie de hrană. Mănâncă mierea pe care au strâns-o vara. Așa, la căldură, așteaptă primăvara, când florile vor înflori din nou.",
+      "syllable_body": "Când vi|ne iar|na, ce|le mai mul|te in|sec|te se as|cund pâ|nă la pri|mă|va|ră. Al|bi|ne|le în|să ră|mân toa|tă iar|na în stup și au un truc is|teț ca să le fi|e cald.\n\nSe strâng u|na lân|gă al|ta într-un ghem bi|ne li|pit, iar mat|ca stă la a|dă|post în mij|loc. A|poi în|cep să tre|mu|re. Își miș|că muș|chii pu|ter|nici cu ca|re zboa|ră, dar a|ri|pi|le le țin ne|miș|ca|te. A|șa se fa|ce căl|du|ră. În mij|lo|cul ghe|mu|lui e cald ca într-o zi de va|ră, chiar da|că a|fa|ră e ză|pa|dă. Al|bi|ne|le de pe mar|gi|ne au mai frig, a|șa că se schim|bă pe rând. Din când în când își fac loc spre mij|loc ca să se în|căl|zeas|că, iar al|te|le ies spre mar|gi|ne.\n\nA|tâ|ta tre|mu|rat e o mun|că grea, a|șa că al|bi|ne|le au ne|vo|ie de hra|nă. Mă|nân|că mie|rea pe ca|re au strâns-o va|ra. A|șa, la căl|du|ră, aș|teap|tă pri|mă|va|ra, când flo|ri|le vor în|flori din nou.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_construirea_piramidelor_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Cum au fost construite piramidele",
+      "body": "Acum aproape patru mii cinci sute de ani, egiptenii au început să construiască piramide uriașe în deșert, lângă fluviul Nil. Cea mai mare, Marea Piramidă, este făcută din peste două milioane de blocuri de piatră. Multe dintre ele cântăresc cât o mașină.\n\nCum mutau oamenii pietre atât de grele fără camioane și macarale? Echipe de muncitori legau frânghii în jurul unui bloc și îl trăgeau pe o sanie de lemn. O pictură egipteană veche arată un om care toarnă apă pe nisip în fața saniei. Nisipul ud este mai tare, așa că sania alunecă mult mai ușor. Unele pietre veneau de departe și erau aduse cu bărcile pe Nil. Ca să urce blocurile tot mai sus, constructorii foloseau probabil rampe lungi, dar nimeni nu știe exact cum.\n\nMuncitorii nu erau sclavi, cum se credea odinioară. Locuiau într-un sat lângă piramide și primeau pâine și alte alimente pentru munca lor. Timp de aproape patru mii de ani, Marea Piramidă a fost cea mai înaltă construcție din lume.",
+      "syllable_body": "A|cum a|proa|pe pa|tru mii cinci su|te de ani, e|gip|te|nii au în|ce|put să con|stru|ias|că pi|ra|mi|de u|ri|a|șe în de|șert, lân|gă flu|viul Nil. Cea mai ma|re, Ma|rea Pi|ra|mi|dă, es|te fă|cu|tă din pes|te do|uă mi|li|oa|ne de blo|curi de pia|tră. Mul|te din|tre e|le cân|tă|resc cât o ma|și|nă.\n\nCum mu|tau oa|me|nii pie|tre a|tât de gre|le fă|ră ca|mioa|ne și ma|ca|ra|le? E|chi|pe de mun|ci|tori le|gau frân|ghii în ju|rul u|nui bloc și îl tră|geau pe o sa|ni|e de lemn. O pic|tu|ră e|gip|tea|nă ve|che a|ra|tă un om ca|re toar|nă a|pă pe ni|sip în fa|ța sa|ni|ei. Ni|si|pul ud es|te mai ta|re, a|șa că sa|ni|a a|lu|ne|că mult mai u|șor. U|ne|le pie|tre ve|neau de de|par|te și e|rau a|du|se cu băr|ci|le pe Nil. Ca să ur|ce blo|cu|ri|le tot mai sus, con|struc|to|rii fo|lo|seau pro|ba|bil ram|pe lungi, dar ni|meni nu ști|e e|xact cum.\n\nMun|ci|to|rii nu e|rau sclavi, cum se cre|dea o|di|nioa|ră. Lo|cu|iau într-un sat lân|gă pi|ra|mi|de și pri|meau pâi|ne și al|te a|li|men|te pen|tru mun|ca lor. Timp de a|proa|pe pa|tru mii de ani, Ma|rea Pi|ra|mi|dă a fost cea mai î|nal|tă con|struc|ți|e din lu|me.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_viata_nori_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Viața printre nori",
+      "body": "Machu Picchu a fost construit de incași acum mai bine de cinci sute de ani, sus în Munții Anzi, în Peru. Constructorii lui au avut multe probleme de rezolvat. Pantele munților erau mult prea abrupte pentru ogoare, așa că incașii au construit terase: trepte late și verzi, susținute de ziduri de piatră. Pe ele cultivau porumb și cartofi. Sub fiecare terasă erau straturi de pietre și pietriș, ca apa de ploaie să se poată scurge și pământul să nu alunece la vale.\n\nÎn Peru sunt des cutremure. De aceea, incașii își construiau zidurile puțin înclinate spre interior. Chiar și ușile și ferestrele sunt mai înguste sus decât jos. Astfel, clădirile erau mult mai rezistente.\n\nȘi lamele îi ajutau pe incași. Cărau poveri pe potecile de munte, iar din lâna lor moale se făceau haine călduroase. Incașii nu aveau o scriere ca a noastră. În schimb, țineau socoteala cu ajutorul unor sfori cu noduri. Culorile sforilor și nodurile însemnau numere și alte informații.",
+      "syllable_body": "Ma|chu Pic|chu a fost con|stru|it de in|cași a|cum mai bi|ne de cinci su|te de ani, sus în Mun|ții Anzi, în Pe|ru. Con|struc|to|rii lui au a|vut mul|te pro|ble|me de re|zol|vat. Pan|te|le mun|ți|lor e|rau mult prea a|brup|te pen|tru o|goa|re, a|șa că in|ca|șii au con|stru|it te|ra|se: trep|te la|te și verzi, sus|ți|nu|te de zi|duri de pia|tră. Pe e|le cul|ti|vau po|rumb și car|tofi. Sub fi|e|ca|re te|ra|să e|rau stra|turi de pie|tre și pie|triș, ca a|pa de ploa|ie să se poa|tă scur|ge și pă|mân|tul să nu a|lu|ne|ce la va|le.\n\nÎn Pe|ru sunt des cu|tre|mu|re. De a|cee|a, in|ca|șii își con|stru|iau zi|du|ri|le pu|țin în|cli|na|te spre in|te|rior. Chiar și u|și|le și fe|res|tre|le sunt mai în|gus|te sus de|cât jos. Ast|fel, clă|di|ri|le e|rau mult mai re|zis|ten|te.\n\nȘi la|me|le îi a|ju|tau pe in|cași. Că|rau po|veri pe po|te|ci|le de mun|te, iar din lâ|na lor moa|le se fă|ceau hai|ne căl|du|roa|se. In|ca|șii nu a|veau o scri|e|re ca a noas|tră. În schimb, ți|neau so|co|tea|la cu a|ju|to|rul u|nor sfori cu no|duri. Cu|lo|ri|le sfo|ri|lor și no|du|ri|le în|sem|nau nu|me|re și al|te in|for|ma|ții.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_plimbare_frunze_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Plimbare prin frunze",
+      "body": "E toamnă, iar Ana se plimbă cu cățelul ei. Din copaci cad frunze roșii și galbene. Foșnesc sub cizmele ei. Cățelul sare într-o grămadă mare de frunze. Frunzele zboară peste tot.",
+      "syllable_body": "E toam|nă, iar A|na se plim|bă cu că|țe|lul ei. Din co|paci cad frun|ze ro|șii și gal|be|ne. Foș|nesc sub ciz|me|le ei. Că|țe|lul sa|re într-o gră|ma|dă ma|re de frun|ze. Frun|ze|le zboa|ră pes|te tot.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_un_copac_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Un copac, patru anotimpuri",
+      "body": "Primăvara, copacul e plin de flori roz. Vara are frunze verzi și dese. Toamna, frunzele se fac portocalii și cad. Iarna, crengile sunt goale și acoperite de zăpadă. Apoi vine din nou primăvara.",
+      "syllable_body": "Pri|mă|va|ra, co|pa|cul e plin de flori roz. Va|ra a|re frun|ze verzi și de|se. Toam|na, frun|ze|le se fac por|to|ca|lii și cad. Iar|na, cren|gi|le sunt goa|le și a|co|pe|ri|te de ză|pa|dă. A|poi vi|ne din nou pri|mă|va|ra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_apa_calatoreste_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Apa călătorește",
+      "body": "Soarele încălzește marea. O parte din apă urcă spre cer. Sus de tot, se face un nor. Norul devine gri și greu, iar peste munți plouă. Un râu duce apa înapoi în mare.",
+      "syllable_body": "Soa|re|le în|căl|zeș|te ma|rea. O par|te din a|pă ur|că spre cer. Sus de tot, se fa|ce un nor. No|rul de|vi|ne gri și greu, iar pes|te munți plo|uă. Un râu du|ce a|pa î|na|poi în ma|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_covor_frunze_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Un covor de frunze",
+      "body": "Vara, frunza este verde. Toamna se face galbenă, apoi portocalie, apoi roșie. La sfârșit se face maro și cade pe pământ. Curând, sub copac e un covor moale care foșnește. Sub el se ascund gândaci, râme și chiar arici. Încet-încet, frunzele putrezesc și se fac pământ nou. Anul viitor, el va ajuta copacul să crească.",
+      "syllable_body": "Va|ra, frun|za es|te ver|de. Toam|na se fa|ce gal|be|nă, a|poi por|to|ca|li|e, a|poi ro|și|e. La sfâr|șit se fa|ce ma|ro și ca|de pe pă|mânt. Cu|rând, sub co|pac e un co|vor moa|le ca|re foș|neș|te. Sub el se as|cund gân|daci, râ|me și chiar a|rici. În|cet-în|cet, frun|ze|le pu|tre|zesc și se fac pă|mânt nou. A|nul vi|i|tor, el va a|ju|ta co|pa|cul să creas|că.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_anul_marului_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Anul mărului",
+      "body": "Primăvara, mărul e plin de flori albe și roz. Albinele zboară din floare în floare. Vara, acolo unde au fost florile, cresc mere mici și verzi. Până toamna, merele se fac mari, roșii și dulci, iar o veveriță vine să caute hrană. Iarna, copacul se odihnește. Mugurii lui dorm sub zăpadă până la primăvară.",
+      "syllable_body": "Pri|mă|va|ra, mă|rul e plin de flori al|be și roz. Al|bi|ne|le zboa|ră din floa|re în floa|re. Va|ra, a|co|lo un|de au fost flo|ri|le, cresc me|re mici și verzi. Pâ|nă toam|na, me|re|le se fac mari, ro|șii și dulci, iar o ve|ve|ri|ță vi|ne să cau|te hra|nă. Iar|na, co|pa|cul se o|dih|neș|te. Mu|gu|rii lui dorm sub ză|pa|dă pâ|nă la pri|mă|va|ră.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_calatoria_picaturii_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Lunga călătorie a unei picături",
+      "body": "O picătură mică de apă trăiește în mare. Într-o zi însorită, se încălzește și urcă în aer. Sus de tot, se răcește și se face iar picătură, într-un nor. Apoi cade ca ploaie pe un munte. Coboară în grabă pe o cascadă și pe un râu, până înapoi în mare. Poate că apa din paharul tău a fost cândva băută de un dinozaur!",
+      "syllable_body": "O pi|că|tu|ră mi|că de a|pă tră|ieș|te în ma|re. Într-o zi în|so|ri|tă, se în|căl|zeș|te și ur|că în a|er. Sus de tot, se ră|ceș|te și se fa|ce iar pi|că|tu|ră, într-un nor. A|poi ca|de ca ploa|ie pe un mun|te. Co|boa|ră în gra|bă pe o cas|ca|dă și pe un râu, pâ|nă î|na|poi în ma|re. Poa|te că a|pa din pa|ha|rul tău a fost când|va bă|u|tă de un di|no|za|ur!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rosu_sau_galben_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Roșu sau galben?",
+      "body": "De ce toamna unii copaci se fac galbeni ca aurul, iar alții roșii aprinși?\n\nGalbenul și portocaliul sunt în frunză toată vara. Doar că stau ascunse sub verde. Când verdele pălește toamna, în sfârșit se pot vedea.\n\nCu roșul e altfel. Unii copaci, cum sunt mulți arțari, își fac culoarea roșie abia toamna. Fac cel mai mult roșu când zilele sunt însorite, iar nopțile reci, dar fără îngheț. După o astfel de toamnă, pădurea strălucește ca focul. După o toamnă cenușie și ploioasă, culorile nu sunt atât de vii. Iar la sfârșit, fiecare frunză se face maro.",
+      "syllable_body": "De ce toam|na u|nii co|paci se fac gal|beni ca au|rul, iar al|ții ro|șii a|prinși?\n\nGal|be|nul și por|to|ca|liul sunt în frun|ză toa|tă va|ra. Doar că stau as|cun|se sub ver|de. Când ver|de|le pă|leș|te toam|na, în sfâr|șit se pot ve|dea.\n\nCu ro|șul e alt|fel. U|nii co|paci, cum sunt mulți ar|țari, își fac cu|loa|rea ro|și|e a|bi|a toam|na. Fac cel mai mult ro|șu când zi|le|le sunt în|so|ri|te, iar nop|ți|le reci, dar fă|ră în|gheț. Du|pă o ast|fel de toam|nă, pă|du|rea stră|lu|ceș|te ca fo|cul. Du|pă o toam|nă ce|nu|și|e și plo|ioa|să, cu|lo|ri|le nu sunt a|tât de vii. Iar la sfâr|șit, fi|e|ca|re frun|ză se fa|ce ma|ro.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_roata_anului_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Roata anului",
+      "body": "Anul se învârte ca o roată, iar fiecare anotimp durează cam trei luni. În Europa, fiecare începe într-o zi deosebită.\n\nPrimăvara începe pe la douăzeci martie. În ziua aceea, ziua și noaptea sunt cam la fel de lungi. Rândunelele se întorc din Africa.\n\nVara începe pe la douăzeci și unu iunie. Este cea mai lungă zi din an, iar soarele apune foarte târziu.\n\nToamna începe pe la douăzeci și trei septembrie. Din nou, ziua și noaptea sunt la fel de lungi.\n\nIarna începe pe la douăzeci și unu decembrie. Este cea mai scurtă zi din an. Dar de atunci încolo, fiecare zi e puțin mai lungă, iar roata se întoarce din nou spre primăvară.",
+      "syllable_body": "A|nul se în|vâr|te ca o roa|tă, iar fi|e|ca|re a|no|timp du|rea|ză cam trei luni. În Eu|ro|pa, fi|e|ca|re în|ce|pe într-o zi de|o|se|bi|tă.\n\nPri|mă|va|ra în|ce|pe pe la do|uă|zeci mar|ti|e. În zi|ua a|cee|a, zi|ua și noap|tea sunt cam la fel de lungi. Rân|du|ne|le|le se în|torc din A|fri|ca.\n\nVa|ra în|ce|pe pe la do|uă|zeci și u|nu iu|ni|e. Es|te cea mai lun|gă zi din an, iar soa|re|le a|pu|ne foar|te târ|ziu.\n\nToam|na în|ce|pe pe la do|uă|zeci și trei sep|tem|bri|e. Din nou, zi|ua și noap|tea sunt la fel de lungi.\n\nIar|na în|ce|pe pe la do|uă|zeci și u|nu de|cem|bri|e. Es|te cea mai scur|tă zi din an. Dar de a|tunci în|co|lo, fi|e|ca|re zi e pu|țin mai lun|gă, iar roa|ta se în|toar|ce din nou spre pri|mă|va|ră.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_animale_an_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Animalele de-a lungul anului",
+      "body": "Primăvara, rândunelele se întorc acasă. Au zburat mii de kilometri din Africa. Își fac cuiburi din noroi și curând își hrănesc puii flămânzi. Iepurii ronțăie iarba verde și proaspătă.\n\nVara, pajiștile sunt pline de flori. Fluturii beau nectar dulce, iar puii de animale cresc repede.\n\nToamna, rândunelele zboară înapoi în Africa, pentru că în curând nu vor mai fi insecte de prins. Veverița se pregătește în felul ei. Îngroapă nuci și ghinde în multe locuri diferite. Nu le ține minte pe toate, iar din unele nuci uitate cresc copaci noi!\n\nIarna, hrana se găsește greu. Vulpii i-a crescut o blană groasă de iarnă. Când doarme în zăpadă, se face ghem și își pune coada stufoasă peste bot, ca pe un fular călduros. Bufnița stă liniștită într-un copac, cu penele moi umflate ca să nu-i fie frig.",
+      "syllable_body": "Pri|mă|va|ra, rân|du|ne|le|le se în|torc a|ca|să. Au zbu|rat mii de ki|lo|metri din A|fri|ca. Își fac cui|buri din no|roi și cu|rând își hră|nesc pu|ii flă|mânzi. Ie|pu|rii ron|ță|ie iar|ba ver|de și proas|pă|tă.\n\nVa|ra, pa|jiș|ti|le sunt pli|ne de flori. Flu|tu|rii beau nec|tar dul|ce, iar pu|ii de a|ni|ma|le cresc re|pe|de.\n\nToam|na, rân|du|ne|le|le zboa|ră î|na|poi în A|fri|ca, pen|tru că în cu|rând nu vor mai fi in|sec|te de prins. Ve|ve|ri|ța se pre|gă|teș|te în fe|lul ei. În|groa|pă nuci și ghin|de în mul|te lo|curi di|fe|ri|te. Nu le ți|ne min|te pe toa|te, iar din u|ne|le nuci ui|ta|te cresc co|paci noi!\n\nIar|na, hra|na se gă|seș|te greu. Vul|pii i-a cres|cut o bla|nă groa|să de iar|nă. Când doar|me în ză|pa|dă, se fa|ce ghem și își pu|ne coa|da stu|foa|să pes|te bot, ca pe un fu|lar căl|du|ros. Buf|ni|ța stă li|niș|ti|tă într-un co|pac, cu pe|ne|le moi um|fla|te ca să nu-i fi|e frig.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_copacii_lasa_5",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 5,
+      "title": "De ce își lasă copacii frunzele",
+      "body": "În fiecare toamnă, un copac mare leapădă mii de frunze. Nu e păcat? De ce nu le păstrează, cum își păstrează pinul acele?\n\nFrunza este subțire și moale și pierde multă apă în aer. Iarna, pământul este adesea înghețat, așa că rădăcinile nu pot bea. Un copac plin de frunze s-ar usca. În plus, zăpada grea de pe atâtea frunze i-ar putea rupe crengile.\n\nDe aceea, copacul se pregătește. Mai întâi, ia înapoi din frunze lucrurile folositoare și le păstrează în crengi și rădăcini pentru anul următor. Atunci își schimbă frunzele culoarea. Apoi crește un perete subțire chiar acolo unde codița frunzei se prinde de ramură. Frunza este tăiată și cade la cea mai mică adiere, iar rana mică este deja închisă.\n\nDacă te uiți atent la o crenguță goală, vezi muguri mici. Înăuntru stau deja împăturite frunzele de anul viitor și așteaptă primăvara. Acele de pin sunt înguste și acoperite cu un strat de ceară, așa că aproape nu pierd apă și pot rămâne pe copac toată iarna.",
+      "syllable_body": "În fi|e|ca|re toam|nă, un co|pac ma|re lea|pă|dă mii de frun|ze. Nu e pă|cat? De ce nu le păs|trea|ză, cum își păs|trea|ză pi|nul a|ce|le?\n\nFrun|za es|te sub|ți|re și moa|le și pier|de mul|tă a|pă în a|er. Iar|na, pă|mân|tul es|te a|de|sea în|ghe|țat, a|șa că ră|dă|ci|ni|le nu pot bea. Un co|pac plin de frun|ze s-ar us|ca. În plus, ză|pa|da grea de pe a|tâ|tea frun|ze i-ar pu|tea ru|pe cren|gi|le.\n\nDe a|cee|a, co|pa|cul se pre|gă|teș|te. Mai în|tâi, ia î|na|poi din frun|ze lu|cru|ri|le fo|lo|si|toa|re și le păs|trea|ză în crengi și ră|dă|cini pen|tru a|nul ur|mă|tor. A|tunci își schim|bă frun|ze|le cu|loa|rea. A|poi creș|te un pe|re|te sub|ți|re chiar a|co|lo un|de co|di|ța frun|zei se prin|de de ra|mu|ră. Frun|za es|te tă|ia|tă și ca|de la cea mai mi|că a|di|e|re, iar ra|na mi|că es|te de|ja în|chi|să.\n\nDa|că te uiți a|tent la o cren|gu|ță goa|lă, vezi mu|guri mici. Î|nă|un|tru stau de|ja îm|pă|tu|ri|te frun|ze|le de a|nul vi|i|tor și aș|teap|tă pri|mă|va|ra. A|ce|le de pin sunt în|gus|te și a|co|pe|ri|te cu un strat de cea|ră, a|șa că a|proa|pe nu pierd a|pă și pot ră|mâ|ne pe co|pac toa|tă iar|na.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_somonul_sare_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Somonul săritor",
+      "body": "Un somon mare înoată în susul râului. Apa curge vijelios peste pietre. Somonul nu se dă bătut. Sare sus din apă, peste cascadă. Se întoarce acasă, în pârâul unde s-a născut.",
+      "syllable_body": "Un so|mon ma|re î|noa|tă în su|sul râ|u|lui. A|pa cur|ge vi|je|lios pes|te pie|tre. So|mo|nul nu se dă bă|tut. Sa|re sus din a|pă, pes|te cas|ca|dă. Se în|toar|ce a|ca|să, în pâ|râ|ul un|de s-a năs|cut.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_zi_noapte_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Ziua și noaptea",
+      "body": "Pământul se învârte ca o minge. O parte e cu fața spre Soare, și acolo e zi. Cealaltă parte e întunecată, și acolo e noapte. Pământul se tot învârte, iar după noapte vine din nou ziua.",
+      "syllable_body": "Pă|mân|tul se în|vâr|te ca o min|ge. O par|te e cu fa|ța spre Soa|re, și a|co|lo e zi. Cea|lal|tă par|te e în|tu|ne|ca|tă, și a|co|lo e noap|te. Pă|mân|tul se tot în|vâr|te, iar du|pă noap|te vi|ne din nou zi|ua.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_aurora_boreala_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Lumini pe cer",
+      "body": "Departe, în nord, nopțile de iarnă sunt lungi și întunecate. Dar uneori cerul începe să strălucească. Panglici de lumină verzi și mov se unduiesc și dansează deasupra zăpezii. Aceasta este aurora boreală. Particule mititele de la Soare zboară spre Pământ și fac aerul de sus de tot să lumineze. O vulpe polară stă pe o stâncă și se uită la cer.",
+      "syllable_body": "De|par|te, în nord, nop|ți|le de iar|nă sunt lungi și în|tu|ne|ca|te. Dar u|ne|ori ce|rul în|ce|pe să stră|lu|ceas|că. Pan|glici de lu|mi|nă verzi și mov se un|du|iesc și dan|sea|ză dea|su|pra ză|pe|zii. A|ceas|ta es|te au|ro|ra bo|rea|lă. Par|ti|cu|le mi|ti|te|le de la Soa|re zboa|ră spre Pă|mânt și fac a|e|rul de sus de tot să lu|mi|ne|ze. O vul|pe po|la|ră stă pe o stân|că și se ui|tă la cer.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_pod_hartie_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Un pod din hârtie",
+      "body": "Poate o foaie de hârtie să țină monede? Pune două cărți la mică distanță și așază peste spațiul dintre ele o foaie de hârtie netedă. Pune pe ea o monedă. Hârtia se îndoaie și moneda cade! Acum îndoaie hârtia în zigzag, ca pe un evantai. Așaz-o din nou între cărți. De data asta ține o grămadă întreagă de monede. Pliurile fac hârtia tare și rezistentă.",
+      "syllable_body": "Poa|te o foa|ie de hâr|ti|e să ți|nă mo|ne|de? Pu|ne do|uă cărți la mi|că dis|tan|ță și a|șa|ză pes|te spa|țiul din|tre e|le o foa|ie de hâr|ti|e ne|te|dă. Pu|ne pe ea o mo|ne|dă. Hâr|ti|a se în|doa|ie și mo|ne|da ca|de! A|cum în|doa|ie hâr|ti|a în zig|zag, ca pe un e|van|tai. A|șaz-o din nou în|tre cărți. De da|ta as|ta ți|ne o gră|ma|dă în|trea|gă de mo|ne|de. Pliu|ri|le fac hâr|ti|a ta|re și re|zis|ten|tă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_zapada_rau_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "De la zăpadă la râu",
+      "body": "Iarna, sus pe munți, nu plouă, ci ninge. Pe vârfuri se adună straturi groase de zăpadă, iar apa rămâne acolo, înghețată, luni întregi.\n\nPrimăvara, soarele se face mai puternic și zăpada începe să se topească. Firicele mici de apă coboară pe pante. Se unesc în pâraie, pâraiele în râuri, iar râurile se fac tot mai late. Apa cade în cascade și șerpuiește prin văi până ajunge la mare.\n\nDe aceea, multe râuri au cea mai multă apă primăvara și la începutul verii. Zăpada de pe munți este ca un rezervor uriaș de apă, care se golește încet când se încălzește vremea.",
+      "syllable_body": "Iar|na, sus pe munți, nu plo|uă, ci nin|ge. Pe vâr|furi se a|du|nă stra|turi groa|se de ză|pa|dă, iar a|pa ră|mâ|ne a|co|lo, în|ghe|ța|tă, luni în|tregi.\n\nPri|mă|va|ra, soa|re|le se fa|ce mai pu|ter|nic și ză|pa|da în|ce|pe să se to|peas|că. Fi|ri|ce|le mici de a|pă co|boa|ră pe pan|te. Se u|nesc în pâ|ra|ie, pâ|ra|ie|le în râ|uri, iar râ|u|ri|le se fac tot mai la|te. A|pa ca|de în cas|ca|de și șer|pu|ieș|te prin vă|i pâ|nă a|jun|ge la ma|re.\n\nDe a|cee|a, mul|te râ|uri au cea mai mul|tă a|pă pri|mă|va|ra și la în|ce|pu|tul ve|rii. Ză|pa|da de pe munți es|te ca un re|zer|vor u|ri|aș de a|pă, ca|re se go|leș|te în|cet când se în|căl|zeș|te vre|mea.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_luna_schimba_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "Luna care se schimbă",
+      "body": "Ana și Andrei stau pe un deal cu cățelul lor și se uită la Lună. Săptămâna trecută era o seceră subțire. În seara asta e rotundă și luminoasă.\n\nDe fapt, Luna nu își schimbă forma. Nici măcar nu are lumină proprie. Strălucește pentru că o luminează Soarele, cum luminează o lanternă o minge. Luna se învârte în jurul Pământului, iar pe drum vedem mai mult sau mai puțin din partea ei luminată. Când o vedem pe toată, e lună plină. Când nu vedem nimic din ea, e lună nouă. Toată călătoria durează cam o lună.\n\nCu foarte mult timp în urmă, dinozaurii priveau aceeași Lună.",
+      "syllable_body": "A|na și An|drei stau pe un deal cu că|țe|lul lor și se ui|tă la Lu|nă. Săp|tă|mâ|na tre|cu|tă e|ra o se|ce|ră sub|ți|re. În sea|ra as|ta e ro|tun|dă și lu|mi|noa|să.\n\nDe fapt, Lu|na nu își schim|bă for|ma. Nici mă|car nu a|re lu|mi|nă pro|pri|e. Stră|lu|ceș|te pen|tru că o lu|mi|nea|ză Soa|re|le, cum lu|mi|nea|ză o lan|ter|nă o min|ge. Lu|na se în|vâr|te în ju|rul Pă|mân|tu|lui, iar pe drum ve|dem mai mult sau mai pu|țin din par|tea ei lu|mi|na|tă. Când o ve|dem pe toa|tă, e lu|nă pli|nă. Când nu ve|dem ni|mic din ea, e lu|nă no|uă. Toa|tă că|lă|to|ri|a du|rea|ză cam o lu|nă.\n\nCu foar|te mult timp în ur|mă, di|no|za|u|rii pri|veau a|ce|eași Lu|nă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_circuitul_acasa_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Circuitul apei acasă",
+      "body": "Nu trebuie să mergi la mare ca să vezi circuitul apei. Îl poți urmări chiar acasă!\n\nDupă o ploaie scurtă, pe trotuar e o baltă. Când iese soarele, balta se face tot mai mică, iar până seara dispare. Apa nu s-a pierdut însă. S-a transformat în vapori nevăzuți și s-a ridicat în aer, exact ca apa din mare.\n\nAcum scoate din frigider un pahar cu apă foarte rece și lasă-l pe masă. După câteva minute, paharul e acoperit pe dinafară cu picături mititele. Ele nu vin din pahar! În aer sunt mereu niște vapori de apă. Când ating paharul rece, se răcesc și se fac din nou picături de apă. Sus pe cer se întâmplă același lucru când se formează norii.\n\nAșadar, apa dintr-o baltă poate fi curând parte dintr-un nor, apoi ploaie, apoi un râu.",
+      "syllable_body": "Nu tre|bu|ie să mergi la ma|re ca să vezi cir|cui|tul a|pei. Îl poți ur|mări chiar a|ca|să!\n\nDu|pă o ploa|ie scur|tă, pe tro|tu|ar e o bal|tă. Când ie|se soa|re|le, bal|ta se fa|ce tot mai mi|că, iar pâ|nă sea|ra dis|pa|re. A|pa nu s-a pi|er|dut în|să. S-a trans|for|mat în va|pori ne|vă|zuți și s-a ri|di|cat în a|er, e|xact ca a|pa din ma|re.\n\nA|cum scoa|te din fri|gi|der un pa|har cu a|pă foar|te re|ce și la|să-l pe ma|să. Du|pă câ|te|va mi|nu|te, pa|ha|rul e a|co|pe|rit pe di|na|fa|ră cu pi|că|turi mi|ti|te|le. E|le nu vin din pa|har! În a|er sunt me|reu niș|te va|pori de a|pă. Când a|ting pa|ha|rul re|ce, se ră|cesc și se fac din nou pi|că|turi de a|pă. Sus pe cer se în|tâm|plă a|ce|lași lu|cru când se for|mea|ză no|rii.\n\nA|șa|dar, a|pa dintr-o bal|tă poa|te fi cu|rând par|te dintr-un nor, a|poi ploa|ie, a|poi un râu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_inima_ta_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Inima ta harnică",
+      "body": "Pune mâna pe partea stângă a pieptului și stai foarte liniștit. Simți un bum, bum ușor? Aceasta este inima ta.\n\nInima ta este un mușchi puternic, cam cât pumnul tău. Funcționează ca o pompă. La fiecare bătaie, împinge sângele prin niște tuburi lungi și subțiri, prin tot corpul, din creștet până în vârful degetelor de la picioare. Sângele duce oxigenul din plămâni și hrana din mese la fiecare parte a corpului, iar mușchii tăi au nevoie de amândouă ca să lucreze.\n\nInima ta bate de aproape o sută de mii de ori pe zi, chiar și când dormi adânc. Când alergi sau te joci, mușchii au nevoie de mai mult oxigen, așa că inima bate mai repede. După o cursă o simți cum bubuie! Îți poți ajuta inima să rămână puternică dacă te miști mult și mănânci fructe și legume.",
+      "syllable_body": "Pu|ne mâ|na pe par|tea stân|gă a piep|tu|lui și stai foar|te li|niș|tit. Simți un bum, bum u|șor? A|ceas|ta es|te i|ni|ma ta.\n\nI|ni|ma ta es|te un mușchi pu|ter|nic, cam cât pum|nul tău. Func|țio|nea|ză ca o pom|pă. La fi|e|ca|re bă|ta|ie, îm|pin|ge sân|ge|le prin niș|te tu|buri lungi și sub|țiri, prin tot cor|pul, din creș|tet pâ|nă în vâr|ful de|ge|te|lor de la pi|cioa|re. Sân|ge|le du|ce o|xi|ge|nul din plă|mâni și hra|na din me|se la fi|e|ca|re par|te a cor|pu|lui, iar muș|chii tă|i au ne|vo|ie de a|mân|do|uă ca să lu|cre|ze.\n\nI|ni|ma ta ba|te de a|proa|pe o su|tă de mii de ori pe zi, chiar și când dormi a|dânc. Când a|lergi sau te joci, muș|chii au ne|vo|ie de mai mult o|xi|gen, a|șa că i|ni|ma ba|te mai re|pe|de. Du|pă o cur|să o simți cum bu|bu|ie! Îți poți a|ju|ta i|ni|ma să ră|mâ|nă pu|ter|ni|că da|că te miști mult și mă|nânci fruc|te și le|gu|me.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_cerul_albastru_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "De ce este cerul albastru?",
+      "body": "Într-o zi însorită, Andrei stă întins în iarbă și se uită în sus. Cerul este de un albastru strălucitor. Seara, când soarele apune deasupra lacului, cerul se face portocaliu, roz și roșu. Cum poate același cer să aibă culori atât de diferite? Lumina soarelui pare albă, dar de fapt este un amestec din toate culorile curcubeului. Ca să ajungă la noi, trebuie să treacă prin aer. Aerul este făcut din particule mititele, mult prea mici ca să le vedem. Ele fac lumina să sară în toate părțile, dar nu la fel pentru toate culorile. Lumina albastră este împrăștiată mult mai tare decât cea roșie sau portocalie. De aceea, lumina albastră se răspândește pe tot cerul și ne vine în ochi din toate direcțiile. Așa se face că tot cerul pare albastru. Seara, soarele este jos. Lumina lui trebuie să străbată un drum mult mai lung prin aer ca să ajungă la noi. Pe drum, cea mai mare parte din lumina albastră este împrăștiată în lături. Rămân doar lumina portocalie și cea roșie, care pictează cerul în culori calde.",
+      "syllable_body": "Într-o zi în|so|ri|tă, An|drei stă în|tins în iar|bă și se ui|tă în sus. Ce|rul es|te de un al|bas|tru stră|lu|ci|tor. Sea|ra, când soa|re|le a|pu|ne dea|su|pra la|cu|lui, ce|rul se fa|ce por|to|ca|liu, roz și ro|șu. Cum poa|te a|ce|lași cer să ai|bă cu|lori a|tât de di|fe|ri|te? Lu|mi|na soa|re|lui pa|re al|bă, dar de fapt es|te un a|mes|tec din toa|te cu|lo|ri|le cur|cu|be|u|lui. Ca să a|jun|gă la noi, tre|bu|ie să trea|că prin a|er. A|e|rul es|te fă|cut din par|ti|cu|le mi|ti|te|le, mult prea mici ca să le ve|dem. E|le fac lu|mi|na să sa|ră în toa|te păr|ți|le, dar nu la fel pen|tru toa|te cu|lo|ri|le. Lu|mi|na al|bas|tră es|te îm|prăș|ti|a|tă mult mai ta|re de|cât cea ro|și|e sau por|to|ca|li|e. De a|cee|a, lu|mi|na al|bas|tră se răs|pân|deș|te pe tot ce|rul și ne vi|ne în ochi din toa|te di|rec|ți|i|le. A|șa se fa|ce că tot ce|rul pa|re al|bas|tru. Sea|ra, soa|re|le es|te jos. Lu|mi|na lui tre|bu|ie să stră|ba|tă un drum mult mai lung prin a|er ca să a|jun|gă la noi. Pe drum, cea mai ma|re par|te din lu|mi|na al|bas|tră es|te îm|prăș|ti|a|tă în lă|turi. Ră|mân doar lu|mi|na por|to|ca|li|e și cea ro|și|e, ca|re pic|tea|ză ce|rul în cu|lori cal|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_apa_pretioasa_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Apa prețioasă",
+      "body": "Din spațiu, Pământul pare albastru, pentru că cea mai mare parte e acoperită de apă. Atunci de ce se spune că nu trebuie să risipim apa?\n\nImaginează-ți că toată apa de pe Pământ ar încăpea în o sută de găleți. Nouăzeci și șapte dintre ele ar fi pline cu apă sărată de mare. Nu o putem bea, iar plantele de pe uscat nu o pot folosi. Alte două găleți ar fi înghețate în gheața de la Polul Nord și Polul Sud și în ghețarii din munții înalți. Pentru toți oamenii, animalele și plantele de pe uscat ar rămâne mai puțin de o găleată. Aceasta este apa dulce din râuri, din lacuri și din adâncul pământului. Din fericire, circuitul apei face mereu apă dulce pentru noi. Când soarele încălzește marea, în aer urcă doar apa. Sarea rămâne în mare. De aceea norii sunt făcuți din apă dulce, la fel ca ploaia și zăpada care cad din ei. Dar nu plouă la fel peste tot, iar în unele locuri plouă foarte puțin. De aceea e bine să închizi robinetul cât te speli pe dinți.",
+      "syllable_body": "Din spa|țiu, Pă|mân|tul pa|re al|bas|tru, pen|tru că cea mai ma|re par|te e a|co|pe|ri|tă de a|pă. A|tunci de ce se spu|ne că nu tre|bu|ie să ri|si|pim a|pa?\n\nI|ma|gi|nea|ză-ți că toa|tă a|pa de pe Pă|mânt ar în|că|pea în o su|tă de gă|leți. No|uă|zeci și șap|te din|tre e|le ar fi pli|ne cu a|pă să|ra|tă de ma|re. Nu o pu|tem bea, iar plan|te|le de pe us|cat nu o pot fo|losi. Al|te do|uă gă|leți ar fi în|ghe|ța|te în ghea|ța de la Po|lul Nord și Po|lul Sud și în ghe|ța|rii din mun|ții î|nalți. Pen|tru toți oa|me|nii, a|ni|ma|le|le și plan|te|le de pe us|cat ar ră|mâ|ne mai pu|țin de o gă|lea|tă. A|ceas|ta es|te a|pa dul|ce din râ|uri, din la|curi și din a|dân|cul pă|mân|tu|lui. Din fe|ri|ci|re, cir|cui|tul a|pei fa|ce me|reu a|pă dul|ce pen|tru noi. Când soa|re|le în|căl|zeș|te ma|rea, în a|er ur|că doar a|pa. Sa|rea ră|mâ|ne în ma|re. De a|cee|a no|rii sunt fă|cuți din a|pă dul|ce, la fel ca ploa|ia și ză|pa|da ca|re cad din ei. Dar nu plo|uă la fel pes|te tot, iar în u|ne|le lo|curi plo|uă foar|te pu|țin. De a|cee|a e bi|ne să în|chizi ro|bi|ne|tul cât te speli pe dinți.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_din_ou_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Din ou",
+      "body": "Ana este la ferma bunicii. În paie stă un ou. Toc, toc, coaja crapă. Un puișor galben se uită afară. Ana și bunica zâmbesc.",
+      "syllable_body": "A|na es|te la fer|ma bu|ni|cii. În pa|ie stă un ou. Toc, toc, coa|ja cra|pă. Un pui|șor gal|ben se ui|tă a|fa|ră. A|na și bu|ni|ca zâm|besc.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_ridichea_uriasa_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Ridichea uriașă",
+      "body": "Bunicul are o ridiche uriașă. Trage și trage, dar ridichea nu iese. Bunica îl trage pe bunicul. Ana o trage pe bunica. Ajută și cățelul, și pisica. Hop, ridichea iese, iar toți râd!",
+      "syllable_body": "Bu|ni|cul a|re o ri|di|che u|ri|a|șă. Tra|ge și tra|ge, dar ri|di|chea nu ie|se. Bu|ni|ca îl tra|ge pe bu|ni|cul. A|na o tra|ge pe bu|ni|ca. A|ju|tă și că|țe|lul, și pi|si|ca. Hop, ri|di|chea ie|se, iar toți râd!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_la_caldura_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "La căldură",
+      "body": "Afară încă plouă. Dar înăuntru e cald și plăcut. Pisoiul cel gri a băut un castron întreg de lapte. Acum stă culcat pe o pătură albastră și moale, cu lăbuțe desenate pe ea. Ana îl mângâie foarte ușor pe cap. Pisoiul închide ochii și toarce. Șoricelul lui de jucărie mai poate aștepta până mâine.",
+      "syllable_body": "A|fa|ră în|că plo|uă. Dar î|nă|un|tru e cald și plă|cut. Pi|so|iul cel gri a bă|ut un cas|tron în|treg de lap|te. A|cum stă cul|cat pe o pă|tu|ră al|bas|tră și moa|le, cu lă|bu|țe de|se|na|te pe ea. A|na îl mân|gâ|ie foar|te u|șor pe cap. Pi|so|iul în|chi|de o|chii și toar|ce. Șo|ri|ce|lul lui de ju|că|ri|e mai poa|te aș|tep|ta pâ|nă mâi|ne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_licuriciul_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Licuriciul care se temea de întuneric",
+      "body": "Licuriciul Luminița se temea de întuneric. În fiecare seară se ascundea sub o frunză mare. Într-o noapte, a auzit un glas subțire. „M-am rătăcit”, a spus un gândăcel. „Nu văd drumul spre casă.” Luminița a vrut să-l ajute. A zburat afară, iar codița ei a început să lumineze. Acum drumul era luminat! Luminița l-a dus pe gândăcel până la ușa lui rotundă. Nu se mai temea de întuneric.",
+      "syllable_body": "Li|cu|ri|ciul Lu|mi|ni|ța se te|mea de în|tu|ne|ric. În fi|e|ca|re sea|ră se as|cun|dea sub o frun|ză ma|re. Într-o noap|te, a a|u|zit un glas sub|ți|re. „M-am ră|tă|cit”, a spus un gân|dă|cel. „Nu văd dru|mul spre ca|să.” Lu|mi|ni|ța a vrut să-l a|ju|te. A zbu|rat a|fa|ră, iar co|di|ța ei a în|ce|put să lu|mi|ne|ze. A|cum dru|mul e|ra lu|mi|nat! Lu|mi|ni|ța l-a dus pe gân|dă|cel pâ|nă la u|șa lui ro|tun|dă. Nu se mai te|mea de în|tu|ne|ric.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_sub_banca_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Pisoiul de sub bancă",
+      "body": "Ana se întorcea de la școală prin ploaie. Chiar în fața casei, a auzit un mieunat subțire. S-a uitat în jur și a găsit sub banca de lemn un pisoi mic și gri. Era ud leoarcă și tremura de frig.\n\n„Săracul de tine”, a șoptit Ana. Și-a scos puloverul albastru și călduros și l-a înfășurat pe pisoi în el, încât doar căpșorul îi mai ieșea afară. Pisoiul s-a uitat la ea cu ochii lui mari și verzi. Nu a încercat să fugă.\n\nAna l-a dus cu grijă pe trepte, până la ușa de la intrare. „Mami!”, a strigat ea. „Uite pe cine am găsit!”",
+      "syllable_body": "A|na se în|tor|cea de la școa|lă prin ploa|ie. Chiar în fa|ța ca|sei, a a|u|zit un mieu|nat sub|ți|re. S-a ui|tat în jur și a gă|sit sub ban|ca de lemn un pi|soi mic și gri. E|ra ud leoar|că și tre|mu|ra de frig.\n\n„Să|ra|cul de ti|ne”, a șop|tit A|na. Și-a scos pu|lo|ve|rul al|bas|tru și căl|du|ros și l-a în|fă|șu|rat pe pi|soi în el, în|cât doar căp|șo|rul îi mai ie|șea a|fa|ră. Pi|so|iul s-a ui|tat la ea cu o|chii lui mari și verzi. Nu a în|cer|cat să fu|gă.\n\nA|na l-a dus cu gri|jă pe trep|te, pâ|nă la u|șa de la in|tra|re. „Mami!”, a stri|gat ea. „Ui|te pe ci|ne am gă|sit!”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_scoica_soptitoare_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Scoica șoptitoare",
+      "body": "Ana a găsit pe plajă o scoică mare și dungată. Tata i-a zis: „Pune-o la ureche.” Ana a făcut așa și a auzit un foșnet ușor, ca niște valuri departe. „Scoica își amintește de mare!”, a strigat ea.\n\nTata a zâmbit. „E un gând frumos”, a spus el. „Dar de fapt, scoica prinde sunetele din jurul tău: vântul, valurile și vocile oamenilor. Sunetele se lovesc de pereții ei și fac foșnetul acela. Îl poți auzi chiar și într-o cană.”\n\nAcasă, Ana a pus o cană la ureche. Tata avea dreptate. Dar noaptea a pus totuși scoica sub pernă, în caz că avea vreun secret să-i spună.",
+      "syllable_body": "A|na a gă|sit pe pla|jă o scoi|că ma|re și dun|ga|tă. Ta|ta i-a zis: „Pu|ne-o la u|re|che.” A|na a fă|cut a|șa și a a|u|zit un foș|net u|șor, ca niș|te va|luri de|par|te. „Scoi|ca își a|min|teș|te de ma|re!”, a stri|gat ea.\n\nTa|ta a zâm|bit. „E un gând fru|mos”, a spus el. „Dar de fapt, scoi|ca prin|de su|ne|te|le din ju|rul tău: vân|tul, va|lu|ri|le și vo|ci|le oa|me|ni|lor. Su|ne|te|le se lo|vesc de pe|re|ții ei și fac foș|ne|tul a|ce|la. Îl poți a|u|zi chiar și într-o ca|nă.”\n\nA|ca|să, A|na a pus o ca|nă la u|re|che. Ta|ta a|vea drep|ta|te. Dar noap|tea a pus to|tuși scoi|ca sub per|nă, în caz că a|vea vreun se|cret să-i spu|nă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_o_prietena_noua_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "O prietenă nouă",
+      "body": "Eram mic, eram gri și eram foarte, foarte ud. Plouase toată ziua, iar eu mă ascundeam sub o bancă de pe stradă. Toată lumea trecea grăbită pe sub umbrele. Nimeni nu mă vedea. Blănița îmi era rece, burtica goală și nu știam încotro să mă duc.\n\nApoi, două cizme negre s-au oprit chiar în fața mea. O fetiță cu o pelerină galbenă s-a ghemuit și s-a uitat sub bancă. „Bună, micuțule”, a spus ea încet. Voiam să fug, dar vocea ei era atât de blândă, încât am rămas. Încet, și-a întins mâinile și m-a ridicat. Pelerina ei era udă, dar înăuntru era cald și îi auzeam inima bătând.\n\nO cheamă Ana. În seara aceea mi-a dat lapte cald și o pătură moale într-un coș. Acum dorm acolo în fiecare noapte, iar când Ana vine de la școală, alerg la ușă s-o întâmpin. Am o casă și am o prietenă.",
+      "syllable_body": "E|ram mic, e|ram gri și e|ram foar|te, foar|te ud. Plo|ua|se toa|tă zi|ua, iar eu mă as|cun|deam sub o ban|că de pe stra|dă. Toa|tă lu|mea tre|cea gră|bi|tă pe sub um|bre|le. Ni|meni nu mă ve|dea. Blă|ni|ța îmi e|ra re|ce, bur|ti|ca goa|lă și nu știam în|co|tro să mă duc.\n\nA|poi, do|uă ciz|me ne|gre s-au o|prit chiar în fa|ța mea. O fe|ti|ță cu o pe|le|ri|nă gal|be|nă s-a ghe|mu|it și s-a ui|tat sub ban|că. „Bu|nă, mi|cu|țu|le”, a spus ea în|cet. Vo|iam să fug, dar vo|cea ei e|ra a|tât de blân|dă, în|cât am ră|mas. În|cet, și-a în|tins mâi|ni|le și m-a ri|di|cat. Pe|le|ri|na ei e|ra u|dă, dar î|nă|un|tru e|ra cald și îi au|zeam i|ni|ma bă|tând.\n\nO chea|mă A|na. În sea|ra a|cee|a mi-a dat lap|te cald și o pă|tu|ră moa|le într-un coș. A|cum dorm a|co|lo în fi|e|ca|re noap|te, iar când A|na vi|ne de la școa|lă, a|lerg la u|șă s-o în|tâm|pin. Am o ca|să și am o prie|te|nă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_alaiul_felinarelor_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Alaiul felinarelor",
+      "body": "Într-o seară răcoroasă de toamnă, toată școala a pornit într-un alai cu felinare de-a lungul râului. Ana ducea un borcan de sticlă împodobit cu stele de hârtie. Frățiorul ei, Andrei, avea un felinar rotund, cu o lună albastră pe el. Înăuntru străluceau luminițe, iar frunzele uscate foșneau sub picioare.\n\nLa jumătatea drumului spre podul vechi, felinarul lui Andrei s-a stins deodată. L-a scuturat, dar lumina nu s-a mai aprins. Bărbia lui Andrei a început să tremure. „Acum nu mai am felinar”, a spus el încet.\n\nAna s-a gândit puțin. Apoi i-a întins borcanul ei cu stele. „Hai să-l ducem pe al meu împreună”, a zis ea. Andrei și-a pus mâna pe băț, lângă a ei, și au mers mai departe unul lângă altul.\n\nCând au ajuns la pod, toți s-au oprit să cânte. Andrei s-a uitat în sus și a rămas cu gura căscată. Deasupra turlei bisericii atârna o lună mare, rotundă și aurie. „Uite, Ana!”, a șoptit el. „Acela e cel mai mare felinar dintre toate!”",
+      "syllable_body": "Într-o sea|ră ră|co|roa|să de toam|nă, toa|tă școa|la a por|nit într-un a|lai cu fe|li|na|re de-a lun|gul râ|u|lui. A|na du|cea un bor|can de sti|clă îm|po|do|bit cu ste|le de hâr|ti|e. Fră|ți|o|rul ei, An|drei, a|vea un fe|li|nar ro|tund, cu o lu|nă al|bas|tră pe el. Î|nă|un|tru stră|lu|ceau lu|mi|ni|țe, iar frun|ze|le us|ca|te foș|neau sub pi|cioa|re.\n\nLa ju|mă|ta|tea dru|mu|lui spre po|dul vechi, fe|li|na|rul lui An|drei s-a stins de|o|da|tă. L-a scu|tu|rat, dar lu|mi|na nu s-a mai a|prins. Băr|bi|a lui An|drei a în|ce|put să tre|mu|re. „A|cum nu mai am fe|li|nar”, a spus el în|cet.\n\nA|na s-a gân|dit pu|țin. A|poi i-a în|tins bor|ca|nul ei cu ste|le. „Hai să-l du|cem pe al meu îm|pre|u|nă”, a zis ea. An|drei și-a pus mâ|na pe băț, lân|gă a ei, și au mers mai de|par|te u|nul lân|gă al|tul.\n\nCând au a|juns la pod, toți s-au o|prit să cân|te. An|drei s-a ui|tat în sus și a ră|mas cu gu|ra căs|ca|tă. Dea|su|pra tur|lei bi|se|ri|cii a|târ|na o lu|nă ma|re, ro|tun|dă și a|u|ri|e. „Ui|te, A|na!”, a șop|tit el. „A|ce|la e cel mai ma|re fe|li|nar din|tre toa|te!”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_vara_la_bunica_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Vara la bunica",
+      "body": "Puișorul care ieșise din ou în șură a primit curând un nume. Ana l-a numit Soare, pentru că era galben ca soarele. Încă din prima zi, Soare a crezut că Ana e mama lui. Oriunde mergea Ana, Soare alerga după ea pe picioarele lui mititele și piuia tare.\n\nO urma prin curte, pe lângă cocoșul mândru de pe gard și pe lângă rațele albe de la iaz. A mers după ea chiar și pe pajiște, unde vacile se uitau mirate în jos la el. Când Ana se așeza pe treaptă să-și mănânce pâinea, Soare se urca pe pantoful ei și adormea. Bunica a râs. „Puii îl urmează pe primul animal pe care îl văd”, i-a explicat ea. „Pentru Soare, acela ai fost tu.”\n\nSăptămânile de vară au zburat. Soare a crescut, iar puful lui galben s-a transformat încet în pene albe. În ultima zi, Ana avea ochii plini de lacrimi. „Soare va fi fericită aici cu celelalte găini”, a spus blând bunica. „Iar la vară te va aștepta.”",
+      "syllable_body": "Pui|șo|rul ca|re ie|și|se din ou în șu|ră a pri|mit cu|rând un nu|me. A|na l-a nu|mit Soa|re, pen|tru că e|ra gal|ben ca soa|re|le. În|că din pri|ma zi, Soa|re a cre|zut că A|na e ma|ma lui. O|ri|un|de mer|gea A|na, Soa|re a|ler|ga du|pă ea pe pi|cioa|re|le lui mi|ti|te|le și piu|ia ta|re.\n\nO ur|ma prin cur|te, pe lân|gă co|co|șul mân|dru de pe gard și pe lân|gă ra|țe|le al|be de la i|az. A mers du|pă ea chiar și pe pa|jiș|te, un|de va|ci|le se ui|tau mi|ra|te în jos la el. Când A|na se a|șe|za pe treap|tă să-și mă|nân|ce pâi|nea, Soa|re se ur|ca pe pan|to|ful ei și a|dor|mea. Bu|ni|ca a râs. „Pu|ii îl ur|mea|ză pe pri|mul a|ni|mal pe ca|re îl văd”, i-a ex|pli|cat ea. „Pen|tru Soa|re, a|ce|la ai fost tu.”\n\nSăp|tă|mâ|ni|le de va|ră au zbu|rat. Soa|re a cres|cut, iar pu|ful lui gal|ben s-a trans|for|mat în|cet în pe|ne al|be. În ul|ti|ma zi, A|na a|vea o|chii plini de la|crimi. „Soa|re va fi fe|ri|ci|tă a|ici cu ce|le|lal|te gă|ini”, a spus blând bu|ni|ca. „Iar la va|ră te va aș|tep|ta.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_numara_stele_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Băiatul care număra stelele",
+      "body": "În ultima seară a vacanței, bunicul a urcat cu Andrei pe scară, pe acoperișul șurii vechi. A venit și cățelul și s-a făcut covrig lângă ei, pe șindrila de lemn încă caldă. Jos, în sat, luminile se stingeau una câte una, iar oile de pe pajiște tăceau.\n\nApoi Andrei s-a uitat în sus. Nu mai văzuse niciodată atâtea stele! În oraș erau doar câteva, dar aici cerul era plin de ele. „Le număr pe toate”, a spus el. „Una, două, trei…” Când a ajuns la o sută doisprezece, a încurcat socoteala. Bunicul a râs încet. „Într-o noapte senină ca asta, departe de luminile orașului, poți vedea câteva mii de stele”, a spus el. „Dar mai sunt multe altele, prea departe pentru ochii noștri. Dunga aceea palidă, ca un nor, este Calea Lactee. Are mai multe stele decât ar putea număra vreodată cineva.”\n\nDeodată, o dâră strălucitoare a trecut pe cer. „O stea căzătoare!”, a strigat Andrei. „Pune-ți o dorință”, a șoptit bunicul. Andrei a închis ochii și și-a dorit să se întoarcă și la vară.",
+      "syllable_body": "În ul|ti|ma sea|ră a va|can|ței, bu|ni|cul a ur|cat cu An|drei pe sca|ră, pe a|co|pe|ri|șul șu|rii vechi. A ve|nit și că|țe|lul și s-a fă|cut co|vrig lân|gă ei, pe șin|dri|la de lemn în|că cal|dă. Jos, în sat, lu|mi|ni|le se stin|geau u|na câ|te u|na, iar o|i|le de pe pa|jiș|te tă|ceau.\n\nA|poi An|drei s-a ui|tat în sus. Nu mai vă|zu|se ni|cio|da|tă a|tâ|tea ste|le! În o|raș e|rau doar câ|te|va, dar a|ici ce|rul e|ra plin de e|le. „Le nu|măr pe toa|te”, a spus el. „U|na, do|uă, trei…” Când a a|juns la o su|tă dois|pre|ze|ce, a în|cur|cat so|co|tea|la. Bu|ni|cul a râs în|cet. „Într-o noap|te se|ni|nă ca as|ta, de|par|te de lu|mi|ni|le o|ra|șu|lui, poți ve|dea câ|te|va mii de ste|le”, a spus el. „Dar mai sunt mul|te al|te|le, prea de|par|te pen|tru o|chii noștri. Dun|ga a|cee|a pa|li|dă, ca un nor, es|te Ca|lea Lac|te|e. A|re mai mul|te ste|le de|cât ar pu|tea nu|mă|ra vreo|da|tă ci|ne|va.”\n\nDe|o|da|tă, o dâ|ră stră|lu|ci|toa|re a tre|cut pe cer. „O stea că|ză|toa|re!”, a stri|gat An|drei. „Pu|ne-ți o do|rin|ță”, a șop|tit bu|ni|cul. An|drei a în|chis o|chii și și-a do|rit să se în|toar|că și la va|ră.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_norisorul_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Norișorul",
+      "body": "Ana are un norișor. E moale și alb și știe să zâmbească. Margaretele de pe deal sunt însetate. Ana ține norișorul deasupra lor. Pic, pic, plouă peste flori. Acum margaretele sunt vesele.",
+      "syllable_body": "A|na a|re un no|ri|șor. E moa|le și alb și ști|e să zâm|beas|că. Mar|ga|re|te|le de pe deal sunt în|se|ta|te. A|na ți|ne no|ri|șo|rul dea|su|pra lor. Pic, pic, plo|uă pes|te flori. A|cum mar|ga|re|te|le sunt ve|se|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_coptul_noaptea_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Surpriza de noapte",
+      "body": "Mâine e ziua mamei. Când afară se face întuneric, Ana și bunica pregătesc o surpriză. Într-un castron mare amestecă făină, lapte, unt și drojdie. Apoi întind aluatul și fac cornulețe mici. Aluatul se odihnește sub un ștergar, iar luna strălucește în fereastră. Dimineața, mirosul de cornulețe calde o trezește pe mama.",
+      "syllable_body": "Mâi|ne e zi|ua ma|mei. Când a|fa|ră se fa|ce în|tu|ne|ric, A|na și bu|ni|ca pre|gă|tesc o sur|pri|ză. Într-un cas|tron ma|re a|mes|te|că făi|nă, lap|te, unt și droj|di|e. A|poi în|tind a|lu|a|tul și fac cor|nu|le|țe mici. A|lu|a|tul se o|dih|neș|te sub un șter|gar, iar lu|na stră|lu|ceș|te în fe|reas|tră. Di|mi|nea|ța, mi|ro|sul de cor|nu|le|țe cal|de o tre|zeș|te pe ma|ma.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_raza_pahar_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "O rază de soare într-un pahar",
+      "body": "Ana pune un pahar cu apă pe pervazul însorit. Uite, pe perete apare o pată de lumină rotundă și strălucitoare! Cum se întâmplă asta? Când lumina soarelui trece prin sticla curbată și prin apă, se frânge. Lumina frântă se adună într-o pată mică și strălucitoare. Dacă Ana mută paharul, se mută și pata de lumină. O lupă funcționează la fel.",
+      "syllable_body": "A|na pu|ne un pa|har cu a|pă pe per|va|zul în|so|rit. Ui|te, pe pe|re|te a|pa|re o pa|tă de lu|mi|nă ro|tun|dă și stră|lu|ci|toa|re! Cum se în|tâm|plă as|ta? Când lu|mi|na soa|re|lui tre|ce prin sti|cla cur|ba|tă și prin a|pă, se frân|ge. Lu|mi|na frân|tă se a|du|nă într-o pa|tă mi|că și stră|lu|ci|toa|re. Da|că A|na mu|tă pa|ha|rul, se mu|tă și pa|ta de lu|mi|nă. O lu|pă func|țio|nea|ză la fel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_macaleandrul_mecanic_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Măcăleandrul mecanic",
+      "body": "În podul bunicului, Andrei a găsit într-o cutie un măcăleandru vechi din metal. Avea pieptul roșu, aripi aurii și o cheiță mică în spate. Dar când Andrei a răsucit cheița, nu s-a întâmplat nimic.\n\n„N-a mai cântat de cincizeci de ani”, a spus bunicul. „Încercăm să-l reparăm?”\n\nAu întins un prosop pe masa din bucătărie. Andrei a deschis o ușiță în coasta păsării. Înăuntru erau zeci de rotițe mici cu dinți, care se potriveau perfect una în alta. Cu o șurubelniță subțire, Andrei a curățat praful și a pus la loc o rotiță îndoită.\n\nApoi a răsucit din nou cheița. Clic, clic, bzzz! Măcăleandrul și-a ridicat capul și a început să cânte. Iar afară, la fereastră, un măcăleandru adevărat i-a răspuns.",
+      "syllable_body": "În po|dul bu|ni|cu|lui, An|drei a gă|sit într-o cu|ti|e un mă|că|lean|dru vechi din me|tal. A|vea piep|tul ro|șu, a|ripi a|u|rii și o chei|ță mi|că în spa|te. Dar când An|drei a ră|su|cit chei|ța, nu s-a în|tâm|plat ni|mic.\n\n„N-a mai cân|tat de cin|ci|zeci de ani”, a spus bu|ni|cul. „În|cer|căm să-l re|pa|răm?”\n\nAu în|tins un pro|sop pe ma|sa din bu|că|tă|ri|e. An|drei a des|chis o u|și|ță în coas|ta pă|să|rii. Î|nă|un|tru e|rau zeci de ro|ti|țe mici cu dinți, ca|re se po|tri|veau per|fect u|na în al|ta. Cu o șu|ru|bel|ni|ță sub|ți|re, An|drei a cu|ră|țat pra|ful și a pus la loc o ro|ti|ță în|doi|tă.\n\nA|poi a ră|su|cit din nou chei|ța. Clic, clic, bzzz! Mă|că|lean|drul și-a ri|di|cat ca|pul și a în|ce|put să cân|te. Iar a|fa|ră, la fe|reas|tră, un mă|că|lean|dru a|de|vă|rat i-a răs|puns.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_ultimul_felinar_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Ultimul felinar",
+      "body": "În seara aceea era sărbătoarea felinarelor, iar Ana și Andrei făcuseră felinare pentru toată familia. Doar unuia îi mai lipsea steaua aurie.\n\nAndrei a uns spatele stelei cu lipici și a apăsat-o pe felinar. Dar cum a lăsat-o, steaua a alunecat și a căzut pe masă. Au mai încercat o dată. Poc, a căzut din nou.\n\n„Hârtia e prea rotundă”, a spus Ana. A tăiat o fâșie subțire de hârtie aurie și a lipit-o peste stea, ca pe un plasture. De data asta, steaua a rămas la locul ei.\n\nAu pus o luminiță înăuntru și au făcut un pas înapoi. Felinarul strălucea roșu, galben, verde și albastru, iar în față lucea steaua aurie. Jos, lângă râu, primele felinare porniseră deja.",
+      "syllable_body": "În sea|ra a|cee|a e|ra săr|bă|toa|rea fe|li|na|re|lor, iar A|na și An|drei fă|cu|se|ră fe|li|na|re pen|tru toa|tă fa|mi|li|a. Doar u|nu|ia îi mai lip|sea steaua a|u|ri|e.\n\nAn|drei a uns spa|te|le ste|lei cu li|pici și a a|pă|sat-o pe fe|li|nar. Dar cum a lă|sat-o, steaua a a|lu|ne|cat și a că|zut pe ma|să. Au mai în|cer|cat o da|tă. Poc, a că|zut din nou.\n\n„Hâr|ti|a e prea ro|tun|dă”, a spus A|na. A tă|iat o fâ|și|e sub|ți|re de hâr|ti|e a|u|ri|e și a li|pit-o pes|te stea, ca pe un plas|tu|re. De da|ta as|ta, steaua a ră|mas la lo|cul ei.\n\nAu pus o lu|mi|ni|ță î|nă|un|tru și au fă|cut un pas î|na|poi. Fe|li|na|rul stră|lu|cea ro|șu, gal|ben, ver|de și al|bas|tru, iar în fa|ță lu|cea steaua a|u|ri|e. Jos, lân|gă râu, pri|me|le fe|li|na|re por|ni|se|ră de|ja.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_gradina_comuna_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Grădina tuturor",
+      "body": "În spatele blocurilor era odinioară un teren gol, plin de buruieni și gunoaie vechi. Primăvara trecută, vecinii au hotărât să-l schimbe. L-au curățat împreună, au construit straturi înălțate din lemn și le-au umplut cu pământ bun. Fiecare familie a primit un strat de care să aibă grijă.\n\nAna a ales roșii, iar frățiorul ei, Andrei, salată. Toată vara și-au udat plantele, au smuls buruienile și le-au privit cum cresc. Bunica Lena de la parter le-a arătat cum se leagă roșiile de araci, ca să nu cadă. Până și Max, câinele auriu al vecinilor, venea să se uite, deși nu avea voie să sape.\n\nAzi e ziua recoltei. Tata duce o ladă cu morcovi, Andrei are brațele pline de salată, iar coșul Anei e plin de roșii și fasole verde. Bunica Lena râde. „Uitați ce poate crește când muncim împreună!” Seara, toți se așază la o masă lungă și împart o salată mare din grădină.",
+      "syllable_body": "În spa|te|le blo|cu|ri|lor e|ra o|di|nioa|ră un te|ren gol, plin de bu|ru|ieni și gu|noa|ie vechi. Pri|mă|va|ra tre|cu|tă, ve|ci|nii au ho|tă|rât să-l schim|be. L-au cu|ră|țat îm|pre|u|nă, au con|stru|it stra|turi î|năl|ța|te din lemn și le-au um|plut cu pă|mânt bun. Fi|e|ca|re fa|mi|li|e a pri|mit un strat de ca|re să ai|bă gri|jă.\n\nA|na a a|les ro|șii, iar fră|ți|o|rul ei, An|drei, sa|la|tă. Toa|tă va|ra și-au u|dat plan|te|le, au smuls bu|ru|ie|ni|le și le-au pri|vit cum cresc. Bu|ni|ca Le|na de la par|ter le-a a|ră|tat cum se lea|gă ro|și|i|le de a|raci, ca să nu ca|dă. Pâ|nă și Max, câi|ne|le au|riu al ve|ci|ni|lor, ve|nea să se ui|te, deși nu a|vea vo|ie să sa|pe.\n\nAzi e zi|ua re|col|tei. Ta|ta du|ce o la|dă cu mor|covi, An|drei a|re bra|țe|le pli|ne de sa|la|tă, iar co|șul A|nei e plin de ro|șii și fa|so|le ver|de. Bu|ni|ca Le|na râ|de. „Ui|tați ce poa|te creș|te când mun|cim îm|pre|u|nă!” Sea|ra, toți se a|șa|ză la o ma|să lun|gă și îm|part o sa|la|tă ma|re din gră|di|nă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_casa_veche_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Casa veche",
+      "body": "Casa cea nouă nu era deloc nouă. Avea peste o sută de ani și de mult timp nu mai locuise nimeni în ea. Curentul încă nu mergea, așa că tata a aprins un felinar vechi, iar Ana l-a ținut de mână când au intrat.\n\nScândurile podelei scârțâiau. Praful dansa în lumina felinarului. În sufragerie, toate mobilele erau ascunse sub cearșafuri albe. „Fantome!”, a chicotit Ana. Tata a ridicat un cearșaf cu un gest larg. Dedesubt era un fotoliu mare și moale, cu model de trandafiri.\n\nLa capătul holului era o ușă îngustă de lemn. Ana a apăsat clanța rece de alamă. Ușa s-a deschis cu un scârțâit lung, iar în spatele ei era o cameră mică, cu o fereastră rotundă. În colț stătea ceva sub un cearșaf. Ana l-a tras jos. Era un căluț-balansoar vechi de lemn, cu o șa roșie și o coamă lungă și albă.\n\n„Tată”, a spus Ana, „cred că asta e camera mea.”",
+      "syllable_body": "Ca|sa cea no|uă nu e|ra de|loc no|uă. A|vea pes|te o su|tă de ani și de mult timp nu mai lo|cui|se ni|meni în ea. Cu|ren|tul în|că nu mer|gea, a|șa că ta|ta a a|prins un fe|li|nar vechi, iar A|na l-a ți|nut de mâ|nă când au in|trat.\n\nScân|du|ri|le po|de|lei scâr|țâiau. Pra|ful dan|sa în lu|mi|na fe|li|na|ru|lui. În su|fra|ge|ri|e, toa|te mo|bi|le|le e|rau as|cun|se sub cear|șa|furi al|be. „Fan|to|me!”, a chi|co|tit A|na. Ta|ta a ri|di|cat un cear|șaf cu un gest larg. De|de|subt e|ra un fo|to|liu ma|re și moa|le, cu mo|del de tran|da|firi.\n\nLa ca|pă|tul ho|lu|lui e|ra o u|șă în|gus|tă de lemn. A|na a a|pă|sat clan|ța re|ce de a|la|mă. U|șa s-a des|chis cu un scâr|țâ|it lung, iar în spa|te|le ei e|ra o ca|me|ră mi|că, cu o fe|reas|tră ro|tun|dă. În colț stă|tea ce|va sub un cear|șaf. A|na l-a tras jos. E|ra un că|luț-ba|lan|soar vechi de lemn, cu o șa ro|și|e și o coa|mă lun|gă și al|bă.\n\n„Ta|tă”, a spus A|na, „cred că as|ta e ca|me|ra mea.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_prima_dimineata_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Prima dimineață",
+      "body": "În prima dimineață în casa veche, Ana s-a trezit devreme. Era frig, iar în casă era foarte liniște. Și-a luat ursulețul și s-a dus să-l caute pe tata. Tata stătea ghemuit lângă fereastra mare din bucătărie și se uita la copacii goi.\n\nAna s-a uitat în jur. Tapetul se dezlipea de pe pereți, podeaua era tocită, iar masa veche se clătina când o atingea. „Tată”, a șoptit ea, „casa asta pare tristă.” Tata a cuprins-o cu brațul. „Casele devin triste când nu locuiește nimeni în ele multă vreme”, a spus el. „Dar acum locuim noi aici. Vom vopsi pereții, vom repara masa și vom planta flori lângă ușă. Ai să vezi.”\n\nChiar atunci, soarele a răsărit deasupra copacilor. Lumina lui a trecut prin paharul cu apă de pe pervaz, iar pe perete a apărut o pată mică și aurie. Tremura și sclipea ca o steluță. „Uite!”, a spus Ana. „Casa ne face cu ochiul.” Tata a râs. Și pentru prima dată, bucătăria veche a părut puțin mai caldă.",
+      "syllable_body": "În pri|ma di|mi|nea|ță în ca|sa ve|che, A|na s-a tre|zit de|vre|me. E|ra frig, iar în ca|să e|ra foar|te li|niș|te. Și-a lu|at ur|su|le|țul și s-a dus să-l cau|te pe ta|ta. Ta|ta stă|tea ghe|mu|it lân|gă fe|reas|tra ma|re din bu|că|tă|ri|e și se ui|ta la co|pa|cii goi.\n\nA|na s-a ui|tat în jur. Ta|pe|tul se dez|li|pea de pe pe|reți, po|deaua e|ra to|ci|tă, iar ma|sa ve|che se clă|ti|na când o a|tin|gea. „Ta|tă”, a șop|tit ea, „ca|sa as|ta pa|re tris|tă.” Ta|ta a cu|prins-o cu bra|țul. „Ca|se|le de|vin tris|te când nu lo|cu|ieș|te ni|meni în e|le mul|tă vre|me”, a spus el. „Dar a|cum lo|cuim noi a|ici. Vom vopsi pe|re|ții, vom re|pa|ra ma|sa și vom plan|ta flori lân|gă u|șă. Ai să vezi.”\n\nChiar a|tunci, soa|re|le a ră|să|rit dea|su|pra co|pa|ci|lor. Lu|mi|na lui a tre|cut prin pa|ha|rul cu a|pă de pe per|vaz, iar pe pe|re|te a a|pă|rut o pa|tă mi|că și a|u|ri|e. Tre|mu|ra și scli|pea ca o ste|lu|ță. „Ui|te!”, a spus A|na. „Ca|sa ne fa|ce cu o|chiul.” Ta|ta a râs. Și pen|tru pri|ma da|tă, bu|că|tă|ri|a ve|che a pă|rut pu|țin mai cal|dă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

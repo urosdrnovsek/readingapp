@@ -852,6 +852,1672 @@
         "syllablesReviewed": false,
         "imageAccuracy": "plausible"
       }
+    },
+    {
+      "id": "stories_papirnati_colnic_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Papirnati čolniček",
+      "body": "Zunaj dežuje. Mia obuje rožnate škornje in obleče rumen dežni plašč. Steče ven do velike luže. Na vodo položi papirnati čolniček. Dežne kaplje padajo nanj. Čolniček plava naprej. Mia se smeje.",
+      "syllable_body": "Zu|naj de|žu|je. Mi|a o|bu|je rož|na|te škor|nje in ob|le|če ru|men dež|ni plašč. Ste|če ven do ve|li|ke lu|že. Na vo|do po|lo|ži pa|pir|na|ti čol|ni|ček. Dež|ne kap|lje pa|da|jo nanj. Čol|ni|ček pla|va na|prej. Mi|a se sme|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_zmaj_v_drevesu_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Zmaj v drevesu",
+      "body": "Mia ima modrega zmaja. Ima rumene trakove in velika krila. Danes piha močan veter. Zmaj leti visoko. Nato se zaplete v veje drevesa! Mia steče k drevesu. »Pridi dol, mali zmaj!« zakliče.",
+      "syllable_body": "Mi|a i|ma mo|dre|ga zma|ja. I|ma ru|me|ne tra|ko|ve in ve|li|ka kri|la. Da|nes pi|ha mo|čan ve|ter. Zmaj le|ti vi|so|ko. Na|to se za|ple|te v ve|je dre|ve|sa! Mi|a ste|če k dre|ve|su. »Pri|di dol, ma|li zmaj!« za|kli|če.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_muc_nahrbtnik_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Muc in nahrbtnik",
+      "body": "Čas je za šolo. Mijin vijolični nahrbtnik že čaka pri vratih. A muc Sivko ima druge načrte. Z glavo se drgne ob nahrbtnik in prede. Mia počepne in se nasmehne. »Ti bi rad, da ostanem doma, kajne?« reče. »Popoldne se vrnem, Sivko. Potem se bova igrala.«",
+      "syllable_body": "Čas je za šo|lo. Mi|jin vi|jo|lič|ni na|hrbt|nik že ča|ka pri vra|tih. A muc Siv|ko i|ma dru|ge na|čr|te. Z gla|vo se drg|ne ob na|hrbt|nik in pre|de. Mi|a po|čep|ne in se na|sme|hne. »Ti bi rad, da o|sta|nem do|ma, kaj|ne?« re|če. »Po|pold|ne se vr|nem, Siv|ko. Po|tem se bo|va i|gra|la.«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_zmaj_z_nasmehom_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Zmaj z nasmehom",
+      "body": "Mia je z očkom naredila zmaja. Moder je in ima nasmejan obraz. Na repu ima majhne modre pentlje. Zdaj je Mia na travniku. Zmaja dvigne visoko in čaka na veter. Že piha! Mia ga spusti in zmaj se začne dvigati proti nebu. Mia se veselo zasmeje.",
+      "syllable_body": "Mi|a je z oč|kom na|re|di|la zma|ja. Mo|der je in i|ma na|sme|jan o|braz. Na re|pu i|ma majh|ne mo|dre pen|tlje. Zdaj je Mi|a na trav|ni|ku. Zma|ja dvi|gne vi|so|ko in ča|ka na ve|ter. Že pi|ha! Mi|a ga spu|sti in zmaj se zač|ne dvi|ga|ti pro|ti ne|bu. Mi|a se ve|se|lo za|sme|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_listek_v_knjigi_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Listek v knjigi",
+      "body": "Mia je knjigo o planetih iz knjižnice prebrala že trikrat. Jutri jo mora vrniti, zato je malo žalostna. Njena muca že spi, Mia pa sedi za mizo ob oknu. Nad hišami sveti polna luna. Mia vzame pisalo in listek modrega papirja. Napisati želi sporočilo za naslednjega bralca. »Dragi bralec,« piše, »ta knjiga je najboljša! Na dvanajsti strani izveš, iz česa so Saturnovi obroči. Ko jo prebereš, poglej Luno. Lep pozdrav, Mia.« Nato listek previdno vstavi med strani.",
+      "syllable_body": "Mi|a je knji|go o pla|ne|tih iz knjiž|ni|ce pre|bra|la že tri|krat. Ju|tri jo mo|ra vr|ni|ti, za|to je ma|lo ža|lost|na. Nje|na mu|ca že spi, Mi|a pa se|di za mi|zo ob o|knu. Nad hi|ša|mi sve|ti pol|na lu|na. Mi|a vza|me pi|sa|lo in li|stek mo|dre|ga pa|pir|ja. Na|pi|sa|ti že|li spo|ro|či|lo za na|sled|nje|ga bral|ca. »Dra|gi bra|lec,« pi|še, »ta knji|ga je naj|bolj|ša! Na dva|naj|sti stra|ni iz|veš, iz če|sa so Sa|tur|no|vi o|bro|či. Ko jo pre|be|reš, po|glej Lu|no. Lep po|zdrav, Mi|a.« Na|to li|stek pre|vid|no vsta|vi med stra|ni.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_dedek_na_pomoc_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Dedek na pomoč",
+      "body": "Mia je spuščala svojega zmaja, ko ji je vrvica zdrsnila iz roke. Veter je zmaja odnesel čez travnik in obtičal je visoko v krošnji drevesa. Mia je stekla po dedka. Dedek je visok, a zmaj je bil še višje. Dedek je stopil na prste in iztegnil roke. Mia je zadržala dih. Previdno je izvlekel rumeni trak iz vej. »Izvoli, tvoj zmaj,« je rekel z nasmehom. »Naslednjič si vrvico ovij okoli roke.« Mia je pokimala in objela svojega zmaja.",
+      "syllable_body": "Mi|a je spuš|ča|la svo|je|ga zma|ja, ko ji je vr|vi|ca zdr|sni|la iz ro|ke. Ve|ter je zma|ja od|ne|sel čez trav|nik in ob|ti|čal je vi|so|ko v kroš|nji dre|ve|sa. Mi|a je ste|kla po ded|ka. De|dek je vi|sok, a zmaj je bil še viš|je. De|dek je sto|pil na pr|ste in iz|teg|nil ro|ke. Mi|a je za|dr|ža|la dih. Pre|vid|no je iz|vle|kel ru|me|ni trak iz vej. »Iz|vo|li, tvoj zmaj,« je re|kel z na|sme|hom. »Na|sled|njič si vr|vi|co o|vij o|ko|li ro|ke.« Mi|a je po|ki|ma|la in ob|je|la svo|je|ga zma|ja.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_kosara_za_sosedo_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Košara za gospo Rozo",
+      "body": "To jesen je bila stara jablana na Mijinem vrtu polna sadja. Na njej so rasla rdeča in rumena jabolka, veliko več, kot jih je družina lahko pojedla. »Gospa Roza iz sosednje hiše ima zelo rada jabolka,« je rekla mama, »a na lestev ne more več splezati.« In Mia je dobila zamisel.\n\nIzbrala je najlepša jabolka in jih zložila v košaro na rdeče-bel prtiček. Nato je utrgala še nekaj vejic mete, ker so tako sveže dišale. S košaro v obeh rokah je odšla do sosednje hiše in pozvonila.\n\nKo je gospa Roza odprla vrata, si je položila roke na srce. »Je to res zame?« je vprašala. Izza njenega predpasnika je pokukal siv muc. »Hvala, Mia! Pridi v nedeljo, pa bova skupaj spekli jabolčni zavitek.«",
+      "syllable_body": "To je|sen je bi|la sta|ra ja|bla|na na Mi|ji|nem vr|tu pol|na sad|ja. Na njej so ra|sla rde|ča in ru|me|na ja|bol|ka, ve|li|ko več, kot jih je dru|ži|na lah|ko po|je|dla. »Go|spa Ro|za iz so|sed|nje hi|še i|ma ze|lo ra|da ja|bol|ka,« je re|kla ma|ma, »a na le|stev ne mo|re več sple|za|ti.« In Mi|a je do|bi|la za|mi|sel.\n\nIz|bra|la je naj|lep|ša ja|bol|ka in jih zlo|ži|la v ko|ša|ro na r|de|če-bel pr|ti|ček. Na|to je u|tr|ga|la še ne|kaj ve|jic me|te, ker so ta|ko sve|že di|ša|le. S ko|ša|ro v o|beh ro|kah je od|šla do so|sed|nje hi|še in po|zvo|ni|la.\n\nKo je go|spa Ro|za od|pr|la vra|ta, si je po|lo|ži|la ro|ke na sr|ce. »Je to res za|me?« je vpra|ša|la. Iz|za nje|ne|ga pred|pa|sni|ka je po|ku|kal siv muc. »Hva|la, Mi|a! Pri|di v ne|de|ljo, pa bo|va sku|paj spe|kli ja|bolč|ni za|vi|tek.«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_babicina_skrinja_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Babičina skrinja z razglednicami",
+      "body": "Vsako poletje je Tim preživel teden dni pri babici v njeni hišici ob morju. Zadnje popoldne je babica s police vzela staro leseno skrinjo. Imela je medeninasto ključavnico, babica pa jo je odklenila z drobnim ključkom, ki ga je nosila na traku okoli vratu.\n\nSkrinja je bila polna razglednic. Nekatere so bile že stare in porjavele na robovih. »Iz vsakega kraja, ki sem ga obiskala, sem shranila razglednico,« je rekla babica. Eno je dvignila. Na njej je bilo majhno mesto ob morju z visokim zvonikom in belimi hišami. »To je kraj, kamor sem šla na svoje prvo potovanje. Imela sem dvanajst let in s teto sva tja pluli z ladjo.«\n\nTim si je z rokama podprl brado in poslušal njene zgodbe, dokler ni sonce zašlo. Pred spanjem je babici nekaj obljubil: kamor koli bo šel, ji bo poslal razglednico za skrinjo.",
+      "syllable_body": "Vsa|ko po|le|tje je Tim pre|ži|vel te|den dni pri ba|bi|ci v nje|ni hi|ši|ci ob mor|ju. Zad|nje po|pold|ne je ba|bi|ca s po|li|ce vze|la sta|ro le|se|no skri|njo. I|me|la je me|de|ni|na|sto klju|čav|ni|co, ba|bi|ca pa jo je od|kle|ni|la z drob|nim ključ|kom, ki ga je no|si|la na tra|ku o|ko|li vra|tu.\n\nSkri|nja je bi|la pol|na raz|gled|nic. Ne|ka|te|re so bi|le že sta|re in por|ja|ve|le na ro|bo|vih. »Iz vsa|ke|ga kra|ja, ki sem ga o|bi|ska|la, sem shra|ni|la raz|gled|ni|co,« je re|kla ba|bi|ca. E|no je dvig|ni|la. Na njej je bi|lo maj|hno me|sto ob mor|ju z vi|so|kim zvo|ni|kom in be|li|mi hi|ša|mi. »To je kraj, ka|mor sem šla na svo|je pr|vo po|to|va|nje. I|me|la sem dva|najst let in s te|to sva tja plu|li z lad|jo.«\n\nTim si je z ro|ka|ma pod|prl bra|do in po|slu|šal nje|ne zgod|be, do|kler ni son|ce za|šlo. Pred spa|njem je ba|bi|ci ne|kaj ob|lju|bil: ka|mor ko|li bo šel, ji bo po|slal raz|gled|ni|co za skri|njo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_modri_avtobus_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Modri avtobus",
+      "body": "Učiteljica je učencem dala posebno nalogo: »Ugotovite, kako so ljudje potovali, ko so bili vaši stari starši mladi.« Zato je Tim v soboto obiskal babico.\n\nBabica se je nasmehnila in prinesla svojo staro leseno skrinjo s spomini s potovanj. Na mizo je razgrnila zemljevid in vzela iz skrinje fotografijo svetlo modrega avtobusa ob morju. »Ko sem bila deklica, nismo imeli avtomobila,« je povedala. »Vsako poletje se je moja družina s tem avtobusom peljala na morje. Pot je trajala ves dan, saj se je avtobus ustavil v vsaki vasi. Ljudje so s seboj nosili košare s kruhom in sirom, včasih pa so vsi skupaj zapeli.«\n\nS prstom je po zemljevidu pokazala cesto čez hribe in navzdol do obale. Nato je vzela majhno školjko. »To sem našla na plaži prvo jutro. Hranim jo že več kot šestdeset let.«\n\nV ponedeljek je Tim s fotografijo, zemljevidom in školjko stal pred razredom. Ko je končal, so vsi hoteli izvedeti še več o modrem avtobusu.",
+      "syllable_body": "U|či|te|lji|ca je u|čen|cem da|la po|seb|no na|lo|go: »U|go|to|vi|te, ka|ko so lju|dje po|to|va|li, ko so bi|li va|ši sta|ri star|ši mla|di.« Za|to je Tim v so|bo|to o|bis|kal ba|bi|co.\n\nBa|bi|ca se je na|sme|hni|la in pri|ne|sla svo|jo sta|ro le|se|no skri|njo s spo|mi|ni s po|to|vanj. Na mi|zo je raz|gr|ni|la zem|lje|vid in vze|la iz skri|nje fo|to|gra|fi|jo sve|tlo mo|dre|ga av|to|bu|sa ob mor|ju. »Ko sem bi|la de|kli|ca, ni|smo i|me|li av|to|mo|bi|la,« je po|ve|da|la. »Vsa|ko po|le|tje se je mo|ja dru|ži|na s tem av|to|bu|som pe|lja|la na mor|je. Pot je tra|ja|la ves dan, saj se je av|to|bus u|sta|vil v vsa|ki va|si. Lju|dje so s se|boj no|si|li ko|ša|re s kru|hom in si|rom, vča|sih pa so vsi sku|paj za|pe|li.«\n\nS pr|stom je po zem|lje|vi|du po|ka|za|la ce|sto čez hri|be in nav|zdol do o|ba|le. Na|to je vze|la maj|hno školj|ko. »To sem na|šla na pla|ži pr|vo ju|tro. Hra|nim jo že več kot šest|de|set let.«\n\nV po|ne|de|ljek je Tim s fo|to|gra|fi|jo, zem|lje|vi|dom in školj|ko stal pred raz|re|dom. Ko je kon|čal, so vsi ho|te|li iz|ve|de|ti še več o mo|drem av|to|bu|su.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nad_rumenim_poljem_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Nad rumenim poljem",
+      "body": "Prvo toplo pomladno soboto sta se Mia in njen mlajši bratec Tim s kolesoma odpeljala na konec vasi. Za zadnjimi hišami so bila polja vsa rumena od cvetoče oljne ogrščice. To je bil pravi kraj za njunega novega modrega zmaja.\n\nSprva je šlo vse lepo. Veter je zmaja dvignil visoko in njegov dolgi rumeni rep je plesal po nebu. Potem pa ga je močan sunek vetra potegnil vstran in, preden je Tim lahko kaj storil, je zmaj zgrmel v drevesce ob robu polja.\n\n»Obtičal je!« je zavpil Tim. Zmaj je visel visoko med vejami, ravno tako, da ga nista mogla doseči. Mia se je postavila na prste in ujela konec repa. Tim je nežno upognil vejo, da se zmaj ne bi strgal. Počasi sta ga skupaj osvobodila. Imel je le eno majhno prasko.\n\n»Tokrat pojdiva dlje od dreves,« je rekla Mia. Odšla sta po poti med rumenimi polji in kmalu je zmaj spet letel, višje kot kdaj koli prej. Tim je ponosno držal vrvico.",
+      "syllable_body": "Pr|vo to|plo po|mlad|no so|bo|to sta se Mi|a in njen mlaj|ši bra|tec Tim s ko|le|so|ma od|pe|lja|la na ko|nec va|si. Za zad|nji|mi hi|ša|mi so bi|la po|lja vsa ru|me|na od cve|to|če olj|ne o|grš|či|ce. To je bil pra|vi kraj za nju|ne|ga no|ve|ga mo|dre|ga zma|ja.\n\nSpr|va je šlo vse le|po. Ve|ter je zma|ja dvig|nil vi|so|ko in nje|gov dol|gi ru|me|ni rep je ple|sal po ne|bu. Po|tem pa ga je mo|čan su|nek ve|tra po|teg|nil vstran in, pre|den je Tim lah|ko kaj sto|ril, je zmaj zgr|mel v dre|ves|ce ob ro|bu po|lja.\n\n»Ob|ti|čal je!« je za|vpil Tim. Zmaj je vi|sel vi|so|ko med ve|ja|mi, rav|no ta|ko, da ga ni|sta mo|gla do|se|či. Mi|a se je po|sta|vi|la na pr|ste in u|je|la ko|nec re|pa. Tim je než|no u|po|gnil ve|jo, da se zmaj ne bi str|gal. Po|ča|si sta ga sku|paj o|svo|bo|di|la. I|mel je le e|no maj|hno pra|sko.\n\n»To|krat poj|di|va dlje od dre|ves,« je re|kla Mi|a. Od|šla sta po po|ti med ru|me|ni|mi po|lji in kma|lu je zmaj spet le|tel, viš|je kot kdaj ko|li prej. Tim je po|no|sno dr|žal vr|vi|co.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfini_morje_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Delfini v morju",
+      "body": "Delfini živijo v morju. Hitro plavajo z močnim repom. Delfin lahko skoči visoko iz vode. Pljusk! Delfini dihajo zrak. Zato pogosto priplavajo na površje. Radi plavajo skupaj s prijatelji.",
+      "syllable_body": "Del|fi|ni ži|vi|jo v mor|ju. Hi|tro pla|va|jo z moč|nim re|pom. Del|fin lah|ko sko|či vi|so|ko iz vo|de. Pljusk! Del|fi|ni di|ha|jo zrak. Za|to po|go|sto pri|pla|va|jo na po|vr|šje. Ra|di pla|va|jo sku|paj s pri|ja|te|lji.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_skrita_hobotnica_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Kje je hobotnica?",
+      "body": "Hobotnica živi v morju. Ima osem dolgih lovk. Ta hobotnica se skriva med skalami. Njena koža je videti kot kamni. Mimo priplava riba. Hobotnice sploh ne vidi!",
+      "syllable_body": "Ho|bot|ni|ca ži|vi v mor|ju. I|ma o|sem dol|gih lovk. Ta ho|bot|ni|ca se skri|va med ska|la|mi. Nje|na ko|ža je vi|de|ti kot ka|mni. Mi|mo pri|pla|va ri|ba. Ho|bot|ni|ce sploh ne vi|di!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfinja_jata_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Delfinja jata",
+      "body": "Delfini živijo v skupinah, ki jim pravimo jate. Delfini iz jate skupaj plavajo, lovijo in se igrajo. Poglej, kako skačejo in pljuskajo! Pod vodo se dva delfina dotikata. Delfini se radi drgnejo drug ob drugega, da ostanejo dobri prijatelji. Delfini niso ribe. Dihajo zrak, zato morajo vedno znova priplavati na površje.",
+      "syllable_body": "Del|fi|ni ži|vi|jo v sku|pi|nah, ki jim pra|vi|mo ja|te. Del|fi|ni iz ja|te sku|paj pla|va|jo, lo|vi|jo in se i|gra|jo. Po|glej, ka|ko ska|če|jo in plju|ska|jo! Pod vo|do se dva del|fi|na do|ti|ka|ta. Del|fi|ni se ra|di drg|ne|jo drug ob dru|ge|ga, da o|sta|ne|jo do|bri pri|ja|te|lji. Del|fi|ni ni|so ri|be. Di|ha|jo zrak, za|to mo|ra|jo ved|no zno|va pri|pla|va|ti na po|vr|šje.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hobotnica_lovke_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Osem spretnih lovk",
+      "body": "Hobotnica ima osem lovk. Na vsaki lovki je veliko okroglih priseskov. S priseski se lahko trdno oprime. Z njimi pobere školjko ali jo odpre. Priseski lahko celo okušajo! Ko se hobotnica dotakne raka, takoj ve, da je to hrana. Takrat mora rak hitro zbežati.",
+      "syllable_body": "Ho|bot|ni|ca i|ma o|sem lovk. Na vsa|ki lov|ki je ve|li|ko o|kro|glih pri|se|skov. S pri|se|ski se lah|ko trd|no o|pri|me. Z nji|mi po|be|re školj|ko a|li jo od|pre. Pri|se|ski lah|ko ce|lo o|ku|ša|jo! Ko se ho|bot|ni|ca do|ta|kne ra|ka, ta|koj ve, da je to hra|na. Ta|krat mo|ra rak hi|tro zbe|ža|ti.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_mladi_delfin_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Mladi delfin se uči loviti",
+      "body": "Delfinov mladič pije materino mleko in več let ostane blizu nje. Od mame se nauči, kako najti hrano.\n\nDelfini lovijo s pomočjo zvoka. Delfin oddaja hitre klikajoče zvoke. Ti potujejo skozi vodo in se odbijejo od rib, skal in drugih stvari. Delfin posluša odmeve. Iz njih izve, kje so ribe, kako velike so in v katero smer plavajo. Tako najde hrano celo v temni ali kalni vodi. Z zvokom lahko odkrije celo ribo, ki se je zakopala v pesek.",
+      "syllable_body": "Del|fi|nov mla|dič pi|je ma|te|ri|no mle|ko in več let o|sta|ne bli|zu nje. Od ma|me se na|u|či, ka|ko naj|ti hra|no.\n\nDel|fi|ni lo|vi|jo s po|moč|jo zvo|ka. Del|fin od|da|ja hi|tre kli|ka|jo|če zvo|ke. Ti po|tu|je|jo sko|zi vo|do in se od|bi|je|jo od rib, skal in dru|gih stva|ri. Del|fin po|slu|ša od|me|ve. Iz njih iz|ve, kje so ri|be, ka|ko ve|li|ke so in v ka|te|ro smer pla|va|jo. Ta|ko naj|de hra|no ce|lo v tem|ni a|li kal|ni vo|di. Z zvo|kom lah|ko od|kri|je ce|lo ri|bo, ki se je za|ko|pa|la v pe|sek.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_kameleon_jezik_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Kameleonov dolgi jezik",
+      "body": "Kameleon čisto pri miru sedi na veji. Z nogami se drži zanjo, rep pa je ovil okoli lesa. Njegove oči so posebne. Vsako oko se lahko premika samo zase, zato lahko kameleon z enim očesom gleda naprej, z drugim pa nazaj. Skoraj vse okoli sebe vidi, ne da bi obrnil glavo.\n\nNenadoma se približa muha. Obe očesi se obrneta proti njej. Nato kameleon iztegne svoj dolgi, lepljivi jezik. V manj kot sekundi je muha ujeta! Kameleonov jezik je lahko daljši od vsega njegovega telesa.",
+      "syllable_body": "Ka|me|le|on či|sto pri mi|ru se|di na ve|ji. Z no|ga|mi se dr|ži za|njo, rep pa je o|vil o|ko|li le|sa. Nje|go|ve o|či so po|seb|ne. Vsa|ko o|ko se lah|ko pre|mi|ka sa|mo za|se, za|to lah|ko ka|me|le|on z e|nim o|če|som gle|da na|prej, z dru|gim pa na|zaj. Sko|raj vse o|ko|li se|be vi|di, ne da bi o|br|nil gla|vo.\n\nNe|na|do|ma se pri|bli|ža mu|ha. O|be o|če|si se o|br|ne|ta pro|ti njej. Na|to ka|me|le|on iz|teg|ne svoj dol|gi, lep|lji|vi je|zik. V manj kot se|kun|di je mu|ha u|je|ta! Ka|me|le|o|nov je|zik je lah|ko dalj|ši od vse|ga nje|go|ve|ga te|le|sa.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfin_dihanje_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Dihanje skozi vrh glave",
+      "body": "Delfin diha skozi dihalno odprtino na vrhu glave. Ko priplava na površje, z glasnim puhom izdihne star zrak. Včasih je videti majhen vodni curek. Nato hitro vdihne svež zrak in odprtino tesno zapre, preden se spet potopi. Delfin lahko zadrži dih več minut. Ko se mladič rodi, ga mama takoj potisne na površje, da prvič vdihne.\n\nKako pa delfin spi, če mora ves čas dihati? Naenkrat počiva le ena polovica njegovih možganov. Druga polovica ostane budna, zato delfin počasi plava in še vedno priplava po zrak.\n\nPod vodo delfin išče hrano s pomočjo zvoka. Oddaja klike in posluša odmeve, ki se vračajo. Pred njim ne uide niti riba, ki se skriva za skalo!",
+      "syllable_body": "Del|fin di|ha sko|zi di|hal|no od|pr|ti|no na vr|hu gla|ve. Ko pri|pla|va na po|vr|šje, z gla|snim pu|hom iz|dih|ne star zrak. Vča|sih je vi|de|ti maj|hen vod|ni cu|rek. Na|to hi|tro vdih|ne svež zrak in od|pr|ti|no te|sno za|pre, pre|den se spet po|to|pi. Del|fin lah|ko za|dr|ži dih več mi|nut. Ko se mla|dič ro|di, ga ma|ma ta|koj po|ti|sne na po|vr|šje, da pr|vič vdih|ne.\n\nKa|ko pa del|fin spi, če mo|ra ves čas di|ha|ti? Na|en|krat po|či|va le e|na po|lo|vi|ca nje|go|vih mož|ga|nov. Dru|ga po|lo|vi|ca o|sta|ne bud|na, za|to del|fin po|ča|si pla|va in še ved|no pri|pla|va po zrak.\n\nPod vo|do del|fin iš|če hra|no s po|moč|jo zvo|ka. Od|da|ja kli|ke in po|slu|ša od|me|ve, ki se vra|ča|jo. Pred njim ne u|i|de ni|ti ri|ba, ki se skri|va za ska|lo!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hobotnica_dom_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Hobotnica doma",
+      "body": "Hobotnica potrebuje varen dom. Poišče votlino med skalami ali luknjo pod kamnom in si v njej uredi brlog. Nekatere hobotnice pred vhod celo naložijo školjke in kamenčke, kot majhen zid. Pred brlogom pogosto ležijo tudi prazne školjke in oklepi rakov, ki jih je pojedla.\n\nPodnevi hobotnica pogosto počiva v svojem brlogu in z velikimi očmi opazuje okolico. Ko se stemni, gre na lov za raki, kozicami in školjkami. Če se ji lačna riba preveč približa, izbrizga oblak temnega črnila. Medtem ko je riba zmedena, hobotnica hitro odplava. Poganja se tako, da močno izbrizga vodo, skoraj kot raketa.\n\nHobotnica mama izleže jajčeca v brlogu. Več tednov jih varuje, čisti in nanje piha svežo vodo, dokler se ne izležejo drobni mladiči.",
+      "syllable_body": "Ho|bot|ni|ca po|tre|bu|je va|ren dom. Po|iš|če vo|tli|no med ska|la|mi a|li lu|knjo pod kam|nom in si v njej u|re|di br|log. Ne|ka|te|re ho|bot|ni|ce pred vhod ce|lo na|lo|ži|jo školj|ke in ka|men|čke, kot maj|hen zid. Pred br|lo|gom po|go|sto le|ži|jo tu|di pra|zne školj|ke in o|kle|pi ra|kov, ki jih je po|je|dla.\n\nPod|ne|vi ho|bot|ni|ca po|go|sto po|či|va v svo|jem br|lo|gu in z ve|li|ki|mi oč|mi o|pa|zu|je o|ko|li|co. Ko se stem|ni, gre na lov za ra|ki, ko|zi|ca|mi in školj|ka|mi. Če se ji lač|na ri|ba pre|več pri|bli|ža, iz|briz|ga o|blak tem|ne|ga čr|ni|la. Med|tem ko je ri|ba zme|de|na, ho|bot|ni|ca hi|tro od|pla|va. Po|ga|nja se ta|ko, da moč|no iz|briz|ga vo|do, sko|raj kot ra|ke|ta.\n\nHo|bot|ni|ca ma|ma iz|le|že jaj|če|ca v br|lo|gu. Več ted|nov jih va|ru|je, či|sti in na|nje pi|ha sve|žo vo|do, do|kler se ne iz|le|že|jo drob|ni mla|di|či.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_tri_srca_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Osem lovk in tri srca",
+      "body": "Hobotnica je ena najbolj nenavadnih živali v morju. Ima osem lovk in okoli dva tisoč priseskov, s katerimi stvari zgrabi, drži in jih celo okuša. Vsak prisesek lahko premika posebej. Njeno telo je mehko in sploh nima kosti. Trd je le njen kljun, zato se hobotnica lahko splazi skozi vsako režo, ki je večja od kljuna. V njenem telesu so tri srca. Dve poganjata kri skozi škrge, tretje pa po vsem drugem telesu. Njena kri ni rdeča, ampak modra!\n\nHobotnica lahko v manj kot sekundi spremeni barvo kože. Postane rjava, pegasta ali bleda, tako da je podobna pesku in kamnom okoli sebe. Kožo lahko celo nagrbanči, da je videti kot skala, porasla z algami. Hobotnice so tudi zelo pametne. V akvarijih so se naučile odviti pokrov kozarca, da so prišle do raka v njem. Nekatere so ponoči celo pobegnile iz svojega akvarija! Če hobotnica izgubi lovko, ji počasi zraste nova. Večina hobotnic živi le eno ali dve leti. Ko je v nevarnosti, izbrizga oblak črnila in hitro odplava.",
+      "syllable_body": "Ho|bot|ni|ca je e|na naj|bolj ne|na|vad|nih ži|va|li v mor|ju. I|ma o|sem lovk in o|ko|li dva ti|soč pri|se|skov, s ka|te|ri|mi stva|ri zgra|bi, dr|ži in jih ce|lo o|ku|ša. Vsak pri|se|sek lah|ko pre|mi|ka po|se|bej. Nje|no te|lo je meh|ko in sploh ni|ma ko|sti. Trd je le njen kljun, za|to se ho|bot|ni|ca lah|ko spla|zi sko|zi vsa|ko re|žo, ki je več|ja od klju|na. V nje|nem te|le|su so tri sr|ca. Dve po|ga|nja|ta kri sko|zi škr|ge, tre|tje pa po vsem dru|gem te|le|su. Nje|na kri ni rde|ča, am|pak mo|dra!\n\nHo|bot|ni|ca lah|ko v manj kot se|kun|di spre|me|ni bar|vo ko|že. Po|sta|ne rja|va, pe|ga|sta a|li ble|da, ta|ko da je po|dob|na pe|sku in kam|nom o|ko|li se|be. Ko|žo lah|ko ce|lo na|gr|ban|či, da je vi|de|ti kot ska|la, po|ra|sla z al|ga|mi. Ho|bot|ni|ce so tu|di ze|lo pa|met|ne. V ak|va|ri|jih so se na|u|či|le od|vi|ti po|krov ko|zar|ca, da so pri|šle do ra|ka v njem. Ne|ka|te|re so po|no|či ce|lo po|beg|ni|le iz svo|je|ga ak|va|ri|ja! Če ho|bot|ni|ca iz|gu|bi lov|ko, ji po|ča|si zra|ste no|va. Ve|či|na ho|bot|nic ži|vi le e|no a|li dve le|ti. Ko je v ne|var|no|sti, iz|briz|ga o|blak čr|ni|la in hi|tro od|pla|va.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_mormon_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Morski klovn in njegove ribice",
+      "body": "Morski klovn je majhna morska ptica s črnim hrbtom, belim trebuhom in živo oranžnimi nogami. Spomladi in poleti ima velik kljun, progast v oranžni, rumeni in sivi barvi. Prav zaradi tega pisanega kljuna mu pravimo morski klovn. Pozimi zunanji, barviti del kljuna odpade, kljun pa postane manjši in bolj bled.\n\nMorski klovni večino leta preživijo daleč na odprtem morju. Spomladi se vrnejo na skalnate otoke na severu, na primer na Islandiji in Norveškem. Tam si par v travnatih tleh izkoplje rov in vanj izleže eno samo jajce. Mnogi se vsako leto vrnejo v isti rov, pogosto z istim partnerjem. Ko se mladič izvali, mu oba starša lovita ribe. Pod vodo morski klovn plava s pomočjo kril, kot bi letel. V kljunu lahko hkrati prinese deset ali še več majhnih rib. Ko mladič odraste, sam ponoči odleti na morje.",
+      "syllable_body": "Mor|ski klovn je majh|na mors|ka pti|ca s čr|nim hrb|tom, be|lim tre|bu|hom in ži|vo o|ranž|ni|mi no|ga|mi. Spo|mla|di in po|le|ti i|ma ve|lik kljun, pro|gast v o|ranž|ni, ru|me|ni in si|vi bar|vi. Prav za|ra|di te|ga pi|sa|ne|ga klju|na mu pra|vi|mo mor|ski klovn. Po|zi|mi zu|na|nji, bar|vi|ti del klju|na od|pa|de, kljun pa po|sta|ne manj|ši in bolj bled.\n\nMor|ski klov|ni ve|či|no le|ta pre|ži|vi|jo da|leč na od|pr|tem mor|ju. Spo|mla|di se vr|ne|jo na skal|na|te o|to|ke na se|ve|ru, na pri|mer na I|slan|di|ji in Nor|ve|škem. Tam si par v trav|na|tih tleh iz|kop|lje rov in vanj iz|le|že e|no sa|mo jaj|ce. Mno|gi se vsa|ko le|to vr|ne|jo v i|sti rov, po|go|sto z i|stim part|ner|jem. Ko se mla|dič iz|va|li, mu o|ba star|ša lo|vi|ta ri|be. Pod vo|do mor|ski klovn pla|va s po|moč|jo kril, kot bi le|tel. V klju|nu lah|ko hkra|ti pri|ne|se de|set a|li še več maj|hnih rib. Ko mla|dič o|dra|ste, sam po|no|či od|le|ti na mor|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jez_ponoci_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Jež ponoči",
+      "body": "Na vrtu je noč. Na nebu sveti luna. Jež se zbudi in gre iskat hrano. Z nosom povoha tla. Tukaj je hrošč! Tam pa je deževnik. Drugi jež še vedno spi.",
+      "syllable_body": "Na vr|tu je noč. Na ne|bu sve|ti lu|na. Jež se zbu|di in gre is|kat hra|no. Z no|som po|vo|ha tla. Tu|kaj je hrošč! Tam pa je de|žev|nik. Dru|gi jež še ved|no spi.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_lisica_deblo_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Lisica na deblu",
+      "body": "Lisica hodi po podrtem deblu. Ima dolg, košat rep z belo konico. Z velikimi ušesi sliši vsak šum. Pozimi lisica spi v snegu. S toplim repom si pokrije smrček.",
+      "syllable_body": "Li|si|ca ho|di po po|dr|tem de|blu. I|ma dolg, ko|šat rep z be|lo ko|ni|co. Z ve|li|ki|mi u|še|si sli|ši vsak šum. Po|zi|mi li|si|ca spi v sne|gu. S to|plim re|pom si po|kri|je smr|ček.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jez_klobcic_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Jež se zvije v klobčič",
+      "body": "Neke noči jež išče polže. Kar naenkrat se prikaže lisica. Jež se prestraši in se zvije v klobčič. Zdaj se vidijo samo njegove ostre bodice. Lisica klobčič povoha in ga dregne s tačko. Av, to pa boli! Lisica obupa in odide. Kmalu jež pokuka iz klobčiča in se vrne k svojim polžem.",
+      "syllable_body": "Ne|ke no|či jež iš|če pol|že. Kar na|en|krat se pri|ka|že li|si|ca. Jež se pre|stra|ši in se zvi|je v klob|čič. Zdaj se vi|di|jo sa|mo nje|go|ve o|stre bo|di|ce. Li|si|ca klob|čič po|vo|ha in ga dreg|ne s tač|ko. Av, to pa bo|li! Li|si|ca o|bu|pa in o|di|de. Kma|lu jež po|ku|ka iz klob|či|ča in se vr|ne k svo|jim pol|žem.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_lisicji_rep_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Lisica in njen rep",
+      "body": "Lisičji rep je dolg in košat, na koncu pa ima belo konico. Lahko je dolg kot tvoja roka! Ko lisica teče in skače, ji rep pomaga ohraniti ravnotežje. Z repom lisice tudi drugim lisicam pokažejo, kako se počutijo. Ob mrzlih dneh se lisica zvije v klobčič in si z mehkim repom pokrije smrček.",
+      "syllable_body": "Li|sič|ji rep je dolg in ko|šat, na kon|cu pa i|ma be|lo ko|ni|co. Lah|ko je dolg kot tvo|ja ro|ka! Ko li|si|ca te|če in ska|če, ji rep po|ma|ga o|hra|ni|ti rav|no|tež|je. Z re|pom li|si|ce tu|di dru|gim li|si|cam po|ka|že|jo, ka|ko se po|ču|ti|jo. Ob mrz|lih dneh se li|si|ca zvi|je v klob|čič in si z meh|kim re|pom po|kri|je smr|ček.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jez_prijatelj_vrta_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Prijatelj vrta",
+      "body": "Mia in Tim zvečer pogosto vidita ježa na svojem vrtu. Brska pod grmovjem in je polže, deževnike in hrošče. Mama pravi, da je jež pravi prijatelj vrta, ker poje polže, preden bi ti pojedli solato.\n\nOtroka si želita, da bi jež ostal pri njih. Na dnu ograje naredita majhno odprtino, da lahko jež hodi z vrta na vrt. V mirnem kotu zložita kup listja in vej. Tam bo jež lahko prespal zimo. Pripravita mu tudi plitvo posodico z vodo. Mleka ježu nikoli ne dajemo, ker mu škodi.",
+      "syllable_body": "Mi|a in Tim zve|čer po|go|sto vi|di|ta je|ža na svo|jem vr|tu. Brs|ka pod gr|mov|jem in je pol|že, de|žev|ni|ke in hroš|če. Ma|ma pra|vi, da je jež pra|vi pri|ja|telj vr|ta, ker po|je pol|že, pre|den bi ti po|jed|li so|la|to.\n\nO|tro|ka si že|li|ta, da bi jež o|stal pri njih. Na dnu o|gra|je na|re|di|ta maj|hno od|pr|ti|no, da lah|ko jež ho|di z vr|ta na vrt. V mir|nem ko|tu zlo|ži|ta kup list|ja in vej. Tam bo jež lah|ko pre|spal zi|mo. Pri|pra|vi|ta mu tu|di pli|tvo po|so|di|co z vo|do. Mle|ka je|žu ni|ko|li ne da|je|mo, ker mu ško|di.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_lisica_lov_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Lisica gre na lov",
+      "body": "Ko sonce zaide, lisica zapusti brlog in se odpravi čez travnik. V vasi se prižigajo luči, lisica pa ostaja blizu gozda. Hodi počasi in tiho. Nenadoma obstane in prisluhne. Sliši miš, ki šumi v travi.\n\nLisica se potuhne. Nato visoko skoči in s sprednjimi tačkami pristane naravnost na miši. Tako lahko lisice ujamejo miši celo pod snegom. Lisica pa ne je samo mesa. Na poti domov se posladka še z nekaj sočnimi borovnicami.",
+      "syllable_body": "Ko son|ce za|i|de, li|si|ca za|pu|sti br|log in se od|pra|vi čez trav|nik. V va|si se pri|ži|ga|jo lu|či, li|si|ca pa o|sta|ja bli|zu go|zda. Ho|di po|ča|si in ti|ho. Ne|na|do|ma ob|sta|ne in pri|sluh|ne. Sli|ši miš, ki šu|mi v tra|vi.\n\nLi|si|ca se po|tuh|ne. Na|to vi|so|ko sko|či in s spred|nji|mi tač|ka|mi pri|sta|ne na|rav|nost na mi|ši. Ta|ko lah|ko li|si|ce u|ja|me|jo mi|ši ce|lo pod sne|gom. Li|si|ca pa ne je sa|mo me|sa. Na po|ti do|mov se po|slad|ka še z ne|kaj soč|ni|mi bo|rov|ni|ca|mi.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jez_nocni_popotnik_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Nočni popotnik",
+      "body": "Jež je pravi nočni popotnik. Medtem ko mi spimo, lahko prehodi kilometer ali dva in hodi z vrta na vrt, da najde hrano. To je dolga pot za žival s tako kratkimi nogami!\n\nJež ne vidi prav dobro, ima pa odličen nos in zelo dober sluh. Zavoha hrošča, ki se skriva pod listjem, ali deževnika globoko v zemlji. Med iskanjem hrane tako glasno smrka in puha, da ga v temi včasih lahko slišimo.\n\nPoleti ježeva mama v gnezdu iz listja in trave skoti mladiče. Navadno jih je štiri ali pet. Rodijo se z mehkimi belimi bodicami, zato mame ne ranijo. Kmalu jim zrastejo temnejše in trše bodice. Ko so mladiči stari približno mesec dni, gredo z mamo prvič na nočni sprehod.",
+      "syllable_body": "Jež je pra|vi noč|ni po|pot|nik. Med|tem ko mi spi|mo, lah|ko pre|ho|di ki|lo|me|ter a|li dva in ho|di z vr|ta na vrt, da naj|de hra|no. To je dol|ga pot za ži|val s ta|ko krat|ki|mi no|ga|mi!\n\nJež ne vi|di prav do|bro, i|ma pa od|li|čen nos in ze|lo do|ber sluh. Za|vo|ha hroš|ča, ki se skri|va pod list|jem, a|li de|žev|ni|ka glo|bo|ko v zem|lji. Med is|ka|njem hra|ne ta|ko gla|sno smr|ka in pu|ha, da ga v te|mi vča|sih lah|ko sli|ši|mo.\n\nPo|le|ti je|že|va ma|ma v gnez|du iz list|ja in tra|ve sko|ti mla|di|če. Na|vad|no jih je šti|ri a|li pet. Ro|di|jo se z meh|ki|mi be|li|mi bo|di|ca|mi, za|to ma|me ne ra|ni|jo. Kma|lu jim zra|ste|jo tem|nej|še in tr|še bo|di|ce. Ko so mla|di|či sta|ri pri|bliž|no me|sec dni, gre|do z ma|mo pr|vič na noč|ni spre|hod.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_lisica_povsod_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Lisica povsod najde dom",
+      "body": "Lisica živi na več krajih kot katera koli druga divja zver na Zemlji. Najdemo jo v gozdovih in na poljih, visoko v gorah, na mrzlih severnih obalah in v vročih, suhih deželah. Nekatere lisice živijo celo v velikih mestih, med hišami, v parkih in ob železniških progah.\n\nKako lahko ena žival živi na toliko različnih krajih? Odgovor je preprost: lisica je skoraj vse. Lovi miši, zajce in ptice, iz gnezd pa krade jajca. Je tudi hrošče, deževnike, jabolka, češnje in borovnice. V mestu išče ostanke hrane v smetnjakih in na vrtovih.\n\nLisice so tudi pametne in previdne. Mestna lisica se nauči, kdaj so ulice mirne, in pride ven ponoči, ko večina ljudi spi. Kadar najde več hrane, kot je lahko poje, ostanek skrije in se pozneje vrne ponj.",
+      "syllable_body": "Li|si|ca ži|vi na več kra|jih kot ka|te|ra ko|li dru|ga div|ja zver na Zem|lji. Naj|de|mo jo v go|zdo|vih in na po|ljih, vi|so|ko v go|rah, na mrz|lih se|ver|nih o|ba|lah in v vro|čih, su|hih de|že|lah. Ne|ka|te|re li|si|ce ži|vi|jo ce|lo v ve|li|kih me|stih, med hi|ša|mi, v par|kih in ob že|lez|ni|ških pro|gah.\n\nKa|ko lah|ko e|na ži|val ži|vi na to|li|ko raz|lič|nih kra|jih? Od|go|vor je pre|prost: li|si|ca je sko|raj vse. Lo|vi mi|ši, zaj|ce in pti|ce, iz gnezd pa kra|de jaj|ca. Je tu|di hroš|če, de|žev|ni|ke, ja|bol|ka, češ|nje in bo|rov|ni|ce. V me|stu iš|če o|stan|ke hra|ne v smet|nja|kih in na vr|to|vih.\n\nLi|si|ce so tu|di pa|met|ne in pre|vid|ne. Mest|na li|si|ca se na|u|či, kdaj so u|li|ce mir|ne, in pri|de ven po|no|či, ko ve|či|na lju|di spi. Ka|dar naj|de več hra|ne, kot je lah|ko po|je, o|sta|nek skri|je in se po|zne|je vr|ne ponj.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_lisicja_cutila_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Lisičja čutila",
+      "body": "Kako lisica najde hrano celo v temni noči? Pomagajo ji čutila, ki so veliko ostrejša od naših. Najpomembnejša so ušesa. Velika so in jih lahko obrača v različne smeri, malo podobno kot satelitske antene. Lisica sliši cviljenje miši že od daleč. Sliši celo miš, ki praska pod snegom. Takrat pozorno prisluhne, visoko skoči in se z glavo naprej potopi v sneg. Nekateri znanstveniki so opazili, da lisice ujamejo več miši, kadar skočijo proti severovzhodu. Morda čutijo zemeljsko magnetno polje, kot da bi imele v sebi kompas, a tega še nihče ne ve zagotovo.\n\nTudi lisičji nos je odličen. Zavoha miši, ptice, hrošče in sadje pa tudi druge lisice. Lisice z vonjem označijo, kje je njihov dom. Z dolgimi brki lisica v temi otipa pot, njene oči pa dobro vidijo tudi pri zelo šibki svetlobi. Če ponoči posvetiš lisici v oči z baterijsko svetilko, se ji oči zasvetijo.",
+      "syllable_body": "Ka|ko li|si|ca naj|de hra|no ce|lo v tem|ni no|či? Po|ma|ga|jo ji ču|ti|la, ki so ve|li|ko o|strej|ša od na|ših. Naj|po|memb|nej|ša so u|še|sa. Ve|li|ka so in jih lah|ko o|bra|ča v raz|lič|ne sme|ri, ma|lo po|dob|no kot sa|te|lit|ske an|te|ne. Li|si|ca sli|ši cvi|lje|nje mi|ši že od da|leč. Sli|ši ce|lo miš, ki pras|ka pod sne|gom. Ta|krat po|zor|no pri|sluh|ne, vi|so|ko sko|či in se z gla|vo na|prej po|to|pi v sneg. Ne|ka|te|ri znans|tve|ni|ki so o|pa|zi|li, da li|si|ce u|ja|me|jo več mi|ši, ka|dar sko|či|jo pro|ti se|ve|ro|vzho|du. Mor|da ču|ti|jo ze|melj|sko mag|net|no po|lje, kot da bi i|me|le v se|bi kom|pas, a te|ga še nih|če ne ve za|go|to|vo.\n\nTu|di li|sič|ji nos je od|li|čen. Za|vo|ha mi|ši, pti|ce, hroš|če in sad|je pa tu|di dru|ge li|si|ce. Li|si|ce z vo|njem o|zna|či|jo, kje je nji|hov dom. Z dol|gi|mi br|ki li|si|ca v te|mi o|ti|pa pot, nje|ne o|či pa do|bro vi|di|jo tu|di pri ze|lo šib|ki sve|tlo|bi. Če po|no|či po|sve|tiš li|si|ci v o|či z ba|te|rijs|ko sve|til|ko, se ji o|či za|sve|ti|jo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_medvedja_zima_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Dolga medvedja zima",
+      "body": "Zunaj leži globok sneg in reka je napol zamrznjena. V brlogu pod koreninami velikega drevesa pa trdno spijo medvedja mama in njena dva mladiča. Jeseni je medvedka jedla in jedla: borovnice, oreške, jabolka, korenine in vse drugo, kar je našla. Zelo se je zredila, saj pozimi ne bo ničesar jedla ne pila. Njeno telo živi od zaloge maščobe. Srce ji bije veliko počasneje kot poleti, vdihne pa le nekajkrat na minuto. Njeno telo pa ostane dokaj toplo, in če jo kaj zmoti, se lahko zbudi.\n\nMladiča sta se skotila tukaj sredi zime. Sprva sta bila drobcena, slepa in skoraj brez dlake, vsak pa je tehtal manj kot pol kilograma. Medtem ko mama dremlje, pijeta njeno mastno mleko in hitro rasteta. Ko pride pomlad in se sneg začne topiti, družina zapusti brlog. Takrat sta mladiča že dovolj močna, da gresta z mamo v gozd. Rjavi medvedi živijo tudi v slovenskih gozdovih.",
+      "syllable_body": "Zu|naj le|ži glo|bok sneg in re|ka je na|pol za|mrz|nje|na. V br|lo|gu pod ko|re|ni|na|mi ve|li|ke|ga dre|ve|sa pa trd|no spi|jo me|dved|ja ma|ma in nje|na dva mla|di|ča. Je|se|ni je me|dved|ka je|dla in je|dla: bo|rov|ni|ce, o|re|ške, ja|bol|ka, ko|re|ni|ne in vse dru|go, kar je na|šla. Ze|lo se je zre|di|la, saj po|zi|mi ne bo ni|če|sar je|dla ne pi|la. Nje|no te|lo ži|vi od za|lo|ge maš|čo|be. Sr|ce ji bi|je ve|li|ko po|ča|sne|je kot po|le|ti, vdih|ne pa le ne|kaj|krat na mi|nu|to. Nje|no te|lo pa o|sta|ne do|kaj to|plo, in če jo kaj zmo|ti, se lah|ko zbu|di.\n\nMla|di|ča sta se sko|ti|la tu|kaj sre|di zi|me. Spr|va sta bi|la drob|ce|na, sle|pa in sko|raj brez dla|ke, vsak pa je teh|tal manj kot pol ki|lo|gra|ma. Med|tem ko ma|ma drem|lje, pi|je|ta nje|no mast|no mle|ko in hi|tro ra|ste|ta. Ko pri|de po|mlad in se sneg zač|ne to|pi|ti, dru|ži|na za|pu|sti br|log. Ta|krat sta mla|di|ča že do|volj moč|na, da gre|sta z ma|mo v gozd. Rja|vi me|dve|di ži|vi|jo tu|di v slo|ven|skih go|zdo|vih.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_sloncek_mama_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Slonček in mama",
+      "body": "Trije sloni hodijo po suhi travi. Slonček hodi tik ob mami. Mama je velika in ima dolge bele okle. Slonček še nima oklov. Sloni vedno ostanejo skupaj s svojo družino.",
+      "syllable_body": "Tri|je slo|ni ho|di|jo po su|hi tra|vi. Slon|ček ho|di tik ob ma|mi. Ma|ma je ve|li|ka in i|ma dol|ge be|le o|kle. Slon|ček še ni|ma o|klov. Slo|ni ved|no o|sta|ne|jo sku|paj s svo|jo dru|ži|no.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pingvin_skok_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Pingvin skoči v vodo",
+      "body": "Pingvini stojijo na ledu. En pingvin s pljuskom skoči v mrzlo vodo. Pod vodo je zelo hiter. S krili zamahuje kot ptica v zraku. Išče ribe za kosilo.",
+      "syllable_body": "Ping|vi|ni sto|ji|jo na le|du. En ping|vin s pljus|kom sko|či v mr|zlo vo|do. Pod vo|do je ze|lo hi|ter. S kri|li za|ma|hu|je kot pti|ca v zra|ku. Iš|če ri|be za ko|si|lo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_vidra_kamen_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Vidra in njen kamen",
+      "body": "Morska vidra leži na hrbtu sredi morja. Trebuh ji služi kot mizica. Na trebuhu ima ploščat kamen. S školjko udarja ob kamen, dokler lupina ne poči. Potem poje mehko živalco v njej. Pod vsako sprednjo tačko ima vidra žep iz ohlapne kože. V njem hrani svoj najljubši kamen!",
+      "syllable_body": "Mors|ka vi|dra le|ži na hrb|tu sre|di mor|ja. Tre|buh ji slu|ži kot mi|zi|ca. Na tre|bu|hu i|ma ploš|čat ka|men. S školj|ko u|dar|ja ob ka|men, do|kler lu|pi|na ne po|či. Po|tem po|je meh|ko ži|val|co v njej. Pod vsa|ko spred|njo tač|ko i|ma vi|dra žep iz o|hlap|ne ko|že. V njem hra|ni svoj naj|ljub|ši ka|men!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_cebelji_ples_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Čebelji ples",
+      "body": "Čebela je našla cvet, poln sladkega nektarja. Napije se ga, kolikor le more, in odleti domov v panj. Kako pa drugim čebelam pove, kje so cvetovi? To naredi s plesom! Leta v obliki osmice in pri tem miga z zadkom. Tako drugim pokaže pot. Kmalu že veliko čebel leti proti travniku.",
+      "syllable_body": "Če|be|la je na|šla cvet, poln slad|ke|ga nek|tar|ja. Na|pi|je se ga, ko|li|kor le mo|re, in od|le|ti do|mov v panj. Ka|ko pa dru|gim če|be|lam po|ve, kje so cve|to|vi? To na|re|di s ple|som! Le|ta v o|bli|ki o|smi|ce in pri tem mi|ga z zad|kom. Ta|ko dru|gim po|ka|že pot. Kma|lu že ve|li|ko če|bel le|ti pro|ti trav|ni|ku.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_mravlje_mocne_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Majhne, a močne",
+      "body": "Mravlje so drobne, a zelo močne. Mravlja lahko nese list, ki je veliko večji od nje. Mravlje živijo skupaj v mravljišču. V njem je veliko sobic. V eni sobici mravlje skrbijo za jajčeca. V drugi shranjujejo semena in hrano. Vsaka mravlja ima svoje delo in vse delajo skupaj.",
+      "syllable_body": "Mrav|lje so drob|ne, a ze|lo moč|ne. Mrav|lja lah|ko ne|se list, ki je ve|li|ko več|ji od nje. Mrav|lje ži|vi|jo sku|paj v mrav|ljiš|ču. V njem je ve|li|ko so|bic. V e|ni so|bi|ci mrav|lje skr|bi|jo za jaj|če|ca. V dru|gi shra|nju|je|jo se|me|na in hra|no. Vsa|ka mrav|lja i|ma svo|je de|lo in vse de|la|jo sku|paj.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_sova_lov_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Sova na lovu",
+      "body": "V gozdu je noč. Sova prileti iz dupline v starem drevesu. Sede na vejo in posluša. V listju šumi miš! Sova razpre krila in se spusti proti njej. Toda miš je hitra. Ravno pravi čas smukne v luknjo pod koreninami. Sova odleti nazaj na vejo. Počakala bo na novo priložnost.",
+      "syllable_body": "V go|zdu je noč. So|va pri|le|ti iz du|pli|ne v sta|rem dre|ve|su. Se|de na ve|jo in po|slu|ša. V list|ju šu|mi miš! So|va raz|pre kri|la in se spu|sti pro|ti njej. To|da miš je hi|tra. Rav|no pra|vi čas smu|kne v lu|knjo pod ko|re|ni|na|mi. So|va od|le|ti na|zaj na ve|jo. Po|ča|ka|la bo na no|vo pri|lož|nost.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_mravlje_vrtnarke_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Mravlje vrtnarke",
+      "body": "V toplih gozdovih Srednje in Južne Amerike živijo posebne mravlje. Z ostrimi čeljustmi izrezujejo koščke listov. Nato jih v dolgi vrsti nesejo domov in jih držijo visoko kot majhne zelene zastavice.\n\nToda mravlje listov ne jedo. Globoko pod zemljo jih prežvečijo v mehko kašo. Na tej kaši zraste bela gliva, ki je mravljam hrana. Te mravlje so torej prave vrtnarke! Na listih se pogosto peljejo drobne mravljice. Nosače varujejo pred mušicami, ki bi rade nanje odložile jajčeca.",
+      "syllable_body": "V to|plih go|zdo|vih Sred|nje in Juž|ne A|me|ri|ke ži|vi|jo po|seb|ne mrav|lje. Z o|stri|mi če|ljust|mi iz|re|zu|je|jo košč|ke li|stov. Na|to jih v dol|gi vr|sti ne|se|jo do|mov in jih dr|ži|jo vi|so|ko kot majh|ne ze|le|ne za|sta|vi|ce.\n\nTo|da mrav|lje li|stov ne je|do. Glo|bo|ko pod zem|ljo jih pre|žve|či|jo v meh|ko ka|šo. Na tej ka|ši zra|ste be|la gli|va, ki je mrav|ljam hra|na. Te mrav|lje so to|rej pra|ve vrt|nar|ke! Na li|stih se po|go|sto pe|lje|jo drob|ne mrav|lji|ce. No|sa|če va|ru|je|jo pred mu|ši|ca|mi, ki bi ra|de na|nje od|lo|ži|le jaj|če|ca.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_tiha_sova_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Tiha pegasta sova",
+      "body": "Pegasta sova lovi ponoči, ko je skoraj popolnoma temno. Njen okrogel, ploščat obraz ima obliko srca. Obraz deluje kot lijak: ujame tudi najtišje zvoke in jih usmeri proti ušesom. Zato sova sliši miš, ki se premika v travi.\n\nNjena peresa imajo mehke, resaste robove, zato leti brez šuma. Miš je ne sliši, ko se približuje. Sova ne more premikati oči. Namesto tega obrne vso glavo. Obrne jo lahko tako daleč, da pogleda za svoj hrbet.",
+      "syllable_body": "Pe|ga|sta so|va lo|vi po|no|či, ko je sko|raj po|pol|no|ma tem|no. Njen o|kro|gel, ploš|čat o|braz i|ma o|bli|ko sr|ca. O|braz de|lu|je kot li|jak: u|ja|me tu|di naj|ti|šje zvo|ke in jih u|sme|ri pro|ti u|še|som. Za|to so|va sli|ši miš, ki se pre|mi|ka v tra|vi.\n\nNje|na pe|re|sa i|ma|jo meh|ke, re|sa|ste ro|bo|ve, za|to le|ti brez šu|ma. Miš je ne sli|ši, ko se pri|bli|žu|je. So|va ne mo|re pre|mi|ka|ti o|či. Na|me|sto te|ga o|br|ne vso gla|vo. O|br|ne jo lah|ko ta|ko da|leč, da po|gle|da za svoj hr|bet.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_sloncek_rilec_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Slonček se uči uporabljati rilec",
+      "body": "Slonček ima rilec že od rojstva, vendar sprva sploh ne ve, kaj naj z njim počne. Rilec mu bingla sem in tja. Včasih se slonček spotakne obenj, včasih pa ga sesa, tako kot dojenček sesa palec.\n\nDa bi se napil, mlad slonček poklekne ob vodi in pije z usti. Počasi opazuje odrasle slone in jih posnema. Vadi, kako pobrati palico, populiti travo in brizgati vodo. Mine veliko mesecev, preden zna slonček dobro uporabljati rilec.\n\nRilec odraslega slona je neverjetno močan in spreten. Vanj gre približno osem litrov vode, z njim lahko odlomi vejo ali pobere en sam list. Sloni se z rilcem tudi objemajo. Kadar se slonček prestraši, ga mama ovije z rilcem.",
+      "syllable_body": "Slon|ček i|ma ri|lec že od roj|stva, ven|dar spr|va sploh ne ve, kaj naj z njim poč|ne. Ri|lec mu bin|gla sem in tja. Vča|sih se slon|ček spo|ta|kne o|benj, vča|sih pa ga se|sa, ta|ko kot do|jen|ček se|sa pa|lec.\n\nDa bi se na|pil, mlad slon|ček po|kle|kne ob vo|di in pi|je z u|sti. Po|ča|si o|pa|zu|je od|ra|sle slo|ne in jih po|sne|ma. Va|di, ka|ko po|bra|ti pa|li|co, po|pu|li|ti tra|vo in briz|ga|ti vo|do. Mi|ne ve|li|ko me|se|cev, pre|den zna slon|ček do|bro u|po|rab|lja|ti ri|lec.\n\nRi|lec o|dra|sle|ga slo|na je ne|ver|jet|no mo|čan in spre|ten. Vanj gre pri|bliž|no o|sem li|trov vo|de, z njim lah|ko od|lo|mi ve|jo a|li po|be|re en sam list. Slo|ni se z ril|cem tu|di ob|je|ma|jo. Ka|dar se slon|ček pre|stra|ši, ga ma|ma o|vi|je z ril|cem.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_zelve_plaza_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Pot do morja",
+      "body": "Neke tople noči velika morska želva priplava do mirne plaže. Znanstveniki menijo, da se vrne na isto plažo, kjer se je pred mnogimi leti izlegla. Počasi se plazi po pesku, daleč od valov. Z zadnjimi plavutmi izkoplje globoko luknjo in vanjo izleže približno sto jajc, okroglih in belih kot žogice za namizni tenis. Nato jih zasuje s peskom in se vrne v morje. Svojih mladičev ne bo nikoli videla.\n\nTopel pesek greje jajca približno dva meseca. Temperatura peska celo odloči, ali se bodo izlegle samice ali samci. Ko se mladiči izležejo, se skupaj izkopljejo na površje, navadno ponoči. Nato pohitijo proti najsvetlejšemu delu neba, ki je navadno nad morjem, osvetljenim z mesečino. Luči hiš in ulic jih lahko zmedejo, zato ljudje na mnogih plažah v tem času ugasnejo luči. V morju jih čakajo ribe, raki in ptice. Le malo mladih želv bo odraslo. Tiste, ki odrastejo, pa se bodo morda nekoč vrnile na prav to plažo, da tam izležejo svoja jajca.",
+      "syllable_body": "Ne|ke to|ple no|či ve|li|ka mors|ka žel|va pri|pla|va do mir|ne pla|že. Znans|tve|ni|ki me|ni|jo, da se vr|ne na i|sto pla|žo, kjer se je pred mno|gi|mi le|ti iz|le|gla. Po|ča|si se pla|zi po pe|sku, da|leč od va|lov. Z zad|nji|mi pla|vut|mi iz|kop|lje glo|bo|ko lu|knjo in va|njo iz|le|že pri|bliž|no sto jajc, o|kro|glih in be|lih kot žo|gi|ce za na|mi|zni te|nis. Na|to jih za|su|je s pes|kom in se vr|ne v mor|je. Svo|jih mla|di|čev ne bo ni|ko|li vi|de|la.\n\nTo|pel pe|sek gre|je jaj|ca pri|bliž|no dva me|se|ca. Tem|pe|ra|tu|ra pes|ka ce|lo od|lo|či, a|li se bo|do iz|le|gle sa|mi|ce a|li sam|ci. Ko se mla|di|či iz|le|že|jo, se sku|paj iz|kop|lje|jo na po|vr|šje, na|vad|no po|no|či. Na|to po|hi|ti|jo pro|ti naj|sve|tlej|še|mu de|lu ne|ba, ki je na|vad|no nad mor|jem, o|svet|lje|nim z me|se|či|no. Lu|či hiš in u|lic jih lah|ko zme|de|jo, za|to lju|dje na mno|gih pla|žah v tem ča|su u|ga|sne|jo lu|či. V mor|ju jih ča|ka|jo ri|be, ra|ki in pti|ce. Le ma|lo mla|dih želv bo o|dra|slo. Ti|ste, ki od|ra|ste|jo, pa se bo|do mor|da ne|koč vr|ni|le na prav to pla|žo, da tam iz|le|že|jo svo|ja jaj|ca.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_zelezni_stolp_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Železni stolp v Parizu",
+      "body": "Otroci stojijo ob reki v Parizu. Mimo pluje ladjica. Za njo vidijo zelo visok stolp. To je Eifflov stolp. Narejen je iz železa. Povzpneš se lahko čisto do vrha!",
+      "syllable_body": "O|tro|ci sto|ji|jo ob re|ki v Pa|ri|zu. Mi|mo plu|je lad|ji|ca. Za njo vi|di|jo ze|lo vi|sok stolp. To je Eif|flov stolp. Na|re|jen je iz že|le|za. Povz|pneš se lah|ko či|sto do vr|ha!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_sydney_jadra_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Jadra ob morju",
+      "body": "To je operna hiša v Sydneyju v Avstraliji. Njene bele strehe so videti kot jadra. V njej ljudje poslušajo glasbo. Za njo je velik most. Čez vodo pluje zelena ladjica z rumeno streho.",
+      "syllable_body": "To je o|per|na hi|ša v Syd|ney|ju v Av|stra|li|ji. Nje|ne be|le stre|he so vi|de|ti kot ja|dra. V njej lju|dje po|slu|ša|jo glas|bo. Za njo je ve|lik most. Čez vo|do plu|je ze|le|na lad|ji|ca z ru|me|no stre|ho.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_stolp_se_iskri_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Stolp, ki se iskri",
+      "body": "Tim je z mamo in očetom v Parizu. Pozno zvečer je in Eifflov stolp žari v zlati svetlobi. Nenadoma po vsem stolpu zaiskri na tisoče lučk. »Poglejte, kako se iskri!« zakliče Tim. Oče pove, da se stolp ponoči vsako uro nekaj minut tako iskri. Tim bi najraje ostal tam vso noč.",
+      "syllable_body": "Tim je z ma|mo in o|če|tom v Pa|ri|zu. Poz|no zve|čer je in Eif|flov stolp ža|ri v zla|ti sve|tlo|bi. Ne|na|do|ma po vsem stol|pu za|is|kri na ti|so|če lučk. »Po|glej|te, ka|ko se is|kri!« za|kli|če Tim. O|če po|ve, da se stolp po|no|či vsa|ko u|ro ne|kaj mi|nut ta|ko is|kri. Tim bi naj|ra|je o|stal tam vso noč.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_pot_velikanov_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Pot velikanov",
+      "body": "Na obali Severne Irske stoji na tisoče kamnitih stebrov, drug ob drugem. Večina ima šest stranic, kot celice v satju. Nastali so davno, ko se je vroča lava ohladila in razpokala. Stara pripovedka pa pravi nekaj drugega. Pravi, da jih je zgradil velikan, ki si je hotel narediti pot čez morje!",
+      "syllable_body": "Na o|ba|li Se|ver|ne Ir|ske sto|ji na ti|so|če kam|ni|tih ste|brov, drug ob dru|gem. Ve|či|na i|ma šest stra|nic, kot ce|li|ce v sat|ju. Na|sta|li so dav|no, ko se je vro|ča la|va o|hla|di|la in raz|po|ka|la. Sta|ra pri|po|ved|ka pa pra|vi ne|kaj dru|ge|ga. Pra|vi, da jih je zgra|dil ve|li|kan, ki si je ho|tel na|re|di|ti pot čez mor|je!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_japonske_cesnje_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Pod cvetočimi češnjami",
+      "body": "Na Japonskem je pomlad in češnje so polne rožnatih cvetov. Družine sedijo na odejah pod drevesi in imajo piknik. Cvetni listi padajo kot sneg. V daljavi se vidi gora Fudži z belim vrhom. Čez most švigne zelo hiter vlak. Je eden najhitrejših vlakov na svetu!",
+      "syllable_body": "Na Ja|pon|skem je po|mlad in češ|nje so pol|ne rož|na|tih cve|tov. Dru|ži|ne se|di|jo na o|de|jah pod dre|ve|si in i|ma|jo pi|knik. Cvet|ni li|sti pa|da|jo kot sneg. V da|lja|vi se vi|di go|ra Fu|dži z be|lim vr|hom. Čez most švig|ne ze|lo hi|ter vlak. Je e|den naj|hi|trej|ših vla|kov na sve|tu!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_galapagos_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Otoki velikih želv",
+      "body": "Daleč v Tihem oceanu, približno tisoč kilometrov od Južne Amerike, ležijo Galapaški otoki. Nastali so iz ognjenikov in na njih živi veliko živali, ki jih ne najdemo nikjer drugje na Zemlji.\n\nNajbolj znane so velikanske želve. Tehtajo lahko več kot dvesto kilogramov in živijo več kot sto let. V stari španščini so želvi rekli galápago, in tako so otoki dobili ime. Na črnih skalah ob morju lahko vidiš tudi morske legvane. To so edini kuščarji na svetu, ki plavajo v morju in jedo morske alge.",
+      "syllable_body": "Da|leč v Ti|hem o|ce|a|nu, pri|bliž|no ti|soč ki|lo|me|trov od Juž|ne A|me|ri|ke, le|ži|jo Ga|la|pa|ški o|to|ki. Na|sta|li so iz o|gnje|ni|kov in na njih ži|vi ve|li|ko ži|va|li, ki jih ne naj|de|mo ni|kjer drug|je na Zem|lji.\n\nNaj|bolj zna|ne so ve|li|kan|ske žel|ve. Teh|ta|jo lah|ko več kot dve|sto ki|lo|gra|mov in ži|vi|jo več kot sto let. V sta|ri špan|šči|ni so žel|vi re|kli ga|lá|pa|go, in ta|ko so o|to|ki do|bi|li i|me. Na čr|nih ska|lah ob mor|ju lah|ko vi|diš tu|di mors|ke leg|va|ne. To so e|di|ni kuš|čar|ji na sve|tu, ki pla|va|jo v mor|ju in je|do mors|ke al|ge.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_eifflov_nacrt_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Eifflov načrt",
+      "body": "Leta 1889 je bila v Parizu velika svetovna razstava in mesto je hotelo nekaj, česar še nihče ni videl. Podjetje Gustava Eiffla je narisalo načrt za tristo metrov visok železen stolp.\n\nDelavci so ga gradili približno dve leti. Sestavili so več kot osemnajst tisoč železnih delov in jih pritrdili z milijoni majhnih kovinskih zakovic. Ko je bil stolp dokončan, je bil najvišja stavba na svetu. Ljudje so ga prihajali gledat v velikih množicah, mnogi pa so se po stopnicah povzpeli nanj in gledali strehe Pariza pod sabo.",
+      "syllable_body": "Le|ta 1889 je bi|la v Pa|ri|zu ve|li|ka sve|tov|na raz|sta|va in me|sto je ho|te|lo ne|kaj, če|sar še nih|če ni vi|del. Pod|jet|je Gu|sta|va Eif|fla je na|ri|sa|lo na|črt za tri|sto me|trov vi|sok že|le|zen stolp.\n\nDe|lav|ci so ga gra|di|li pri|bliž|no dve le|ti. Se|sta|vi|li so več kot o|sem|najst ti|soč že|le|znih de|lov in jih pri|tr|di|li z mi|li|jo|ni maj|hnih ko|vins|kih za|ko|vic. Ko je bil stolp do|kon|čan, je bil naj|viš|ja stav|ba na sve|tu. Lju|dje so ga pri|ha|ja|li gle|dat v ve|li|kih mno|ži|cah, mno|gi pa so se po stop|ni|cah povz|pe|li nanj in gle|da|li stre|he Pa|ri|za pod sa|bo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_angkor_wat_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Stolpi ob sončnem vzhodu",
+      "body": "Na severu Kambodže v jugovzhodni Aziji stoji Angkor Vat. Zgradili so ga pred približno devetsto leti kot tempelj in je največji tempelj na svetu. Njegovih pet stolpov ima obliko lotosovih popkov. Lotos je cvetlica, ki raste v ribnikih okoli templja.\n\nTempelj obdaja širok jarek, poln vode, kot grad. Njegovi kamniti zidovi so okrašeni z vklesanimi podobami bogov, plesalk, živali in velikih bitk. Dolgo časa ga je obraščal gozd, vendar ljudje nanj niso nikoli pozabili.\n\nDanes je Angkor Vat za Kambodžo tako pomemben, da je upodobljen celo na njeni zastavi. Veliko obiskovalcev vstane zelo zgodaj, da gleda, kako sonce vzhaja za stolpi, ki se zrcalijo v mirni vodi ribnika.",
+      "syllable_body": "Na se|ve|ru Kam|bod|že v ju|go|vzhod|ni A|zi|ji sto|ji Ang|kor Vat. Zgra|di|li so ga pred pri|bliž|no de|vet|sto le|ti kot tem|pelj in je naj|več|ji tem|pelj na sve|tu. Nje|go|vih pet stol|pov i|ma o|bli|ko lo|to|so|vih pop|kov. Lo|tos je cve|tli|ca, ki ra|ste v rib|ni|kih o|ko|li tem|plja.\n\nTem|pelj ob|da|ja ši|rok ja|rek, poln vo|de, kot grad. Nje|go|vi ka|mni|ti zi|do|vi so o|kra|še|ni z vkle|sa|ni|mi po|do|ba|mi bo|gov, ple|salk, ži|va|li in ve|li|kih bitk. Dol|go ča|sa ga je o|braš|čal gozd, ven|dar lju|dje nanj ni|so ni|ko|li po|za|bi|li.\n\nDa|nes je Ang|kor Vat za Kam|bod|žo ta|ko po|mem|ben, da je u|po|dob|ljen ce|lo na nje|ni za|sta|vi. Ve|li|ko o|bis|ko|val|cev vsta|ne ze|lo zgo|daj, da gle|da, ka|ko son|ce vzha|ja za stol|pi, ki se zr|ca|li|jo v mir|ni vo|di rib|ni|ka.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_lepa_slovenija_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Naša lepa Slovenija",
+      "body": "Slovenija je majhna država sredi Evrope, med Alpami in Jadranskim morjem. V njej živi le približno dva milijona ljudi, ima pa malo vsega: visoke gore, zelene gozdove, reke, jame in kratko obalo.\n\nV Alpah plezajo kozorogi po skalnatih pobočjih, med kamni pa raste planika. Najvišja gora je Triglav, ki ima tri vrhove. Najdemo ga celo na slovenski zastavi. Več kot polovico države pokrivajo gozdovi. Pod zemljo so skrite velike jame. Po Postojnski jami se lahko pelješ celo z vlakcem.\n\nGlavno mesto Ljubljana ima grad na hribu in reko z mnogimi mostovi. Njen simbol je zmaj. Ob morju leži mestece Piran z rdečimi strehami in visokim zvonikom tik ob vodi. Kam bi šel ti najprej?",
+      "syllable_body": "Slo|ve|ni|ja je majh|na dr|ža|va sre|di E|vro|pe, med Al|pa|mi in Ja|dran|skim mor|jem. V njej ži|vi le pri|bliž|no dva mi|li|jo|na lju|di, i|ma pa ma|lo vse|ga: vi|so|ke go|re, ze|le|ne goz|do|ve, re|ke, ja|me in kra|tko o|ba|lo.\n\nV Al|pah ple|za|jo ko|zo|ro|gi po skal|na|tih po|boč|jih, med ka|mni pa ra|ste pla|ni|ka. Naj|viš|ja go|ra je Tri|glav, ki i|ma tri vr|ho|ve. Naj|de|mo ga ce|lo na slo|ven|ski za|sta|vi. Več kot po|lo|vi|co dr|ža|ve po|kri|va|jo goz|do|vi. Pod zem|ljo so skri|te ve|li|ke ja|me. Po Po|stojn|ski ja|mi se lah|ko pe|lješ ce|lo z vlak|cem.\n\nGlav|no me|sto Ljub|lja|na i|ma grad na hri|bu in re|ko z mno|gi|mi mo|sto|vi. Njen sim|bol je zmaj. Ob mor|ju le|ži me|ste|ce Pi|ran z r|de|či|mi stre|ha|mi in vi|so|kim zvo|ni|kom tik ob vo|di. Kam bi šel ti naj|prej?",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_nezazeleni_stolp_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Stolp, ki ga nihče ni maral",
+      "body": "Ko so delavci leta 1887 začeli graditi Eifflov stolp, mnogi Parižani niso bili prav nič navdušeni. Nekaj znanih umetnikov je časopisu poslalo jezno pismo. Pisali so, da bo visoki železni stolp grd in nekoristen ter da bo pokvaril njihovo lepo mesto. Drugi so se bali, da se bo podrl.\n\nStolp naj bi stal le dvajset let, potem pa bi ga razstavili. Gustave Eiffel ga je hotel rešiti. Znanstvenikom je dovolil, da so na njem delali poskuse, in kmalu so na vrh postavili anteno. Od tam so radijski signali potovali veliko dlje kot prej. Stolp je postal preveč koristen, da bi ga podrli.\n\nDanes si Pariza brez njega skoraj ne moremo predstavljati. Vsako leto ga obišče več milijonov ljudi. Vsakih sedem let ga na novo prebarvajo, in pleskarji ročno nanesejo približno šestdeset ton barve. Ob vročih poletnih dneh se železo raztegne in stolp zraste za kar petnajst centimetrov!",
+      "syllable_body": "Ko so de|lav|ci le|ta 1887 za|če|li gra|di|ti Eif|flov stolp, mno|gi Pa|ri|ža|ni ni|so bi|li prav nič nav|du|še|ni. Ne|kaj zna|nih u|met|ni|kov je ča|so|pi|su po|sla|lo je|zno pi|smo. Pi|sa|li so, da bo vi|so|ki že|le|zni stolp grd in ne|ko|ri|sten ter da bo pok|va|ril nji|ho|vo le|po me|sto. Dru|gi so se ba|li, da se bo po|drl.\n\nStolp naj bi stal le dvaj|set let, po|tem pa bi ga raz|sta|vi|li. Gu|sta|ve Eif|fel ga je ho|tel re|ši|ti. Znans|tve|ni|kom je do|vo|lil, da so na njem de|la|li po|sku|se, in kma|lu so na vrh po|sta|vi|li an|te|no. Od tam so ra|dijs|ki sig|na|li po|to|va|li ve|li|ko dlje kot prej. Stolp je po|stal pre|več ko|ri|sten, da bi ga po|dr|li.\n\nDa|nes si Pa|ri|za brez nje|ga sko|raj ne mo|re|mo pred|stav|lja|ti. Vsa|ko le|to ga o|bi|šče več mi|li|jo|nov lju|di. Vsa|kih se|dem let ga na no|vo pre|bar|va|jo, in ples|kar|ji roč|no na|ne|se|jo pri|bliž|no šest|de|set ton bar|ve. Ob vro|čih po|let|nih dneh se že|le|zo raz|teg|ne in stolp zra|ste za kar pet|najst cen|ti|me|trov!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_voznja_gondola_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Vožnja z gondolo",
+      "body": "Mia in Tim sta v Benetkah. Sedita v črnem čolnu, ki mu pravimo gondola. Gondolier stoji zadaj in vesla. Nosi progasto majico in slamnik. Čoln drsi pod belim mostom.",
+      "syllable_body": "Mi|a in Tim sta v Be|net|kah. Se|di|ta v čr|nem čol|nu, ki mu pra|vi|mo gon|do|la. Gon|do|li|er sto|ji za|daj in ve|sla. No|si pro|ga|sto ma|ji|co in slam|nik. Čoln dr|si pod be|lim mo|stom.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_pomlad_je_tu_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Pomlad je tu",
+      "body": "Pomlad je tu! Sneg se je stopil. Iz zemlje pokukajo zvončki in žafrani. Na drevesu poje taščica. Nad travo leti metulj. Iz trave prihopka mali zajček.",
+      "syllable_body": "Po|mlad je tu! Sneg se je sto|pil. Iz zem|lje po|ku|ka|jo zvon|čki in ža|fra|ni. Na dre|ve|su po|je ta|šči|ca. Nad tra|vo le|ti me|tulj. Iz tra|ve pri|hop|ka ma|li zaj|ček.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_ne_samo_pesek_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Ne samo pesek",
+      "body": "Ko pomislimo na Saharo, pomislimo na pesek. Tu vidiš velike oranžne sipine. Toda večji del Sahare sploh ni pesek! Pokrivajo ga kamni, prod in gole skale. Tam so celo visoke gore. Na kamnu se greje kuščar, osamljeno drevo pa daje malo sence.",
+      "syllable_body": "Ko po|mi|sli|mo na Sa|ha|ro, po|mi|sli|mo na pe|sek. Tu vi|diš ve|li|ke o|ranž|ne si|pi|ne. To|da več|ji del Sa|ha|re sploh ni pe|sek! Po|kri|va|jo ga ka|mni, prod in go|le ska|le. Tam so ce|lo vi|so|ke go|re. Na kam|nu se gre|je kuš|čar, o|sam|lje|no dre|vo pa da|je ma|lo sen|ce.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_dez_prebudi_puscavo_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Dež prebudi puščavo",
+      "body": "V puščavi skoraj nikoli ne dežuje. Tla so suha in rjava. Toda v zemlji čakajo drobna semena. Čakajo lahko več let! Nekega dne končno zadežuje. Med kamni nastanejo luže. Nekaj dni pozneje je puščava polna rumenih, belih in vijoličnih cvetov. Kmalu naredijo nova semena za naslednji dež.",
+      "syllable_body": "V pu|šča|vi sko|raj ni|ko|li ne de|žu|je. Tla so su|ha in rja|va. To|da v zem|lji ča|ka|jo drob|na se|me|na. Ča|ka|jo lah|ko več let! Ne|ke|ga dne konč|no za|de|žu|je. Med ka|mni na|sta|ne|jo lu|že. Ne|kaj dni po|zne|je je puš|ča|va pol|na ru|me|nih, be|lih in vi|jo|lič|nih cve|tov. Kma|lu na|re|di|jo no|va se|me|na za na|sled|nji dež.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_skrivnost_gondole_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Skrivnost gondole",
+      "body": "Gondola je ozek čoln, dolg približno enajst metrov. Gondole v Benetkah so že več sto let pobarvane črno. Vsako izdelajo ročno iz približno dvesto osemdeset kosov lesa.\n\nČe dobro pogledaš, vidiš, da gondola ni čisto ravna. Njena leva stran je širša od desne. To ni napaka! Gondolier vesla z enim samim veslom, samo na eni strani. Ker je ena stran malo širša, se čoln ne vrti v krogu, ampak drsi naravnost naprej.\n\nPod hišami ob kanalu vidiš debele lesene stebre. Na njih stoji vse mesto.",
+      "syllable_body": "Gon|do|la je o|zek čoln, dolg pri|bliž|no e|najst me|trov. Gon|do|le v Be|net|kah so že več sto let po|bar|va|ne čr|no. Vsa|ko iz|de|la|jo roč|no iz pri|bliž|no dve|sto o|sem|de|set ko|sov le|sa.\n\nČe do|bro po|gle|daš, vi|diš, da gon|do|la ni či|sto rav|na. Nje|na le|va stran je šir|ša od de|sne. To ni na|pa|ka! Gon|do|li|er ve|sla z e|nim sa|mim ve|slom, sa|mo na e|ni stra|ni. Ker je e|na stran ma|lo šir|ša, se čoln ne vr|ti v kro|gu, am|pak dr|si na|rav|nost na|prej.\n\nPod hi|ša|mi ob ka|na|lu vi|diš de|be|le le|se|ne ste|bre. Na njih sto|ji vse me|sto.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_oaza_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Voda sredi puščave",
+      "body": "Pesek in skale se raztezajo daleč na vse strani. Nato pa se nenadoma prikaže jezerce bistre modre vode, okoli njega pa visoke palme. Takemu zelenemu otoku sredi puščave pravimo oaza.\n\nKako je lahko voda tam, kjer skoraj nikoli ne dežuje? Globoko pod peskom je voda, ki je padla kot dež pred davnimi časi. Ponekod pride na površje in nastane izvir ali jezerce. Datljeve palme imajo takšna mesta zelo rade. Njihovi sladki, lepljivi datlji visijo v velikih grozdih. V senci palm lahko rastejo tudi druge rastline, popotniki pa se tu ustavijo in počijejo.",
+      "syllable_body": "Pe|sek in ska|le se raz|te|za|jo da|leč na vse stra|ni. Na|to pa se ne|na|do|ma pri|ka|že je|zer|ce bi|stre mo|dre vo|de, o|ko|li nje|ga pa vi|so|ke pal|me. Ta|ke|mu ze|le|ne|mu o|to|ku sre|di puš|ča|ve pra|vi|mo o|a|za.\n\nKa|ko je lah|ko vo|da tam, kjer sko|raj ni|ko|li ne de|žu|je? Glo|bo|ko pod pes|kom je vo|da, ki je pad|la kot dež pred dav|ni|mi ča|si. Po|ne|kod pri|de na po|vr|šje in na|sta|ne iz|vir a|li je|zer|ce. Dat|lje|ve pal|me i|ma|jo tak|šna me|sta ze|lo ra|de. Nji|ho|vi slad|ki, lep|lji|vi dat|lji vi|si|jo v ve|li|kih groz|dih. V sen|ci palm lah|ko ra|ste|jo tu|di dru|ge ras|tli|ne, po|pot|ni|ki pa se tu u|sta|vi|jo in po|či|je|jo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_popotniki_sahare_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Popotniki v Sahari",
+      "body": "Tuaregi že več sto let potujejo s kamelami čez Saharo. Mnogi nosijo dolga, ohlapna oblačila, moški pa si glavo in obraz ovijejo z dolgim kosom blaga. Tako jih ne peče sonce, veter pa jim ne nanese peska v oči.\n\nKamela je kot ustvarjena za puščavo. Njena široka, mehka stopala se ne pogrezajo v pesek. Dolge trepalnice ji varujejo oči, med peščenim viharjem pa lahko zapre nosnice. Mnogi mislijo, da je njena grba polna vode, v resnici pa je polna maščobe. Kadar je hrane malo, kamela živi od te maščobe. Ko pa končno pride do vode, lahko žejna kamela v približno desetih minutah popije za celo kad vode!\n\nV oazi popotniki počivajo pod palmami. S skal jih opazuje puščavska lisica fenek z ogromnimi ušesi.",
+      "syllable_body": "Tu|a|re|gi že več sto let po|tu|je|jo s ka|me|la|mi čez Sa|ha|ro. Mno|gi no|si|jo dol|ga, o|hlap|na o|bla|či|la, mo|ški pa si gla|vo in o|braz o|vi|je|jo z dol|gim ko|som bla|ga. Ta|ko jih ne pe|če son|ce, ve|ter pa jim ne na|ne|se pes|ka v o|či.\n\nKa|me|la je kot us|tvar|je|na za puš|ča|vo. Nje|na ši|ro|ka, meh|ka sto|pa|la se ne po|gre|za|jo v pe|sek. Dol|ge tre|pal|ni|ce ji va|ru|je|jo o|či, med peš|če|nim vi|har|jem pa lah|ko za|pre no|sni|ce. Mno|gi mi|sli|jo, da je nje|na gr|ba pol|na vo|de, v re|sni|ci pa je pol|na maš|čo|be. Ka|dar je hra|ne ma|lo, ka|me|la ži|vi od te maš|čo|be. Ko pa konč|no pri|de do vo|de, lah|ko žej|na ka|me|la v pri|bliž|no de|se|tih mi|nu|tah po|pi|je za ce|lo kad vo|de!\n\nV o|a|zi po|pot|ni|ki po|či|va|jo pod pal|ma|mi. S skal jih o|pa|zu|je puš|čav|ska li|si|ca fe|nek z o|grom|ni|mi u|še|si.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_cebele_pozimi_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Čebele pozimi",
+      "body": "Ko pride zima, se večina žuželk skrije do pomladi. Čebele pa vso zimo ostanejo v panju in imajo pameten način, kako se ogreti.\n\nStisnejo se v tesen klobčič, matica pa je varno na sredini. Nato začnejo drgetati. Premikajo močne mišice, s katerimi letijo, krila pa imajo pri tem mirna. Tako nastaja toplota. Na sredini klobčiča je toplo kot poleti, čeprav je zunaj sneg. Čebele na zunanji strani so bolj premražene, zato se izmenjujejo. Vsake toliko se prerinejo na sredino, da se ogrejejo, druge pa gredo ven.\n\nVse to drgetanje je naporno delo, zato čebele potrebujejo hrano. Jedo med, ki so ga shranile poleti. Tako v toplem panju čakajo pomlad, ko bodo spet zacvetele rože.",
+      "syllable_body": "Ko pri|de zi|ma, se ve|či|na žu|želk skri|je do po|mla|di. Če|be|le pa vso zi|mo o|sta|ne|jo v pa|nju in i|ma|jo pa|me|ten na|čin, ka|ko se o|gre|ti.\n\nSti|sne|jo se v te|sen klob|čič, ma|ti|ca pa je var|no na sre|di|ni. Na|to zač|ne|jo dr|ge|ta|ti. Pre|mi|ka|jo moč|ne mi|ši|ce, s ka|te|ri|mi le|ti|jo, kri|la pa i|ma|jo pri tem mir|na. Ta|ko na|sta|ja to|plo|ta. Na sre|di|ni klob|či|ča je to|plo kot po|le|ti, če|prav je zu|naj sneg. Če|be|le na zu|na|nji stra|ni so bolj pre|mra|že|ne, za|to se iz|me|nju|je|jo. Vsa|ke to|li|ko se pre|ri|ne|jo na sre|di|no, da se o|gre|je|jo, dru|ge pa gre|do ven.\n\nVse to dr|ge|ta|nje je na|por|no de|lo, za|to če|be|le po|tre|bu|je|jo hra|no. Je|do med, ki so ga shra|ni|le po|le|ti. Ta|ko v to|plem pa|nju ča|ka|jo po|mlad, ko bo|do spet za|cve|te|le ro|že.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_gradnja_piramid_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Kako so gradili piramide",
+      "body": "Pred približno štiri tisoč petsto leti so Egipčani začeli v puščavi ob reki Nil graditi velikanske piramide. Največja, Keopsova piramida, je zgrajena iz več kot dveh milijonov kamnitih blokov. Mnogi so težki kot avtomobil.\n\nKako so ljudje premikali tako težke kamne brez tovornjakov in žerjavov? Skupine delavcev so blok privezale z vrvmi in ga vlekle na lesenih saneh. Na stari egipčanski sliki je moški, ki zliva vodo na pesek pred sanmi. Moker pesek je trši, zato sani drsijo veliko lažje. Nekateri kamni so prišli od daleč in so jih po Nilu pripeljali z ladjami. Da bi bloke spravili vse višje, so graditelji verjetno uporabljali dolge klančine, a natančno tega ne ve nihče.\n\nDelavci niso bili sužnji, kot so ljudje nekoč mislili. Živeli so v vasi blizu piramid in za svoje delo dobivali kruh in drugo hrano. Skoraj štiri tisoč let je bila Keopsova piramida najvišja stavba na svetu.",
+      "syllable_body": "Pred pri|bliž|no šti|ri ti|soč pet|sto le|ti so E|gip|ča|ni za|če|li v pu|šča|vi ob re|ki Nil gra|di|ti ve|li|kan|ske pi|ra|mi|de. Naj|več|ja, Ke|op|so|va pi|ra|mi|da, je zgra|je|na iz več kot dveh mi|li|jo|nov kam|ni|tih blo|kov. Mno|gi so tež|ki kot av|to|mo|bil.\n\nKa|ko so lju|dje pre|mi|ka|li ta|ko tež|ke kam|ne brez to|vor|nja|kov in žer|ja|vov? Sku|pi|ne de|lav|cev so blok pri|ve|za|le z vr|vmi in ga vle|kle na le|se|nih sa|neh. Na sta|ri e|gip|čan|ski sli|ki je mo|ški, ki zli|va vo|do na pe|sek pred san|mi. Mo|ker pe|sek je tr|ši, za|to sa|ni dr|si|jo ve|li|ko laž|je. Ne|ka|te|ri ka|mni so pri|šli od da|leč in so jih po Ni|lu pri|pe|lja|li z lad|ja|mi. Da bi blo|ke spra|vi|li vse viš|je, so gra|di|te|lji ver|jet|no u|po|rab|lja|li dol|ge klan|či|ne, a na|tanč|no te|ga ne ve nih|če.\n\nDe|lav|ci ni|so bi|li suž|nji, kot so lju|dje ne|koč mi|sli|li. Ži|ve|li so v va|si bli|zu pi|ra|mid in za svo|je de|lo do|bi|va|li kruh in dru|go hra|no. Sko|raj šti|ri ti|soč let je bi|la Ke|op|so|va pi|ra|mi|da naj|viš|ja stav|ba na sve|tu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_zivljenje_v_oblakih_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Življenje v oblakih",
+      "body": "Machu Picchu so pred več kot petsto leti zgradili Inki, visoko v Andih v Peruju. Njegovi graditelji so morali rešiti veliko težav. Pobočja gora so bila preveč strma za njive, zato so Inki zgradili terase: široke zelene stopnice, ki jih podpirajo kamniti zidovi. Na njih so gojili koruzo in krompir. Pod vsako teraso so bile plasti kamenja in proda, da je deževnica lahko odtekla in zemlja ni zdrsnila po pobočju.\n\nV Peruju so pogosti potresi, zato so Inki zidove zgradili rahlo nagnjene navznoter. Celo vrata in okna so zgoraj ožja kot spodaj. Tako so bile stavbe veliko trdnejše.\n\nInkom so pomagale tudi lame. Po gorskih poteh so nosile tovor, iz njihove mehke volne pa so izdelovali topla oblačila. Inki niso poznali pisave, kot jo poznamo mi. Namesto tega so si stvari zapisovali z vrvicami z vozli. Barve vrvic in vozli so pomenili števila in druge podatke.",
+      "syllable_body": "Ma|chu Pic|chu so pred več kot pet|sto le|ti zgra|di|li In|ki, vi|so|ko v An|dih v Pe|ru|ju. Nje|go|vi gra|di|te|lji so mo|ra|li re|ši|ti ve|li|ko te|žav. Po|boč|ja go|ra so bi|la pre|več str|ma za nji|ve, za|to so In|ki zgra|di|li te|ra|se: ši|ro|ke ze|le|ne stop|ni|ce, ki jih pod|pi|ra|jo ka|mni|ti zi|do|vi. Na njih so go|ji|li ko|ru|zo in krom|pir. Pod vsa|ko te|ra|so so bi|le pla|sti ka|me|nja in pro|da, da je de|žev|ni|ca lah|ko od|te|kla in zem|lja ni zdr|sni|la po po|boč|ju.\n\nV Pe|ru|ju so po|go|sti po|tre|si, za|to so In|ki zi|do|ve zgra|di|li ra|hlo na|gnje|ne na|vzno|ter. Ce|lo vra|ta in o|kna so zgo|raj ož|ja kot spo|daj. Ta|ko so bi|le stav|be ve|li|ko trd|nej|še.\n\nIn|kom so po|ma|ga|le tu|di la|me. Po gor|skih po|teh so no|si|le to|vor, iz nji|ho|ve meh|ke vol|ne pa so iz|de|lo|va|li to|pla o|bla|či|la. In|ki ni|so po|zna|li pi|sa|ve, kot jo po|zna|mo mi. Na|me|sto te|ga so si stva|ri za|pi|so|va|li z vr|vi|ca|mi z voz|li. Bar|ve vr|vic in voz|li so po|me|ni|li šte|vi|la in dru|ge po|dat|ke.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_sprehod_listje_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Sprehod po listju",
+      "body": "Jeseni gre Mia na sprehod s svojim psom. Z dreves padajo rdeči in rumeni listi. Pod njenimi škornji šumijo. Pes skoči v velik kup listja. Listje poleti na vse strani.",
+      "syllable_body": "Je|se|ni gre Mi|a na spre|hod s svo|jim psom. Z dre|ves pa|da|jo r|de|či in ru|me|ni li|sti. Pod nje|ni|mi škor|nji šu|mi|jo. Pes sko|či v ve|lik kup list|ja. List|je po|le|ti na vse stra|ni.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_eno_drevo_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Eno drevo, štirje letni časi",
+      "body": "Spomladi je drevo polno rožnatih cvetov. Poleti ima gosto zeleno listje. Jeseni listi postanejo oranžni in odpadejo. Pozimi so veje gole in pokrite s snegom. Potem spet pride pomlad.",
+      "syllable_body": "Spo|mla|di je dre|vo pol|no rož|na|tih cve|tov. Po|le|ti i|ma go|sto ze|le|no list|je. Je|se|ni li|sti po|sta|ne|jo o|ranž|ni in od|pa|de|jo. Po|zi|mi so ve|je go|le in po|kri|te s sne|gom. Po|tem spet pri|de po|mlad.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_voda_potuje_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Voda potuje",
+      "body": "Sonce ogreje morje. Nekaj vode se dvigne v nebo. Visoko zgoraj nastane oblak. Oblak postane siv in težak, na gore pa pade dež. Reka odnese vodo nazaj v morje.",
+      "syllable_body": "Son|ce o|gre|je mor|je. Ne|kaj vo|de se dvi|gne v ne|bo. Vi|so|ko zgo|raj na|sta|ne o|blak. O|blak po|sta|ne siv in te|žak, na go|re pa pa|de dež. Re|ka od|ne|se vo|do na|zaj v mor|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_preproga_listja_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Preproga iz listja",
+      "body": "Poleti je list zelen. Jeseni postane rumen, nato oranžen in rdeč. Na koncu porjavi in pade na tla. Kmalu je pod drevesom mehka, šumeča preproga. Pod njo se skrijejo hrošči, deževniki in celo ježi. Listje počasi strohni in postane nova zemlja. Naslednje leto bo drevesu pomagala rasti.",
+      "syllable_body": "Po|le|ti je list ze|len. Je|se|ni po|sta|ne ru|men, na|to o|ran|žen in r|deč. Na kon|cu por|ja|vi in pa|de na tla. Kma|lu je pod dre|ve|som meh|ka, šu|me|ča pre|pro|ga. Pod njo se skri|je|jo hroš|či, de|žev|ni|ki in ce|lo je|ži. List|je po|ča|si stroh|ni in po|sta|ne no|va zem|lja. Na|sled|nje le|to bo dre|ve|su po|ma|ga|la ra|sti.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_leto_jablane_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Leto jablane",
+      "body": "Spomladi je jablana posuta z belimi in rožnatimi cvetovi. Čebele letajo s cveta na cvet. Poleti tam, kjer so bili cvetovi, zrastejo drobna zelena jabolka. Do jeseni so jabolka velika, rdeča in sladka, po hrano pa pride veverica. Pozimi drevo počiva. Njegovi brsti spijo pod snegom do pomladi.",
+      "syllable_body": "Spo|mla|di je ja|bla|na po|su|ta z be|li|mi in rož|na|ti|mi cve|to|vi. Če|be|le le|ta|jo s cve|ta na cvet. Po|le|ti tam, kjer so bi|li cve|to|vi, zra|ste|jo drob|na ze|le|na ja|bol|ka. Do je|se|ni so ja|bol|ka ve|li|ka, rde|ča in slad|ka, po hra|no pa pri|de ve|ve|ri|ca. Po|zi|mi dre|vo po|či|va. Nje|go|vi br|sti spi|jo pod sne|gom do po|mla|di.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_pot_kapljice_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Dolga pot kapljice",
+      "body": "Majhna kapljica vode živi v morju. Nekega sončnega dne se ogreje in dvigne v zrak. Visoko zgoraj se ohladi in v oblaku spet postane kapljica. Nato pade kot dež na goro. Po slapu in reki hiti nazaj vse do morja. Vodo iz tvojega kozarca je morda nekoč pil dinozaver!",
+      "syllable_body": "Majh|na kap|lji|ca vo|de ži|vi v mor|ju. Ne|ke|ga sonč|ne|ga dne se o|gre|je in dvi|gne v zrak. Vi|so|ko zgo|raj se o|hla|di in v o|bla|ku spet po|sta|ne kap|lji|ca. Na|to pa|de kot dež na go|ro. Po sla|pu in re|ki hi|ti na|zaj vse do mor|ja. Vo|do iz tvo|je|ga ko|zar|ca je mor|da ne|koč pil di|no|za|ver!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rdece_ali_rumeno_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Rdeče ali rumeno?",
+      "body": "Zakaj nekatera drevesa jeseni postanejo zlato rumena, druga pa živo rdeča?\n\nRumena in oranžna barva sta v listu vse poletje. Le skriti sta pod zeleno. Ko jeseni zelena zbledi, ju končno lahko vidimo.\n\nZ rdečo je drugače. Nekatera drevesa, na primer mnogi javorji, rdečo barvo jeseni naredijo na novo. Največ je je, kadar so dnevi sončni, noči pa hladne, a ne ledene. Po taki jeseni gozd žari kot ogenj. Po sivi, deževni jeseni barve niso tako žive. Čisto na koncu pa vsak list porjavi.",
+      "syllable_body": "Za|kaj ne|ka|te|ra dre|ve|sa je|se|ni po|sta|ne|jo zla|to ru|me|na, dru|ga pa ži|vo rde|ča?\n\nRu|me|na in o|ranž|na bar|va sta v li|stu vse po|le|tje. Le skri|ti sta pod ze|le|no. Ko je|se|ni ze|le|na zble|di, ju konč|no lah|ko vi|di|mo.\n\nZ r|de|čo je dru|ga|če. Ne|ka|te|ra dre|ve|sa, na pri|mer mno|gi ja|vor|ji, r|de|čo bar|vo je|se|ni na|re|di|jo na no|vo. Naj|več je je, ka|dar so dne|vi sonč|ni, no|či pa hlad|ne, a ne le|de|ne. Po ta|ki je|se|ni gozd ža|ri kot o|genj. Po si|vi, de|žev|ni je|se|ni bar|ve ni|so ta|ko ži|ve. Či|sto na kon|cu pa vsak list por|ja|vi.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_kolo_leta_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Kolo leta",
+      "body": "Leto se vrti kot kolo, vsak letni čas pa traja približno tri mesece. V Evropi se vsak začne na poseben dan.\n\nPomlad se začne okoli dvajsetega marca. Takrat sta dan in noč približno enako dolga. Iz Afrike se vrnejo lastovke.\n\nPoletje se začne okoli enaindvajsetega junija. To je najdaljši dan v letu, sonce pa zaide zelo pozno.\n\nJesen se začne okoli triindvajsetega septembra. Spet sta dan in noč enako dolga.\n\nZima se začne okoli enaindvajsetega decembra. To je najkrajši dan v letu. Od takrat naprej pa je vsak dan malo daljši in kolo se spet obrne proti pomladi.",
+      "syllable_body": "Le|to se vr|ti kot ko|lo, vsak let|ni čas pa tra|ja pri|bliž|no tri me|se|ce. V Ev|ro|pi se vsak zač|ne na po|se|ben dan.\n\nPo|mlad se zač|ne o|ko|li dvaj|se|te|ga mar|ca. Ta|krat sta dan in noč pri|bliž|no e|na|ko dol|ga. Iz A|fri|ke se vr|ne|jo la|stov|ke.\n\nPo|le|tje se zač|ne o|ko|li e|na|in|dvaj|se|te|ga ju|ni|ja. To je naj|dalj|ši dan v le|tu, son|ce pa za|i|de ze|lo poz|no.\n\nJe|sen se zač|ne o|ko|li tri|in|dvaj|se|te|ga sep|tem|bra. Spet sta dan in noč e|na|ko dol|ga.\n\nZi|ma se zač|ne o|ko|li e|na|in|dvaj|se|te|ga de|cem|bra. To je naj|kraj|ši dan v le|tu. Od ta|krat na|prej pa je vsak dan ma|lo dalj|ši in ko|lo se spet o|br|ne pro|ti po|mla|di.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_zivali_skozi_leto_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Živali skozi leto",
+      "body": "Spomladi se domov vrnejo lastovke. Iz Afrike so preletele na tisoče kilometrov. Iz blata zgradijo gnezda in kmalu hranijo lačne mladiče. Zajci grizljajo svežo zeleno travo.\n\nPoleti so travniki polni cvetja. Metulji pijejo sladek nektar, mladiči pa hitro rastejo.\n\nJeseni lastovke odletijo nazaj v Afriko, saj kmalu ne bo več žuželk, ki bi jih lovile. Veverica se na zimo pripravi po svoje. Orehe in želode zakoplje na veliko različnih mestih. Vseh si ne zapomni in iz nekaterih pozabljenih orehov zrastejo nova drevesa!\n\nPozimi je hrano težko najti. Lisici je zrasel gost zimski kožuh. Ko spi v snegu, se zvije v klobčič in si košati rep ovije čez smrček kot topel šal. Sova tiho sedi na drevesu, mehko perje pa si našopiri, da je ne zebe.",
+      "syllable_body": "Spo|mla|di se do|mov vr|ne|jo la|stov|ke. Iz A|fri|ke so pre|le|te|le na ti|so|če ki|lo|me|trov. Iz bla|ta zgra|di|jo gnez|da in kma|lu hra|ni|jo lač|ne mla|di|če. Zaj|ci griz|lja|jo sve|žo ze|le|no tra|vo.\n\nPo|le|ti so trav|ni|ki pol|ni cve|tja. Me|tu|lji pi|je|jo sla|dek nek|tar, mla|di|či pa hi|tro ra|ste|jo.\n\nJe|se|ni la|stov|ke od|le|ti|jo na|zaj v A|fri|ko, saj kma|lu ne bo več žu|želk, ki bi jih lo|vi|le. Ve|ve|ri|ca se na zi|mo pri|pra|vi po svo|je. O|re|he in že|lo|de za|kop|lje na ve|li|ko raz|lič|nih me|stih. Vseh si ne za|pom|ni in iz ne|ka|te|rih po|zab|lje|nih o|re|hov zra|ste|jo no|va dre|ve|sa!\n\nPo|zi|mi je hra|no tež|ko naj|ti. Li|si|ci je zra|sel gost zim|ski ko|žuh. Ko spi v sne|gu, se zvi|je v klob|čič in si ko|ša|ti rep o|vi|je čez smr|ček kot to|pel šal. So|va ti|ho se|di na dre|ve|su, meh|ko per|je pa si na|šo|pi|ri, da je ne ze|be.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_zakaj_drevesa_spustijo_5",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 5,
+      "title": "Zakaj drevesa spustijo liste",
+      "body": "Veliko drevo vsako jesen odvrže na tisoče listov. Ali ni to škoda? Zakaj jih ne obdrži, kot bor obdrži svoje iglice?\n\nList je tanek in mehak in v zrak izgubi veliko vode. Pozimi so tla pogosto zamrznjena, zato korenine ne morejo piti. Drevo, polno listov, bi se izsušilo. Težak sneg na vseh teh listih bi mu lahko tudi polomil veje.\n\nZato se drevo pripravi. Najprej iz listov potegne koristne snovi in jih za naslednje leto shrani v veje in korenine. Takrat listi spremenijo barvo. Nato tam, kjer se listni pecelj stika z vejico, zraste tanka stena. List je odrezan in pade ob najmanjšem vetru, majhna rana pa je že zaprta.\n\nČe dobro pogledaš golo vejico, opaziš majhne brste. V njih so že zloženi listi za naslednje leto in čakajo pomlad. Borove iglice so ozke in prevlečene s plastjo voska, zato skoraj ne izgubljajo vode in lahko na drevesu ostanejo vso zimo.",
+      "syllable_body": "Ve|li|ko dre|vo vsa|ko je|sen od|vr|že na ti|so|če li|stov. A|li ni to ško|da? Za|kaj jih ne ob|dr|ži, kot bor ob|dr|ži svo|je i|gli|ce?\n\nList je ta|nek in me|hak in v zrak iz|gu|bi ve|li|ko vo|de. Po|zi|mi so tla po|go|sto za|mrz|nje|na, za|to ko|re|ni|ne ne mo|re|jo pi|ti. Dre|vo, pol|no li|stov, bi se iz|su|ši|lo. Te|žak sneg na vseh teh li|stih bi mu lah|ko tu|di po|lo|mil ve|je.\n\nZa|to se dre|vo pri|pra|vi. Naj|prej iz li|stov po|teg|ne ko|rist|ne sno|vi in jih za na|sled|nje le|to shra|ni v ve|je in ko|re|ni|ne. Ta|krat li|sti spre|me|ni|jo bar|vo. Na|to tam, kjer se list|ni pe|celj sti|ka z ve|ji|co, zra|ste tan|ka ste|na. List je od|re|zan in pa|de ob naj|manj|šem ve|tru, majh|na ra|na pa je že za|pr|ta.\n\nČe do|bro po|gle|daš go|lo ve|ji|co, o|pa|ziš majh|ne br|ste. V njih so že zlo|že|ni li|sti za na|sled|nje le|to in ča|ka|jo po|mlad. Bo|ro|ve i|gli|ce so oz|ke in pre|vle|če|ne s plast|jo vos|ka, za|to sko|raj ne iz|gub|lja|jo vo|de in lah|ko na dre|ve|su o|sta|ne|jo vso zi|mo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_skok_lososa_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Losos skače",
+      "body": "Velik losos plava po reki navzgor. Voda dere čez skale navzdol. Losos ne obupa. Visoko skoči iz vode in čez slap. Vrača se domov, v potok, kjer se je rodil.",
+      "syllable_body": "Ve|lik lo|sos pla|va po re|ki na|vzgor. Vo|da de|re čez ska|le nav|zdol. Lo|sos ne o|bu|pa. Vi|so|ko sko|či iz vo|de in čez slap. Vra|ča se do|mov, v po|tok, kjer se je ro|dil.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_dan_in_noc_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Dan in noč",
+      "body": "Zemlja se vrti kot žoga. Ena stran je obrnjena proti Soncu in tam je dan. Druga stran je temna in tam je noč. Ko se Zemlja zavrti, noč spet postane dan.",
+      "syllable_body": "Zem|lja se vr|ti kot žo|ga. E|na stran je o|br|nje|na pro|ti Son|cu in tam je dan. Dru|ga stran je tem|na in tam je noč. Ko se Zem|lja za|vr|ti, noč spet po|sta|ne dan.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_severni_sij_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Luči na nebu",
+      "body": "Daleč na severu so zimske noči dolge in temne. Včasih pa nebo začne žareti. Zeleni in vijolični trakovi svetlobe valovijo in plešejo nad snegom. To je severni sij. Drobni delci s Sonca priletijo proti Zemlji in zrak visoko nad nami zasveti. Polarna lisica sedi na skali in gleda v nebo.",
+      "syllable_body": "Da|leč na se|ve|ru so zim|ske no|či dol|ge in tem|ne. Vča|sih pa ne|bo zač|ne ža|re|ti. Ze|le|ni in vi|jo|lič|ni tra|ko|vi sve|tlo|be va|lo|vi|jo in ple|še|jo nad sne|gom. To je se|ver|ni sij. Drob|ni del|ci s Son|ca pri|le|ti|jo pro|ti Zem|lji in zrak vi|so|ko nad na|mi za|sve|ti. Po|lar|na li|si|ca se|di na ska|li in gle|da v ne|bo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_papirnati_most_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Most iz papirja",
+      "body": "Ali lahko list papirja drži kovance? Postavi dve knjigi malo narazen in čez vrzel položi raven list papirja. Nanj daj en kovanec. Papir se upogne in kovanec pade! Zdaj papir prepogibaj sem in tja, da dobiš cikcak, kot pahljačo. Spet ga položi čez vrzel. Tokrat zdrži cel kup kovancev. Zaradi pregibov je papir trd in močan.",
+      "syllable_body": "A|li lah|ko list pa|pir|ja dr|ži ko|van|ce? Po|sta|vi dve knji|gi ma|lo na|ra|zen in čez vr|zel po|lo|ži ra|ven list pa|pir|ja. Nanj daj en ko|va|nec. Pa|pir se u|po|gne in ko|va|nec pa|de! Zdaj pa|pir pre|po|gi|baj sem in tja, da do|biš cik|cak, kot pah|lja|čo. Spet ga po|lo|ži čez vr|zel. To|krat zdr|ži cel kup ko|van|cev. Za|ra|di pre|gi|bov je pa|pir trd in mo|čan.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_od_snega_do_reke_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "Od snega do reke",
+      "body": "Pozimi visoko v gorah ne dežuje, ampak sneži. Na vrhovih se nakopičijo debele plasti snega in voda tam zamrznjena ostane več mesecev.\n\nSpomladi sonce postane močnejše in sneg se začne taliti. Po pobočjih pritečejo drobni curki vode. Združijo se v potočke, potočki v reke, reke pa postajajo vse širše. Voda pada čez slapove in se vije skozi doline, dokler ne pride do morja.\n\nZato imajo mnoge reke največ vode spomladi in v začetku poletja. Sneg v gorah je kot velikanski rezervoar za vodo, ki se počasi prazni, ko se ogreje.",
+      "syllable_body": "Po|zi|mi vi|so|ko v go|rah ne de|žu|je, am|pak sne|ži. Na vr|ho|vih se na|ko|pi|či|jo de|be|le pla|sti sne|ga in vo|da tam za|mrz|nje|na o|sta|ne več me|se|cev.\n\nSpo|mla|di son|ce po|sta|ne moč|nej|še in sneg se zač|ne ta|li|ti. Po po|boč|jih pri|te|če|jo drob|ni cur|ki vo|de. Zdru|ži|jo se v po|toč|ke, po|toč|ki v re|ke, re|ke pa po|sta|ja|jo vse šir|še. Vo|da pa|da čez sla|po|ve in se vi|je sko|zi do|li|ne, do|kler ne pri|de do mor|ja.\n\nZa|to i|ma|jo mno|ge re|ke naj|več vo|de spo|mla|di in v za|čet|ku po|let|ja. Sneg v go|rah je kot ve|li|kan|ski re|zer|vo|ar za vo|do, ki se po|ča|si pra|zni, ko se o|gre|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_spremenljiva_luna_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "Luna se spreminja",
+      "body": "Mia in Tim s psom sedita na hribu in gledata Luno. Prejšnji teden je bila tanek krajec. Nocoj je okrogla in svetla.\n\nLuna v resnici ne spreminja oblike. Sama niti ne sveti. Sveti zato, ker jo osvetljuje Sonce, tako kot svetilka posveti na žogo. Luna potuje okoli Zemlje in med potjo vidimo večji ali manjši del njene osvetljene strani. Ko jo vidimo vso, je polna luna. Ko je ne vidimo nič, je mlaj. Vsa pot traja približno en mesec.\n\nPred davnimi časi so isto Luno gledali dinozavri.",
+      "syllable_body": "Mi|a in Tim s psom se|di|ta na hri|bu in gle|da|ta Lu|no. Prejš|nji te|den je bi|la ta|nek kra|jec. No|coj je o|kro|gla in sve|tla.\n\nLu|na v re|sni|ci ne spre|mi|nja o|bli|ke. Sa|ma ni|ti ne sve|ti. Sve|ti za|to, ker jo o|svet|lju|je Son|ce, ta|ko kot sve|til|ka po|sve|ti na žo|go. Lu|na po|tu|je o|ko|li Zem|lje in med po|tjo vi|di|mo več|ji a|li manj|ši del nje|ne o|svet|lje|ne stra|ni. Ko jo vi|di|mo vso, je pol|na lu|na. Ko je ne vi|di|mo nič, je mlaj. Vsa pot tra|ja pri|bliž|no en me|sec.\n\nPred dav|ni|mi ča|si so i|sto Lu|no gle|da|li di|no|za|vri.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_krozenje_doma_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Kroženje vode doma",
+      "body": "Da bi videl kroženje vode, ti ni treba na morje. Opazuješ ga lahko kar doma!\n\nPo nalivu je na pločniku luža. Ko posije sonce, je luža vse manjša, do večera pa izgine. Voda ni kar izginila. Spremenila se je v nevidno paro in se dvignila v zrak, tako kot voda iz morja.\n\nZdaj vzemi iz hladilnika kozarec zelo mrzle vode in ga pusti na mizi. Po nekaj minutah je kozarec od zunaj pokrit z drobnimi kapljicami. Te ne pridejo iz kozarca! V zraku je vedno nekaj vodne pare. Ko se dotakne mrzlega kozarca, se ohladi in se spet spremeni v kapljice vode. Visoko na nebu se zgodi isto, ko nastajajo oblaki.\n\nVoda iz luže je torej morda kmalu del oblaka, nato dež, nato reka.",
+      "syllable_body": "Da bi vi|del kro|že|nje vo|de, ti ni tre|ba na mor|je. O|pa|zu|ješ ga lah|ko kar do|ma!\n\nPo na|li|vu je na ploč|ni|ku lu|ža. Ko po|si|je son|ce, je lu|ža vse manj|ša, do ve|če|ra pa iz|gi|ne. Vo|da ni kar iz|gi|ni|la. Spre|me|ni|la se je v ne|vid|no pa|ro in se dvig|ni|la v zrak, ta|ko kot vo|da iz mor|ja.\n\nZdaj vze|mi iz hla|dil|ni|ka ko|za|rec ze|lo mr|zle vo|de in ga pu|sti na mi|zi. Po ne|kaj mi|nu|tah je ko|za|rec od zu|naj po|krit z drob|ni|mi kap|lji|ca|mi. Te ne pri|de|jo iz ko|zar|ca! V zra|ku je ved|no ne|kaj vod|ne pa|re. Ko se do|ta|kne mrz|le|ga ko|zar|ca, se o|hla|di in se spet spre|me|ni v kap|lji|ce vo|de. Vi|so|ko na ne|bu se zgo|di i|sto, ko na|sta|ja|jo o|bla|ki.\n\nVo|da iz lu|že je to|rej mor|da kma|lu del o|bla|ka, na|to dež, na|to re|ka.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_tvoje_srce_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Tvoje pridno srce",
+      "body": "Položi roko na levo stran prsi in bodi čisto pri miru. Ali čutiš nežen tup, tup? To je tvoje srce.\n\nSrce je močna mišica, velika približno kot tvoja pest. Deluje kot črpalka. Z vsakim utripom potisne kri po dolgih, tankih ceveh po vsem telesu, od temena do konic prstov na nogah. Kri prenaša kisik iz pljuč in hrano iz obrokov do vsakega dela telesa, mišice pa za delo potrebujejo oboje.\n\nTvoje srce utripne približno stotisočkrat na dan, tudi kadar trdno spiš. Ko tečeš ali se igraš, mišice potrebujejo več kisika, zato srce bije hitreje. Po teku čutiš, kako razbija! Srcu pomagaš ostati močno, če se veliko giblješ ter ješ sadje in zelenjavo.",
+      "syllable_body": "Po|lo|ži ro|ko na le|vo stran pr|si in bo|di či|sto pri mi|ru. A|li ču|tiš ne|žen tup, tup? To je tvo|je sr|ce.\n\nSr|ce je moč|na mi|ši|ca, ve|li|ka pri|bliž|no kot tvo|ja pest. De|lu|je kot čr|pal|ka. Z vsa|kim u|tri|pom po|ti|sne kri po dol|gih, tan|kih ce|veh po vsem te|le|su, od te|me|na do ko|nic pr|stov na no|gah. Kri pre|na|ša ki|sik iz pljuč in hra|no iz o|bro|kov do vsa|ke|ga de|la te|le|sa, mi|ši|ce pa za de|lo po|tre|bu|je|jo o|bo|je.\n\nTvo|je sr|ce u|trip|ne pri|bliž|no sto|ti|soč|krat na dan, tu|di ka|dar trd|no spiš. Ko te|češ a|li se i|graš, mi|ši|ce po|tre|bu|je|jo več ki|si|ka, za|to sr|ce bi|je hi|tre|je. Po te|ku ču|tiš, ka|ko raz|bi|ja! Sr|cu po|ma|gaš o|sta|ti moč|no, če se ve|li|ko gib|lješ ter ješ sad|je in ze|le|nja|vo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_zakaj_je_nebo_modro_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Zakaj je nebo modro?",
+      "body": "Na sončen dan Tim leži v travi in gleda navzgor. Nebo je živo modro. Zvečer, ko sonce zahaja nad jezerom, pa se nebo obarva oranžno, rožnato in rdeče. Kako ima lahko isto nebo tako različne barve?\n\nSončna svetloba je videti bela, v resnici pa je mešanica vseh mavričnih barv. Ko pride do Zemlje, mora skozi zrak. Zrak je iz drobnih delcev, ki so veliko premajhni, da bi jih videli. Ti svetlobo odbijajo na vse strani, a ne vseh barv enako. Modro svetlobo odbijajo veliko bolj kot rdečo ali oranžno. Zato se modra svetloba razprši po vsem nebu in prihaja v naše oči z vseh strani. Zato je videti vse nebo modro.\n\nZvečer je sonce nizko. Njegova svetloba mora do nas prepotovati veliko daljšo pot skozi zrak. Med potjo se večina modre svetlobe odbije vstran. Ostane le oranžna in rdeča svetloba, ki nebo pobarva s toplimi barvami. Na Luni zraka sploh ni, zato je nebo tam črno celo podnevi.",
+      "syllable_body": "Na son|čen dan Tim le|ži v tra|vi in gle|da na|vzgor. Ne|bo je ži|vo mo|dro. Zve|čer, ko son|ce za|ha|ja nad je|ze|rom, pa se ne|bo o|bar|va o|ranž|no, rož|na|to in r|de|če. Ka|ko i|ma lah|ko i|sto ne|bo ta|ko raz|lič|ne bar|ve?\n\nSonč|na sve|tlo|ba je vi|de|ti be|la, v re|sni|ci pa je me|ša|ni|ca vseh ma|vrič|nih barv. Ko pri|de do Zem|lje, mo|ra sko|zi zrak. Zrak je iz drob|nih del|cev, ki so ve|li|ko pre|majh|ni, da bi jih vi|de|li. Ti sve|tlo|bo od|bi|ja|jo na vse stra|ni, a ne vseh barv e|na|ko. Mo|dro sve|tlo|bo od|bi|ja|jo ve|li|ko bolj kot r|de|čo a|li o|ranž|no. Za|to se mo|dra sve|tlo|ba raz|pr|ši po vsem ne|bu in pri|ha|ja v na|še o|či z vseh stra|ni. Za|to je vi|de|ti vse ne|bo mo|dro.\n\nZve|čer je son|ce niz|ko. Nje|go|va sve|tlo|ba mo|ra do nas pre|po|to|va|ti ve|li|ko dalj|šo pot sko|zi zrak. Med po|tjo se ve|či|na mo|dre sve|tlo|be od|bi|je vstran. O|sta|ne le o|ranž|na in rde|ča sve|tlo|ba, ki ne|bo po|bar|va s to|pli|mi bar|va|mi. Na Lu|ni zra|ka sploh ni, za|to je ne|bo tam čr|no ce|lo pod|ne|vi.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_dragocena_voda_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Dragocena voda",
+      "body": "Iz vesolja je Zemlja videti modra, ker jo večinoma pokriva voda. Zakaj potem ljudje pravijo, da vode ne smemo zapravljati?\n\nPredstavljaj si, da bi vso vodo na Zemlji spravili v sto veder. Kar sedemindevetdeset bi jih bilo polnih slane morske vode. Te vode ne moremo piti in tudi rastline na kopnem je ne morejo uporabiti. Še dve vedri bi bili zamrznjeni v ledu na severnem in južnem tečaju ter v ledenikih visoko v gorah. Za vse ljudi, živali in rastline na kopnem bi ostalo manj kot eno vedro. To je sladka voda v rekah, jezerih in globoko pod zemljo.\n\nNa srečo nam kroženje vode vedno znova daje sladko vodo. Ko sonce ogreje morje, se v zrak dvigne samo voda. Sol ostane v morju. Zato so oblaki iz sladke vode, prav tako pa tudi dež in sneg, ki padata iz njih. Ta voda vedno znova napolni naše reke in jezera.\n\nToda dež ne pade povsod enako in ponekod ga je zelo malo. Zato je prav, da med umivanjem zob zapreš pipo.",
+      "syllable_body": "Iz ve|so|lja je Zem|lja vi|de|ti mo|dra, ker jo ve|či|no|ma po|kri|va vo|da. Za|kaj po|tem lju|dje pra|vi|jo, da vo|de ne sme|mo za|prav|lja|ti?\n\nPred|stav|ljaj si, da bi vso vo|do na Zem|lji spra|vi|li v sto ve|der. Kar se|de|min|de|vet|de|set bi jih bi|lo pol|nih sla|ne mors|ke vo|de. Te vo|de ne mo|re|mo pi|ti in tu|di ras|tli|ne na kop|nem je ne mo|re|jo u|po|ra|bi|ti. Še dve ve|dri bi bi|li za|mrz|nje|ni v le|du na se|ver|nem in juž|nem te|ča|ju ter v le|de|ni|kih vi|so|ko v go|rah. Za vse lju|di, ži|va|li in ras|tli|ne na kop|nem bi o|sta|lo manj kot e|no ve|dro. To je slad|ka vo|da v re|kah, je|ze|rih in glo|bo|ko pod zem|ljo.\n\nNa sre|čo nam kro|že|nje vo|de ved|no zno|va da|je slad|ko vo|do. Ko son|ce o|gre|je mor|je, se v zrak dvi|gne sa|mo vo|da. Sol o|sta|ne v mor|ju. Za|to so o|bla|ki iz slad|ke vo|de, prav ta|ko pa tu|di dež in sneg, ki pa|da|ta iz njih. Ta vo|da ved|no zno|va na|pol|ni na|še re|ke in je|ze|ra.\n\nTo|da dež ne pa|de pov|sod e|na|ko in po|ne|kod ga je ze|lo ma|lo. Za|to je prav, da med u|mi|va|njem zob za|preš pi|po.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_iz_jajca_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Iz jajca",
+      "body": "Mia je pri babici na kmetiji. V slami leži jajce. Tok, tok, lupina poči. Ven pokuka majhen rumen piščanček. Mia in babica se nasmehneta.",
+      "syllable_body": "Mi|a je pri ba|bi|ci na kme|ti|ji. V sla|mi le|ži jaj|ce. Tok, tok, lu|pi|na po|či. Ven po|ku|ka maj|hen ru|men pi|ščan|ček. Mi|a in ba|bi|ca se na|smeh|ne|ta.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_repa_velikanka_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Repa velikanka",
+      "body": "Dedek ima ogromno repo. Vleče in vleče, a repa se ne premakne. Babica vleče dedka. Mia vleče babico. Pomagata še pes in muca. Hop, repa je zunaj in vsi se smejijo!",
+      "syllable_body": "De|dek i|ma o|grom|no re|po. Vle|če in vle|če, a re|pa se ne pre|ma|kne. Ba|bi|ca vle|če ded|ka. Mi|a vle|če ba|bi|co. Po|ma|ga|ta še pes in mu|ca. Hop, re|pa je zu|naj in vsi se sme|ji|jo!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_na_toplem_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Na toplem",
+      "body": "Zunaj še vedno dežuje. V hiši pa je toplo in prijetno. Mali sivi muc je popil polno skledico mleka. Zdaj leži na mehki modri odeji s šapicami. Mia ga zelo nežno poboža po glavi. Muc zapre oči in prede. Njegova nova miška igračka bo morala počakati do jutri.",
+      "syllable_body": "Zu|naj še ved|no de|žu|je. V hi|ši pa je to|plo in pri|jet|no. Ma|li si|vi muc je po|pil pol|no skle|di|co mle|ka. Zdaj le|ži na meh|ki mo|dri o|de|ji s ša|pi|ca|mi. Mi|a ga ze|lo než|no po|bo|ža po gla|vi. Muc za|pre o|či in pre|de. Nje|go|va no|va mi|ška i|grač|ka bo mo|ra|la po|ča|ka|ti do ju|tri.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_kresnicka_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Kresnička, ki se je bala teme",
+      "body": "Kresnička Lučka se je bala teme. Vsak večer se je skrila pod velik list. Neke noči je zaslišala tih glasek. »Izgubil sem se,« je rekel majhen hrošček. »Ne vidim poti do doma.« Lučka mu je hotela pomagati. Zletela je ven in njen zadek je zasvetil. Pot je bila svetla! Lučka je hroščka pospremila vse do njegovih okroglih vrat. Teme se ni več bala.",
+      "syllable_body": "Kre|snič|ka Luč|ka se je ba|la te|me. Vsak ve|čer se je skri|la pod ve|lik list. Ne|ke no|či je za|sli|ša|la tih gla|sek. »Iz|gu|bil sem se,« je re|kel maj|hen hroš|ček. »Ne vi|dim po|ti do do|ma.« Luč|ka mu je ho|te|la po|ma|ga|ti. Zle|te|la je ven in njen za|dek je za|sve|til. Pot je bi|la sve|tla! Luč|ka je hrošč|ka po|spre|mi|la vse do nje|go|vih o|kro|glih vrat. Te|me se ni več ba|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_pod_klopjo_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Muc pod klopjo",
+      "body": "Mia se je v dežju vračala iz šole. Tik pred domačo hišo je zaslišala droben mijav. Ozrla se je in pod leseno klopjo zagledala majhnega sivega muca. Bil je premočen in je drgetal od mraza.\n\n»Revček,« je zašepetala Mia. Slekla je svojo toplo modro jopico in vanjo zavila muca, da mu je ven kukala samo glavica. Muc jo je pogledal z velikimi zelenimi očmi. Ni poskušal pobegniti.\n\nMia ga je previdno nesla po stopnicah do vhodnih vrat. »Mami!« je poklicala. »Poglej, koga sem našla!«",
+      "syllable_body": "Mi|a se je v dež|ju vra|ča|la iz šo|le. Tik pred do|ma|čo hi|šo je za|sli|ša|la dro|ben mi|jav. O|zr|la se je in pod le|se|no klop|jo za|gle|da|la maj|hne|ga si|ve|ga mu|ca. Bil je pre|mo|čen in je dr|ge|tal od mra|za.\n\n»Rev|ček,« je za|še|pe|ta|la Mi|a. Sle|kla je svo|jo to|plo mo|dro jo|pi|co in va|njo za|vi|la mu|ca, da mu je ven ku|ka|la sa|mo gla|vi|ca. Muc jo je po|gle|dal z ve|li|ki|mi ze|le|ni|mi oč|mi. Ni po|sku|šal po|beg|ni|ti.\n\nMi|a ga je pre|vid|no ne|sla po stop|ni|cah do vhod|nih vrat. »Ma|mi!« je po|kli|ca|la. »Po|glej, ko|ga sem na|šla!«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_skoljka_sepeta_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Školjka, ki šepeta",
+      "body": "Mia je na plaži našla veliko progasto školjko. Oči je rekel: »Prisloni jo k ušesu.« Mia je to storila in zaslišala tiho šumenje, kot valove nekje daleč. »Školjka se spominja morja!« je vzkliknila.\n\nOči se je nasmehnil. »To je lepa misel,« je rekel. »V resnici pa školjka ujame zvoke okoli tebe, veter, valove in glasove ljudi. Zvoki se v njej odbijajo in tako nastane šumenje. Slišiš ga lahko celo v skodelici.«\n\nDoma je Mia k ušesu prislonila skodelico. Oči je imel prav. Ponoči pa je školjko vseeno položila pod blazino, za vsak primer, če bi ji hotela zaupati kakšno skrivnost.",
+      "syllable_body": "Mi|a je na pla|ži na|šla ve|li|ko pro|ga|sto školj|ko. O|či je re|kel: »Pri|slo|ni jo k u|še|su.« Mi|a je to sto|ri|la in za|sli|ša|la ti|ho šu|me|nje, kot va|lo|ve nek|je da|leč. »Školj|ka se spo|mi|nja mor|ja!« je vzklik|ni|la.\n\nO|či se je na|sme|hnil. »To je le|pa mi|sel,« je re|kel. »V re|sni|ci pa školj|ka u|ja|me zvo|ke o|ko|li te|be, ve|ter, va|lo|ve in gla|so|ve lju|di. Zvo|ki se v njej od|bi|ja|jo in ta|ko na|sta|ne šu|me|nje. Sli|šiš ga lah|ko ce|lo v sko|de|li|ci.«\n\nDo|ma je Mi|a k u|še|su pri|slo|ni|la sko|de|li|co. O|či je i|mel prav. Po|no|či pa je školj|ko vse|e|no po|lo|ži|la pod bla|zi|no, za vsak pri|mer, če bi ji ho|te|la za|u|pa|ti kak|šno skriv|nost.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nova_prijateljica_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Nova prijateljica",
+      "body": "Bil sem majhen, siv in zelo, zelo moker. Dež je padal ves dan, jaz pa sem se skrival pod klopjo na ulici. Vsi so hiteli mimo pod dežniki. Nihče me ni opazil. Kožušček me je zebel, trebušček je bil prazen in nisem vedel, kam naj grem.\n\nNato sta se tik pred mano ustavila dva črna škornja. Deklica v rumenem dežnem plašču je počepnila in pogledala pod klop. »Živjo, malček,« je rekla nežno. Hotel sem zbežati, a njen glas je bil tako prijazen, da sem ostal. Počasi je iztegnila roke in me dvignila. Njen plašč je bil moker, v njem pa je bilo toplo in slišal sem, kako ji bije srce.\n\nIme ji je Mia. Tisti večer mi je dala toplega mleka in mehko odejo v košari. Zdaj tam spim vsako noč, in ko Mia pride iz šole, ji stečem naproti do vrat. Imam dom in imam prijateljico.",
+      "syllable_body": "Bil sem maj|hen, siv in ze|lo, ze|lo mo|ker. Dež je pa|dal ves dan, jaz pa sem se skri|val pod klop|jo na u|li|ci. Vsi so hi|te|li mi|mo pod dež|ni|ki. Nih|če me ni o|pa|zil. Ko|žuš|ček me je ze|bel, tre|buš|ček je bil pra|zen in ni|sem ve|del, kam naj grem.\n\nNa|to sta se tik pred ma|no u|sta|vi|la dva čr|na škor|nja. De|kli|ca v ru|me|nem dež|nem pla|šču je po|čep|ni|la in po|gle|da|la pod klop. »Živ|jo, mal|ček,« je re|kla než|no. Ho|tel sem zbe|ža|ti, a njen glas je bil ta|ko pri|ja|zen, da sem o|stal. Po|ča|si je iz|teg|ni|la ro|ke in me dvig|ni|la. Njen plašč je bil mo|ker, v njem pa je bi|lo to|plo in sli|šal sem, ka|ko ji bi|je sr|ce.\n\nI|me ji je Mi|a. Ti|sti ve|čer mi je da|la to|ple|ga mle|ka in meh|ko o|de|jo v ko|ša|ri. Zdaj tam spim vsa|ko noč, in ko Mi|a pri|de iz šo|le, ji ste|čem na|pro|ti do vrat. I|mam dom in i|mam pri|ja|te|lji|co.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_sprevod_lucke_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Sprevod z lučkami",
+      "body": "Nekega hladnega jesenskega večera se je vsa šola odpravila na sprevod z lučkami ob reki. Mia je nesla steklen kozarec, okrašen s papirnatimi zvezdicami. Njen mlajši bratec Tim je imel okroglo lučko z modro luno. V njih so svetile drobne lučke, suho listje pa je šumelo pod nogami.\n\nNa pol poti do starega mostu je Timova lučka nenadoma ugasnila. Stresel jo je, a ni se več prižgala. Timu se je začela tresti brada. »Zdaj nimam lučke,« je rekel tiho.\n\nMia je malo pomislila. Potem mu je ponudila svoj kozarec z zvezdicami. »Nesiva mojega skupaj,« je rekla. Tim je položil roko na palico poleg njene in šla sta naprej drug ob drugem.\n\nKo so prišli do mostu, so se vsi ustavili in zapeli. Tim je pogledal navzgor in osupnil. Nad cerkvenim zvonikom je visela velika, okrogla, zlata luna. »Poglej, Mia!« je zašepetal. »To je pa največja lučka od vseh!«",
+      "syllable_body": "Ne|ke|ga hlad|ne|ga je|sen|ske|ga ve|če|ra se je vsa šo|la od|pra|vi|la na spre|vod z luč|ka|mi ob re|ki. Mi|a je ne|sla ste|klen ko|za|rec, o|kra|šen s pa|pir|na|ti|mi zvez|di|ca|mi. Njen mlaj|ši bra|tec Tim je i|mel o|kro|glo luč|ko z mo|dro lu|no. V njih so sve|ti|le drob|ne luč|ke, su|ho list|je pa je šu|me|lo pod no|ga|mi.\n\nNa pol po|ti do sta|re|ga mo|stu je Ti|mo|va luč|ka ne|na|do|ma u|ga|sni|la. Stre|sel jo je, a ni se več priž|ga|la. Ti|mu se je za|če|la tre|sti bra|da. »Zdaj ni|mam luč|ke,« je re|kel ti|ho.\n\nMi|a je ma|lo po|mi|sli|la. Po|tem mu je po|nu|di|la svoj ko|za|rec z zvez|di|ca|mi. »Ne|si|va mo|je|ga sku|paj,« je re|kla. Tim je po|lo|žil ro|ko na pa|li|co po|leg nje|ne in šla sta na|prej drug ob dru|gem.\n\nKo so pri|šli do mo|stu, so se vsi u|sta|vi|li in za|pe|li. Tim je po|gle|dal na|vzgor in o|sup|nil. Nad cer|kve|nim zvo|ni|kom je vi|se|la ve|li|ka, o|kro|gla, zla|ta lu|na. »Po|glej, Mi|a!« je za|še|pe|tal. »To je pa naj|več|ja luč|ka od vseh!«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_poletje_pri_babici_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Poletje pri babici",
+      "body": "Piščanček, ki se je izlegel v skednju, je kmalu dobil ime. Mia ga je poimenovala Sonček, ker je bil rumen kot sonce. Že od prvega dne je Sonček mislil, da je Mia njegova mama. Kamor koli je šla Mia, je Sonček tekel za njo na svojih drobnih nožicah in glasno čivkal.\n\nSledil ji je čez dvorišče, mimo ponosnega petelina na ograji in belih rac ob ribniku. Šel je za njo celo na travnik, kjer so ga krave začudeno gledale od zgoraj. Ko je Mia sedla na stopnico in jedla kruh, je Sonček splezal na njen čevelj in zaspal.\n\nBabica se je zasmejala. »Piščančki gredo za prvo živaljo, ki jo zagledajo,« je razložila. »Za Sončka si bila to ti.«\n\nPoletni tedni so minili kot bi mignil. Sonček je zrasel, njegov mehki rumeni puh pa se je počasi spremenil v belo perje. Zadnji dan je imela Mia polne oči solz. »Sonček bo tu srečen z drugimi kokošmi,« je nežno rekla babica. »Naslednje poletje te bo že čakal.«",
+      "syllable_body": "Pi|ščan|ček, ki se je iz|le|gel v sked|nju, je kma|lu do|bil i|me. Mi|a ga je po|i|me|no|va|la Son|ček, ker je bil ru|men kot son|ce. Že od pr|ve|ga dne je Son|ček mi|slil, da je Mi|a nje|go|va ma|ma. Ka|mor ko|li je šla Mi|a, je Son|ček te|kel za njo na svo|jih drob|nih no|ži|cah in gla|sno čiv|kal.\n\nSle|dil ji je čez dvo|riš|če, mi|mo po|no|sne|ga pe|te|li|na na o|gra|ji in be|lih rac ob rib|ni|ku. Šel je za njo ce|lo na trav|nik, kjer so ga kra|ve za|ču|de|no gle|da|le od zgo|raj. Ko je Mi|a se|dla na stop|ni|co in je|dla kruh, je Son|ček sple|zal na njen če|velj in za|spal.\n\nBa|bi|ca se je za|sme|ja|la. »Piš|čan|čki gre|do za pr|vo ži|va|ljo, ki jo za|gle|da|jo,« je raz|lo|ži|la. »Za Son|čka si bi|la to ti.«\n\nPo|let|ni ted|ni so mi|ni|li kot bi mig|nil. Son|ček je zra|sel, nje|gov meh|ki ru|me|ni puh pa se je po|ča|si spre|me|nil v be|lo per|je. Zad|nji dan je i|me|la Mi|a pol|ne o|či solz. »Son|ček bo tu sre|čen z dru|gi|mi ko|koš|mi,« je než|no re|kla ba|bi|ca. »Na|sled|nje po|le|tje te bo že ča|kal.«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_stel_zvezde_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Deček, ki je štel zvezde",
+      "body": "Zadnji večer počitnic je dedek s Timom splezal po lestvi na streho starega skednja. Z njima je prišel tudi pes in se zvil ob njiju na toplih lesenih skodlah. Spodaj v vasi so luči ugašale druga za drugo, ovce na pašniku pa so utihnile.\n\nNato je Tim pogledal navzgor. Še nikoli ni videl toliko zvezd! V mestu jih je bilo le nekaj, tu pa je bilo nebo polno zvezd. »Vse jih bom preštel,« je rekel. »Ena, dve, tri …« Ko je prišel do sto dvanajst, se je zmedel.\n\nDedek se je nasmejal. »V taki jasni noči, daleč od mestnih luči, lahko vidiš nekaj tisoč zvezd,« je rekel. »Še veliko več pa jih je tako daleč, da jih naše oči ne vidijo. Tisti bledi, megleni pas je Rimska cesta. V njej je več zvezd, kot bi jih kdor koli kdaj lahko preštel.«\n\nNenadoma je čez nebo švignila svetla sled. »Zvezdni utrinek!« je vzkliknil Tim. »Zaželi si nekaj,« je zašepetal dedek. Tim je zaprl oči in si zaželel, da bi se naslednje poletje vrnila.",
+      "syllable_body": "Zad|nji ve|čer po|čit|nic je de|dek s Ti|mom sple|zal po les|tvi na stre|ho sta|re|ga sked|nja. Z nji|ma je pri|šel tu|di pes in se zvil ob nji|ju na to|plih le|se|nih skod|lah. Spo|daj v va|si so lu|či u|ga|ša|le dru|ga za dru|go, ov|ce na paš|ni|ku pa so u|tih|ni|le.\n\nNa|to je Tim po|gle|dal na|vzgor. Še ni|ko|li ni vi|del to|li|ko zvezd! V me|stu jih je bi|lo le ne|kaj, tu pa je bi|lo ne|bo pol|no zvezd. »Vse jih bom pre|štel,« je re|kel. »E|na, dve, tri …« Ko je pri|šel do sto dva|najst, se je zme|del.\n\nDe|dek se je na|sme|jal. »V ta|ki ja|sni no|či, da|leč od mest|nih lu|či, lah|ko vi|diš ne|kaj ti|soč zvezd,« je re|kel. »Še ve|li|ko več pa jih je ta|ko da|leč, da jih na|še o|či ne vi|di|jo. Ti|sti ble|di, me|gle|ni pas je Rim|ska ce|sta. V njej je več zvezd, kot bi jih kdor ko|li kdaj lah|ko pre|štel.«\n\nNe|na|do|ma je čez ne|bo švig|ni|la sve|tla sled. »Zvezd|ni u|tri|nek!« je vzklik|nil Tim. »Za|že|li si ne|kaj,« je za|še|pe|tal de|dek. Tim je za|prl o|či in si za|že|lel, da bi se na|sled|nje po|le|tje vr|ni|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_mali_oblacek_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Mali oblaček",
+      "body": "Mia ima majhen oblaček. Mehak je in bel in zna se smejati. Marjetice na hribu so žejne. Mia drži oblaček nad njimi. Kap, kap, na rože pada dež. Zdaj so marjetice vesele.",
+      "syllable_body": "Mi|a i|ma maj|hen o|bla|ček. Me|hak je in bel in zna se sme|ja|ti. Mar|je|ti|ce na hri|bu so žej|ne. Mi|a dr|ži o|bla|ček nad nji|mi. Kap, kap, na ro|že pa|da dež. Zdaj so mar|je|ti|ce ve|se|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nocna_peka_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Nočna peka",
+      "body": "Jutri ima mami rojstni dan. Ko je zunaj že tema, Mia in babica pečeta presenečenje. V veliki skledi zamesita moko, mleko, maslo in kvas. Nato testo razvaljata in oblikujeta majhne rogljičke. Testo počiva pod prtom, skozi okno pa sije luna. Zjutraj mami zbudi vonj po toplih rogljičkih.",
+      "syllable_body": "Ju|tri i|ma ma|mi roj|stni dan. Ko je zu|naj že te|ma, Mi|a in ba|bi|ca pe|če|ta pre|se|ne|če|nje. V ve|li|ki skle|di za|me|si|ta mo|ko, mle|ko, ma|slo in kvas. Na|to te|sto raz|va|lja|ta in o|bli|ku|je|ta majh|ne ro|gljič|ke. Te|sto po|či|va pod pr|tom, sko|zi o|kno pa si|je lu|na. Zju|traj ma|mi zbu|di vonj po to|plih ro|gljič|kih.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_soncni_zarek_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Sončni žarek v kozarcu",
+      "body": "Mia postavi kozarec vode na sončno okensko polico. Poglej, na steni se prikaže svetla okrogla lisa! Kako se to zgodi? Ko gre sončna svetloba skozi ukrivljeno steklo in vodo, se lomi. Lomljena svetloba se zbere v eno majhno, svetlo liso. Če Mia premakne kozarec, se premakne tudi lisa. Povečevalno steklo deluje na enak način.",
+      "syllable_body": "Mi|a po|sta|vi ko|za|rec vo|de na sonč|no o|ken|sko po|li|co. Po|glej, na ste|ni se pri|ka|že sve|tla o|kro|gla li|sa! Ka|ko se to zgo|di? Ko gre sonč|na sve|tlo|ba sko|zi u|kriv|lje|no ste|klo in vo|do, se lo|mi. Lom|lje|na sve|tlo|ba se zbe|re v e|no maj|hno, sve|tlo li|so. Če Mi|a pre|ma|kne ko|za|rec, se pre|ma|kne tu|di li|sa. Po|ve|če|val|no ste|klo de|lu|je na e|nak na|čin.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_mehanska_tascica_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Mehanska taščica",
+      "body": "Na dedkovem podstrešju je Tim v škatli našel staro kovinsko taščico. Imela je rdeče prsi, zlata krila in drobcen ključek v hrbtu. Ko pa je Tim zavrtel ključek, se ni zgodilo nič.\n\n»Že petdeset let ni zapela,« je rekel dedek. »Jo poskusiva popraviti?«\n\nNa kuhinjsko mizo sta razgrnila brisačo. Tim je odprl vratca na taščičinem boku. V njej je bilo na desetine drobnih zobatih koleščkov, ki so se lepo prilegali drug drugemu. S tankim izvijačem je Tim očistil prah in en upognjen kolešček vrnil na njegovo mesto.\n\nNato je spet zavrtel ključek. Klik, klik, brrr! Taščica je dvignila glavico in začela peti. Zunaj pred oknom pa ji je odgovorila prava taščica.",
+      "syllable_body": "Na ded|ko|vem pod|stre|šju je Tim v ška|tli na|šel sta|ro ko|vin|sko taš|či|co. I|me|la je r|de|če pr|si, zla|ta kri|la in drob|cen klju|ček v hrb|tu. Ko pa je Tim za|vr|tel klju|ček, se ni zgo|di|lo nič.\n\n»Že pet|de|set let ni za|pe|la,« je re|kel de|dek. »Jo pos|ku|si|va po|pra|vi|ti?«\n\nNa ku|hinj|sko mi|zo sta raz|gr|ni|la bri|sa|čo. Tim je od|prl vrat|ca na taš|či|či|nem bo|ku. V njej je bi|lo na de|se|ti|ne drob|nih zo|ba|tih ko|lešč|kov, ki so se le|po pri|le|ga|li drug dru|ge|mu. S tan|kim iz|vi|ja|čem je Tim o|či|stil prah in en u|po|gnjen ko|leš|ček vr|nil na nje|go|vo me|sto.\n\nNa|to je spet za|vr|tel klju|ček. Klik, klik, br|rr! Ta|šči|ca je dvig|ni|la gla|vi|co in za|če|la pe|ti. Zu|naj pred o|knom pa ji je od|go|vo|ri|la pra|va ta|šči|ca.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_zadnja_lucka_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Zadnja lučka",
+      "body": "Tisti večer je bil praznik lučk in Mia in Tim sta izdelala lučke za vso družino. Le na eni je še manjkala zlata zvezda.\n\nTim je zvezdo na zadnji strani namazal z lepilom in jo pritisnil na lučko. A takoj ko jo je spustil, je zvezda zdrsnila in padla na mizo. Poskusila sta znova. Plop, spet je odpadla.\n\n»Papir je preveč okrogel,« je rekla Mia. Izrezala je tanek trak zlatega papirja in ga prilepila čez zvezdo kot obliž. Tokrat je zvezda ostala na mestu.\n\nVanjo sta postavila drobno svetilko in stopila korak nazaj. Svetila je rdeče, rumeno, zeleno in modro, spredaj pa je sijala zlata zvezda. Dol ob reki so se že premikale prve lučke.",
+      "syllable_body": "Ti|sti ve|čer je bil pra|znik lučk in Mi|a in Tim sta iz|de|la|la luč|ke za vso dru|ži|no. Le na e|ni je še manj|ka|la zla|ta zvez|da.\n\nTim je zve|zdo na zad|nji stra|ni na|ma|zal z le|pi|lom in jo pri|ti|snil na luč|ko. A ta|koj ko jo je spu|stil, je zvez|da zdr|sni|la in pad|la na mi|zo. Pos|ku|si|la sta zno|va. Plop, spet je od|pad|la.\n\n»Pa|pir je pre|več o|kro|gel,« je re|kla Mi|a. Iz|re|za|la je ta|nek trak zla|te|ga pa|pir|ja in ga pri|le|pi|la čez zve|zdo kot o|bliž. To|krat je zvez|da o|sta|la na me|stu.\n\nVa|njo sta po|sta|vi|la drob|no sve|til|ko in sto|pi|la ko|rak na|zaj. Sve|ti|la je r|de|če, ru|me|no, ze|le|no in mo|dro, spre|daj pa je si|ja|la zla|ta zvez|da. Dol ob re|ki so se že pre|mi|ka|le pr|ve luč|ke.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_skupni_vrt_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Skupni vrt",
+      "body": "Za bloki je bila nekoč prazna parcela, polna plevela in starih smeti. Lani spomladi so se sosedje odločili, da jo spremenijo. Skupaj so jo počistili, zgradili lesene grede in jih napolnili z dobro zemljo. Vsaka družina je dobila svojo gredo, za katero skrbi.\n\nMia si je izbrala paradižnik, njen mlajši bratec Tim pa solato. Vse poletje sta zalivala rastline, pulila plevel in opazovala, kako rastejo. Gospa Lena iz pritličja jima je pokazala, kako paradižnik privežeš h kolu, da se ne prevrne. Celo Maks, sosedov zlati pes, je prihajal gledat, čeprav ni smel kopati.\n\nDanes je dan obiranja. Oči nese zaboj korenja, Tim ima polno naročje solate, Miina košara pa je polna rdečih paradižnikov in zelenega fižola. Gospa Lena se smeje. »Poglejte, kaj zraste, če delamo skupaj!« Zvečer vsi sedejo za eno dolgo mizo in si razdelijo veliko solato z vrta.",
+      "syllable_body": "Za blo|ki je bi|la ne|koč praz|na par|ce|la, pol|na ple|ve|la in sta|rih sme|ti. La|ni spo|mla|di so se so|sed|je od|lo|či|li, da jo spre|me|ni|jo. Sku|paj so jo po|či|sti|li, zgra|di|li le|se|ne gre|de in jih na|pol|ni|li z do|bro zem|ljo. Vsa|ka dru|ži|na je do|bi|la svo|jo gre|do, za ka|te|ro skr|bi.\n\nMi|a si je iz|bra|la pa|ra|diž|nik, njen mlaj|ši bra|tec Tim pa so|la|to. Vse po|le|tje sta za|li|va|la ras|tli|ne, pu|li|la ple|vel in o|pa|zo|va|la, ka|ko ra|ste|jo. Go|spa Le|na iz pri|tlič|ja ji|ma je po|ka|za|la, ka|ko pa|ra|diž|nik pri|ve|žeš h ko|lu, da se ne pre|vr|ne. Ce|lo Maks, so|se|dov zla|ti pes, je pri|ha|jal gle|dat, če|prav ni smel ko|pa|ti.\n\nDa|nes je dan o|bi|ra|nja. O|či ne|se za|boj ko|re|nja, Tim i|ma pol|no na|roč|je so|la|te, Mi|i|na ko|ša|ra pa je pol|na r|de|čih pa|ra|diž|ni|kov in ze|le|ne|ga fi|žo|la. Go|spa Le|na se sme|je. »Po|glej|te, kaj zra|ste, če de|la|mo sku|paj!« Zve|čer vsi se|de|jo za e|no dol|go mi|zo in si raz|de|li|jo ve|li|ko so|la|to z vr|ta.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_stara_hisa_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Stara hiša",
+      "body": "Nova hiša sploh ni bila nova. Stara je bila več kot sto let in že dolgo ni nihče živel v njej. Elektrika še ni delovala, zato je oči prižgal staro svetilko, Mia pa ga je držala za roko, ko sta stopila noter.\n\nDeske v podu so škripale. V svetlobi svetilke je plesal prah. V dnevni sobi je bilo vse pohištvo skrito pod belimi rjuhami. »Duhovi!« se je zahihitala Mia. Oči je z zamahom dvignil rjuho. Pod njo je stal velik, mehak naslanjač z vrtnicami.\n\nNa koncu hodnika so bila ozka lesena vrata. Mia je pritisnila hladno medeninasto kljuko. Vrata so se odprla z dolgim škripom, za njimi pa je bila majhna soba z okroglim oknom. V kotu je nekaj stalo pod rjuho. Mia jo je potegnila dol. Bil je star lesen gugalni konjiček z rdečim sedlom in dolgo belo grivo.\n\n»Oči,« je rekla Mia, »mislim, da je to moja soba.«",
+      "syllable_body": "No|va hi|ša sploh ni bi|la no|va. Sta|ra je bi|la več kot sto let in že dol|go ni nih|če ži|vel v njej. E|lek|tri|ka še ni de|lo|va|la, za|to je o|či pri|žgal sta|ro sve|til|ko, Mi|a pa ga je dr|ža|la za ro|ko, ko sta sto|pi|la no|ter.\n\nDes|ke v po|du so škri|pa|le. V sve|tlo|bi sve|til|ke je ple|sal prah. V dnev|ni so|bi je bi|lo vse po|hiš|tvo skri|to pod be|li|mi r|ju|ha|mi. »Du|ho|vi!« se je za|hi|hi|ta|la Mi|a. O|či je z za|ma|hom dvig|nil r|ju|ho. Pod njo je stal ve|lik, me|hak na|sla|njač z vrt|ni|ca|mi.\n\nNa kon|cu hod|ni|ka so bi|la oz|ka le|se|na vra|ta. Mi|a je pri|ti|sni|la hlad|no me|de|ni|na|sto klju|ko. Vra|ta so se od|pr|la z dol|gim škri|pom, za nji|mi pa je bi|la majh|na so|ba z o|kro|glim o|knom. V ko|tu je ne|kaj sta|lo pod r|ju|ho. Mi|a jo je po|teg|ni|la dol. Bil je star le|sen gu|gal|ni ko|nji|ček z r|de|čim sed|lom in dol|go be|lo gri|vo.\n\n»O|či,« je re|kla Mi|a, »mi|slim, da je to mo|ja so|ba.«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_prvo_jutro_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Prvo jutro",
+      "body": "Prvo jutro v stari hiši se je Mia zbudila zgodaj. Bilo je mrzlo in v hiši je bilo zelo tiho. Vzela je svojega medvedka in šla iskat očija. Čepel je ob velikem kuhinjskem oknu in gledal gola drevesa zunaj.\n\nMia se je ozrla naokoli. Tapete so odstopale od sten, tla so bila obrabljena, stara miza pa se je zamajala, ko se je je dotaknila. »Oči,« je zašepetala, »ta hiša je videti žalostna.«\n\nOči jo je objel. »Hiše postanejo žalostne, kadar dolgo nihče ne živi v njih,« je rekel. »Zdaj pa živimo tu mi. Prepleskali bomo stene, popravili mizo in ob vratih posadili rože. Boš videla.«\n\nPrav takrat se je sonce dvignilo nad drevesa. Njegova svetloba je posijala skozi kozarec vode na okenski polici in na steni se je prikazala majhna zlata lisa. Trepetala je in se iskrila kot drobna zvezdica.\n\n»Poglej!« je rekla Mia. »Hiša nama mežika.« Oči se je zasmejal. In stara kuhinja se je prvič zdela malo toplejša.",
+      "syllable_body": "Pr|vo ju|tro v sta|ri hi|ši se je Mi|a zbu|di|la zgo|daj. Bi|lo je mr|zlo in v hi|ši je bi|lo ze|lo ti|ho. Vze|la je svo|je|ga me|dved|ka in šla is|kat o|či|ja. Če|pel je ob ve|li|kem ku|hinj|skem o|knu in gle|dal go|la dre|ve|sa zu|naj.\n\nMi|a se je o|zr|la na|o|ko|li. Ta|pe|te so od|sto|pa|le od sten, tla so bi|la o|brab|lje|na, sta|ra mi|za pa se je za|ma|ja|la, ko se je je do|ta|kni|la. »O|či,« je za|še|pe|ta|la, »ta hi|ša je vi|de|ti ža|lost|na.«\n\nO|či jo je ob|jel. »Hi|še po|sta|ne|jo ža|lost|ne, ka|dar dol|go nih|če ne ži|vi v njih,« je re|kel. »Zdaj pa ži|vi|mo tu mi. Pre|ples|ka|li bo|mo ste|ne, po|pra|vi|li mi|zo in ob vra|tih po|sa|di|li ro|že. Boš vi|de|la.«\n\nPrav ta|krat se je son|ce dvig|ni|lo nad dre|ve|sa. Nje|go|va sve|tlo|ba je po|si|ja|la sko|zi ko|za|rec vo|de na o|ken|ski po|li|ci in na ste|ni se je pri|ka|za|la majh|na zla|ta li|sa. Tre|pe|ta|la je in se is|kri|la kot drob|na zvez|di|ca.\n\n»Po|glej!« je re|kla Mi|a. »Hi|ša na|ma me|ži|ka.« O|či se je za|sme|jal. In sta|ra ku|hi|nja se je pr|vič zde|la ma|lo to|plej|ša.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-06",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

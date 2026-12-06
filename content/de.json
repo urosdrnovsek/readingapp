@@ -1277,6 +1277,1672 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "stories_papierschiffchen_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Das Papierschiffchen",
+      "body": "Es regnet. Emma zieht ihre gelbe Regenjacke und rosa Gummistiefel an. Sie läuft hinaus zu einer großen Pfütze. Dort setzt sie ein Papierschiffchen aufs Wasser. Die Tropfen klopfen auf das Schiffchen. Es schwimmt weiter. Emma lacht.",
+      "syllable_body": "Es reg|net. Em|ma zieht ih|re gel|be Re|gen|ja|cke und ro|sa Gum|mi|stie|fel an. Sie läuft hin|aus zu ei|ner gro|ßen Pfüt|ze. Dort setzt sie ein Pa|pier|schiff|chen aufs Was|ser. Die Trop|fen klop|fen auf das Schiff|chen. Es schwimmt wei|ter. Em|ma lacht.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_drachen_im_baum_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Der Drachen im Baum",
+      "body": "Emma hat einen blauen Drachen. Er sieht aus wie ein echter Drache. Heute weht ein starker Wind. Der Drachen fliegt hoch hinauf. Dann bleibt er in einem Baum hängen! Emma rennt zum Baum. „Komm runter, kleiner Drache!“, ruft sie.",
+      "syllable_body": "Em|ma hat ei|nen blau|en Dra|chen. Er sieht aus wie ein ech|ter Dra|che. Heu|te weht ein star|ker Wind. Der Dra|chen fliegt hoch hin|auf. Dann bleibt er in ei|nem Baum hän|gen! Em|ma rennt zum Baum. „Komm run|ter, klei|ner Dra|che!“, ruft sie.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_kater_rucksack_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Der Kater und der Rucksack",
+      "body": "Es ist Zeit für die Schule. Emmas lila Rucksack steht schon an der Tür. Aber Kater Moritz hat andere Pläne. Er reibt seinen Kopf am Rucksack und schnurrt. Emma hockt sich hin und lächelt. „Du willst, dass ich dableibe, oder?“, sagt sie. „Heute Nachmittag bin ich wieder da, Moritz. Dann spielen wir.“",
+      "syllable_body": "Es ist Zeit für die Schu|le. Em|mas li|la Ruck|sack steht schon an der Tür. A|ber Ka|ter Mo|ritz hat an|de|re Plä|ne. Er reibt sei|nen Kopf am Ruck|sack und schnurrt. Em|ma hockt sich hin und lä|chelt. „Du willst, dass ich da|blei|be, o|der?“, sagt sie. „Heu|te Nach|mit|tag bin ich wie|der da, Mo|ritz. Dann spie|len wir.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_drachen_mit_gesicht_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Ein Drachen mit Gesicht",
+      "body": "Emma hat mit Papa einen Drachen gebastelt. Er ist blau und hat ein lachendes Gesicht. Am Schwanz hängen kleine blaue Schleifen. Jetzt steht Emma auf der Wiese. Sie hält den Drachen hoch und wartet auf den Wind. Da kommt er! Emma lässt los, und der Drachen steigt in den Himmel.",
+      "syllable_body": "Em|ma hat mit Pa|pa ei|nen Dra|chen ge|bas|telt. Er ist blau und hat ein la|chen|des Ge|sicht. Am Schwanz hän|gen klei|ne blau|e Schlei|fen. Jetzt steht Em|ma auf der Wie|se. Sie hält den Dra|chen hoch und war|tet auf den Wind. Da kommt er! Em|ma lässt los, und der Dra|chen steigt in den Him|mel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_zettel_im_buch_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Ein Zettel im Buch",
+      "body": "Emma hat das Buch über die Planeten aus der Bücherei schon dreimal gelesen. Morgen muss sie es zurückbringen, und das macht sie ein bisschen traurig. Ihre Katze schläft schon, aber Emma sitzt noch am Schreibtisch am Fenster. Über den Häusern leuchtet der Vollmond. Emma nimmt einen Stift und einen blauen Zettel. Sie will dem nächsten Leser etwas schreiben. „Liebe Leserin, lieber Leser“, schreibt sie, „dieses Buch ist das beste! Auf Seite zwölf steht, woraus die Saturnringe bestehen. Wenn du fertig bist, schau dir den Mond an. Deine Emma.“ Dann legt sie den Zettel zwischen die Seiten.",
+      "syllable_body": "Em|ma hat das Buch ü|ber die Pla|ne|ten aus der Bü|che|rei schon drei|mal ge|le|sen. Mor|gen muss sie es zu|rück|brin|gen, und das macht sie ein bis|schen trau|rig. Ih|re Kat|ze schläft schon, a|ber Em|ma sitzt noch am Schreib|tisch am Fens|ter. Ü|ber den Häu|sern leuch|tet der Voll|mond. Em|ma nimmt ei|nen Stift und ei|nen blau|en Zet|tel. Sie will dem nächs|ten Le|ser et|was schrei|ben. „Lie|be Le|se|rin, lie|ber Le|ser“, schreibt sie, „die|ses Buch ist das bes|te! Auf Sei|te zwölf steht, wor|aus die Sa|turn|rin|ge be|ste|hen. Wenn du fer|tig bist, schau dir den Mond an. Dei|ne Em|ma.“ Dann legt sie den Zet|tel zwi|schen die Sei|ten.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_opa_hilft_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Opa hilft",
+      "body": "Emma ließ ihren Drachen steigen, als ihr die Schnur aus der Hand rutschte. Der Wind trug den Drachen über die Wiese, und er blieb hoch oben in einem Baum hängen. Emma lief schnell zu Opa. Opa ist groß, aber der Drachen hing noch höher. Er stellte sich auf die Zehenspitzen und streckte die Arme aus. Emma hielt den Atem an. Vorsichtig zog Opa das gelbe Band aus den Zweigen. „Hier ist dein Drache“, sagte er lächelnd. „Wickel die Schnur nächstes Mal um die Hand.“ Emma nickte und drückte ihren Drachen fest an sich.",
+      "syllable_body": "Em|ma ließ ih|ren Dra|chen stei|gen, als ihr die Schnur aus der Hand rutsch|te. Der Wind trug den Dra|chen ü|ber die Wie|se, und er blieb hoch o|ben in ei|nem Baum hän|gen. Em|ma lief schnell zu O|pa. O|pa ist groß, a|ber der Dra|chen hing noch hö|her. Er stell|te sich auf die Ze|hen|spit|zen und streck|te die Ar|me aus. Em|ma hielt den A|tem an. Vor|sich|tig zog O|pa das gel|be Band aus den Zwei|gen. „Hier ist dein Dra|che“, sag|te er lä|chelnd. „Wi|ckel die Schnur nächs|tes Mal um die Hand.“ Em|ma nick|te und drück|te ih|ren Dra|chen fest an sich.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_korb_frau_rosa_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Ein Korb für Frau Rosa",
+      "body": "In diesem Herbst hing der alte Apfelbaum in Emmas Garten voller Früchte. Es gab rote und gelbe Äpfel, viel mehr, als die Familie essen konnte. „Frau Rosa von nebenan isst so gern Äpfel“, sagte Mama, „aber sie kann nicht mehr auf die Leiter steigen.“ Da hatte Emma eine Idee.\n\nSie suchte die schönsten Äpfel aus und legte sie in einen Korb mit einem rot-weiß karierten Tuch. Dazu pflückte sie ein paar Zweige Minze, weil sie so frisch dufteten. Mit dem Korb in beiden Händen ging sie zum Nachbarhaus und klingelte.\n\nAls Frau Rosa die Tür öffnete, legte sie die Hände aufs Herz. „Sind die wirklich für mich?“, fragte sie. Hinter ihrer Schürze schaute ihre graue Katze hervor. „Danke, Emma! Komm am Sonntag vorbei, dann backen wir zusammen einen Apfelkuchen.“",
+      "syllable_body": "In die|sem Herbst hing der al|te Ap|fel|baum in Em|mas Gar|ten vol|ler Früch|te. Es gab ro|te und gel|be Äp|fel, viel mehr, als die Fa|mi|lie es|sen konn|te. „Frau Ro|sa von ne|ben|an isst so gern Äp|fel“, sag|te Ma|ma, „a|ber sie kann nicht mehr auf die Lei|ter stei|gen.“ Da hat|te Em|ma ei|ne I|dee.\n\nSie such|te die schöns|ten Äp|fel aus und leg|te sie in ei|nen Korb mit ei|nem rot-weiß ka|rier|ten Tuch. Da|zu pflück|te sie ein paar Zwei|ge Min|ze, weil sie so frisch duf|te|ten. Mit dem Korb in bei|den Hän|den ging sie zum Nach|bar|haus und klin|gel|te.\n\nAls Frau Ro|sa die Tür öff|ne|te, leg|te sie die Hän|de aufs Herz. „Sind die wirk|lich für mich?“, frag|te sie. Hin|ter ih|rer Schür|ze schau|te ih|re grau|e Kat|ze her|vor. „Dan|ke, Em|ma! Komm am Sonn|tag vor|bei, dann ba|cken wir zu|sam|men ei|nen Ap|fel|ku|chen.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_omas_postkartenkiste_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Omas Kiste mit Postkarten",
+      "body": "Jeden Sommer verbrachte Ben eine Woche bei Oma in ihrem kleinen Haus am Meer. Am letzten Nachmittag holte Oma eine alte Holzkiste vom Regal. Sie hatte ein Schloss aus Messing, und Oma öffnete es mit einem winzigen Schlüssel, den sie an einem Band um den Hals trug.\n\nDie Kiste war voller Postkarten. Manche waren schon alt und an den Rändern braun. „Von jedem Ort, an dem ich war, habe ich eine Karte aufgehoben“, sagte Oma. Sie hielt eine hoch. Darauf war eine kleine Stadt am Meer mit einem hohen Glockenturm und weißen Häusern. „Dorthin bin ich zum ersten Mal verreist. Ich war zwölf und bin mit meiner Tante auf dem Schiff gefahren.“\n\nBen stützte das Kinn in die Hände und hörte ihren Geschichten zu, bis die Sonne unterging. Vor dem Schlafengehen versprach er Oma etwas: Wohin er auch fahren würde, er würde ihr eine Postkarte für die Kiste schicken.",
+      "syllable_body": "Je|den Som|mer ver|brach|te Ben ei|ne Wo|che bei O|ma in ih|rem klei|nen Haus am Meer. Am letz|ten Nach|mit|tag hol|te O|ma ei|ne al|te Holz|kis|te vom Re|gal. Sie hat|te ein Schloss aus Mes|sing, und O|ma öff|ne|te es mit ei|nem win|zi|gen Schlüs|sel, den sie an ei|nem Band um den Hals trug.\n\nDie Kis|te war vol|ler Post|kar|ten. Man|che wa|ren schon alt und an den Rän|dern braun. „Von je|dem Ort, an dem ich war, ha|be ich ei|ne Kar|te auf|ge|ho|ben“, sag|te O|ma. Sie hielt ei|ne hoch. Dar|auf war ei|ne klei|ne Stadt am Meer mit ei|nem ho|hen Glo|cken|turm und wei|ßen Häu|sern. „Dort|hin bin ich zum ers|ten Mal ver|reist. Ich war zwölf und bin mit mei|ner Tan|te auf dem Schiff ge|fah|ren.“\n\nBen stütz|te das Kinn in die Hän|de und hör|te ih|ren Ge|schich|ten zu, bis die Son|ne un|ter|ging. Vor dem Schla|fen|ge|hen ver|sprach er O|ma et|was: Wo|hin er auch fah|ren wür|de, er wür|de ihr ei|ne Post|kar|te für die Kis|te schi|cken.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_blauer_bus_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Der blaue Bus",
+      "body": "Die Lehrerin hatte der Klasse eine besondere Aufgabe gegeben: „Findet heraus, wie die Menschen gereist sind, als eure Großeltern jung waren.“ Also besuchte Ben am Samstag seine Oma. Oma lächelte und holte ihre alte Holzkiste mit den Reiseandenken. Sie breitete eine Landkarte auf dem Tisch aus und nahm ein Foto heraus. Darauf stand ein hellblauer Bus am Meer. „Als ich ein Mädchen war, hatten wir kein Auto“, erzählte sie. „Jeden Sommer fuhr meine Familie mit diesem Bus ans Meer. Die Fahrt dauerte einen ganzen Tag, weil der Bus in jedem Dorf hielt. Die Leute hatten Körbe mit Brot und Käse dabei, und manchmal sangen alle zusammen.“ Auf der Karte zeigte sie die Straße bis zur Küste. Dann nahm sie eine kleine Muschel in die Hand. „Die habe ich am ersten Morgen am Strand gefunden. Ich habe sie seit über sechzig Jahren.“\n\nAm Montag stand Ben mit dem Foto, der Karte und der Muschel vor seiner Klasse. Als er fertig war, wollten alle noch mehr über den blauen Bus wissen.",
+      "syllable_body": "Die Leh|re|rin hat|te der Klas|se ei|ne be|son|de|re Auf|ga|be ge|ge|ben: „Fin|det her|aus, wie die Men|schen ge|reist sind, als eu|re Groß|el|tern jung wa|ren.“ Al|so be|such|te Ben am Sams|tag sei|ne O|ma. O|ma lä|chel|te und hol|te ih|re al|te Holz|kis|te mit den Rei|se|an|den|ken. Sie brei|te|te ei|ne Land|kar|te auf dem Tisch aus und nahm ein Fo|to her|aus. Dar|auf stand ein hell|blau|er Bus am Meer. „Als ich ein Mäd|chen war, hat|ten wir kein Au|to“, er|zähl|te sie. „Je|den Som|mer fuhr mei|ne Fa|mi|lie mit die|sem Bus ans Meer. Die Fahrt dau|er|te ei|nen gan|zen Tag, weil der Bus in je|dem Dorf hielt. Die Leu|te hat|ten Kör|be mit Brot und Kä|se da|bei, und manch|mal san|gen al|le zu|sam|men.“ Auf der Kar|te zeig|te sie die Stra|ße bis zur Küs|te. Dann nahm sie ei|ne klei|ne Mu|schel in die Hand. „Die ha|be ich am ers|ten Mor|gen am Strand ge|fun|den. Ich ha|be sie seit ü|ber sech|zig Jah|ren.“\n\nAm Mon|tag stand Ben mit dem Fo|to, der Kar|te und der Mu|schel vor sei|ner Klas|se. Als er fer|tig war, woll|ten al|le noch mehr ü|ber den blau|en Bus wis|sen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_ueber_dem_gelben_feld_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Über dem gelben Feld",
+      "body": "Am ersten warmen Samstag im Frühling fuhren Emma und ihr kleiner Bruder Ben mit den Fahrrädern an den Rand des Dorfes. Hinter den letzten Häusern leuchteten die Felder gelb vom blühenden Raps. Das war der perfekte Ort für ihren neuen blauen Drachen. Zuerst klappte alles gut. Der Wind trug den Drachen hoch hinauf, und sein langer gelber Schwanz tanzte am Himmel. Doch dann riss ihn ein kräftiger Windstoß zur Seite, und bevor Ben etwas tun konnte, stürzte der Drachen in einen kleinen Baum am Feldrand. „Er hängt fest!“, rief Ben. Der Drachen hing ganz oben in den Zweigen, gerade außer Reichweite. Emma stellte sich auf die Zehenspitzen und erwischte das Ende des Schwanzes. Ben bog vorsichtig einen Ast herunter, damit der Drachen nicht zerriss. Langsam befreiten sie ihn gemeinsam. Er hatte nur einen kleinen Kratzer.\n\n„Diesmal gehen wir weiter weg von den Bäumen“, sagte Emma. Sie liefen auf dem Weg zwischen den gelben Feldern hinaus, und bald flog der Drachen wieder, höher als je zuvor.",
+      "syllable_body": "Am ers|ten war|men Sams|tag im Früh|ling fuh|ren Em|ma und ihr klei|ner Bru|der Ben mit den Fahr|rä|dern an den Rand des Dor|fes. Hin|ter den letz|ten Häu|sern leuch|te|ten die Fel|der gelb vom blü|hen|den Raps. Das war der per|fek|te Ort für ih|ren neu|en blau|en Dra|chen. Zu|erst klapp|te al|les gut. Der Wind trug den Dra|chen hoch hin|auf, und sein lan|ger gel|ber Schwanz tanz|te am Him|mel. Doch dann riss ihn ein kräf|ti|ger Wind|stoß zur Sei|te, und be|vor Ben et|was tun konn|te, stürz|te der Dra|chen in ei|nen klei|nen Baum am Feld|rand. „Er hängt fest!“, rief Ben. Der Dra|chen hing ganz o|ben in den Zwei|gen, ge|ra|de au|ßer Reich|wei|te. Em|ma stell|te sich auf die Ze|hen|spit|zen und er|wisch|te das En|de des Schwan|zes. Ben bog vor|sich|tig ei|nen Ast her|un|ter, da|mit der Dra|chen nicht zer|riss. Lang|sam be|frei|ten sie ihn ge|mein|sam. Er hat|te nur ei|nen klei|nen Krat|zer.\n\n„Dies|mal ge|hen wir wei|ter weg von den Bäu|men“, sag|te Em|ma. Sie lie|fen auf dem Weg zwi|schen den gel|ben Fel|dern hin|aus, und bald flog der Dra|chen wie|der, hö|her als je zu|vor.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfine_meer_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Delfine im Meer",
+      "body": "Delfine leben im Meer. Sie schwimmen schnell mit ihrer kräftigen Schwanzflosse. Ein Delfin kann hoch aus dem Wasser springen. Platsch! Delfine atmen Luft. Dafür kommen sie oft nach oben. Sie schwimmen gern mit ihren Freunden.",
+      "syllable_body": "Del|fi|ne le|ben im Meer. Sie schwim|men schnell mit ih|rer kräf|ti|gen Schwanz|flos|se. Ein Del|fin kann hoch aus dem Was|ser sprin|gen. Platsch! Del|fi|ne at|men Luft. Da|für kom|men sie oft nach o|ben. Sie schwim|men gern mit ih|ren Freun|den.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_versteckter_krake_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Wo ist der Krake?",
+      "body": "Ein Krake lebt im Meer. Er hat acht lange Arme. Dieser Krake versteckt sich zwischen den Felsen. Seine Haut sieht aus wie die Steine. Ein Fisch schwimmt vorbei. Er sieht den Kraken nicht!",
+      "syllable_body": "Ein Kra|ke lebt im Meer. Er hat acht lan|ge Ar|me. Die|ser Kra|ke ver|steckt sich zwi|schen den Fel|sen. Sei|ne Haut sieht aus wie die Stei|ne. Ein Fisch schwimmt vor|bei. Er sieht den Kra|ken nicht!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfingruppe_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Eine Gruppe Delfine",
+      "body": "Delfine leben in Gruppen zusammen. In der Gruppe schwimmen, jagen und spielen sie gemeinsam. Schau, wie sie springen und spritzen! Unter Wasser berühren sich zwei Delfine. Delfine reiben sich oft aneinander, so bleiben sie gute Freunde. Delfine sind keine Fische. Sie atmen Luft und müssen deshalb immer wieder an die Wasseroberfläche.",
+      "syllable_body": "Del|fi|ne le|ben in Grup|pen zu|sam|men. In der Grup|pe schwim|men, ja|gen und spie|len sie ge|mein|sam. Schau, wie sie sprin|gen und sprit|zen! Un|ter Was|ser be|rüh|ren sich zwei Del|fi|ne. Del|fi|ne rei|ben sich oft an|ein|an|der, so blei|ben sie gu|te Freun|de. Del|fi|ne sind kei|ne Fi|sche. Sie at|men Luft und müs|sen des|halb im|mer wie|der an die Was|ser|o|ber|flä|che.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_krake_arme_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Acht fleißige Arme",
+      "body": "Ein Krake hat acht Arme. An jedem Arm sitzen viele runde Saugnäpfe. Mit den Saugnäpfen kann er sich gut festhalten. Er kann damit eine Muschel aufheben oder sie öffnen. Die Saugnäpfe können sogar schmecken! Wenn ein Krake eine Krabbe berührt, weiß er sofort: Das ist Futter. Dann muss die Krabbe schnell weglaufen.",
+      "syllable_body": "Ein Kra|ke hat acht Ar|me. An je|dem Arm sit|zen vie|le run|de Saug|näp|fe. Mit den Saug|näp|fen kann er sich gut fest|hal|ten. Er kann da|mit ei|ne Mu|schel auf|he|ben o|der sie öff|nen. Die Saug|näp|fe kön|nen so|gar schme|cken! Wenn ein Kra|ke ei|ne Krab|be be|rührt, weiß er so|fort: Das ist Fut|ter. Dann muss die Krab|be schnell weg|lau|fen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_junger_delfin_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Der junge Delfin lernt jagen",
+      "body": "Ein Delfinbaby trinkt die Milch seiner Mutter und bleibt mehrere Jahre in ihrer Nähe. Von der Mutter lernt es, wie man Futter findet.\n\nDelfine jagen mit Schall. Ein Delfin macht schnelle Klickgeräusche. Die Klicks laufen durch das Wasser und prallen an Fischen, Felsen und anderen Dingen ab. Der Delfin hört auf das Echo. Daran erkennt er, wo die Fische sind, wie groß sie sind und in welche Richtung sie schwimmen. So findet ein Delfin sein Futter sogar in dunklem oder trübem Wasser.",
+      "syllable_body": "Ein Del|fin|ba|by trinkt die Milch sei|ner Mut|ter und bleibt meh|re|re Jah|re in ih|rer Nä|he. Von der Mut|ter lernt es, wie man Fut|ter fin|det.\n\nDel|fi|ne ja|gen mit Schall. Ein Del|fin macht schnel|le Klick|ge|räu|sche. Die Klicks lau|fen durch das Was|ser und pral|len an Fi|schen, Fel|sen und an|de|ren Din|gen ab. Der Del|fin hört auf das E|cho. Dar|an er|kennt er, wo die Fi|sche sind, wie groß sie sind und in wel|che Rich|tung sie schwim|men. So fin|det ein Del|fin sein Fut|ter so|gar in dunk|lem o|der trü|bem Was|ser.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_chamaeleon_augen_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Die schlauen Augen des Chamäleons",
+      "body": "Ein Chamäleon sitzt ganz still auf einem Ast. Es hält sich mit den Füßen fest und wickelt den Schwanz um das Holz. Seine Augen sind etwas Besonderes. Jedes Auge kann sich allein bewegen. So kann das Chamäleon mit einem Auge nach vorn und mit dem anderen nach hinten schauen. Es sieht fast alles um sich herum, ohne den Kopf zu drehen.\n\nPlötzlich kommt eine Fliege näher. Beide Augen drehen sich zu ihr hin. Dann schießt die lange, klebrige Zunge hervor. In weniger als einer Sekunde ist die Fliege gefangen! Die Zunge eines Chamäleons kann länger sein als sein ganzer Körper.",
+      "syllable_body": "Ein Cha|mä|le|on sitzt ganz still auf ei|nem Ast. Es hält sich mit den Fü|ßen fest und wi|ckelt den Schwanz um das Holz. Sei|ne Au|gen sind et|was Be|son|de|res. Je|des Au|ge kann sich al|lein be|we|gen. So kann das Cha|mä|le|on mit ei|nem Au|ge nach vorn und mit dem an|de|ren nach hin|ten schau|en. Es sieht fast al|les um sich her|um, oh|ne den Kopf zu dre|hen.\n\nPlötz|lich kommt ei|ne Flie|ge nä|her. Bei|de Au|gen dre|hen sich zu ihr hin. Dann schießt die lan|ge, kle|bri|ge Zun|ge her|vor. In we|ni|ger als ei|ner Se|kun|de ist die Flie|ge ge|fan|gen! Die Zun|ge ei|nes Cha|mä|le|ons kann län|ger sein als sein gan|zer Kör|per.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfin_blasloch_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Atmen durch den Kopf",
+      "body": "Ein Delfin atmet durch ein Loch oben auf dem Kopf, das Blasloch. Wenn er auftaucht, stößt er die alte Luft mit einem lauten Pusten aus. Manchmal sieht man dabei eine kleine Wasserfontäne. Dann atmet er schnell frische Luft ein und verschließt das Blasloch fest, bevor er wieder abtaucht. Ein Delfin kann mehrere Minuten lang die Luft anhalten.\n\nAber wie schläft ein Delfin, wenn er immer weiteratmen muss? Er lässt immer nur eine Hälfte seines Gehirns ruhen. Die andere Hälfte bleibt wach. So schwimmt der Delfin langsam weiter und taucht trotzdem zum Atmen auf.\n\nUnter Wasser findet der Delfin sein Futter mit Schall. Er sendet Klicks aus und hört auf das Echo, das zurückkommt. Selbst ein Fisch hinter einem Felsen entkommt ihm nicht!",
+      "syllable_body": "Ein Del|fin at|met durch ein Loch o|ben auf dem Kopf, das Blas|loch. Wenn er auf|taucht, stößt er die al|te Luft mit ei|nem lau|ten Pus|ten aus. Manch|mal sieht man da|bei ei|ne klei|ne Was|ser|fon|tä|ne. Dann at|met er schnell fri|sche Luft ein und ver|schließt das Blas|loch fest, be|vor er wie|der ab|taucht. Ein Del|fin kann meh|re|re Mi|nu|ten lang die Luft an|hal|ten.\n\nA|ber wie schläft ein Del|fin, wenn er im|mer wei|ter|at|men muss? Er lässt im|mer nur ei|ne Hälf|te sei|nes Ge|hirns ru|hen. Die an|de|re Hälf|te bleibt wach. So schwimmt der Del|fin lang|sam wei|ter und taucht trotz|dem zum At|men auf.\n\nUn|ter Was|ser fin|det der Del|fin sein Fut|ter mit Schall. Er sen|det Klicks aus und hört auf das E|cho, das zu|rück|kommt. Selbst ein Fisch hin|ter ei|nem Fel|sen ent|kommt ihm nicht!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_krake_zuhause_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Der Krake zu Hause",
+      "body": "Ein Krake braucht ein sicheres Zuhause. Er sucht sich eine Höhle zwischen Felsen oder ein Loch unter einem Stein und macht daraus seinen Bau. Manche Kraken stapeln sogar Muscheln und Steinchen vor dem Eingang, wie eine kleine Mauer.\n\nAm Tag ruht der Krake oft in seinem Bau und beobachtet mit seinen großen Augen die Umgebung. Wenn es dunkel wird, geht er auf die Jagd nach Krabben, Garnelen und Muscheln. Kommt ihm ein hungriger Fisch zu nahe, spritzt der Krake eine Wolke aus dunkler Tinte aus. Während der Fisch verwirrt ist, schießt der Krake davon.\n\nEine Krakenmutter legt ihre Eier in ihrem Bau ab. Wochenlang bewacht und putzt sie die Eier und fächelt ihnen frisches Wasser zu, bis die winzigen Jungen schlüpfen.",
+      "syllable_body": "Ein Kra|ke braucht ein si|che|res Zu|hau|se. Er sucht sich ei|ne Höh|le zwi|schen Fel|sen o|der ein Loch un|ter ei|nem Stein und macht dar|aus sei|nen Bau. Man|che Kra|ken sta|peln so|gar Mu|scheln und Stein|chen vor dem Ein|gang, wie ei|ne klei|ne Mau|er.\n\nAm Tag ruht der Kra|ke oft in sei|nem Bau und be|o|bach|tet mit sei|nen gro|ßen Au|gen die Um|ge|bung. Wenn es dun|kel wird, geht er auf die Jagd nach Krab|ben, Gar|ne|len und Mu|scheln. Kommt ihm ein hung|ri|ger Fisch zu na|he, spritzt der Kra|ke ei|ne Wol|ke aus dunk|ler Tin|te aus. Wäh|rend der Fisch ver|wirrt ist, schießt der Kra|ke da|von.\n\nEi|ne Kra|ken|mut|ter legt ih|re Ei|er in ih|rem Bau ab. Wo|chen|lang be|wacht und putzt sie die Ei|er und fä|chelt ih|nen fri|sches Was|ser zu, bis die win|zi|gen Jun|gen schlüp|fen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_drei_herzen_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Acht Arme und drei Herzen",
+      "body": "Der Krake ist eines der seltsamsten Tiere im Meer. Er hat acht Arme und etwa zweitausend Saugnäpfe, mit denen er Dinge packt, festhält und sogar schmeckt. Sein Körper ist weich und hat überhaupt keine Knochen. Nur sein Schnabel ist hart. Deshalb kann sich ein Krake durch jede Lücke zwängen, die größer ist als sein Schnabel. In seinem Körper schlagen drei Herzen. Zwei pumpen das Blut durch die Kiemen, das dritte durch den übrigen Körper. Sein Blut ist nicht rot, sondern blau! Ein Krake kann in weniger als einer Sekunde die Farbe seiner Haut ändern. Er wird braun, fleckig oder blass, passend zum Sand und zu den Steinen um ihn herum. Er kann seine Haut sogar höckerig machen, sodass er aussieht wie ein bewachsener Stein. Kraken sind außerdem sehr klug. Im Aquarium haben sie gelernt, den Deckel eines Glases aufzuschrauben, um an eine Krabbe zu kommen. Manche sind nachts sogar aus ihrem Becken ausgebüxt! Verliert ein Krake einen Arm, wächst langsam ein neuer nach. Die meisten Kraken leben nur ein oder zwei Jahre.",
+      "syllable_body": "Der Kra|ke ist ei|nes der selt|sams|ten Tie|re im Meer. Er hat acht Ar|me und et|wa zwei|tau|send Saug|näp|fe, mit de|nen er Din|ge packt, fest|hält und so|gar schmeckt. Sein Kör|per ist weich und hat ü|ber|haupt kei|ne Kno|chen. Nur sein Schna|bel ist hart. Des|halb kann sich ein Kra|ke durch je|de Lü|cke zwän|gen, die grö|ßer ist als sein Schna|bel. In sei|nem Kör|per schla|gen drei Her|zen. Zwei pum|pen das Blut durch die Kie|men, das drit|te durch den ü|bri|gen Kör|per. Sein Blut ist nicht rot, son|dern blau! Ein Kra|ke kann in we|ni|ger als ei|ner Se|kun|de die Far|be sei|ner Haut än|dern. Er wird braun, fle|ckig o|der blass, pas|send zum Sand und zu den Stei|nen um ihn her|um. Er kann sei|ne Haut so|gar hö|cke|rig ma|chen, so|dass er aus|sieht wie ein be|wach|se|ner Stein. Kra|ken sind au|ßer|dem sehr klug. Im A|qua|ri|um ha|ben sie ge|lernt, den De|ckel ei|nes Gla|ses auf|zu|schrau|ben, um an ei|ne Krab|be zu kom|men. Man|che sind nachts so|gar aus ih|rem Be|cken aus|ge|büxt! Ver|liert ein Kra|ke ei|nen Arm, wächst lang|sam ein neu|er nach. Die meis|ten Kra|ken le|ben nur ein o|der zwei Jah|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_papageitaucher_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Der Papageitaucher und seine Fische",
+      "body": "Der Papageitaucher ist ein kleiner Seevogel mit schwarzem Rücken, weißem Bauch und leuchtend orangefarbenen Füßen. Im Frühling und Sommer ist sein großer Schnabel orange, gelb und grau gestreift. Deshalb nennt man ihn manchmal den Clown des Meeres. Im Winter fällt der bunte äußere Teil des Schnabels ab, und der Schnabel wird kleiner und blasser. Papageitaucher verbringen den größten Teil des Jahres weit draußen auf dem Meer. Im Frühling kehren sie zu felsigen Inseln und Klippen im Norden zurück, zum Beispiel nach Island, Norwegen und Schottland. Dort gräbt ein Paar eine Höhle in den Grasboden und legt ein einziges Ei. Wenn das Küken geschlüpft ist, fangen beide Eltern Fische für das Küken. Ein Papageitaucher kann zehn oder mehr kleine Fische auf einmal im Schnabel tragen. Unter Wasser schwimmt er mit den Flügeln, als würde er fliegen. In der Luft schlägt er sehr schnell mit den Flügeln, bis zu vierhundertmal in der Minute. Viele Papageitaucher kehren jedes Jahr zu derselben Höhle zurück, oft mit demselben Partner.",
+      "syllable_body": "Der Pa|pa|gei|tau|cher ist ein klei|ner See|vo|gel mit schwar|zem Rü|cken, wei|ßem Bauch und leuch|tend o|ran|ge|far|be|nen Fü|ßen. Im Früh|ling und Som|mer ist sein gro|ßer Schna|bel o|ran|ge, gelb und grau ge|streift. Des|halb nennt man ihn manch|mal den Clown des Mee|res. Im Win|ter fällt der bun|te äu|ße|re Teil des Schna|bels ab, und der Schna|bel wird klei|ner und blas|ser. Pa|pa|gei|tau|cher ver|brin|gen den größ|ten Teil des Jah|res weit drau|ßen auf dem Meer. Im Früh|ling keh|ren sie zu fel|si|gen In|seln und Klip|pen im Nor|den zu|rück, zum Bei|spiel nach Is|land, Nor|we|gen und Schott|land. Dort gräbt ein Paar ei|ne Höh|le in den Gras|bo|den und legt ein ein|zi|ges Ei. Wenn das Kü|ken ge|schlüpft ist, fan|gen bei|de El|tern Fi|sche für das Kü|ken. Ein Pa|pa|gei|tau|cher kann zehn o|der mehr klei|ne Fi|sche auf ein|mal im Schna|bel tra|gen. Un|ter Was|ser schwimmt er mit den Flü|geln, als wür|de er flie|gen. In der Luft schlägt er sehr schnell mit den Flü|geln, bis zu vier|hun|dert|mal in der Mi|nu|te. Vie|le Pa|pa|gei|tau|cher keh|ren je|des Jahr zu der|sel|ben Höh|le zu|rück, oft mit dem|sel|ben Part|ner.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_igel_nacht_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Ein Igel in der Nacht",
+      "body": "Es ist Nacht im Garten. Der Mond scheint. Ein Igel wacht auf und sucht Futter. Er schnuppert am Boden. Da ist ein Käfer! Und dort ist ein Wurm. Der andere Igel schläft noch.",
+      "syllable_body": "Es ist Nacht im Gar|ten. Der Mond scheint. Ein I|gel wacht auf und sucht Fut|ter. Er schnup|pert am Bo|den. Da ist ein Kä|fer! Und dort ist ein Wurm. Der an|de|re I|gel schläft noch.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fuchs_baumstamm_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Der Fuchs auf dem Baumstamm",
+      "body": "Ein Fuchs läuft über einen Baumstamm. Er hat einen langen, buschigen Schwanz mit einer weißen Spitze. Mit seinen großen Ohren hört er jedes Geräusch. Im Winter schläft der Fuchs im Schnee. Er legt seinen warmen Schwanz um die Nase.",
+      "syllable_body": "Ein Fuchs läuft ü|ber ei|nen Baum|stamm. Er hat ei|nen lan|gen, bu|schi|gen Schwanz mit ei|ner wei|ßen Spit|ze. Mit sei|nen gro|ßen Oh|ren hört er je|des Ge|räusch. Im Win|ter schläft der Fuchs im Schnee. Er legt sei|nen war|men Schwanz um die Na|se.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_igel_kugel_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Der Igel rollt sich ein",
+      "body": "Eines Nachts sucht ein Igel nach Schnecken. Plötzlich kommt ein Fuchs. Der Igel erschrickt und rollt sich zu einer festen Kugel zusammen. Jetzt sieht man nur noch seine spitzen Stacheln. Der Fuchs schnuppert an der Kugel und stupst sie mit der Pfote an. Autsch, das tut weh! Der Fuchs gibt auf und geht weg. Bald rollt sich der Igel wieder auf und sucht weiter nach Schnecken.",
+      "syllable_body": "Ei|nes Nachts sucht ein I|gel nach Schne|cken. Plötz|lich kommt ein Fuchs. Der I|gel er|schrickt und rollt sich zu ei|ner fes|ten Ku|gel zu|sam|men. Jetzt sieht man nur noch sei|ne spit|zen Sta|cheln. Der Fuchs schnup|pert an der Ku|gel und stupst sie mit der Pfo|te an. Autsch, das tut weh! Der Fuchs gibt auf und geht weg. Bald rollt sich der I|gel wie|der auf und sucht wei|ter nach Schne|cken.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fuchsschwanz_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Der Schwanz des Fuchses",
+      "body": "Der Schwanz des Fuchses ist lang und buschig und hat eine weiße Spitze. Er kann so lang sein wie dein Arm! Wenn der Fuchs rennt und springt, hilft ihm der Schwanz, das Gleichgewicht zu halten. Mit dem Schwanz zeigen Füchse anderen Füchsen auch, wie es ihnen geht. An kalten Tagen rollt sich der Fuchs zusammen und deckt seine Nase mit dem weichen Schwanz zu.",
+      "syllable_body": "Der Schwanz des Fuch|ses ist lang und bu|schig und hat ei|ne wei|ße Spit|ze. Er kann so lang sein wie dein Arm! Wenn der Fuchs rennt und springt, hilft ihm der Schwanz, das Gleich|ge|wicht zu hal|ten. Mit dem Schwanz zei|gen Füch|se an|de|ren Füch|sen auch, wie es ih|nen geht. An kal|ten Ta|gen rollt sich der Fuchs zu|sam|men und deckt sei|ne Na|se mit dem wei|chen Schwanz zu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_igel_gartenfreund_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Ein Freund für den Garten",
+      "body": "Emma und Ben sehen abends oft einen Igel in ihrem Garten. Er schnüffelt unter den Büschen und frisst Schnecken, Würmer und Käfer. Mama sagt, er ist ein echter Freund des Gartens, denn er frisst die Schnecken, bevor sie an den Salat gehen.\n\nDie Kinder möchten, dass der Igel bleibt. Unten am Zaun lassen sie eine kleine Lücke, damit er von Garten zu Garten wandern kann. In einer ruhigen Ecke schichten sie Laub und Zweige zu einem Haufen auf. Dort kann der Igel den Winter verschlafen. Außerdem stellen sie eine flache Schale mit Wasser hin. Milch darf man einem Igel nie geben, denn davon wird er krank.",
+      "syllable_body": "Em|ma und Ben se|hen a|bends oft ei|nen I|gel in ih|rem Gar|ten. Er schnüf|felt un|ter den Bü|schen und frisst Schne|cken, Wür|mer und Kä|fer. Ma|ma sagt, er ist ein ech|ter Freund des Gar|tens, denn er frisst die Schne|cken, be|vor sie an den Sa|lat ge|hen.\n\nDie Kin|der möch|ten, dass der I|gel bleibt. Un|ten am Zaun las|sen sie ei|ne klei|ne Lü|cke, da|mit er von Gar|ten zu Gar|ten wan|dern kann. In ei|ner ru|hi|gen E|cke schich|ten sie Laub und Zwei|ge zu ei|nem Hau|fen auf. Dort kann der I|gel den Win|ter ver|schla|fen. Au|ßer|dem stel|len sie ei|ne fla|che Scha|le mit Was|ser hin. Milch darf man ei|nem I|gel nie ge|ben, denn da|von wird er krank.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fuchs_jagd_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Der Fuchs geht auf Jagd",
+      "body": "Wenn die Sonne untergeht, verlässt der Fuchs seinen Bau und macht sich auf den Weg über die Wiese. Im Dorf gehen die Lichter an, aber der Fuchs bleibt in der Nähe des Waldes. Er schleicht langsam und leise. Plötzlich bleibt er stehen und spitzt die Ohren. Er hört eine Maus im Gras rascheln.\n\nDer Fuchs duckt sich ganz tief. Dann springt er hoch in die Luft und landet mit den Vorderpfoten genau auf der Maus. So fangen Füchse sogar Mäuse unter dem Schnee. Aber ein Fuchs frisst nicht nur Fleisch. Auf dem Heimweg nascht er noch ein paar saftige Heidelbeeren.",
+      "syllable_body": "Wenn die Son|ne un|ter|geht, ver|lässt der Fuchs sei|nen Bau und macht sich auf den Weg ü|ber die Wie|se. Im Dorf ge|hen die Lich|ter an, a|ber der Fuchs bleibt in der Nä|he des Wal|des. Er schleicht lang|sam und lei|se. Plötz|lich bleibt er ste|hen und spitzt die Oh|ren. Er hört ei|ne Maus im Gras ra|scheln.\n\nDer Fuchs duckt sich ganz tief. Dann springt er hoch in die Luft und lan|det mit den Vor|der|pfo|ten ge|nau auf der Maus. So fan|gen Füch|se so|gar Mäu|se un|ter dem Schnee. A|ber ein Fuchs frisst nicht nur Fleisch. Auf dem Heim|weg nascht er noch ein paar saf|ti|ge Hei|del|bee|ren.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_igel_nachtwanderer_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Der Nachtwanderer",
+      "body": "Der Igel ist ein richtiger Nachtwanderer. Während wir schlafen, läuft er manchmal ein bis zwei Kilometer weit, von Garten zu Garten, und sucht Futter. Für ein Tier mit so kurzen Beinen ist das ein langer Weg!\n\nEin Igel sieht nicht besonders gut, aber er hat eine ausgezeichnete Nase und sehr gute Ohren. Er riecht einen Käfer, der sich unter dem Laub versteckt, oder einen Wurm tief in der Erde. Bei der Suche schnauft und schmatzt er so laut, dass man ihn im Dunkeln manchmal hören kann.\n\nIm Sommer bekommt die Igelmutter in einem Nest aus Laub und Gras ihre Jungen. Meistens sind es vier oder fünf. Sie kommen mit weichen, weißen Stacheln zur Welt. So tun sie der Mutter nicht weh. Bald wachsen dunklere, härtere Stacheln nach. Wenn die Kleinen etwa einen Monat alt sind, gehen sie mit der Mutter zum ersten Mal auf Nachtwanderung.",
+      "syllable_body": "Der I|gel ist ein rich|ti|ger Nacht|wan|de|rer. Wäh|rend wir schla|fen, läuft er manch|mal ein bis zwei Ki|lo|me|ter weit, von Gar|ten zu Gar|ten, und sucht Fut|ter. Für ein Tier mit so kur|zen Bei|nen ist das ein lan|ger Weg!\n\nEin I|gel sieht nicht be|son|ders gut, a|ber er hat ei|ne aus|ge|zeich|ne|te Na|se und sehr gu|te Oh|ren. Er riecht ei|nen Kä|fer, der sich un|ter dem Laub ver|steckt, o|der ei|nen Wurm tief in der Er|de. Bei der Su|che schnauft und schmatzt er so laut, dass man ihn im Dun|keln manch|mal hö|ren kann.\n\nIm Som|mer be|kommt die I|gel|mut|ter in ei|nem Nest aus Laub und Gras ih|re Jun|gen. Meis|tens sind es vier o|der fünf. Sie kom|men mit wei|chen, wei|ßen Sta|cheln zur Welt. So tun sie der Mut|ter nicht weh. Bald wach|sen dunk|le|re, här|te|re Sta|cheln nach. Wenn die Klei|nen et|wa ei|nen Mo|nat alt sind, ge|hen sie mit der Mut|ter zum ers|ten Mal auf Nacht|wan|de|rung.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fuchs_ueberall_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Der Fuchs ist überall zu Hause",
+      "body": "Der Rotfuchs lebt an mehr Orten als jedes andere wilde Raubtier der Erde. Man findet ihn in Wäldern und auf Feldern, hoch in den Bergen, an kalten Küsten im Norden und in heißen, trockenen Ländern. Manche Füchse leben sogar in großen Städten, zwischen Häusern, in Parks und an Bahngleisen.\n\nWie kann ein einziges Tier an so vielen Orten leben? Die Antwort ist einfach: Ein Fuchs frisst fast alles. Er jagt Mäuse, Kaninchen und Vögel und stiehlt Eier aus Nestern. Er frisst auch Käfer, Würmer, Äpfel, Kirschen und Beeren. In der Stadt sucht er in Mülltonnen und Gärten nach Resten.\n\nFüchse sind außerdem schlau und vorsichtig. Ein Stadtfuchs lernt, wann die Straßen ruhig sind, und kommt nachts heraus, wenn die meisten Menschen schlafen. Findet ein Fuchs mehr Futter, als er fressen kann, versteckt er den Rest und holt ihn sich später.",
+      "syllable_body": "Der Rot|fuchs lebt an mehr Or|ten als je|des an|de|re wil|de Raub|tier der Er|de. Man fin|det ihn in Wäl|dern und auf Fel|dern, hoch in den Ber|gen, an kal|ten Küs|ten im Nor|den und in hei|ßen, tro|cke|nen Län|dern. Man|che Füch|se le|ben so|gar in gro|ßen Städ|ten, zwi|schen Häu|sern, in Parks und an Bahn|glei|sen.\n\nWie kann ein ein|zi|ges Tier an so vie|len Or|ten le|ben? Die Ant|wort ist ein|fach: Ein Fuchs frisst fast al|les. Er jagt Mäu|se, Ka|nin|chen und Vö|gel und stiehlt Ei|er aus Nes|tern. Er frisst auch Kä|fer, Wür|mer, Äp|fel, Kir|schen und Bee|ren. In der Stadt sucht er in Müll|ton|nen und Gär|ten nach Res|ten.\n\nFüch|se sind au|ßer|dem schlau und vor|sich|tig. Ein Stadt|fuchs lernt, wann die Stra|ßen ru|hig sind, und kommt nachts her|aus, wenn die meis|ten Men|schen schla|fen. Fin|det ein Fuchs mehr Fut|ter, als er fres|sen kann, ver|steckt er den Rest und holt ihn sich spä|ter.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fuchs_sinne_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Die feinen Sinne des Fuchses",
+      "body": "Wie findet ein Fuchs sein Futter, sogar in einer dunklen Nacht? Seine Sinne sind viel schärfer als unsere. Am wichtigsten sind seine Ohren. Sie sind groß und lassen sich in verschiedene Richtungen drehen, ein bisschen wie Satellitenschüsseln. Ein Fuchs hört eine Maus schon von Weitem piepsen. Er hört sogar, wie eine Maus unter dem Schnee kratzt. Dann lauscht er genau, springt hoch und taucht mit dem Kopf voran in den Schnee. Einige Forscher haben bemerkt, dass Füchse mehr Mäuse fangen, wenn sie nach Nordosten springen. Vielleicht spüren sie das Magnetfeld der Erde wie einen eingebauten Kompass. Ganz sicher weiß man das aber noch nicht.\n\nAuch die Nase des Fuchses ist ausgezeichnet. Er riecht Mäuse, Vögel, Käfer und Beeren und auch andere Füchse. Mit seinen langen Schnurrhaaren ertastet der Fuchs im Dunkeln seinen Weg, und seine Augen sehen auch bei sehr wenig Licht gut. Leuchtet man nachts mit einer Taschenlampe auf einen Fuchs, glühen seine Augen.",
+      "syllable_body": "Wie fin|det ein Fuchs sein Fut|ter, so|gar in ei|ner dunk|len Nacht? Sei|ne Sin|ne sind viel schär|fer als un|se|re. Am wich|tigs|ten sind sei|ne Oh|ren. Sie sind groß und las|sen sich in ver|schie|de|ne Rich|tun|gen dre|hen, ein bis|schen wie Sa|tel|li|ten|schüs|seln. Ein Fuchs hört ei|ne Maus schon von Wei|tem piep|sen. Er hört so|gar, wie ei|ne Maus un|ter dem Schnee kratzt. Dann lauscht er ge|nau, springt hoch und taucht mit dem Kopf vo|ran in den Schnee. Ei|ni|ge For|scher ha|ben be|merkt, dass Füch|se mehr Mäu|se fan|gen, wenn sie nach Nord|os|ten sprin|gen. Viel|leicht spü|ren sie das Mag|net|feld der Er|de wie ei|nen ein|ge|bau|ten Kom|pass. Ganz si|cher weiß man das a|ber noch nicht.\n\nAuch die Na|se des Fuch|ses ist aus|ge|zeich|net. Er riecht Mäu|se, Vö|gel, Kä|fer und Bee|ren und auch an|de|re Füch|se. Mit sei|nen lan|gen Schnurr|haa|ren er|tas|tet der Fuchs im Dun|keln sei|nen Weg, und sei|ne Au|gen se|hen auch bei sehr we|nig Licht gut. Leuch|tet man nachts mit ei|ner Ta|schen|lam|pe auf ei|nen Fuchs, glü|hen sei|ne Au|gen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_baeren_winter_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Der lange Winter der Bären",
+      "body": "Draußen liegt tiefer Schnee, und der Fluss ist halb zugefroren. Doch in ihrem Bau unter den Wurzeln eines großen Baumes schlafen eine Bärin und ihre zwei Jungen tief und fest. Im Herbst hat die Bärin gefressen und gefressen: Beeren, Nüsse, Äpfel, Wurzeln und alles, was sie finden konnte. Sie ist sehr dick geworden, denn den ganzen Winter über frisst und trinkt sie nichts. Ihr Körper lebt von dem Fett, das sie angesammelt hat. Ihr Herz schlägt viel langsamer als im Sommer, und sie atmet nur ein paarmal in der Minute. Trotzdem bleibt ihr Körper ziemlich warm, und wenn sie gestört wird, kann sie aufwachen.\n\nDie Jungen sind mitten im Winter hier zur Welt gekommen. Am Anfang waren sie winzig, blind und fast nackt und wogen jeweils weniger als ein halbes Kilo. Während die Mutter döst, trinken sie ihre fette Milch und wachsen schnell. Wenn der Frühling kommt und der Schnee zu schmelzen beginnt, verlässt die Familie den Bau. Dann sind die Jungen kräftig genug, um ihrer Mutter in den Wald zu folgen.",
+      "syllable_body": "Drau|ßen liegt tie|fer Schnee, und der Fluss ist halb zu|ge|fro|ren. Doch in ih|rem Bau un|ter den Wur|zeln ei|nes gro|ßen Bau|mes schla|fen ei|ne Bä|rin und ih|re zwei Jun|gen tief und fest. Im Herbst hat die Bä|rin ge|fres|sen und ge|fres|sen: Bee|ren, Nüs|se, Äp|fel, Wur|zeln und al|les, was sie fin|den konn|te. Sie ist sehr dick ge|wor|den, denn den gan|zen Win|ter ü|ber frisst und trinkt sie nichts. Ihr Kör|per lebt von dem Fett, das sie an|ge|sam|melt hat. Ihr Herz schlägt viel lang|sa|mer als im Som|mer, und sie at|met nur ein paar|mal in der Mi|nu|te. Trotz|dem bleibt ihr Kör|per ziem|lich warm, und wenn sie ge|stört wird, kann sie auf|wa|chen.\n\nDie Jun|gen sind mit|ten im Win|ter hier zur Welt ge|kom|men. Am An|fang wa|ren sie win|zig, blind und fast nackt und wo|gen je|weils we|ni|ger als ein hal|bes Ki|lo. Wäh|rend die Mut|ter döst, trin|ken sie ih|re fet|te Milch und wach|sen schnell. Wenn der Früh|ling kommt und der Schnee zu schmel|zen be|ginnt, ver|lässt die Fa|mi|lie den Bau. Dann sind die Jun|gen kräf|tig ge|nug, um ih|rer Mut|ter in den Wald zu fol|gen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_elefantenbaby_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Das Elefantenbaby",
+      "body": "Drei Elefanten laufen durch das trockene Gras. Das Elefantenbaby läuft dicht neben seiner Mama. Die Mama ist groß und hat lange weiße Stoßzähne. Das Baby hat noch keine Stoßzähne. Elefanten bleiben immer mit ihrer Familie zusammen.",
+      "syllable_body": "Drei E|le|fan|ten lau|fen durch das tro|cke|ne Gras. Das E|le|fan|ten|ba|by läuft dicht ne|ben sei|ner Ma|ma. Die Ma|ma ist groß und hat lan|ge wei|ße Stoß|zäh|ne. Das Ba|by hat noch kei|ne Stoß|zäh|ne. E|le|fan|ten blei|ben im|mer mit ih|rer Fa|mi|lie zu|sam|men.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pinguin_springt_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Der Pinguin springt ins Wasser",
+      "body": "Die Pinguine stehen auf dem Eis. Ein Pinguin springt mit einem lauten Platsch ins kalte Wasser. Unter Wasser ist er sehr schnell. Er schlägt mit den Flügeln wie ein Vogel am Himmel. Er sucht Fische zum Mittagessen.",
+      "syllable_body": "Die Pin|gu|i|ne ste|hen auf dem Eis. Ein Pin|gu|in springt mit ei|nem lau|ten Platsch ins kal|te Was|ser. Un|ter Was|ser ist er sehr schnell. Er schlägt mit den Flü|geln wie ein Vo|gel am Him|mel. Er sucht Fi|sche zum Mit|ta|ges|sen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_seeotter_stein_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Der Seeotter und sein Stein",
+      "body": "Ein Seeotter liegt auf dem Rücken im Meer. Sein Bauch ist sein Tisch. Darauf liegt ein flacher Stein. Der Otter schlägt eine Muschel gegen den Stein, bis sie aufbricht. Dann frisst er das weiche Tier darin. Unter jedem Vorderbein hat der Otter eine Tasche aus lockerer Haut. Dort bewahrt er seinen Lieblingsstein auf!",
+      "syllable_body": "Ein See|ot|ter liegt auf dem Rü|cken im Meer. Sein Bauch ist sein Tisch. Dar|auf liegt ein fla|cher Stein. Der Ot|ter schlägt ei|ne Mu|schel ge|gen den Stein, bis sie auf|bricht. Dann frisst er das wei|che Tier dar|in. Un|ter je|dem Vor|der|bein hat der Ot|ter ei|ne Ta|sche aus lo|cke|rer Haut. Dort be|wahrt er sei|nen Lieb|lings|stein auf!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_tanzende_biene_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Die tanzende Biene",
+      "body": "Eine Honigbiene hat eine Blüte mit viel süßem Nektar gefunden. Sie trinkt so viel, wie sie kann, und fliegt nach Hause in den Bienenstock. Aber wie sagt sie den anderen Bienen, wo die Blüten sind? Sie macht es mit einem Tanz! Sie läuft in Form einer Acht und wackelt dabei mit dem Hinterleib. Der Tanz zeigt den Weg. Bald fliegen viele Bienen zur Wiese.",
+      "syllable_body": "Ei|ne Ho|nig|bie|ne hat ei|ne Blü|te mit viel sü|ßem Nek|tar ge|fun|den. Sie trinkt so viel, wie sie kann, und fliegt nach Hau|se in den Bie|nen|stock. A|ber wie sagt sie den an|de|ren Bie|nen, wo die Blü|ten sind? Sie macht es mit ei|nem Tanz! Sie läuft in Form ei|ner Acht und wa|ckelt da|bei mit dem Hin|ter|leib. Der Tanz zeigt den Weg. Bald flie|gen vie|le Bie|nen zur Wie|se.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_ameisen_stark_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Klein, aber stark",
+      "body": "Ameisen sind winzig, aber sehr stark. Eine Ameise kann ein Blatt tragen, das viel größer ist als sie selbst. Ameisen leben zusammen in einem Ameisenhaufen. Darin gibt es viele kleine Kammern. In einer Kammer kümmern sich die Ameisen um die Eier. In einer anderen lagern sie Samen und Futter. Jede Ameise hat eine Aufgabe, und alle arbeiten zusammen.",
+      "syllable_body": "A|mei|sen sind win|zig, a|ber sehr stark. Ei|ne A|mei|se kann ein Blatt tra|gen, das viel grö|ßer ist als sie selbst. A|mei|sen le|ben zu|sam|men in ei|nem A|mei|sen|hau|fen. Dar|in gibt es vie|le klei|ne Kam|mern. In ei|ner Kam|mer küm|mern sich die A|mei|sen um die Ei|er. In ei|ner an|de|ren la|gern sie Sa|men und Fut|ter. Je|de A|mei|se hat ei|ne Auf|ga|be, und al|le ar|bei|ten zu|sam|men.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_eule_jagd_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Die Eule auf der Jagd",
+      "body": "Es ist Nacht im Wald. Eine Eule fliegt aus einer Höhle in einem alten Baum. Sie landet auf einem Ast und lauscht. Im Laub raschelt eine Maus! Die Eule breitet die Flügel aus und fliegt hinunter. Aber die Maus ist schnell. Gerade noch rechtzeitig huscht sie in ein Loch unter den Baumwurzeln. Die Eule fliegt zurück auf ihren Ast. Sie wartet auf eine neue Gelegenheit.",
+      "syllable_body": "Es ist Nacht im Wald. Ei|ne Eu|le fliegt aus ei|ner Höh|le in ei|nem al|ten Baum. Sie lan|det auf ei|nem Ast und lauscht. Im Laub ra|schelt ei|ne Maus! Die Eu|le brei|tet die Flü|gel aus und fliegt hin|un|ter. A|ber die Maus ist schnell. Ge|ra|de noch recht|zei|tig huscht sie in ein Loch un|ter den Baum|wur|zeln. Die Eu|le fliegt zu|rück auf ih|ren Ast. Sie war|tet auf ei|ne neu|e Ge|le|gen|heit.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_ameisen_gaertner_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Ameisen als Gärtner",
+      "body": "In den warmen Wäldern von Mittel- und Südamerika leben Blattschneiderameisen. Mit ihren scharfen Kiefern schneiden sie Stücke aus Blättern. Dann tragen sie sie in einer langen Reihe nach Hause und halten sie hoch wie kleine grüne Fahnen.\n\nDoch die Ameisen fressen die Blätter nicht. Tief unter der Erde kauen sie sie zu einem weichen Brei. Auf diesem Brei wächst ein weißer Pilz, und dieser Pilz ist das Futter der Ameisen. Blattschneiderameisen sind also Gärtner! Oft sitzen winzige Ameisen oben auf den Blättern. Sie beschützen die Träger vor Fliegen, die ihre Eier auf sie legen wollen.",
+      "syllable_body": "In den war|men Wäl|dern von Mit|tel- und Süd|a|me|ri|ka le|ben Blatt|schnei|der|a|mei|sen. Mit ih|ren schar|fen Kie|fern schnei|den sie Stü|cke aus Blät|tern. Dann tra|gen sie sie in ei|ner lan|gen Rei|he nach Hau|se und hal|ten sie hoch wie klei|ne grü|ne Fah|nen.\n\nDoch die A|mei|sen fres|sen die Blät|ter nicht. Tief un|ter der Er|de kau|en sie sie zu ei|nem wei|chen Brei. Auf die|sem Brei wächst ein wei|ßer Pilz, und die|ser Pilz ist das Fut|ter der A|mei|sen. Blatt|schnei|der|a|mei|sen sind al|so Gärt|ner! Oft sit|zen win|zi|ge A|mei|sen o|ben auf den Blät|tern. Sie be|schüt|zen die Trä|ger vor Flie|gen, die ih|re Ei|er auf sie le|gen wol|len.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_schleiereule_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Die lautlose Schleiereule",
+      "body": "Die Schleiereule jagt nachts, wenn es fast völlig dunkel ist. Ihr rundes, flaches Gesicht hat die Form eines Herzens. Das Gesicht wirkt wie ein Trichter: Es fängt selbst die leisesten Geräusche auf und leitet sie zu den Ohren. So hört die Eule eine Maus, die sich im Gras bewegt.\n\nIhre Federn haben weiche, fransige Ränder, deshalb fliegt sie völlig lautlos. Die Maus hört sie nicht kommen. Eine Eule kann ihre Augen nicht bewegen. Stattdessen dreht sie den ganzen Kopf. Sie kann ihn so weit drehen, dass sie über ihren Rücken nach hinten schaut.",
+      "syllable_body": "Die Schlei|e|reu|le jagt nachts, wenn es fast völ|lig dun|kel ist. Ihr run|des, fla|ches Ge|sicht hat die Form ei|nes Her|zens. Das Ge|sicht wirkt wie ein Trich|ter: Es fängt selbst die lei|ses|ten Ge|räu|sche auf und lei|tet sie zu den Oh|ren. So hört die Eu|le ei|ne Maus, die sich im Gras be|wegt.\n\nIh|re Fe|dern ha|ben wei|che, fran|si|ge Rän|der, des|halb fliegt sie völ|lig laut|los. Die Maus hört sie nicht kom|men. Ei|ne Eu|le kann ih|re Au|gen nicht be|we|gen. Statt|des|sen dreht sie den gan|zen Kopf. Sie kann ihn so weit dre|hen, dass sie ü|ber ih|ren Rü|cken nach hin|ten schaut.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_ruessel_lernen_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Ein Rüssel will gelernt sein",
+      "body": "Ein Elefantenbaby hat seinen Rüssel vom ersten Tag an, aber am Anfang weiß es nicht, was es damit anfangen soll. Der Rüssel wackelt und schlenkert hin und her. Manchmal stolpert das Junge darüber, und manchmal nuckelt es daran, so wie ein Baby am Daumen lutscht.\n\nZum Trinken kniet sich ein junges Elefantenkalb ans Wasser und trinkt mit dem Maul. Nach und nach schaut es den Großen zu und macht es ihnen nach. Es übt, Stöcke aufzuheben, Gras auszurupfen und Wasser zu spritzen. Es dauert viele Monate, bis das Kalb seinen Rüssel gut benutzen kann.\n\nDer Rüssel eines erwachsenen Elefanten ist unglaublich stark und geschickt. Er fasst etwa acht Liter Wasser, kann einen Ast herunterziehen und ein einzelnes Blatt aufheben. Elefanten umarmen sich auch mit dem Rüssel. Wenn ein Kalb Angst hat, legt die Mutter ihren Rüssel um ihr Kalb.",
+      "syllable_body": "Ein E|le|fan|ten|ba|by hat sei|nen Rüs|sel vom ers|ten Tag an, a|ber am An|fang weiß es nicht, was es da|mit an|fan|gen soll. Der Rüs|sel wa|ckelt und schlen|kert hin und her. Manch|mal stol|pert das Jun|ge dar|ü|ber, und manch|mal nu|ckelt es dar|an, so wie ein Ba|by am Dau|men lutscht.\n\nZum Trin|ken kniet sich ein jun|ges E|le|fan|ten|kalb ans Was|ser und trinkt mit dem Maul. Nach und nach schaut es den Gro|ßen zu und macht es ih|nen nach. Es übt, Stö|cke auf|zu|he|ben, Gras aus|zu|rup|fen und Was|ser zu sprit|zen. Es dau|ert vie|le Mo|na|te, bis das Kalb sei|nen Rüs|sel gut be|nut|zen kann.\n\nDer Rüs|sel ei|nes er|wach|se|nen E|le|fan|ten ist un|glaub|lich stark und ge|schickt. Er fasst et|wa acht Li|ter Was|ser, kann ei|nen Ast he|run|ter|zie|hen und ein ein|zel|nes Blatt auf|he|ben. E|le|fan|ten u|mar|men sich auch mit dem Rüs|sel. Wenn ein Kalb Angst hat, legt die Mut|ter ih|ren Rüs|sel um ihr Kalb.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_schildkroeten_strand_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Der lange Weg ins Meer",
+      "body": "In einer warmen Nacht schwimmt eine große Meeresschildkröte zu einem ruhigen Strand. Forscher glauben, dass sie hier vor vielen Jahren selbst geschlüpft ist. Mit den Hinterflossen gräbt sie ein tiefes Loch und legt etwa hundert Eier hinein, rund und weiß wie Tischtennisbälle. Dann deckt sie sie mit Sand zu und kehrt ins Meer zurück.\n\nDer warme Sand hält die Eier etwa zwei Monate lang warm. Die Temperatur entscheidet sogar, ob Weibchen oder Männchen schlüpfen. Wenn sie geschlüpft sind, graben sich die kleinen Schildkröten gemeinsam nach oben, meistens nachts. Sie eilen zum hellsten Teil des Himmels, und das ist normalerweise das Meer im Mondlicht. Lichter von Häusern und Straßen können sie verwirren, deshalb wird an vielen Stränden nachts das Licht ausgeschaltet. Nur wenige der Kleinen werden erwachsen. Doch die, die es schaffen, kommen vielleicht eines Tages an genau diesen Strand zurück, um selbst Eier zu legen.",
+      "syllable_body": "In ei|ner war|men Nacht schwimmt ei|ne gro|ße Mee|res|schild|krö|te zu ei|nem ru|hi|gen Strand. For|scher glau|ben, dass sie hier vor vie|len Jah|ren selbst ge|schlüpft ist. Mit den Hin|ter|flos|sen gräbt sie ein tie|fes Loch und legt et|wa hun|dert Ei|er hin|ein, rund und weiß wie Tisch|ten|nis|bäl|le. Dann deckt sie sie mit Sand zu und kehrt ins Meer zu|rück.\n\nDer war|me Sand hält die Ei|er et|wa zwei Mo|na|te lang warm. Die Tem|pe|ra|tur ent|schei|det so|gar, ob Weib|chen o|der Männ|chen schlüp|fen. Wenn sie ge|schlüpft sind, gra|ben sich die klei|nen Schild|krö|ten ge|mein|sam nach o|ben, meis|tens nachts. Sie ei|len zum hells|ten Teil des Him|mels, und das ist nor|ma|ler|wei|se das Meer im Mond|licht. Lich|ter von Häu|sern und Stra|ßen kön|nen sie ver|wir|ren, des|halb wird an vie|len Strän|den nachts das Licht aus|ge|schal|tet. Nur we|ni|ge der Klei|nen wer|den er|wach|sen. Doch die, die es schaf|fen, kom|men viel|leicht ei|nes Ta|ges an ge|nau die|sen Strand zu|rück, um selbst Ei|er zu le|gen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_eisenturm_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Der Eisenturm in Paris",
+      "body": "Die Kinder stehen am Fluss in Paris. Ein Boot fährt vorbei. Dahinter sehen sie einen sehr hohen Turm. Das ist der Eiffelturm. Er ist aus Eisen. Man kann bis ganz nach oben fahren!",
+      "syllable_body": "Die Kin|der ste|hen am Fluss in Pa|ris. Ein Boot fährt vor|bei. Da|hin|ter se|hen sie ei|nen sehr ho|hen Turm. Das ist der Eif|fel|turm. Er ist aus Ei|sen. Man kann bis ganz nach o|ben fah|ren!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_sydney_segel_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Segel am Meer",
+      "body": "Das ist das Opernhaus von Sydney in Australien. Seine weißen Dächer sehen aus wie Segel. Drinnen hören die Menschen Musik. Dahinter steht eine große Brücke. Eine grüne Fähre mit gelbem Dach fährt über das Wasser.",
+      "syllable_body": "Das ist das O|pern|haus von Syd|ney in Aus|tra|li|en. Sei|ne wei|ßen Dä|cher se|hen aus wie Se|gel. Drin|nen hö|ren die Men|schen Mu|sik. Da|hin|ter steht ei|ne gro|ße Brü|cke. Ei|ne grü|ne Fäh|re mit gel|bem Dach fährt ü|ber das Was|ser.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_turm_glitzert_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Der Turm glitzert",
+      "body": "Ben ist mit Mama und Papa in Paris. Es ist spät am Abend, und der Eiffelturm leuchtet golden. Plötzlich beginnen überall auf dem Turm Tausende kleine Lichter zu funkeln. „Schaut mal, er glitzert!“, ruft Ben. Papa sagt, dass der Turm nach Einbruch der Dunkelheit jede Stunde ein paar Minuten so glitzert. Ben möchte am liebsten die ganze Nacht bleiben.",
+      "syllable_body": "Ben ist mit Ma|ma und Pa|pa in Pa|ris. Es ist spät am A|bend, und der Eif|fel|turm leuch|tet gol|den. Plötz|lich be|gin|nen ü|be|rall auf dem Turm Tau|sen|de klei|ne Lich|ter zu fun|keln. „Schaut mal, er glit|zert!“, ruft Ben. Pa|pa sagt, dass der Turm nach Ein|bruch der Dun|kel|heit je|de Stun|de ein paar Mi|nu|ten so glit|zert. Ben möch|te am lieb|sten die gan|ze Nacht blei|ben.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_damm_des_riesen_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Der Damm des Riesen",
+      "body": "An der Küste von Nordirland stehen Tausende Steinsäulen dicht nebeneinander. Die meisten haben sechs Ecken, wie die Zellen einer Bienenwabe. Sie sind vor langer Zeit entstanden, als heiße Lava abkühlte und Risse bekam. Aber eine alte Geschichte erzählt etwas anderes. Sie sagt, ein Riese habe sie als Weg über das Meer gebaut!",
+      "syllable_body": "An der Küs|te von Nor|dir|land ste|hen Tau|sen|de Stein|säu|len dicht ne|be|nei|nan|der. Die meis|ten ha|ben sechs E|cken, wie die Zel|len ei|ner Bie|nen|wa|be. Sie sind vor lan|ger Zeit ent|stan|den, als hei|ße La|va ab|kühl|te und Ris|se be|kam. A|ber ei|ne al|te Ge|schich|te er|zählt et|was an|de|res. Sie sagt, ein Rie|se ha|be sie als Weg ü|ber das Meer ge|baut!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_kirschblueten_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Unter den Kirschbäumen",
+      "body": "In Japan ist Frühling, und die Kirschbäume sind voller rosa Blüten. Familien sitzen auf Decken unter den Bäumen und machen ein Picknick. Die Blütenblätter fallen wie Schnee. In der Ferne sieht man den Fuji, einen Berg mit einer weißen Spitze. Ein sehr schneller Zug saust über eine Brücke. Er ist einer der schnellsten Züge der Welt!",
+      "syllable_body": "In Ja|pan ist Früh|ling, und die Kirsch|bäu|me sind vol|ler ro|sa Blü|ten. Fa|mi|li|en sit|zen auf De|cken un|ter den Bäu|men und ma|chen ein Pick|nick. Die Blü|ten|blät|ter fal|len wie Schnee. In der Fer|ne sieht man den Fu|ji, ei|nen Berg mit ei|ner wei|ßen Spit|ze. Ein sehr schnel|ler Zug saust ü|ber ei|ne Brü|cke. Er ist ei|ner der schnells|ten Zü|ge der Welt!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_galapagos_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Die Inseln der Riesenschildkröten",
+      "body": "Weit draußen im Pazifischen Ozean, etwa tausend Kilometer von Südamerika entfernt, liegen die Galápagosinseln. Sie sind aus Vulkanen entstanden, und viele Tiere dort gibt es nirgendwo sonst auf der Welt.\n\nAm bekanntesten sind die Riesenschildkröten. Sie können mehr als zweihundert Kilogramm wiegen und über hundert Jahre alt werden. Im alten Spanisch hieß eine Schildkröte galápago, und so bekamen die Inseln ihren Namen. Auf den schwarzen Felsen am Meer sieht man auch Meerechsen. Sie sind die einzigen Echsen der Welt, die im Meer schwimmen und Algen fressen.",
+      "syllable_body": "Weit drau|ßen im Pa|zi|fi|schen O|ze|an, et|wa tau|send Ki|lo|me|ter von Süd|a|me|ri|ka ent|fernt, lie|gen die Ga|lá|pa|gos|in|seln. Sie sind aus Vul|ka|nen ent|stan|den, und vie|le Tie|re dort gibt es nir|gend|wo sonst auf der Welt.\n\nAm be|kann|tes|ten sind die Rie|sen|schild|krö|ten. Sie kön|nen mehr als zwei|hun|dert Ki|lo|gramm wie|gen und ü|ber hun|dert Jah|re alt wer|den. Im al|ten Spa|nisch hieß ei|ne Schild|krö|te ga|lá|pa|go, und so be|ka|men die In|seln ih|ren Na|men. Auf den schwar|zen Fel|sen am Meer sieht man auch Mee|rech|sen. Sie sind die ein|zi|gen Ech|sen der Welt, die im Meer schwim|men und Al|gen fres|sen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_eiffel_plan_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Der Plan von Herrn Eiffel",
+      "body": "Im Jahr 1889 fand in Paris eine große Weltausstellung statt, und die Stadt wollte etwas zeigen, das noch niemand gesehen hatte. Die Firma von Gustave Eiffel zeichnete den Plan für einen eisernen Turm, dreihundert Meter hoch.\n\nDie Arbeiter brauchten etwa zwei Jahre, um ihn zu bauen. Sie setzten mehr als achtzehntausend Eisenteile zusammen und befestigten sie mit Millionen kleiner Nieten. Als der Turm fertig war, war er das höchste Bauwerk der Welt. Viele Menschen kamen, um ihn zu sehen, und stiegen die Treppen hinauf, um über die Dächer von Paris zu schauen.",
+      "syllable_body": "Im Jahr 1889 fand in Pa|ris ei|ne gro|ße Welt|aus|stel|lung statt, und die Stadt woll|te et|was zei|gen, das noch nie|mand ge|se|hen hat|te. Die Fir|ma von Gus|ta|ve Eif|fel zeich|ne|te den Plan für ei|nen ei|ser|nen Turm, drei|hun|dert Me|ter hoch.\n\nDie Ar|bei|ter brauch|ten et|wa zwei Jah|re, um ihn zu bau|en. Sie setz|ten mehr als acht|zehn|tau|send Ei|sen|tei|le zu|sam|men und be|fes|tig|ten sie mit Mil|li|o|nen klei|ner Nie|ten. Als der Turm fer|tig war, war er das höchs|te Bau|werk der Welt. Vie|le Men|schen ka|men, um ihn zu se|hen, und stie|gen die Trep|pen hin|auf, um ü|ber die Dä|cher von Pa|ris zu schau|en.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_angkor_wat_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Türme im Sonnenaufgang",
+      "body": "Im Norden von Kambodscha, in Südostasien, steht Angkor Wat. Der Tempel wurde vor etwa neunhundert Jahren gebaut und ist der größte Tempel der Welt. Seine fünf Türme haben die Form von Lotosknospen, den Blumen, die in den Teichen ringsum wachsen.\n\nUm den Tempel herum liegt ein breiter Wassergraben, wie bei einer Burg. Die Steinmauern sind mit Bildern von Göttern, Tänzerinnen, Tieren und großen Schlachten verziert. Lange Zeit wuchs der Wald um ihn herum, aber die Menschen haben ihn nie vergessen.\n\nHeute ist Angkor Wat für Kambodscha so wichtig, dass er sogar auf der Landesflagge zu sehen ist. Viele Besucher stehen sehr früh auf, um zu sehen, wie die Sonne hinter den Türmen aufgeht und sie sich im stillen Wasser des Teiches spiegeln.",
+      "syllable_body": "Im Nor|den von Kam|bod|scha, in Süd|ost|a|si|en, steht Ang|kor Wat. Der Tem|pel wur|de vor et|wa neun|hun|dert Jah|ren ge|baut und ist der größ|te Tem|pel der Welt. Sei|ne fünf Tür|me ha|ben die Form von Lo|tos|knos|pen, den Blu|men, die in den Tei|chen ring|sum wach|sen.\n\nUm den Tem|pel her|um liegt ein brei|ter Was|ser|gra|ben, wie bei ei|ner Burg. Die Stein|mau|ern sind mit Bil|dern von Göt|tern, Tän|ze|rin|nen, Tie|ren und gro|ßen Schlach|ten ver|ziert. Lan|ge Zeit wuchs der Wald um ihn her|um, a|ber die Men|schen ha|ben ihn nie ver|ges|sen.\n\nHeu|te ist Ang|kor Wat für Kam|bod|scha so wich|tig, dass er so|gar auf der Lan|des|flag|ge zu se|hen ist. Vie|le Be|su|cher ste|hen sehr früh auf, um zu se|hen, wie die Son|ne hin|ter den Tür|men auf|geht und sie sich im stil|len Was|ser des Tei|ches spie|geln.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_slowenien_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Das schöne Slowenien",
+      "body": "Slowenien ist ein kleines Land mitten in Europa, zwischen den Alpen und der Adria. Dort leben nur etwa zwei Millionen Menschen, aber es gibt von allem ein bisschen: hohe Berge, grüne Wälder, Flüsse, Höhlen und ein kurzes Stück Küste.\n\nIn den Alpen klettern Steinböcke über die Felsen, und zwischen den Steinen wächst Edelweiß. Der höchste Berg ist der Triglav, was „Dreikopf“ bedeutet. Man sieht ihn sogar auf der slowenischen Flagge. Mehr als die Hälfte des Landes ist mit Wald bedeckt.\n\nDie Hauptstadt Ljubljana hat eine Burg auf einem Hügel und einen Fluss mit vielen Brücken. Ihr Wappentier ist ein Drache. Am Meer liegt das Städtchen Piran mit roten Dächern und einem hohen Glockenturm direkt am Wasser.",
+      "syllable_body": "Slo|we|nien ist ein klei|nes Land mit|ten in Eu|ro|pa, zwi|schen den Al|pen und der Ad|ri|a. Dort le|ben nur et|wa zwei Mil|li|o|nen Men|schen, a|ber es gibt von al|lem ein bis|schen: ho|he Ber|ge, grü|ne Wäl|der, Flüs|se, Höh|len und ein kur|zes Stück Küs|te.\n\nIn den Al|pen klet|tern Stein|bö|cke ü|ber die Fel|sen, und zwi|schen den Stei|nen wächst E|del|weiß. Der höchs|te Berg ist der Tri|glav, was „Drei|kopf“ be|deu|tet. Man sieht ihn so|gar auf der slo|we|ni|schen Flag|ge. Mehr als die Hälf|te des Lan|des ist mit Wald be|deckt.\n\nDie Haupt|stadt Ljub|lja|na hat ei|ne Burg auf ei|nem Hü|gel und ei|nen Fluss mit vie|len Brü|cken. Ihr Wap|pen|tier ist ein Dra|che. Am Meer liegt das Städt|chen Pi|ran mit ro|ten Dä|chern und ei|nem ho|hen Glo|cken|turm di|rekt am Was|ser.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_turm_niemand_wollte_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Der Turm, den keiner wollte",
+      "body": "Als Arbeiter 1887 begannen, den Eiffelturm zu bauen, waren viele Pariser gar nicht begeistert. Einige berühmte Künstler schrieben einen wütenden Brief an die Zeitung. Sie meinten, der hohe Eisenturm sei hässlich und nutzlos und würde ihre schöne Stadt verderben. Andere hatten Angst, er könnte umfallen.\n\nDer Turm sollte nur zwanzig Jahre stehen und dann wieder abgebaut werden. Doch Gustave Eiffel wollte ihn retten. Er ließ Forscher darauf Versuche machen, und bald kam eine Antenne an die Spitze. Von dort oben reichten Funksignale viel weiter als vorher. Nun war der Turm zu nützlich, um ihn abzureißen.\n\nHeute kann man sich Paris ohne ihn kaum vorstellen. Jedes Jahr besuchen ihn Millionen Menschen. Alle sieben Jahre bekommt er einen neuen Anstrich, und Maler streichen etwa sechzig Tonnen Farbe von Hand. An heißen Sommertagen dehnt sich das Eisen aus, und der Turm wächst um bis zu fünfzehn Zentimeter!",
+      "syllable_body": "Als Ar|bei|ter 1887 be|gan|nen, den Eif|fel|turm zu bau|en, wa|ren vie|le Pa|ri|ser gar nicht be|geis|tert. Ei|ni|ge be|rühm|te Künst|ler schrie|ben ei|nen wü|ten|den Brief an die Zei|tung. Sie mein|ten, der ho|he Ei|sen|turm sei häss|lich und nutz|los und wür|de ih|re schö|ne Stadt ver|der|ben. An|de|re hat|ten Angst, er könn|te um|fal|len.\n\nDer Turm soll|te nur zwan|zig Jah|re ste|hen und dann wie|der ab|ge|baut wer|den. Doch Gus|ta|ve Eif|fel woll|te ihn ret|ten. Er ließ For|scher dar|auf Ver|su|che ma|chen, und bald kam ei|ne An|ten|ne an die Spit|ze. Von dort o|ben reich|ten Funk|sig|na|le viel wei|ter als vor|her. Nun war der Turm zu nütz|lich, um ihn ab|zu|rei|ßen.\n\nHeu|te kann man sich Pa|ris oh|ne ihn kaum vor|stel|len. Je|des Jahr be|su|chen ihn Mil|li|o|nen Men|schen. Al|le sie|ben Jah|re be|kommt er ei|nen neu|en An|strich, und Ma|ler strei|chen et|wa sech|zig Ton|nen Far|be von Hand. An hei|ßen Som|mer|ta|gen dehnt sich das Ei|sen aus, und der Turm wächst um bis zu fünf|zehn Zen|ti|me|ter!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_gondelfahrt_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Eine Fahrt mit der Gondel",
+      "body": "Emma und Ben sind in Venedig. Sie sitzen in einem schwarzen Boot, einer Gondel. Der Gondoliere steht hinten und rudert. Er trägt ein gestreiftes Hemd und einen Strohhut. Das Boot gleitet unter einer weißen Brücke hindurch.",
+      "syllable_body": "Em|ma und Ben sind in Ve|ne|dig. Sie sit|zen in ei|nem schwar|zen Boot, ei|ner Gon|del. Der Gon|do|lie|re steht hin|ten und ru|dert. Er trägt ein ge|streif|tes Hemd und ei|nen Stroh|hut. Das Boot glei|tet un|ter ei|ner wei|ßen Brü|cke hin|durch.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_fruehling_da_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Der Frühling ist da",
+      "body": "Der Frühling ist da! Der Schnee ist geschmolzen. Schneeglöckchen und Krokusse kommen aus der Erde. Im Baum singt ein Rotkehlchen. Ein Schmetterling fliegt über das Gras. Ein kleiner Hase hoppelt herbei und schaut sich um.",
+      "syllable_body": "Der Früh|ling ist da! Der Schnee ist ge|schmol|zen. Schnee|glöck|chen und Kro|kus|se kom|men aus der Er|de. Im Baum singt ein Rot|kehl|chen. Ein Schmet|ter|ling fliegt ü|ber das Gras. Ein klei|ner Ha|se hop|pelt her|bei und schaut sich um.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_nicht_nur_sand_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Nicht nur Sand",
+      "body": "Wenn wir an die Sahara denken, denken wir an Sand. Hier siehst du riesige orangefarbene Dünen. Aber der größte Teil der Sahara ist gar kein Sand! Er ist mit Steinen, Kies und nacktem Fels bedeckt. Es gibt sogar hohe Berge. Eine Eidechse wärmt sich auf einem Stein, und ein einsamer Baum spendet ein wenig Schatten.",
+      "syllable_body": "Wenn wir an die Sa|ha|ra den|ken, den|ken wir an Sand. Hier siehst du rie|si|ge o|ran|ge|far|be|ne Dü|nen. A|ber der größ|te Teil der Sa|ha|ra ist gar kein Sand! Er ist mit Stei|nen, Kies und nack|tem Fels be|deckt. Es gibt so|gar ho|he Ber|ge. Ei|ne Ei|dech|se wärmt sich auf ei|nem Stein, und ein ein|sa|mer Baum spen|det ein we|nig Schat|ten.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_regen_weckt_wueste_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Regen weckt die Wüste",
+      "body": "In der Wüste regnet es fast nie. Der Boden ist trocken und braun. Aber in der Erde warten winzige Samen. Sie können jahrelang warten! Eines Tages regnet es endlich. Zwischen den Steinen bilden sich Pfützen. Ein paar Tage später ist die Wüste voller gelber, weißer und lila Blumen. Bald bilden sie neue Samen für den nächsten Regen.",
+      "syllable_body": "In der Wüs|te reg|net es fast nie. Der Bo|den ist tro|cken und braun. A|ber in der Er|de war|ten win|zi|ge Sa|men. Sie kön|nen jah|re|lang war|ten! Ei|nes Ta|ges reg|net es end|lich. Zwi|schen den Stei|nen bil|den sich Pfüt|zen. Ein paar Ta|ge spä|ter ist die Wüs|te vol|ler gel|ber, wei|ßer und li|la Blu|men. Bald bil|den sie neu|e Sa|men für den nächs|ten Re|gen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_geheimnis_gondel_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Das Geheimnis der Gondel",
+      "body": "Eine Gondel ist ein schmales Boot, etwa elf Meter lang. Seit Hunderten von Jahren sind die Gondeln in Venedig schwarz. Jede wird von Hand aus etwa zweihundertachtzig Holzteilen gebaut.\n\nWenn du genau hinschaust, siehst du, dass eine Gondel nicht ganz gerade ist. Ihre linke Seite ist breiter als die rechte. Das ist kein Fehler! Der Gondoliere rudert nur mit einem Ruder und nur auf einer Seite. Weil eine Seite etwas breiter ist, fährt das Boot nicht im Kreis, sondern gleitet geradeaus.\n\nUnter den Häusern am Kanal siehst du dicke Holzpfähle. Die ganze Stadt steht auf ihnen.",
+      "syllable_body": "Ei|ne Gon|del ist ein schma|les Boot, et|wa elf Me|ter lang. Seit Hun|der|ten von Jah|ren sind die Gon|deln in Ve|ne|dig schwarz. Je|de wird von Hand aus et|wa zwei|hun|der|tacht|zig Holz|tei|len ge|baut.\n\nWenn du ge|nau hin|schaust, siehst du, dass ei|ne Gon|del nicht ganz ge|ra|de ist. Ih|re lin|ke Sei|te ist brei|ter als die rech|te. Das ist kein Feh|ler! Der Gon|do|lie|re ru|dert nur mit ei|nem Ru|der und nur auf ei|ner Sei|te. Weil ei|ne Sei|te et|was brei|ter ist, fährt das Boot nicht im Kreis, son|dern glei|tet ge|ra|de|aus.\n\nUn|ter den Häu|sern am Ka|nal siehst du di|cke Holz|pfäh|le. Die gan|ze Stadt steht auf ih|nen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_oase_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Wasser in der Wüste",
+      "body": "Überall Sand und Felsen, so weit das Auge reicht. Doch plötzlich liegt da ein Teich mit klarem blauem Wasser, und ringsum stehen hohe Palmen. Eine solche grüne Insel in der Wüste nennt man Oase.\n\nWie kann es Wasser geben, wo es fast nie regnet? Tief unter dem Sand liegt Wasser, das vor sehr langer Zeit als Regen gefallen ist. An manchen Stellen steigt es nach oben und bildet eine Quelle oder einen Teich. Dattelpalmen lieben solche Orte. Ihre süßen, klebrigen Datteln hängen in großen Trauben. Im Schatten der Palmen wachsen auch andere Pflanzen, und Reisende machen hier Rast.",
+      "syllable_body": "Ü|be|rall Sand und Fel|sen, so weit das Au|ge reicht. Doch plötz|lich liegt da ein Teich mit kla|rem blau|em Was|ser, und ring|sum ste|hen ho|he Pal|men. Ei|ne sol|che grü|ne In|sel in der Wüs|te nennt man O|a|se.\n\nWie kann es Was|ser ge|ben, wo es fast nie reg|net? Tief un|ter dem Sand liegt Was|ser, das vor sehr lan|ger Zeit als Re|gen ge|fal|len ist. An man|chen Stel|len steigt es nach o|ben und bil|det ei|ne Quel|le o|der ei|nen Teich. Dat|tel|pal|men lie|ben sol|che Or|te. Ih|re sü|ßen, kle|bri|gen Dat|teln hän|gen in gro|ßen Trau|ben. Im Schat|ten der Pal|men wach|sen auch an|de|re Pflan|zen, und Rei|sen|de ma|chen hier Rast.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_reisende_sahara_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Unterwegs in der Sahara",
+      "body": "Seit Hunderten von Jahren ziehen die Tuareg mit ihren Kamelen durch die Sahara. Viele tragen lange, weite Gewänder, und die Männer wickeln sich ein langes Tuch um Kopf und Gesicht. Es schützt vor der brennenden Sonne und vor dem Sand, den der Wind in die Augen bläst.\n\nDas Kamel ist das perfekte Tier für die Wüste. Seine breiten, weichen Füße sinken nicht in den Sand ein. Lange Wimpern schützen seine Augen, und bei einem Sandsturm kann es die Nasenlöcher schließen. Viele glauben, sein Höcker sei voller Wasser, doch in Wirklichkeit ist er voller Fett. Wenn es wenig Futter gibt, lebt das Kamel von diesem Fett. Und wenn es endlich Wasser findet, kann ein durstiges Kamel in etwa zehn Minuten eine ganze Badewanne voll trinken!\n\nIn der Oase ruhen sich die Reisenden unter den Palmen aus. Ein Wüstenfuchs mit riesigen Ohren beobachtet sie von den Felsen aus.",
+      "syllable_body": "Seit Hun|der|ten von Jah|ren zie|hen die Tu|a|reg mit ih|ren Ka|me|len durch die Sa|ha|ra. Vie|le tra|gen lan|ge, wei|te Ge|wän|der, und die Män|ner wi|ckeln sich ein lan|ges Tuch um Kopf und Ge|sicht. Es schützt vor der bren|nen|den Son|ne und vor dem Sand, den der Wind in die Au|gen bläst.\n\nDas Ka|mel ist das per|fek|te Tier für die Wüs|te. Sei|ne brei|ten, wei|chen Fü|ße sin|ken nicht in den Sand ein. Lan|ge Wim|pern schüt|zen sei|ne Au|gen, und bei ei|nem Sand|sturm kann es die Na|sen|lö|cher schlie|ßen. Vie|le glau|ben, sein Hö|cker sei vol|ler Was|ser, doch in Wirk|lich|keit ist er vol|ler Fett. Wenn es we|nig Fut|ter gibt, lebt das Ka|mel von die|sem Fett. Und wenn es end|lich Was|ser fin|det, kann ein dur|sti|ges Ka|mel in et|wa zehn Mi|nu|ten ei|ne gan|ze Ba|de|wan|ne voll trin|ken!\n\nIn der O|a|se ru|hen sich die Rei|sen|den un|ter den Pal|men aus. Ein Wüs|ten|fuchs mit rie|si|gen Oh|ren be|o|bach|tet sie von den Fel|sen aus.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_bienen_winter_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Bienen im Winter",
+      "body": "Wenn der Winter kommt, verstecken sich die meisten Insekten bis zum Frühling. Honigbienen aber bleiben den ganzen Winter in ihrem Bienenstock, und sie haben einen schlauen Trick, um warm zu bleiben.\n\nDie Bienen drängen sich zu einer dichten Traube zusammen, und die Königin sitzt geschützt in der Mitte. Dann zittern sie. Sie bewegen die kräftigen Muskeln, mit denen sie fliegen, aber ihre Flügel halten sie still. So entsteht Wärme. In der Mitte der Traube ist es so warm wie an einem Sommertag, auch wenn draußen Schnee liegt. Die Bienen außen frieren mehr, deshalb wechseln sie sich ab. Immer wieder drängen sie sich nach innen, um sich aufzuwärmen, und andere rücken nach außen.\n\nDas viele Zittern ist anstrengend, darum brauchen die Bienen Futter. Sie fressen den Honig, den sie im Sommer gesammelt haben. So warten sie im warmen Stock auf den Frühling, wenn die Blumen wieder blühen.",
+      "syllable_body": "Wenn der Win|ter kommt, ver|ste|cken sich die meis|ten In|sek|ten bis zum Früh|ling. Ho|nig|bie|nen a|ber blei|ben den gan|zen Win|ter in ih|rem Bie|nen|stock, und sie ha|ben ei|nen schlau|en Trick, um warm zu blei|ben.\n\nDie Bie|nen drän|gen sich zu ei|ner dich|ten Trau|be zu|sam|men, und die Kö|ni|gin sitzt ge|schützt in der Mit|te. Dann zit|tern sie. Sie be|we|gen die kräf|ti|gen Mus|keln, mit de|nen sie flie|gen, a|ber ih|re Flü|gel hal|ten sie still. So ent|steht Wär|me. In der Mit|te der Trau|be ist es so warm wie an ei|nem Som|mer|tag, auch wenn drau|ßen Schnee liegt. Die Bie|nen au|ßen frie|ren mehr, des|halb wech|seln sie sich ab. Im|mer wie|der drän|gen sie sich nach in|nen, um sich auf|zu|wär|men, und an|de|re rü|cken nach au|ßen.\n\nDas vie|le Zit|tern ist an|stren|gend, dar|um brau|chen die Bie|nen Fut|ter. Sie fres|sen den Ho|nig, den sie im Som|mer ge|sam|melt ha|ben. So war|ten sie im war|men Stock auf den Früh|ling, wenn die Blu|men wie|der blü|hen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_pyramidenbau_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Wie die Pyramiden gebaut wurden",
+      "body": "Vor etwa viereinhalbtausend Jahren begannen die Ägypter, in der Wüste am Nil riesige Pyramiden zu bauen. Die größte, die Große Pyramide, besteht aus mehr als zwei Millionen Steinblöcken. Viele davon sind so schwer wie ein Auto. Wie bewegten die Menschen so schwere Steine ohne Lastwagen und Kräne? Gruppen von Arbeitern banden Seile um einen Block und zogen ihn auf einem Holzschlitten. Ein altes ägyptisches Bild zeigt einen Mann, der vor dem Schlitten Wasser auf den Sand gießt. Nasser Sand ist fester, deshalb gleitet der Schlitten viel leichter. Um die Blöcke immer höher zu schaffen, benutzten die Baumeister wahrscheinlich lange Rampen, aber genau weiß das niemand.\n\nDie Arbeiter waren keine Sklaven, wie man früher dachte. Sie wohnten in einem Dorf in der Nähe der Pyramiden und bekamen für ihre Arbeit Brot und andere Lebensmittel. Fast viertausend Jahre lang war die Große Pyramide das höchste Bauwerk der Welt.",
+      "syllable_body": "Vor et|wa vier|ein|halb|tau|send Jah|ren be|gan|nen die Ä|gyp|ter, in der Wüs|te am Nil rie|si|ge Py|ra|mi|den zu bau|en. Die größ|te, die Gro|ße Py|ra|mi|de, be|steht aus mehr als zwei Mil|li|o|nen Stein|blö|cken. Vie|le da|von sind so schwer wie ein Au|to. Wie be|weg|ten die Men|schen so schwe|re Stei|ne oh|ne Last|wa|gen und Krä|ne? Grup|pen von Ar|bei|tern ban|den Sei|le um ei|nen Block und zo|gen ihn auf ei|nem Holz|schlit|ten. Ein al|tes ä|gyp|ti|sches Bild zeigt ei|nen Mann, der vor dem Schlit|ten Was|ser auf den Sand gießt. Nas|ser Sand ist fes|ter, des|halb glei|tet der Schlit|ten viel leich|ter. Um die Blö|cke im|mer hö|her zu schaf|fen, be|nutz|ten die Bau|meis|ter wahr|schein|lich lan|ge Ram|pen, a|ber ge|nau weiß das nie|mand.\n\nDie Ar|bei|ter wa|ren kei|ne Skla|ven, wie man frü|her dach|te. Sie wohn|ten in ei|nem Dorf in der Nä|he der Py|ra|mi|den und be|ka|men für ih|re Ar|beit Brot und an|de|re Le|bens|mit|tel. Fast vier|tau|send Jah|re lang war die Gro|ße Py|ra|mi|de das höchs|te Bau|werk der Welt.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_leben_wolken_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Leben in den Wolken",
+      "body": "Machu Picchu wurde vor mehr als fünfhundert Jahren von den Inka gebaut, hoch oben in den Anden in Peru. Die Berghänge waren viel zu steil für Felder, deshalb bauten die Inka Terrassen: breite grüne Stufen, die von Steinmauern gestützt werden. Darauf pflanzten sie Mais und Kartoffeln. Unter jeder Terrasse lagen Schichten aus Steinen und Kies, damit das Regenwasser abfließen konnte und die Erde nicht den Berg hinunterrutschte. In Peru gibt es oft Erdbeben. Deshalb bauten die Inka ihre Mauern leicht nach innen geneigt. Sogar Türen und Fenster sind oben schmaler als unten. So wurden die Gebäude viel stabiler.\n\nAuch Lamas halfen den Inka. Sie trugen Lasten über die Bergpfade, und aus ihrer weichen Wolle wurde warme Kleidung gemacht. Die Inka hatten keine Schrift wie wir. Stattdessen hielten sie Dinge mit geknoteten Schnüren fest. Die Farben der Schnüre und die Knoten standen für Zahlen und andere Angaben.",
+      "syllable_body": "Ma|chu Pic|chu wur|de vor mehr als fünf|hun|dert Jah|ren von den In|ka ge|baut, hoch o|ben in den An|den in Pe|ru. Die Berg|hän|ge wa|ren viel zu steil für Fel|der, des|halb bau|ten die In|ka Ter|ras|sen: brei|te grü|ne Stu|fen, die von Stein|mau|ern ge|stützt wer|den. Dar|auf pflanz|ten sie Mais und Kar|tof|feln. Un|ter je|der Ter|ras|se la|gen Schich|ten aus Stei|nen und Kies, da|mit das Re|gen|was|ser ab|flie|ßen konn|te und die Er|de nicht den Berg hi|nun|ter|rutsch|te. In Pe|ru gibt es oft Erd|be|ben. Des|halb bau|ten die In|ka ih|re Mau|ern leicht nach in|nen ge|neigt. So|gar Tü|ren und Fens|ter sind o|ben schma|ler als un|ten. So wur|den die Ge|bäu|de viel sta|bi|ler.\n\nAuch La|mas hal|fen den In|ka. Sie tru|gen Las|ten ü|ber die Berg|pfa|de, und aus ih|rer wei|chen Wol|le wur|de war|me Klei|dung ge|macht. Die In|ka hat|ten kei|ne Schrift wie wir. Statt|des|sen hiel|ten sie Din|ge mit ge|kno|te|ten Schnü|ren fest. Die Far|ben der Schnü|re und die Kno|ten stan|den für Zah|len und an|de|re An|ga|ben.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_spaziergang_laub_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Ein Spaziergang im Laub",
+      "body": "Im Herbst geht Emma mit ihrem Hund spazieren. Rote und gelbe Blätter fallen von den Bäumen. Unter ihren Stiefeln raschelt es. Der Hund springt in einen großen Laubhaufen. Die Blätter fliegen in alle Richtungen.",
+      "syllable_body": "Im Herbst geht Em|ma mit ih|rem Hund spa|zie|ren. Ro|te und gel|be Blät|ter fal|len von den Bäu|men. Un|ter ih|ren Stie|feln ra|schelt es. Der Hund springt in ei|nen gro|ßen Laub|hau|fen. Die Blät|ter flie|gen in al|le Rich|tun|gen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_ein_baum_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Ein Baum, vier Jahreszeiten",
+      "body": "Im Frühling ist der Baum voller rosa Blüten. Im Sommer hat er dichte grüne Blätter. Im Herbst werden die Blätter orange und fallen ab. Im Winter sind die Äste kahl und voller Schnee. Dann kommt wieder der Frühling.",
+      "syllable_body": "Im Früh|ling ist der Baum vol|ler ro|sa Blü|ten. Im Som|mer hat er dich|te grü|ne Blät|ter. Im Herbst wer|den die Blät|ter o|ran|ge und fal|len ab. Im Win|ter sind die Äs|te kahl und vol|ler Schnee. Dann kommt wie|der der Früh|ling.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_wasser_reist_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Das Wasser reist",
+      "body": "Die Sonne wärmt das Meer. Ein Teil des Wassers steigt in den Himmel. Hoch oben wird daraus eine Wolke. Die Wolke wird grau und schwer, und es regnet auf die Berge. Ein Fluss bringt das Wasser zurück ins Meer.",
+      "syllable_body": "Die Son|ne wärmt das Meer. Ein Teil des Was|sers steigt in den Him|mel. Hoch o|ben wird dar|aus ei|ne Wol|ke. Die Wol|ke wird grau und schwer, und es reg|net auf die Ber|ge. Ein Fluss bringt das Was|ser zu|rück ins Meer.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_teppich_laub_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Ein Teppich aus Laub",
+      "body": "Im Sommer ist ein Blatt grün. Im Herbst wird es gelb, dann orange, dann rot. Zum Schluss wird es braun und fällt auf den Boden. Bald liegt unter dem Baum ein weicher, raschelnder Teppich. Käfer, Würmer und sogar Igel verstecken sich darunter. Langsam verrotten die Blätter und werden zu neuer Erde. Im nächsten Jahr hilft sie dem Baum beim Wachsen.",
+      "syllable_body": "Im Som|mer ist ein Blatt grün. Im Herbst wird es gelb, dann o|ran|ge, dann rot. Zum Schluss wird es braun und fällt auf den Bo|den. Bald liegt un|ter dem Baum ein wei|cher, ra|scheln|der Tep|pich. Kä|fer, Wür|mer und so|gar I|gel ver|ste|cken sich da|run|ter. Lang|sam ver|rot|ten die Blät|ter und wer|den zu neu|er Er|de. Im nächs|ten Jahr hilft sie dem Baum beim Wach|sen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_jahr_apfelbaum_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Das Jahr des Apfelbaums",
+      "body": "Im Frühling ist der Apfelbaum voller weißer und rosa Blüten. Bienen fliegen von Blüte zu Blüte. Im Sommer wachsen dort, wo die Blüten waren, kleine grüne Äpfel. Im Herbst sind die Äpfel groß, rot und süß, und ein Eichhörnchen sucht nach Futter. Im Winter ruht der Baum. Seine Knospen schlafen unter dem Schnee bis zum Frühling.",
+      "syllable_body": "Im Früh|ling ist der Ap|fel|baum vol|ler wei|ßer und ro|sa Blü|ten. Bie|nen flie|gen von Blü|te zu Blü|te. Im Som|mer wach|sen dort, wo die Blü|ten wa|ren, klei|ne grü|ne Äp|fel. Im Herbst sind die Äp|fel groß, rot und süß, und ein Eich|hörn|chen sucht nach Fut|ter. Im Win|ter ruht der Baum. Sei|ne Knos|pen schla|fen un|ter dem Schnee bis zum Früh|ling.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_reise_tropfen_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Die lange Reise eines Tropfens",
+      "body": "Ein kleiner Wassertropfen lebt im Meer. An einem sonnigen Tag wird er warm und steigt in die Luft. Hoch oben kühlt er ab und wird in einer Wolke wieder zu einem Tropfen. Dann fällt er als Regen auf einen Berg. Er rauscht einen Wasserfall hinunter und einen Fluss entlang, bis zurück ins Meer. Vielleicht hat schon ein Dinosaurier das Wasser in deinem Glas getrunken!",
+      "syllable_body": "Ein klei|ner Was|ser|trop|fen lebt im Meer. An ei|nem son|ni|gen Tag wird er warm und steigt in die Luft. Hoch o|ben kühlt er ab und wird in ei|ner Wol|ke wie|der zu ei|nem Trop|fen. Dann fällt er als Re|gen auf ei|nen Berg. Er rauscht ei|nen Was|ser|fall hin|un|ter und ei|nen Fluss ent|lang, bis zu|rück ins Meer. Viel|leicht hat schon ein Di|no|sau|ri|er das Was|ser in dei|nem Glas ge|trun|ken!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rot_oder_gelb_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Rot oder gelb?",
+      "body": "Warum werden manche Bäume im Herbst goldgelb und andere leuchtend rot?\n\nGelb und Orange stecken den ganzen Sommer über im Blatt. Sie sind nur unter dem Grün versteckt. Wenn das Grün im Herbst verblasst, kann man sie endlich sehen.\n\nMit Rot ist es anders. Manche Bäume, zum Beispiel viele Ahornbäume, stellen die rote Farbe im Herbst neu her. Am meisten Rot entsteht, wenn die Tage sonnig und die Nächte kalt sind, aber ohne Frost. Nach so einem Herbst leuchtet der Wald wie Feuer. Nach einem grauen, verregneten Herbst sind die Farben nicht so kräftig. Ganz am Ende wird jedes Blatt braun.",
+      "syllable_body": "War|um wer|den man|che Bäu|me im Herbst gold|gelb und an|de|re leuch|tend rot?\n\nGelb und O|ran|ge ste|cken den gan|zen Som|mer ü|ber im Blatt. Sie sind nur un|ter dem Grün ver|steckt. Wenn das Grün im Herbst ver|blasst, kann man sie end|lich se|hen.\n\nMit Rot ist es an|ders. Man|che Bäu|me, zum Bei|spiel vie|le A|horn|bäu|me, stel|len die ro|te Far|be im Herbst neu her. Am meis|ten Rot ent|steht, wenn die Ta|ge son|nig und die Näch|te kalt sind, a|ber oh|ne Frost. Nach so ei|nem Herbst leuch|tet der Wald wie Feu|er. Nach ei|nem grau|en, ver|reg|ne|ten Herbst sind die Far|ben nicht so kräf|tig. Ganz am En|de wird je|des Blatt braun.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rad_jahr_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Das Rad des Jahres",
+      "body": "Das Jahr dreht sich wie ein Rad, und jede Jahreszeit dauert ungefähr drei Monate. In Europa beginnt jede an einem besonderen Tag.\n\nDer Frühling beginnt um den zwanzigsten März. An diesem Tag sind Tag und Nacht ungefähr gleich lang. Die Schwalben kommen aus Afrika zurück.\n\nDer Sommer beginnt um den einundzwanzigsten Juni. Das ist der längste Tag des Jahres, und die Sonne geht sehr spät unter.\n\nDer Herbst beginnt um den dreiundzwanzigsten September. Wieder sind Tag und Nacht gleich lang.\n\nDer Winter beginnt um den einundzwanzigsten Dezember. Das ist der kürzeste Tag des Jahres. Aber von da an wird jeder Tag ein bisschen länger, und das Rad dreht sich wieder zum Frühling.",
+      "syllable_body": "Das Jahr dreht sich wie ein Rad, und je|de Jah|res|zeit dau|ert un|ge|fähr drei Mo|na|te. In Eu|ro|pa be|ginnt je|de an ei|nem be|son|de|ren Tag.\n\nDer Früh|ling be|ginnt um den zwan|zigs|ten März. An die|sem Tag sind Tag und Nacht un|ge|fähr gleich lang. Die Schwal|ben kom|men aus A|fri|ka zu|rück.\n\nDer Som|mer be|ginnt um den ein|und|zwan|zigs|ten Ju|ni. Das ist der längs|te Tag des Jah|res, und die Son|ne geht sehr spät un|ter.\n\nDer Herbst be|ginnt um den drei|und|zwan|zigs|ten Sep|tem|ber. Wie|der sind Tag und Nacht gleich lang.\n\nDer Win|ter be|ginnt um den ein|und|zwan|zigs|ten De|zem|ber. Das ist der kür|zes|te Tag des Jah|res. A|ber von da an wird je|der Tag ein bis|schen län|ger, und das Rad dreht sich wie|der zum Früh|ling.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_tiere_jahr_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Tiere im Lauf des Jahres",
+      "body": "Im Frühling kommen die Schwalben nach Hause. Sie sind Tausende Kilometer aus Afrika geflogen. Sie bauen Nester aus Lehm und füttern bald ihre hungrigen Jungen. Kaninchen knabbern am frischen grünen Gras.\n\nIm Sommer sind die Wiesen voller Blumen. Schmetterlinge trinken süßen Nektar, und die jungen Tiere wachsen schnell.\n\nIm Herbst fliegen die Schwalben zurück nach Afrika, denn bald gibt es keine Insekten mehr zu fangen. Das Eichhörnchen bereitet sich auf seine Weise vor. Es vergräbt Nüsse und Eicheln an vielen verschiedenen Stellen. Es merkt sich nicht alle, und aus manchen vergessenen Nüssen wachsen neue Bäume!\n\nIm Winter ist Futter schwer zu finden. Der Fuchs hat ein dickes Winterfell bekommen. Wenn er im Schnee schläft, rollt er sich zusammen und legt seinen buschigen Schwanz wie einen warmen Schal über die Nase. Die Eule sitzt still im Baum und plustert ihre weichen Federn gegen die Kälte auf.",
+      "syllable_body": "Im Früh|ling kom|men die Schwal|ben nach Hau|se. Sie sind Tau|sen|de Ki|lo|me|ter aus A|fri|ka ge|flo|gen. Sie bau|en Nes|ter aus Lehm und füt|tern bald ih|re hung|ri|gen Jun|gen. Ka|nin|chen knab|bern am fri|schen grü|nen Gras.\n\nIm Som|mer sind die Wie|sen vol|ler Blu|men. Schmet|ter|lin|ge trin|ken sü|ßen Nek|tar, und die jun|gen Tie|re wach|sen schnell.\n\nIm Herbst flie|gen die Schwal|ben zu|rück nach A|fri|ka, denn bald gibt es kei|ne In|sek|ten mehr zu fan|gen. Das Eich|hörn|chen be|rei|tet sich auf sei|ne Wei|se vor. Es ver|gräbt Nüs|se und Ei|cheln an vie|len ver|schie|de|nen Stel|len. Es merkt sich nicht al|le, und aus man|chen ver|ges|se|nen Nüs|sen wach|sen neu|e Bäu|me!\n\nIm Win|ter ist Fut|ter schwer zu fin|den. Der Fuchs hat ein di|ckes Win|ter|fell be|kom|men. Wenn er im Schnee schläft, rollt er sich zu|sam|men und legt sei|nen bu|schi|gen Schwanz wie ei|nen war|men Schal ü|ber die Na|se. Die Eu|le sitzt still im Baum und plus|tert ih|re wei|chen Fe|dern ge|gen die Käl|te auf.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_baeume_loslassen_5",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 5,
+      "title": "Warum Bäume ihre Blätter loslassen",
+      "body": "Jeden Herbst wirft ein großer Baum Tausende Blätter ab. Ist das nicht Verschwendung? Warum behält er sie nicht, so wie eine Kiefer ihre Nadeln? Ein Blatt ist dünn und weich und gibt viel Wasser an die Luft ab. Im Winter ist der Boden oft gefroren, sodass die Wurzeln nicht trinken können. Ein Baum voller Blätter würde austrocknen. Deshalb bereitet sich der Baum vor. Zuerst holt er die nützlichen Stoffe aus seinen Blättern zurück und speichert sie für das nächste Jahr in Ästen und Wurzeln. Dann verfärben sich die Blätter. Danach wächst dort, wo der Blattstiel am Zweig sitzt, eine dünne Wand. Das Blatt wird abgetrennt und fällt beim leisesten Windhauch, und die kleine Wunde ist schon verschlossen.\n\nSchau dir einen kahlen Zweig genau an, dann siehst du kleine Knospen. Darin sind die Blätter für das nächste Jahr schon zusammengefaltet und warten auf den Frühling. Kiefernnadeln sind schmal und mit einer Wachsschicht überzogen. Deshalb verlieren sie kaum Wasser und können den ganzen Winter am Baum bleiben.",
+      "syllable_body": "Je|den Herbst wirft ein gro|ßer Baum Tau|sen|de Blät|ter ab. Ist das nicht Ver|schwen|dung? War|um be|hält er sie nicht, so wie ei|ne Kie|fer ih|re Na|deln? Ein Blatt ist dünn und weich und gibt viel Was|ser an die Luft ab. Im Win|ter ist der Bo|den oft ge|fro|ren, so|dass die Wur|zeln nicht trin|ken kön|nen. Ein Baum vol|ler Blät|ter wür|de aus|trock|nen. Des|halb be|rei|tet sich der Baum vor. Zu|erst holt er die nütz|li|chen Stof|fe aus sei|nen Blät|tern zu|rück und spei|chert sie für das nächs|te Jahr in Äs|ten und Wur|zeln. Dann ver|fär|ben sich die Blät|ter. Da|nach wächst dort, wo der Blatt|stiel am Zweig sitzt, ei|ne dün|ne Wand. Das Blatt wird ab|ge|trennt und fällt beim lei|ses|ten Wind|hauch, und die klei|ne Wun|de ist schon ver|schlos|sen.\n\nSchau dir ei|nen kah|len Zweig ge|nau an, dann siehst du klei|ne Knos|pen. Dar|in sind die Blät|ter für das nächs|te Jahr schon zu|sam|men|ge|fal|tet und war|ten auf den Früh|ling. Kie|fern|na|deln sind schmal und mit ei|ner Wachs|schicht ü|ber|zo|gen. Des|halb ver|lie|ren sie kaum Was|ser und kön|nen den gan|zen Win|ter am Baum blei|ben.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_springender_lachs_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Der springende Lachs",
+      "body": "Ein großer Lachs schwimmt den Fluss hinauf. Das Wasser rauscht über die Felsen hinab. Der Lachs gibt nicht auf. Er springt hoch aus dem Wasser und über den Wasserfall. Er schwimmt nach Hause, zu dem Bach, in dem er geboren wurde.",
+      "syllable_body": "Ein gro|ßer Lachs schwimmt den Fluss hin|auf. Das Was|ser rauscht ü|ber die Fel|sen hi|nab. Der Lachs gibt nicht auf. Er springt hoch aus dem Was|ser und ü|ber den Was|ser|fall. Er schwimmt nach Hau|se, zu dem Bach, in dem er ge|bo|ren wur|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_tag_nacht_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Tag und Nacht",
+      "body": "Die Erde dreht sich wie ein Ball. Eine Seite schaut zur Sonne, und dort ist Tag. Die andere Seite ist dunkel, und dort ist Nacht. Weil die Erde sich dreht, wird aus der Nacht wieder Tag.",
+      "syllable_body": "Die Er|de dreht sich wie ein Ball. Ei|ne Sei|te schaut zur Son|ne, und dort ist Tag. Die an|de|re Sei|te ist dun|kel, und dort ist Nacht. Weil die Er|de sich dreht, wird aus der Nacht wie|der Tag.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_polarlicht_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Lichter am Himmel",
+      "body": "Weit im Norden sind die Winternächte lang und dunkel. Doch manchmal beginnt der Himmel zu leuchten. Grüne und lila Lichtbänder wehen und tanzen über dem Schnee. Das ist das Polarlicht. Winzige Teilchen von der Sonne fliegen zur Erde und bringen die Luft hoch über uns zum Leuchten. Ein Polarfuchs sitzt auf einem Felsen und schaut in den Himmel.",
+      "syllable_body": "Weit im Nor|den sind die Win|ter|näch|te lang und dun|kel. Doch manch|mal be|ginnt der Him|mel zu leuch|ten. Grü|ne und li|la Licht|bän|der we|hen und tan|zen ü|ber dem Schnee. Das ist das Po|lar|licht. Win|zi|ge Teil|chen von der Son|ne flie|gen zur Er|de und brin|gen die Luft hoch ü|ber uns zum Leuch|ten. Ein Po|lar|fuchs sitzt auf ei|nem Fel|sen und schaut in den Him|mel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_papierbruecke_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Eine Brücke aus Papier",
+      "body": "Kann ein Blatt Papier Münzen tragen? Stell zwei Bücher ein Stück auseinander und leg ein glattes Blatt Papier über die Lücke. Leg eine Münze darauf. Das Papier biegt sich, und die Münze fällt herunter! Falte das Papier jetzt im Zickzack, wie einen Fächer. Leg es wieder über die Lücke. Diesmal trägt es einen ganzen Stapel Münzen. Die Falten machen das Papier steif und stark.",
+      "syllable_body": "Kann ein Blatt Pa|pier Mün|zen tra|gen? Stell zwei Bü|cher ein Stück au|sei|nan|der und leg ein glat|tes Blatt Pa|pier ü|ber die Lü|cke. Leg ei|ne Mün|ze dar|auf. Das Pa|pier biegt sich, und die Mün|ze fällt her|un|ter! Fal|te das Pa|pier jetzt im Zick|zack, wie ei|nen Fä|cher. Leg es wie|der ü|ber die Lü|cke. Dies|mal trägt es ei|nen gan|zen Sta|pel Mün|zen. Die Fal|ten ma|chen das Pa|pier steif und stark.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_vom_schnee_zum_fluss_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "Vom Schnee zum Fluss",
+      "body": "Im Winter regnet es hoch in den Bergen nicht. Dort schneit es. Auf den Gipfeln türmen sich dicke Schneeschichten, und das Wasser bleibt dort monatelang gefroren.\n\nIm Frühling wird die Sonne stärker, und der Schnee beginnt zu schmelzen. Kleine Wasserrinnsale fließen die Hänge hinab. Sie vereinen sich zu Bächen, die Bäche zu Flüssen, und die Flüsse werden immer breiter. Das Wasser stürzt über Wasserfälle und schlängelt sich durch Täler, bis es das Meer erreicht.\n\nDeshalb führen viele Flüsse im Frühling und Frühsommer das meiste Wasser. Der Schnee auf den Bergen ist wie ein riesiger Wassertank, der sich langsam leert, wenn es warm wird.",
+      "syllable_body": "Im Win|ter reg|net es hoch in den Ber|gen nicht. Dort schneit es. Auf den Gip|feln tür|men sich di|cke Schnee|schich|ten, und das Was|ser bleibt dort mo|na|te|lang ge|fro|ren.\n\nIm Früh|ling wird die Son|ne stär|ker, und der Schnee be|ginnt zu schmel|zen. Klei|ne Was|ser|rinn|sa|le flie|ßen die Hän|ge hi|nab. Sie ve|rei|nen sich zu Bä|chen, die Bä|che zu Flüs|sen, und die Flüs|se wer|den im|mer brei|ter. Das Was|ser stürzt ü|ber Was|ser|fäl|le und schlän|gelt sich durch Tä|ler, bis es das Meer er|reicht.\n\nDes|halb füh|ren vie|le Flüs|se im Früh|ling und Früh|som|mer das meis|te Was|ser. Der Schnee auf den Ber|gen ist wie ein rie|si|ger Was|ser|tank, der sich lang|sam leert, wenn es warm wird.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_mond_veraendert_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "Der Mond verändert sich",
+      "body": "Emma und Ben sitzen mit ihrem Hund auf einem Hügel und schauen zum Mond. Letzte Woche war er eine schmale Sichel. Heute ist er rund und hell.\n\nDer Mond verändert seine Form nicht wirklich. Er leuchtet nicht einmal selbst. Er strahlt, weil die Sonne ihn beleuchtet, so wie eine Taschenlampe einen Ball anstrahlt. Der Mond wandert um die Erde, und dabei sehen wir mehr oder weniger von seiner sonnigen Seite. Sehen wir sie ganz, ist Vollmond. Sehen wir gar nichts von ihr, ist Neumond. Die ganze Runde dauert ungefähr einen Monat.\n\nVor langer Zeit haben schon die Dinosaurier zu diesem Mond hinaufgeschaut.",
+      "syllable_body": "Em|ma und Ben sit|zen mit ih|rem Hund auf ei|nem Hü|gel und schau|en zum Mond. Letz|te Wo|che war er ei|ne schma|le Si|chel. Heu|te ist er rund und hell.\n\nDer Mond ver|än|dert sei|ne Form nicht wirk|lich. Er leuch|tet nicht ein|mal selbst. Er strahlt, weil die Son|ne ihn be|leuch|tet, so wie ei|ne Ta|schen|lam|pe ei|nen Ball an|strahlt. Der Mond wan|dert um die Er|de, und da|bei se|hen wir mehr o|der we|ni|ger von sei|ner son|ni|gen Sei|te. Se|hen wir sie ganz, ist Voll|mond. Se|hen wir gar nichts von ihr, ist Neu|mond. Die gan|ze Run|de dau|ert un|ge|fähr ei|nen Mo|nat.\n\nVor lan|ger Zeit ha|ben schon die Di|no|sau|ri|er zu die|sem Mond hi|nauf|ge|schaut.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_wasserkreislauf_zuhause_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Der Wasserkreislauf zu Hause",
+      "body": "Um den Wasserkreislauf zu sehen, musst du nicht ans Meer fahren. Du kannst ihn zu Hause beobachten!\n\nNach einem Regenschauer ist eine Pfütze auf dem Gehweg. Wenn die Sonne herauskommt, wird die Pfütze immer kleiner, und am Abend ist sie verschwunden. Das Wasser ist aber nicht einfach weg. Es ist zu unsichtbarem Wasserdampf geworden und in die Luft aufgestiegen, genau wie Wasser aus dem Meer.\n\nNimm jetzt ein Glas sehr kaltes Wasser aus dem Kühlschrank und stell es auf den Tisch. Nach ein paar Minuten ist das Glas außen mit winzigen Tropfen bedeckt. Sie kommen nicht aus dem Glas! In der Luft ist immer etwas Wasserdampf. Wenn er das kalte Glas berührt, kühlt er ab und wird wieder zu Wassertropfen. Hoch am Himmel passiert dasselbe, wenn Wolken entstehen.\n\nDas Wasser aus einer Pfütze ist also vielleicht bald Teil einer Wolke, dann Regen und dann ein Fluss.",
+      "syllable_body": "Um den Was|ser|kreis|lauf zu se|hen, musst du nicht ans Meer fah|ren. Du kannst ihn zu Hau|se be|ob|ach|ten!\n\nNach ei|nem Re|gen|schau|er ist ei|ne Pfüt|ze auf dem Geh|weg. Wenn die Son|ne he|raus|kommt, wird die Pfüt|ze im|mer klei|ner, und am A|bend ist sie ver|schwun|den. Das Was|ser ist a|ber nicht ein|fach weg. Es ist zu un|sicht|ba|rem Was|ser|dampf ge|wor|den und in die Luft auf|ge|stie|gen, ge|nau wie Was|ser aus dem Meer.\n\nNimm jetzt ein Glas sehr kal|tes Was|ser aus dem Kühl|schrank und stell es auf den Tisch. Nach ein paar Mi|nu|ten ist das Glas au|ßen mit win|zi|gen Trop|fen be|deckt. Sie kom|men nicht aus dem Glas! In der Luft ist im|mer et|was Was|ser|dampf. Wenn er das kal|te Glas be|rührt, kühlt er ab und wird wie|der zu Was|ser|trop|fen. Hoch am Him|mel pas|siert das|sel|be, wenn Wol|ken ent|ste|hen.\n\nDas Was|ser aus ei|ner Pfüt|ze ist al|so viel|leicht bald Teil ei|ner Wol|ke, dann Re|gen und dann ein Fluss.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_dein_herz_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Dein fleißiges Herz",
+      "body": "Leg deine Hand auf die linke Seite deiner Brust und sei ganz still. Spürst du ein leises Bumm, bumm? Das ist dein Herz.\n\nDein Herz ist ein kräftiger Muskel, ungefähr so groß wie deine Faust. Es arbeitet wie eine Pumpe. Mit jedem Schlag drückt es Blut durch lange, dünne Röhren in deinem ganzen Körper, vom Kopf bis zu den Zehenspitzen. Das Blut bringt Sauerstoff aus der Lunge und Nährstoffe aus dem Essen zu jedem Teil deines Körpers, und deine Muskeln brauchen beides, um zu arbeiten.\n\nDein Herz schlägt ungefähr hunderttausendmal am Tag, sogar wenn du tief schläfst. Wenn du rennst oder spielst, brauchen deine Muskeln mehr Sauerstoff, und dein Herz schlägt schneller. Nach einem Wettlauf spürst du es pochen! Du hilfst deinem Herzen, stark zu bleiben, wenn du dich viel bewegst und Obst und Gemüse isst.",
+      "syllable_body": "Leg dei|ne Hand auf die lin|ke Sei|te dei|ner Brust und sei ganz still. Spürst du ein lei|ses Bumm, bumm? Das ist dein Herz.\n\nDein Herz ist ein kräf|ti|ger Mus|kel, un|ge|fähr so groß wie dei|ne Faust. Es ar|bei|tet wie ei|ne Pum|pe. Mit je|dem Schlag drückt es Blut durch lan|ge, dün|ne Röh|ren in dei|nem gan|zen Kör|per, vom Kopf bis zu den Ze|hen|spit|zen. Das Blut bringt Sau|er|stoff aus der Lun|ge und Nähr|stof|fe aus dem Es|sen zu je|dem Teil dei|nes Kör|pers, und dei|ne Mus|keln brau|chen bei|des, um zu ar|bei|ten.\n\nDein Herz schlägt un|ge|fähr hun|dert|tau|send|mal am Tag, so|gar wenn du tief schläfst. Wenn du rennst o|der spielst, brau|chen dei|ne Mus|keln mehr Sau|er|stoff, und dein Herz schlägt schnel|ler. Nach ei|nem Wett|lauf spürst du es po|chen! Du hilfst dei|nem Her|zen, stark zu blei|ben, wenn du dich viel be|wegst und Obst und Ge|mü|se isst.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_warum_himmel_blau_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Warum ist der Himmel blau?",
+      "body": "An einem sonnigen Tag liegt Ben im Gras und schaut nach oben. Der Himmel ist leuchtend blau. Am Abend, wenn die Sonne über dem See untergeht, wird der Himmel orange, rosa und rot. Wie kann derselbe Himmel so verschiedene Farben haben? Sonnenlicht sieht weiß aus, aber in Wirklichkeit ist es eine Mischung aus allen Farben des Regenbogens. Auf dem Weg zur Erde muss es durch die Luft. Luft besteht aus winzigen Teilchen, viel zu klein, um sie zu sehen. Sie werfen das Licht hin und her, aber nicht alle Farben gleich stark. Blaues Licht wird viel stärker hin und her geworfen als rotes oder orangefarbenes. Deshalb verteilt sich das blaue Licht über den ganzen Himmel und kommt von überall her in unsere Augen. Darum sieht der ganze Himmel blau aus. Am Abend steht die Sonne tief. Ihr Licht muss einen viel längeren Weg durch die Luft zurücklegen. Unterwegs wird das meiste blaue Licht zur Seite geworfen. Nur das orangefarbene und rote Licht bleibt übrig und malt den Himmel in warmen Farben an.",
+      "syllable_body": "An ei|nem son|ni|gen Tag liegt Ben im Gras und schaut nach o|ben. Der Him|mel ist leuch|tend blau. Am A|bend, wenn die Son|ne ü|ber dem See un|ter|geht, wird der Him|mel o|ran|ge, ro|sa und rot. Wie kann der|sel|be Him|mel so ver|schie|de|ne Far|ben ha|ben? Son|nen|licht sieht weiß aus, a|ber in Wirk|lich|keit ist es ei|ne Mi|schung aus al|len Far|ben des Re|gen|bo|gens. Auf dem Weg zur Er|de muss es durch die Luft. Luft be|steht aus win|zi|gen Teil|chen, viel zu klein, um sie zu se|hen. Sie wer|fen das Licht hin und her, a|ber nicht al|le Far|ben gleich stark. Blau|es Licht wird viel stär|ker hin und her ge|wor|fen als ro|tes o|der o|ran|ge|far|be|nes. Des|halb ver|teilt sich das blau|e Licht ü|ber den gan|zen Him|mel und kommt von ü|be|rall her in un|se|re Au|gen. Dar|um sieht der gan|ze Him|mel blau aus. Am A|bend steht die Son|ne tief. Ihr Licht muss ei|nen viel län|ge|ren Weg durch die Luft zu|rück|le|gen. Un|ter|wegs wird das meis|te blau|e Licht zur Sei|te ge|wor|fen. Nur das o|ran|ge|far|be|ne und ro|te Licht bleibt ü|brig und malt den Him|mel in war|men Far|ben an.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_kostbares_wasser_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Kostbares Wasser",
+      "body": "Aus dem Weltall sieht die Erde blau aus, denn der größte Teil ist mit Wasser bedeckt. Warum sagt man dann, dass wir kein Wasser verschwenden sollen?\n\nStell dir vor, alles Wasser der Erde würde in hundert Eimer passen. Siebenundneunzig davon wären voll mit salzigem Meerwasser. Wir können es nicht trinken. Zwei weitere Eimer wären gefroren, im Eis am Nord- und Südpol und in Gletschern hoch in den Bergen. Für alle Menschen, Tiere und Pflanzen an Land bliebe weniger als ein Eimer übrig. Das ist das Süßwasser in Flüssen, Seen und tief unter der Erde. Zum Glück macht der Wasserkreislauf immer wieder neues Süßwasser für uns. Wenn die Sonne das Meer erwärmt, steigt nur das Wasser in die Luft. Das Salz bleibt im Meer zurück. Deshalb bestehen Wolken aus Süßwasser, und auch der Regen und der Schnee, die aus ihnen fallen. Aber es regnet nicht überall gleich viel, und an manchen Orten nur sehr wenig. Darum ist es gut, beim Zähneputzen den Wasserhahn zuzudrehen.",
+      "syllable_body": "Aus dem Wel|tall sieht die Er|de blau aus, denn der größ|te Teil ist mit Was|ser be|deckt. War|um sagt man dann, dass wir kein Was|ser ver|schwen|den sol|len?\n\nStell dir vor, al|les Was|ser der Er|de wür|de in hun|dert Ei|mer pas|sen. Sie|ben|und|neun|zig da|von wä|ren voll mit sal|zi|gem Meer|was|ser. Wir kön|nen es nicht trin|ken. Zwei wei|te|re Ei|mer wä|ren ge|fro|ren, im Eis am Nord- und Süd|pol und in Glet|schern hoch in den Ber|gen. Für al|le Men|schen, Tie|re und Pflan|zen an Land blie|be we|ni|ger als ein Ei|mer ü|brig. Das ist das Süß|was|ser in Flüs|sen, Seen und tief un|ter der Er|de. Zum Glück macht der Was|ser|kreis|lauf im|mer wie|der neu|es Süß|was|ser für uns. Wenn die Son|ne das Meer er|wärmt, steigt nur das Was|ser in die Luft. Das Salz bleibt im Meer zu|rück. Des|halb be|ste|hen Wol|ken aus Süß|was|ser, und auch der Re|gen und der Schnee, die aus ih|nen fal|len. A|ber es reg|net nicht ü|be|rall gleich viel, und an man|chen Or|ten nur sehr we|nig. Dar|um ist es gut, beim Zäh|ne|put|zen den Was|ser|hahn zu|zud|re|hen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_aus_dem_ei_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Aus dem Ei",
+      "body": "Emma ist bei Oma auf dem Bauernhof. Im Stroh liegt ein Ei. Tock, tock, die Schale bricht auf. Ein kleines gelbes Küken schaut heraus. Emma und Oma lächeln.",
+      "syllable_body": "Em|ma ist bei O|ma auf dem Bau|ern|hof. Im Stroh liegt ein Ei. Tock, tock, die Scha|le bricht auf. Ein klei|nes gel|bes Kü|ken schaut her|aus. Em|ma und O|ma lä|cheln.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_riesenruebe_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Die riesengroße Rübe",
+      "body": "Opa hat eine riesige Rübe. Er zieht und zieht, aber sie kommt nicht heraus. Oma zieht an Opa. Emma zieht an Oma. Auch der Hund und die Katze helfen. Plopp, die Rübe ist draußen, und alle lachen!",
+      "syllable_body": "O|pa hat ei|ne rie|si|ge Rü|be. Er zieht und zieht, a|ber sie kommt nicht her|aus. O|ma zieht an O|pa. Em|ma zieht an O|ma. Auch der Hund und die Kat|ze hel|fen. Plopp, die Rü|be ist drau|ßen, und al|le la|chen!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_warm_sicher_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Warm und geborgen",
+      "body": "Draußen regnet es immer noch. Aber drinnen ist es warm und gemütlich. Das kleine graue Kätzchen hat eine ganze Schüssel Milch getrunken. Jetzt liegt es auf einer weichen blauen Decke mit Pfotenabdrücken. Emma streichelt ganz sanft seinen Kopf. Das Kätzchen schließt die Augen und schnurrt. Seine neue Spielzeugmaus muss bis morgen warten.",
+      "syllable_body": "Drau|ßen reg|net es im|mer noch. A|ber drin|nen ist es warm und ge|müt|lich. Das klei|ne grau|e Kätz|chen hat ei|ne gan|ze Schüs|sel Milch ge|trun|ken. Jetzt liegt es auf ei|ner wei|chen blau|en De|cke mit Pfo|ten|ab|drü|cken. Em|ma strei|chelt ganz sanft sei|nen Kopf. Das Kätz|chen schließt die Au|gen und schnurrt. Sei|ne neu|e Spiel|zeug|maus muss bis mor|gen war|ten.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_gluehwuermchen_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Das Glühwürmchen, das Angst vor der Dunkelheit hatte",
+      "body": "Das Glühwürmchen Lilli hatte Angst vor der Dunkelheit. Jeden Abend versteckte sie sich unter einem großen Blatt. Eines Nachts hörte sie ein leises Stimmchen. „Ich habe mich verirrt“, sagte ein kleiner Käfer. „Ich sehe den Weg nach Hause nicht.“ Lilli wollte helfen. Sie flog hinaus, und ihr Hinterteil begann zu leuchten. Jetzt war der Weg hell! Lilli brachte den Käfer bis zu seiner runden Tür. Von da an hatte sie keine Angst mehr.",
+      "syllable_body": "Das Glüh|würm|chen Lil|li hat|te Angst vor der Dun|kel|heit. Je|den A|bend ver|steck|te sie sich un|ter ei|nem gro|ßen Blatt. Ei|nes Nachts hör|te sie ein lei|ses Stimm|chen. „Ich ha|be mich ve|rirrt“, sag|te ein klei|ner Kä|fer. „Ich se|he den Weg nach Hau|se nicht.“ Lil|li woll|te hel|fen. Sie flog hin|aus, und ihr Hin|ter|teil be|gann zu leuch|ten. Jetzt war der Weg hell! Lil|li brach|te den Kä|fer bis zu sei|ner run|den Tür. Von da an hat|te sie kei|ne Angst mehr.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_unter_bank_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Das Kätzchen unter der Bank",
+      "body": "Emma ging im Regen von der Schule nach Hause. Kurz vor ihrem Haus hörte sie ein leises Miauen. Sie sah sich um und entdeckte unter der Holzbank ein kleines graues Kätzchen. Es war klatschnass und zitterte vor Kälte.\n\n„Du Armes“, flüsterte Emma. Sie zog ihren warmen blauen Pullover aus und wickelte das Kätzchen darin ein, sodass nur noch sein Kopf herausschaute. Das Kätzchen sah sie mit großen grünen Augen an. Es versuchte nicht wegzulaufen.\n\nVorsichtig trug Emma es die Stufen hinauf zur Haustür. „Mama!“, rief sie. „Schau mal, wen ich gefunden habe!“",
+      "syllable_body": "Em|ma ging im Re|gen von der Schu|le nach Hau|se. Kurz vor ih|rem Haus hör|te sie ein lei|ses Mi|au|en. Sie sah sich um und ent|deck|te un|ter der Holz|bank ein klei|nes grau|es Kätz|chen. Es war klatsch|nass und zit|ter|te vor Käl|te.\n\n„Du Ar|mes“, flüs|ter|te Em|ma. Sie zog ih|ren war|men blau|en Pul|lo|ver aus und wi|ckel|te das Kätz|chen dar|in ein, so|dass nur noch sein Kopf he|raus|schau|te. Das Kätz|chen sah sie mit gro|ßen grü|nen Au|gen an. Es ver|such|te nicht weg|zu|lau|fen.\n\nVor|sich|tig trug Em|ma es die Stu|fen hin|auf zur Haus|tür. „Ma|ma!“, rief sie. „Schau mal, wen ich ge|fun|den ha|be!“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_fluesternde_muschel_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Die flüsternde Muschel",
+      "body": "Emma fand am Strand eine große gestreifte Muschel. Papa sagte: „Halt sie ans Ohr.“ Emma tat es und hörte ein leises Rauschen, wie Wellen in weiter Ferne. „Die Muschel erinnert sich an das Meer!“, rief sie.\n\nPapa lächelte sie an. „Das ist ein schöner Gedanke“, sagte er. „Aber eigentlich fängt die Muschel die Geräusche um dich herum auf, den Wind, die Wellen und die Stimmen der Leute. Die Geräusche hallen in ihr hin und her, und so entsteht das Rauschen. Du kannst es sogar in einer Tasse hören.“\n\nZu Hause hielt Emma eine Tasse ans Ohr. Papa hatte recht. Aber in der Nacht legte sie die Muschel trotzdem unter ihr Kopfkissen, nur für den Fall, dass sie ihr ein Geheimnis verraten wollte.",
+      "syllable_body": "Em|ma fand am Strand ei|ne gro|ße ge|streif|te Mu|schel. Pa|pa sag|te: „Halt sie ans Ohr.“ Em|ma tat es und hör|te ein lei|ses Rau|schen, wie Wel|len in wei|ter Fer|ne. „Die Mu|schel e|rin|nert sich an das Meer!“, rief sie.\n\nPa|pa lä|chel|te sie an. „Das ist ein schö|ner Ge|dan|ke“, sag|te er. „A|ber ei|gent|lich fängt die Mu|schel die Ge|räu|sche um dich her|um auf, den Wind, die Wel|len und die Stim|men der Leu|te. Die Ge|räu|sche hal|len in ihr hin und her, und so ent|steht das Rau|schen. Du kannst es so|gar in ei|ner Tas|se hö|ren.“\n\nZu Hau|se hielt Em|ma ei|ne Tas|se ans Ohr. Pa|pa hat|te recht. A|ber in der Nacht leg|te sie die Mu|schel trotz|dem un|ter ihr Kopf|kis|sen, nur für den Fall, dass sie ihr ein Ge|heim|nis ver|ra|ten woll|te.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_neue_freundin_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Eine neue Freundin",
+      "body": "Ich war klein, ich war grau, und ich war sehr, sehr nass. Es hatte den ganzen Tag geregnet, und ich versteckte mich unter einer Bank an der Straße. Alle eilten mit ihren Regenschirmen vorbei. Niemand sah mich. Mein Fell war kalt, mein Bauch war leer, und ich wusste nicht, wohin.\n\nDann blieben zwei schwarze Stiefel direkt vor mir stehen. Ein Mädchen in einer gelben Regenjacke hockte sich hin und schaute unter die Bank. „Hallo, du Kleiner“, sagte sie leise. Ich wollte weglaufen, aber ihre Stimme war so freundlich, dass ich blieb. Langsam streckte sie die Hände aus und hob mich hoch. Ihre Jacke war nass, aber darunter war es warm, und ich konnte ihr Herz schlagen hören.\n\nSie heißt Emma. An diesem Abend bekam ich warme Milch und eine weiche Decke in einem Korb. Jetzt schlafe ich jede Nacht darin, und wenn Emma aus der Schule kommt, laufe ich ihr zur Tür entgegen. Ich habe ein Zuhause, und ich habe eine Freundin.",
+      "syllable_body": "Ich war klein, ich war grau, und ich war sehr, sehr nass. Es hat|te den gan|zen Tag ge|reg|net, und ich ver|steck|te mich un|ter ei|ner Bank an der Stra|ße. Al|le eil|ten mit ih|ren Re|gen|schir|men vor|bei. Nie|mand sah mich. Mein Fell war kalt, mein Bauch war leer, und ich wus|ste nicht, wo|hin.\n\nDann blie|ben zwei schwar|ze Stie|fel di|rekt vor mir ste|hen. Ein Mäd|chen in ei|ner gel|ben Re|gen|ja|cke hock|te sich hin und schau|te un|ter die Bank. „Hal|lo, du Klei|ner“, sag|te sie lei|se. Ich woll|te weg|lau|fen, a|ber ih|re Stim|me war so freund|lich, dass ich blieb. Lang|sam streck|te sie die Hän|de aus und hob mich hoch. Ih|re Ja|cke war nass, a|ber da|run|ter war es warm, und ich konn|te ihr Herz schla|gen hö|ren.\n\nSie heißt Em|ma. An die|sem A|bend be|kam ich war|me Milch und ei|ne wei|che De|cke in ei|nem Korb. Jetzt schla|fe ich je|de Nacht dar|in, und wenn Em|ma aus der Schu|le kommt, lau|fe ich ihr zur Tür ent|ge|gen. Ich ha|be ein Zu|hau|se, und ich ha|be ei|ne Freun|din.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_laternenumzug_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Der Laternenumzug",
+      "body": "An einem kühlen Herbstabend machte die ganze Schule einen Laternenumzug am Fluss entlang. Emma trug ein Glas, das mit Papiersternen beklebt war. Ihr kleiner Bruder Ben hatte eine runde Laterne mit einem blauen Mond darauf. Kleine Lichter leuchteten darin, und das trockene Laub raschelte unter den Füßen.\n\nAuf halbem Weg zur alten Brücke ging Bens Laterne plötzlich aus. Er schüttelte sie, aber das Licht ging nicht wieder an. Bens Unterlippe begann zu zittern. „Jetzt habe ich keine Laterne mehr“, sagte er leise.\n\nEmma überlegte kurz. Dann hielt sie ihm ihr Sternenglas hin. „Wir tragen meine zusammen“, sagte sie. Ben legte seine Hand neben ihre auf den Stab, und sie gingen Seite an Seite weiter.\n\nAn der Brücke blieben alle stehen und sangen. Ben schaute nach oben und staunte. Über dem Kirchturm hing ein großer, runder, goldener Mond. „Schau, Emma!“, flüsterte er. „Das ist die größte Laterne von allen!“",
+      "syllable_body": "An ei|nem küh|len Herb|sta|bend mach|te die gan|ze Schu|le ei|nen La|ter|nen|um|zug am Fluss ent|lang. Em|ma trug ein Glas, das mit Pa|pier|ster|nen be|klebt war. Ihr klei|ner Bru|der Ben hat|te ei|ne run|de La|ter|ne mit ei|nem blau|en Mond dar|auf. Klei|ne Lich|ter leuch|te|ten dar|in, und das tro|cke|ne Laub ra|schel|te un|ter den Fü|ßen.\n\nAuf hal|bem Weg zur al|ten Brü|cke ging Bens La|ter|ne plötz|lich aus. Er schüt|tel|te sie, a|ber das Licht ging nicht wie|der an. Bens Un|ter|lip|pe be|gann zu zit|tern. „Jetzt ha|be ich kei|ne La|ter|ne mehr“, sag|te er lei|se.\n\nEm|ma ü|ber|leg|te kurz. Dann hielt sie ihm ihr Ster|nen|glas hin. „Wir tra|gen mei|ne zu|sam|men“, sag|te sie. Ben leg|te sei|ne Hand ne|ben ih|re auf den Stab, und sie gin|gen Sei|te an Sei|te wei|ter.\n\nAn der Brü|cke blie|ben al|le ste|hen und san|gen. Ben schau|te nach o|ben und staun|te. Ü|ber dem Kirch|turm hing ein gro|ßer, run|der, gol|de|ner Mond. „Schau, Em|ma!“, flüs|ter|te er. „Das ist die größ|te La|ter|ne von al|len!“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_sommer_bei_oma_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Sommer bei Oma",
+      "body": "Das kleine Küken, das in der Scheune geschlüpft war, bekam bald einen Namen. Emma nannte es Sonni, weil es so gelb war wie die Sonne. Vom ersten Tag an hielt Sonni Emma für seine Mutter. Wohin Emma auch ging, Sonni lief ihr auf seinen winzigen Beinchen hinterher und piepste laut.\n\nEs folgte ihr über den Hof, vorbei am stolzen Hahn auf dem Zaun und an den weißen Enten am Teich. Es lief ihr sogar bis auf die Wiese nach, wo die Kühe erstaunt zu ihm herunterschauten. Als Emma sich auf die Stufe setzte und ihr Brot aß, kletterte Sonni auf ihren Schuh und schlief ein. Oma lachte. „Küken folgen dem ersten Tier, das sie sehen“, erklärte sie. „Für Sonni warst du das.“\n\nDie Sommerwochen vergingen wie im Flug. Sonni wurde größer, und sein weicher gelber Flaum wurde langsam zu weißen Federn. Am letzten Tag hatte Emma Tränen in den Augen. „Sonni wird hier bei den anderen Hühnern glücklich sein“, sagte Oma sanft. „Und nächsten Sommer wartet sie auf dich.“",
+      "syllable_body": "Das klei|ne Kü|ken, das in der Scheu|ne ge|schlüpft war, be|kam bald ei|nen Na|men. Em|ma nann|te es Son|ni, weil es so gelb war wie die Son|ne. Vom ers|ten Tag an hielt Son|ni Em|ma für sei|ne Mut|ter. Wo|hin Em|ma auch ging, Son|ni lief ihr auf sei|nen win|zi|gen Bein|chen hin|ter|her und pieps|te laut.\n\nEs folg|te ihr ü|ber den Hof, vor|bei am stol|zen Hahn auf dem Zaun und an den wei|ßen En|ten am Teich. Es lief ihr so|gar bis auf die Wie|se nach, wo die Kü|he er|staunt zu ihm he|run|ter|schau|ten. Als Em|ma sich auf die Stu|fe setz|te und ihr Brot aß, klet|ter|te Son|ni auf ih|ren Schuh und schlief ein. O|ma lach|te. „Kü|ken fol|gen dem ers|ten Tier, das sie se|hen“, er|klär|te sie. „Für Son|ni warst du das.“\n\nDie Som|mer|wo|chen ver|gin|gen wie im Flug. Son|ni wur|de grö|ßer, und sein wei|cher gel|ber Flaum wur|de lang|sam zu wei|ßen Fe|dern. Am letz|ten Tag hat|te Em|ma Trä|nen in den Au|gen. „Son|ni wird hier bei den an|de|ren Hüh|nern glück|lich sein“, sag|te O|ma sanft. „Und nächs|ten Som|mer war|tet sie auf dich.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_sterne_zaehlen_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Der Junge, der die Sterne zählte",
+      "body": "Am letzten Abend der Ferien stieg Opa mit Ben die Leiter hinauf auf das Dach der alten Scheune. Der Hund kam mit und rollte sich neben ihnen auf den warmen Holzschindeln zusammen.\n\nDann schaute Ben nach oben. So viele Sterne hatte er noch nie gesehen! „Ich zähle sie alle“, sagte er. „Eins, zwei, drei …“ Bei hundertzwölf kam er durcheinander. Opa schmunzelte. „In einer klaren Nacht wie heute, weit weg von den Lichtern der Stadt, kann man ein paar Tausend Sterne sehen“, sagte er. „Aber es gibt noch viel mehr, die für unsere Augen zu weit weg sind. Der blasse, wolkige Streifen dort ist die Milchstraße. Sie besteht aus mehr Sternen, als je ein Mensch zählen könnte.“\n\nPlötzlich zog ein heller Streifen über den Himmel. „Eine Sternschnuppe!“, rief Ben. „Wünsch dir was“, flüsterte Opa. Ben schloss die Augen und wünschte sich, dass sie nächsten Sommer wiederkommen würden.",
+      "syllable_body": "Am letz|ten A|bend der Fe|rien stieg O|pa mit Ben die Lei|ter hin|auf auf das Dach der al|ten Scheu|ne. Der Hund kam mit und roll|te sich ne|ben ih|nen auf den war|men Holz|schin|deln zu|sam|men.\n\nDann schau|te Ben nach o|ben. So vie|le Ster|ne hat|te er noch nie ge|se|hen! „Ich zäh|le sie al|le“, sag|te er. „Eins, zwei, drei …“ Bei hun|dert|zwölf kam er dur|chei|nan|der. O|pa schmun|zel|te. „In ei|ner kla|ren Nacht wie heu|te, weit weg von den Lich|tern der Stadt, kann man ein paar Tau|send Ster|ne se|hen“, sag|te er. „A|ber es gibt noch viel mehr, die für un|se|re Au|gen zu weit weg sind. Der blas|se, wol|ki|ge Strei|fen dort ist die Milch|stra|ße. Sie be|steht aus mehr Ster|nen, als je ein Mensch zäh|len könn|te.“\n\nPlötz|lich zog ein hel|ler Strei|fen ü|ber den Him|mel. „Ei|ne Stern|schnup|pe!“, rief Ben. „Wünsch dir was“, flüs|ter|te O|pa. Ben schloss die Au|gen und wünsch|te sich, dass sie nächs|ten Som|mer wie|der|kom|men wür|den.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_kleine_wolke_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Die kleine Wolke",
+      "body": "Emma hat eine kleine Wolke. Sie ist weich und weiß und kann lächeln. Die Gänseblümchen auf dem Hügel haben Durst. Emma hält die Wolke über sie. Tropf, tropf, es regnet auf die Blumen. Jetzt sind die Gänseblümchen froh.",
+      "syllable_body": "Em|ma hat ei|ne klei|ne Wol|ke. Sie ist weich und weiß und kann lä|cheln. Die Gän|se|blüm|chen auf dem Hü|gel ha|ben Durst. Em|ma hält die Wol|ke ü|ber sie. Tropf, tropf, es reg|net auf die Blu|men. Jetzt sind die Gän|se|blüm|chen froh.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_backen_nacht_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Backen in der Nacht",
+      "body": "Morgen hat Mama Geburtstag. Als es draußen dunkel ist, backen Emma und Oma eine Überraschung. In einer großen Schüssel kneten sie Mehl, Milch, Butter und Hefe. Dann rollen sie den Teig aus und formen kleine Hörnchen. Der Teig ruht unter einem Tuch, und der Mond scheint ins Fenster. Am Morgen weckt der Duft von warmen Hörnchen Mama auf.",
+      "syllable_body": "Mor|gen hat Ma|ma Ge|burts|tag. Als es drau|ßen dun|kel ist, ba|cken Em|ma und O|ma ei|ne Ü|ber|ra|schung. In ei|ner gro|ßen Schüs|sel kne|ten sie Mehl, Milch, But|ter und He|fe. Dann rol|len sie den Teig aus und for|men klei|ne Hörn|chen. Der Teig ruht un|ter ei|nem Tuch, und der Mond scheint ins Fens|ter. Am Mor|gen weckt der Duft von war|men Hörn|chen Ma|ma auf.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_sonnenstrahl_glas_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Ein Sonnenstrahl im Glas",
+      "body": "Emma stellt ein Glas Wasser auf die sonnige Fensterbank. Schau, an der Wand erscheint ein heller, runder Lichtfleck! Wie kommt das? Wenn Sonnenlicht durch das gewölbte Glas und das Wasser geht, wird es geknickt. Das geknickte Licht sammelt sich zu einem kleinen, hellen Fleck. Wenn Emma das Glas verschiebt, wandert auch der Lichtfleck. Eine Lupe funktioniert genauso.",
+      "syllable_body": "Em|ma stellt ein Glas Was|ser auf die son|ni|ge Fens|ter|bank. Schau, an der Wand er|scheint ein hel|ler, run|der Licht|fleck! Wie kommt das? Wenn Son|nen|licht durch das ge|wölb|te Glas und das Was|ser geht, wird es ge|knickt. Das ge|knick|te Licht sam|melt sich zu ei|nem klei|nen, hel|len Fleck. Wenn Em|ma das Glas ver|schiebt, wan|dert auch der Licht|fleck. Ei|ne Lu|pe funk|ti|o|niert ge|nau|so.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_aufzieh_rotkehlchen_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Das Rotkehlchen zum Aufziehen",
+      "body": "Auf Opas Dachboden fand Ben in einer Schachtel ein altes Rotkehlchen aus Metall. Es hatte eine rote Brust, goldene Flügel und einen winzigen Schlüssel im Rücken. Doch als Ben den Schlüssel drehte, passierte nichts.\n\n„Es hat seit fünfzig Jahren nicht mehr gesungen“, sagte Opa. „Wollen wir versuchen, es zu reparieren?“\n\nSie breiteten ein Handtuch auf dem Küchentisch aus. Ben öffnete ein Türchen an der Seite des Vogels. Darin steckten Dutzende winzige Zahnräder, die genau ineinanderpassten. Mit einem dünnen Schraubenzieher putzte Ben den Staub weg und setzte ein verbogenes Rädchen wieder an seinen Platz.\n\nDann drehte er noch einmal den Schlüssel. Klick, klick, surr! Das Rotkehlchen hob den Kopf und begann zu singen. Und draußen vor dem Fenster sang ein echtes Rotkehlchen zurück.",
+      "syllable_body": "Auf O|pas Dach|bo|den fand Ben in ei|ner Schach|tel ein al|tes Rot|kehl|chen aus Me|tall. Es hat|te ei|ne ro|te Brust, gol|de|ne Flü|gel und ei|nen win|zi|gen Schlüs|sel im Rü|cken. Doch als Ben den Schlüs|sel dreh|te, pas|sier|te nichts.\n\n„Es hat seit fünf|zig Jah|ren nicht mehr ge|sun|gen“, sag|te O|pa. „Wol|len wir ver|su|chen, es zu re|pa|rie|ren?“\n\nSie brei|te|ten ein Hand|tuch auf dem Kü|chen|tisch aus. Ben öff|ne|te ein Tür|chen an der Sei|te des Vo|gels. Dar|in steck|ten Dut|zen|de win|zi|ge Zahn|rä|der, die ge|nau i|nei|nan|der|pas|sten. Mit ei|nem dün|nen Schrau|ben|zie|her putz|te Ben den Staub weg und setz|te ein ver|bo|ge|nes Räd|chen wie|der an sei|nen Platz.\n\nDann dreh|te er noch ein|mal den Schlüs|sel. Klick, klick, surr! Das Rot|kehl|chen hob den Kopf und be|gann zu sin|gen. Und drau|ßen vor dem Fens|ter sang ein ech|tes Rot|kehl|chen zu|rück.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_letzte_laterne_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Die letzte Laterne",
+      "body": "An diesem Abend war das Laternenfest, und Emma und Ben hatten Laternen für die ganze Familie gebastelt. Nur an einer fehlte noch der goldene Stern.\n\nBen strich Kleber auf die Rückseite des Sterns und drückte ihn auf die Laterne. Doch sobald er losließ, rutschte der Stern herunter und fiel auf den Tisch. Sie versuchten es noch einmal. Plopp, wieder fiel er ab.\n\n„Das Papier ist zu rund“, sagte Emma. Sie schnitt einen schmalen Streifen Goldpapier ab und klebte ihn wie ein Pflaster über den Stern. Diesmal blieb der Stern kleben.\n\nSie stellten ein kleines Licht hinein und traten einen Schritt zurück. Die Laterne leuchtete rot, gelb, grün und blau, und vorne strahlte der goldene Stern. Unten am Fluss zogen schon die ersten Laternen vorbei.",
+      "syllable_body": "An die|sem A|bend war das La|ter|nen|fest, und Em|ma und Ben hat|ten La|ter|nen für die gan|ze Fa|mi|lie ge|bas|telt. Nur an ei|ner fehl|te noch der gol|de|ne Stern.\n\nBen strich Kle|ber auf die Rück|sei|te des Sterns und drück|te ihn auf die La|ter|ne. Doch so|bald er los|ließ, rutsch|te der Stern her|un|ter und fiel auf den Tisch. Sie ver|such|ten es noch ein|mal. Plopp, wie|der fiel er ab.\n\n„Das Pa|pier ist zu rund“, sag|te Em|ma. Sie schnitt ei|nen schma|len Strei|fen Gold|pa|pier ab und kleb|te ihn wie ein Pflas|ter ü|ber den Stern. Dies|mal blieb der Stern kle|ben.\n\nSie stell|ten ein klei|nes Licht hin|ein und tra|ten ei|nen Schritt zu|rück. Die La|ter|ne leuch|te|te rot, gelb, grün und blau, und vor|ne strahl|te der gol|de|ne Stern. Un|ten am Fluss zo|gen schon die ers|ten La|ter|nen vor|bei.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_gemeinschaftsgarten_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Der gemeinsame Garten",
+      "body": "Hinter den Wohnblöcken war früher ein leeres Grundstück voller Unkraut und altem Müll. Im letzten Frühling beschlossen die Nachbarn, das zu ändern. Gemeinsam räumten sie es auf, bauten Hochbeete aus Holz und füllten sie mit guter Erde. Jede Familie bekam ein eigenes Beet, um das sie sich kümmern sollte. Emma wählte Tomaten, und ihr kleiner Bruder Ben wählte Salat. Den ganzen Sommer gossen sie ihre Pflanzen, zupften Unkraut und sahen ihnen beim Wachsen zu. Oma Lena aus dem Erdgeschoss zeigte ihnen, wie man Tomaten an Stäben festbindet, damit sie nicht umfallen.\n\nJetzt ist Erntetag. Papa trägt eine Kiste Karotten, Ben hat einen Arm voll Salat, und Emmas Korb ist voller roter Tomaten und grüner Bohnen. Oma Lena lacht. „Seht nur, was wachsen kann, wenn wir zusammenarbeiten!“ Am Abend sitzen alle an einem langen Tisch und teilen sich einen großen Salat aus dem Garten.",
+      "syllable_body": "Hin|ter den Wohn|blö|cken war frü|her ein lee|res Grund|stück vol|ler Un|kraut und al|tem Müll. Im letz|ten Früh|ling be|schlos|sen die Nach|barn, das zu än|dern. Ge|mein|sam räum|ten sie es auf, bau|ten Hoch|bee|te aus Holz und füll|ten sie mit gu|ter Er|de. Je|de Fa|mi|lie be|kam ein ei|ge|nes Beet, um das sie sich küm|mern soll|te. Em|ma wähl|te To|ma|ten, und ihr klei|ner Bru|der Ben wähl|te Sa|lat. Den gan|zen Som|mer gos|sen sie ih|re Pflan|zen, zupf|ten Un|kraut und sa|hen ih|nen beim Wach|sen zu. O|ma Le|na aus dem Erd|ge|schoss zeig|te ih|nen, wie man To|ma|ten an Stä|ben fest|bin|det, da|mit sie nicht um|fal|len.\n\nJetzt ist Ern|te|tag. Pa|pa trägt ei|ne Kis|te Ka|rot|ten, Ben hat ei|nen Arm voll Sa|lat, und Em|mas Korb ist vol|ler ro|ter To|ma|ten und grü|ner Boh|nen. O|ma Le|na lacht. „Seht nur, was wach|sen kann, wenn wir zu|sam|me|nar|bei|ten!“ Am A|bend sit|zen al|le an ei|nem lan|gen Tisch und tei|len sich ei|nen gro|ßen Sa|lat aus dem Gar|ten.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_altes_haus_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Das alte Haus",
+      "body": "Das neue Haus war gar nicht neu. Es war über hundert Jahre alt, und schon lange hatte niemand mehr darin gewohnt. Der Strom funktionierte noch nicht, deshalb zündete Papa eine alte Laterne an, und Emma hielt seine Hand, als sie hineingingen.\n\nDie Dielen knarrten. Im Licht der Laterne tanzte der Staub. Im Wohnzimmer waren alle Möbel unter weißen Tüchern versteckt. „Gespenster!“, kicherte Emma. Papa zog schwungvoll ein Tuch weg. Darunter stand ein großer, weicher Sessel mit Rosenmuster.\n\nAm Ende des Flurs war eine schmale Holztür. Emma drückte die kalte Messingklinke. Die Tür ging mit einem langen Quietschen auf, und dahinter lag ein kleines Zimmer mit einem runden Fenster. In der Ecke stand etwas unter einem Tuch. Emma zog es herunter. Es war ein altes Schaukelpferd aus Holz mit einem roten Sattel und einer langen weißen Mähne.\n\n„Papa“, sagte Emma, „ich glaube, das ist mein Zimmer.“",
+      "syllable_body": "Das neu|e Haus war gar nicht neu. Es war ü|ber hun|dert Jah|re alt, und schon lan|ge hat|te nie|mand mehr dar|in ge|wohnt. Der Strom funk|ti|o|nier|te noch nicht, des|halb zün|de|te Pa|pa ei|ne al|te La|ter|ne an, und Em|ma hielt sei|ne Hand, als sie hi|nein|gin|gen.\n\nDie Die|len knarr|ten. Im Licht der La|ter|ne tanz|te der Staub. Im Wohn|zim|mer wa|ren al|le Mö|bel un|ter wei|ßen Tü|chern ver|steckt. „Ge|spens|ter!“, ki|cher|te Em|ma. Pa|pa zog schwung|voll ein Tuch weg. Da|run|ter stand ein gro|ßer, wei|cher Ses|sel mit Ro|sen|mus|ter.\n\nAm En|de des Flurs war ei|ne schma|le Holz|tür. Em|ma drück|te die kal|te Mes|sing|klin|ke. Die Tür ging mit ei|nem lan|gen Quiet|schen auf, und da|hin|ter lag ein klei|nes Zim|mer mit ei|nem run|den Fens|ter. In der E|cke stand et|was un|ter ei|nem Tuch. Em|ma zog es her|un|ter. Es war ein al|tes Schau|kel|pferd aus Holz mit ei|nem ro|ten Sat|tel und ei|ner lan|gen wei|ßen Mäh|ne.\n\n„Pa|pa“, sag|te Em|ma, „ich glau|be, das ist mein Zim|mer.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_erster_morgen_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Der erste Morgen",
+      "body": "Am ersten Morgen im alten Haus wachte Emma früh auf. Es war kalt, und im Haus war es ganz still. Sie nahm ihren Teddybären und ging Papa suchen. Er hockte am großen Küchenfenster und schaute hinaus auf die kahlen Bäume.\n\nEmma sah sich um. Die Tapete löste sich von den Wänden, der Boden war abgenutzt, und der alte Tisch wackelte, als sie ihn berührte. „Papa“, flüsterte sie, „dieses Haus sieht traurig aus.“ Papa legte den Arm um sie. „Häuser werden traurig, wenn lange niemand in ihnen wohnt“, sagte er. „Aber jetzt wohnen wir hier. Wir streichen die Wände, reparieren den Tisch und pflanzen Blumen neben die Tür. Du wirst sehen.“\n\nGenau in diesem Moment stieg die Sonne über die Bäume. Ihr Licht schien durch das Wasserglas auf der Fensterbank, und an der Wand erschien ein kleiner goldener Lichtfleck. Er zitterte und funkelte wie ein winziger Stern. „Schau!“, sagte Emma. „Das Haus zwinkert uns zu.“ Papa lachte. Und zum ersten Mal fühlte sich die alte Küche ein bisschen wärmer an.",
+      "syllable_body": "Am ers|ten Mor|gen im al|ten Haus wach|te Em|ma früh auf. Es war kalt, und im Haus war es ganz still. Sie nahm ih|ren Ted|dy|bä|ren und ging Pa|pa su|chen. Er hock|te am gro|ßen Kü|chen|fens|ter und schau|te hin|aus auf die kah|len Bäu|me.\n\nEm|ma sah sich um. Die Ta|pe|te lös|te sich von den Wän|den, der Bo|den war ab|ge|nutzt, und der al|te Tisch wa|ckel|te, als sie ihn be|rühr|te. „Pa|pa“, flüs|ter|te sie, „die|ses Haus sieht trau|rig aus.“ Pa|pa leg|te den Arm um sie. „Häu|ser wer|den trau|rig, wenn lan|ge nie|mand in ih|nen wohnt“, sag|te er. „A|ber jetzt woh|nen wir hier. Wir strei|chen die Wän|de, re|pa|rie|ren den Tisch und pflan|zen Blu|men ne|ben die Tür. Du wirst se|hen.“\n\nGe|nau in die|sem Mo|ment stieg die Son|ne ü|ber die Bäu|me. Ihr Licht schien durch das Was|ser|glas auf der Fens|ter|bank, und an der Wand er|schien ein klei|ner gol|de|ner Licht|fleck. Er zit|ter|te und fun|kel|te wie ein win|zi|ger Stern. „Schau!“, sag|te Em|ma. „Das Haus zwin|kert uns zu.“ Pa|pa lach|te. Und zum ers|ten Mal fühl|te sich die al|te Kü|che ein bis|schen wär|mer an.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

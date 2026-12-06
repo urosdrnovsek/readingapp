@@ -1277,6 +1277,1672 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "stories_papierova_lodka_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Papierová loďka",
+      "body": "Prší. Ema si oblečie žltý pršiplášť a obuje si ružové gumáky. Beží von k veľkej mláke. Na vodu položí papierovú loďku. Kvapky dažďa padajú na loďku. Loďka pláva ďalej. Ema sa smeje.",
+      "syllable_body": "Pr|ší. E|ma si o|ble|čie žl|tý pr|ši|plášť a o|bu|je si ru|žo|vé gu|má|ky. Be|ží von k veľ|kej mlá|ke. Na vo|du po|lo|ží pa|pie|ro|vú loď|ku. Kvap|ky daž|ďa pa|da|jú na loď|ku. Loď|ka plá|va ďa|lej. E|ma sa sme|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_sarkan_v_strome_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Šarkan v strome",
+      "body": "Ema má modrého šarkana. Vyzerá ako drak. Dnes fúka silný vietor. Šarkan letí vysoko. Potom sa zachytí v strome! Ema beží k stromu. „Zleť dolu, dráčik!“ volá.",
+      "syllable_body": "E|ma má mo|dré|ho šar|ka|na. Vy|ze|rá a|ko drak. Dnes fú|ka sil|ný vie|tor. Šar|kan le|tí vy|so|ko. Po|tom sa za|chy|tí v stro|me! E|ma be|ží k stro|mu. „Zleť do|lu, drá|čik!“ vo|lá.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_kocur_ruksak_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Kocúr a ruksak",
+      "body": "Je čas ísť do školy. Emin fialový ruksak už čaká pri dverách. Ale kocúr Dymko má iné plány. Obtiera sa hlavou o ruksak a pradie. Ema si čupne a usmeje sa. „Chceš, aby som zostala doma, však?“ povie mu. „Poobede sa vrátim, Dymko. Potom sa spolu pohráme.“",
+      "syllable_body": "Je čas ísť do ško|ly. E|min fia|lo|vý ruk|sak už ča|ká pri dve|rách. A|le ko|cúr Dym|ko má i|né plá|ny. Ob|tie|ra sa hla|vou o ruk|sak a pra|die. E|ma si čup|ne a u|sme|je sa. „Chceš, a|by som zo|sta|la do|ma, však?“ po|vie mu. „Po|o|be|de sa vrá|tim, Dym|ko. Po|tom sa spo|lu po|hrá|me.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_usmiaty_sarkan_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Usmiaty šarkan",
+      "body": "Ema s ockom vyrobila šarkana. Je modrý a má usmiatu tvár. Na chvoste má malé modré mašličky. Teraz je Ema na lúke. Drží šarkana vysoko a čaká na vietor. Už fúka! Ema šarkana pustí a on začne stúpať k oblohe. Ema sa radostne zasmeje.",
+      "syllable_body": "E|ma s oc|kom vy|ro|bi|la šar|ka|na. Je mo|drý a má u|smia|tu tvár. Na chvo|ste má ma|lé mo|dré ma|šlič|ky. Te|raz je E|ma na lú|ke. Dr|ží šar|ka|na vy|so|ko a ča|ká na vie|tor. Už fú|ka! E|ma šar|ka|na pu|stí a on zač|ne stú|pať k o|blo|he. E|ma sa ra|dost|ne za|sme|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_odkaz_v_knihe_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Odkaz v knihe",
+      "body": "Ema už trikrát prečítala knihu o planétach, ktorú si požičala v knižnici. Zajtra ju musí vrátiť, a preto je trochu smutná. Jej mačka už spí, ale Ema ešte sedí za stolom pri okne. Nad domami svieti mesiac v splne. Ema si vezme pero a modrý papierik. Chce napísať odkaz pre ďalšieho čitateľa. „Milý čitateľu,“ píše, „táto kniha je super! Na dvanástej strane sa dozvieš, z čoho sú Saturnove prstence. Keď ju dočítaš, pozri sa na Mesiac. Tvoja Ema.“ Potom odkaz opatrne vloží medzi strany.",
+      "syllable_body": "E|ma už tri|krát pre|čí|ta|la kni|hu o pla|né|tach, kto|rú si po|ži|ča|la v kni|žni|ci. Zaj|tra ju mu|sí vrá|tiť, a pre|to je tro|chu smut|ná. Jej mač|ka už spí, a|le E|ma e|šte se|dí za sto|lom pri o|kne. Nad do|ma|mi svie|ti me|siac v spl|ne. E|ma si ve|zme pe|ro a mo|drý pa|pie|rik. Chce na|pí|sať od|kaz pre ďal|šie|ho či|ta|te|ľa. „Mi|lý či|ta|te|ľu,“ pí|še, „tá|to kni|ha je su|per! Na dva|ná|stej stra|ne sa do|zvieš, z čo|ho sú Sa|tur|no|ve pr|sten|ce. Keď ju do|čí|taš, po|zri sa na Me|siac. Tvo|ja E|ma.“ Po|tom od|kaz o|pa|tr|ne vlo|ží me|dzi stra|ny.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_dedko_pomaha_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Dedko pomáha",
+      "body": "Ema púšťala šarkana, keď sa jej šnúrka vyšmykla z ruky. Vietor odniesol šarkana cez lúku a ten sa zachytil vysoko na strome. Ema bežala po dedka. Dedko je vysoký, ale šarkan visel ešte vyššie. Postavil sa na špičky a natiahol ruky. Ema zatajila dych. Dedko opatrne vyslobodil žltú stuhu z konárov. „Tu máš svojho draka,“ povedal s úsmevom. „Nabudúce si šnúrku omotaj okolo ruky.“ Ema prikývla a šarkana pevne objala.",
+      "syllable_body": "E|ma pú|šťa|la šar|ka|na, keď sa jej šnúr|ka vy|šmy|kla z ru|ky. Vie|tor o|dnie|sol šar|ka|na cez lú|ku a ten sa za|chy|til vy|so|ko na stro|me. E|ma be|ža|la po ded|ka. Ded|ko je vy|so|ký, a|le šar|kan vi|sel e|šte vyš|šie. Po|sta|vil sa na špič|ky a na|tia|hol ru|ky. E|ma za|ta|ji|la dych. Ded|ko o|pa|tr|ne vy|slo|bo|dil žl|tú stu|hu z ko|ná|rov. „Tu máš svoj|ho dra|ka,“ po|ve|dal s ú|sme|vom. „Na|bu|dú|ce si šnúr|ku o|mo|taj o|ko|lo ru|ky.“ E|ma pri|ký|vla a šar|ka|na pe|vne ob|ja|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_kosik_pani_ruzenke_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Košík pre pani Ruženku",
+      "body": "Tejto jesene bola stará jabloň v Eminej záhrade plná ovocia. Rástli na nej červené aj žlté jabĺčka, oveľa viac, ako mohla rodina zjesť. „Naša suseda, pani Ruženka, má jabĺčka veľmi rada,“ povedala mama, „ale na rebrík už nevylezie.“ Vtedy dostala Ema nápad.\n\nVybrala najkrajšie jabĺčka a uložila ich do košíka na červeno-biely kockovaný obrúsok. Potom odtrhla niekoľko vetvičiek mäty, lebo tak sviežo voňali. S košíkom v oboch rukách šla k susednému domu a zazvonila.\n\nKeď pani Ruženka otvorila dvere, priložila si ruky na srdce. „To je naozaj pre mňa?“ spýtala sa. Spoza jej zástery vykukol sivý kocúr. „Ďakujem, Ema! Príď v nedeľu a spolu upečieme štrúdľu. Ukážem ti, ako sa ťahá cesto.“ Ema sa radostne usmiala.",
+      "syllable_body": "Tej|to je|se|ne bo|la sta|rá ja|bloň v E|mi|nej zá|hra|de pl|ná o|vo|cia. Rá|stli na nej čer|ve|né aj žl|té ja|bĺč|ka, o|ve|ľa viac, a|ko mo|hla ro|di|na zjesť. „Na|ša su|se|da, pa|ni Ru|žen|ka, má ja|bĺč|ka veľ|mi ra|da,“ po|ve|da|la ma|ma, „a|le na re|brík už ne|vy|le|zie.“ Vte|dy do|sta|la E|ma ná|pad.\n\nVy|bra|la naj|kraj|šie ja|bĺč|ka a u|lo|ži|la ich do ko|ší|ka na čer|ve|no-bie|ly koc|ko|va|ný o|brú|sok. Po|tom od|tr|hla nie|koľ|ko ve|tvi|čiek mä|ty, le|bo tak svie|žo vo|ňa|li. S ko|ší|kom v o|boch ru|kách šla k su|se|dné|mu do|mu a za|zvo|ni|la.\n\nKeď pa|ni Ru|žen|ka o|tvo|ri|la dve|re, pri|lo|ži|la si ru|ky na srd|ce. „To je na|o|zaj pre mňa?“ spý|ta|la sa. Spo|za jej zá|ste|ry vy|ku|kol si|vý ko|cúr. „Ďa|ku|jem, E|ma! Príď v ne|de|ľu a spo|lu u|pe|čie|me štrúd|ľu. U|ká|žem ti, a|ko sa ťa|há ce|sto.“ E|ma sa ra|dost|ne u|smia|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_babkina_truhlica_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Babkina truhlica s pohľadnicami",
+      "body": "Každé leto trávil Adam týždeň s babkou v malom domčeku pri mori. Posledné popoludnie zložila babka z police starú drevenú truhlicu. Mala mosadzný zámok a babka ho odomkla maličkým kľúčikom, ktorý nosila na stužke okolo krku.\n\nTruhlica bola plná pohľadníc. Niektoré boli už staré a na okrajoch zhnednuté. „Z každého miesta, kde som bola, som si odložila pohľadnicu,“ povedala babka. Jednu zdvihla. Bolo na nej malé mestečko pri mori s vysokou zvonicou a bielymi domami. „Tu som bola na svojom prvom výlete. Mala som dvanásť rokov a s tetou sme sa sem plavili loďou.“\n\nAdam si podoprel bradu rukami a počúval jej príbehy, až kým nezapadlo slnko. Pred spaním dal babke sľub: kamkoľvek pôjde, pošle jej pohľadnicu do truhlice.",
+      "syllable_body": "Ka|ždé le|to trá|vil A|dam tý|ždeň s bab|kou v ma|lom dom|če|ku pri mo|ri. Po|sle|dné po|po|lu|dnie zlo|ži|la bab|ka z po|li|ce sta|rú dre|ve|nú tru|hli|cu. Ma|la mo|sadz|ný zá|mok a bab|ka ho o|dom|kla ma|lič|kým kľú|či|kom, kto|rý no|si|la na stuž|ke o|ko|lo kr|ku.\n\nTru|hli|ca bo|la pl|ná po|hľa|dníc. Nie|kto|ré bo|li už sta|ré a na o|kra|joch zhne|dnu|té. „Z ka|ždé|ho mie|sta, kde som bo|la, som si o|dlo|ži|la po|hľa|dni|cu,“ po|ve|da|la bab|ka. Je|dnu zdvi|hla. Bo|lo na nej ma|lé me|steč|ko pri mo|ri s vy|so|kou zvo|ni|cou a bie|ly|mi do|ma|mi. „Tu som bo|la na svo|jom pr|vom vý|le|te. Ma|la som dva|násť ro|kov a s te|tou sme sa sem pla|vi|li lo|ďou.“\n\nA|dam si po|do|prel bra|du ru|ka|mi a po|čú|val jej prí|be|hy, až kým ne|za|pa|dlo sln|ko. Pred spa|ním dal bab|ke sľub: kam|koľ|vek pôj|de, po|šle jej po|hľa|dni|cu do tru|hli|ce.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_modry_autobus_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Modrý autobus",
+      "body": "Pani učiteľka dala triede zvláštnu úlohu: „Zistite, ako ľudia cestovali, keď boli vaši starí rodičia mladí.“ A tak Adam v sobotu navštívil babku. Babka sa usmiala a priniesla svoju starú drevenú škatuľu so spomienkami z ciest. Na stole rozložila mapu a vybrala z nej fotografiu bledomodrého autobusu pri mori. „Keď som bola malé dievča, nemali sme auto,“ rozprávala. „Každé leto moja rodina cestovala týmto autobusom k moru. Cesta trvala celý deň, lebo autobus zastavoval v každej dedine. Ľudia si brali so sebou košíky s chlebom a syrom a niekedy všetci spolu spievali. A keď sme konečne zbadali more, všetky deti začali tlieskať.“ Prstom ukázala na mape cestu cez hory až dolu k pobrežiu. Potom vzala do ruky malú mušľu. „Túto som našla na pláži hneď prvé ráno. Mám ju už viac ako šesťdesiat rokov.“\n\nV pondelok stál Adam pred triedou s fotografiou, mapou a mušľou. Keď skončil, všetci spolužiaci chceli vedieť o modrom autobuse ešte viac. Pani učiteľka sa usmiala a poprosila Adama, aby babku pekne pozdravil.",
+      "syllable_body": "Pa|ni u|či|teľ|ka da|la trie|de zvlášt|nu ú|lo|hu: „Zi|sti|te, a|ko ľu|dia ce|sto|va|li, keď bo|li va|ši sta|rí ro|di|čia mla|dí.“ A tak A|dam v so|bo|tu nav|ští|vil bab|ku. Bab|ka sa u|smia|la a pri|nie|sla svo|ju sta|rú dre|ve|nú ška|tu|ľu so spo|mien|ka|mi z ciest. Na sto|le ro|zlo|ži|la ma|pu a vy|bra|la z nej fo|to|gra|fiu ble|do|mo|dré|ho au|to|bu|su pri mo|ri. „Keď som bo|la ma|lé die|vča, ne|ma|li sme au|to,“ roz|prá|va|la. „Ka|ždé le|to mo|ja ro|di|na ce|sto|va|la tým|to au|to|bu|som k mo|ru. Ce|sta tr|va|la ce|lý deň, le|bo au|to|bus za|sta|vo|val v ka|ždej de|di|ne. Ľu|dia si bra|li so se|bou ko|ší|ky s chle|bom a sy|rom a nie|ke|dy všet|ci spo|lu spie|va|li. A keď sme ko|neč|ne zba|da|li mo|re, všet|ky de|ti za|ča|li tlie|skať.“ Pr|stom u|ká|za|la na ma|pe ce|stu cez ho|ry až do|lu k po|bre|žiu. Po|tom vza|la do ru|ky ma|lú mu|šľu. „Tú|to som na|šla na plá|ži hneď pr|vé rá|no. Mám ju už viac a|ko šesť|de|siat ro|kov.“\n\nV pon|de|lok stál A|dam pred trie|dou s fo|to|gra|fi|ou, ma|pou a mu|šľou. Keď skon|čil, všet|ci spo|lu|žia|ci chce|li ve|dieť o mo|drom au|to|bu|se e|šte viac. Pa|ni u|či|teľ|ka sa u|smia|la a po|pro|si|la A|da|ma, a|by bab|ku pe|kne po|zdra|vil.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nad_zltym_polom_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Nad žltým poľom",
+      "body": "Prvú teplú jarnú sobotu sa Ema a jej mladší braček Adam vybrali na bicykloch na koniec dediny. Za poslednými domami boli polia celé žlté od kvitnúcej repky. Bolo to ideálne miesto pre ich nového modrého šarkana. Adam niesol šarkana a Ema klbko šnúrky.\n\nSpočiatku išlo všetko dobre. Adam sa rozbehol po poľnej ceste, vietor vyniesol šarkana vysoko a jeho dlhý žltý chvost tancoval na oblohe. Potom ho však silný nápor vetra strhol nabok, a skôr ako Adam stihol niečo urobiť, šarkan spadol do stromčeka na okraji poľa. „Zasekol sa!“ skríkol Adam. Šarkan visel hore medzi konármi, kúsok mimo ich dosahu. Ema sa postavila na špičky a chytila koniec chvosta. Adam opatrne zohol konár, aby sa šarkan neroztrhol. Pomaly ho spolu vyslobodili. Mal iba jeden malý škrabanec.\n\n„Tentoraz pôjdeme ďalej od stromov,“ povedala Ema. Vykročili po cestičke medzi žltými poľami a čoskoro šarkan znova letel, vyššie ako kedykoľvek predtým. Tentoraz držala šnúrku Ema a Adam bežal vedľa nej a výskal od radosti.",
+      "syllable_body": "Pr|vú te|plú jar|nú so|bo|tu sa E|ma a jej mlad|ší bra|ček A|dam vy|bra|li na bi|cy|kloch na ko|niec de|di|ny. Za po|sle|dný|mi do|ma|mi bo|li po|lia ce|lé žl|té od kvit|nú|cej rep|ky. Bo|lo to i|de|ál|ne mie|sto pre ich no|vé|ho mo|dré|ho šar|ka|na. A|dam nie|sol šar|ka|na a E|ma klb|ko šnúr|ky.\n\nSpo|čiat|ku i|šlo všet|ko do|bre. A|dam sa ro|zbe|hol po poľ|nej ce|ste, vie|tor vy|nie|sol šar|ka|na vy|so|ko a je|ho dl|hý žl|tý chvost tan|co|val na o|blo|he. Po|tom ho však sil|ný ná|por ve|tra str|hol na|bok, a skôr a|ko A|dam sti|hol nie|čo u|ro|biť, šar|kan spa|dol do strom|če|ka na o|kra|ji po|ľa. „Za|se|kol sa!“ skrí|kol A|dam. Šar|kan vi|sel ho|re me|dzi ko|nár|mi, kú|sok mi|mo ich do|sa|hu. E|ma sa po|sta|vi|la na špič|ky a chy|ti|la ko|niec chvo|sta. A|dam o|pa|tr|ne zo|hol ko|nár, a|by sa šar|kan ne|roz|tr|hol. Po|ma|ly ho spo|lu vy|slo|bo|di|li. Mal i|ba je|den ma|lý škra|ba|nec.\n\n„Ten|to|raz pôj|de|me ďa|lej od stro|mov,“ po|ve|da|la E|ma. Vy|kro|či|li po ce|stič|ke me|dzi žl|tý|mi po|ľa|mi a čo|sko|ro šar|kan zno|va le|tel, vyš|šie a|ko ke|dy|koľ|vek pred|tým. Ten|to|raz dr|ža|la šnúr|ku E|ma a A|dam be|žal ved|ľa nej a vý|skal od ra|do|sti.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfiny_more_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Delfíny v mori",
+      "body": "Delfíny žijú v mori. Rýchlo plávajú so silným chvostom. Delfín vie vyskočiť vysoko z vody. Žbluňk! Delfíny dýchajú vzduch. Preto často vyplávajú na hladinu. Rady plávajú spolu s kamarátmi.",
+      "syllable_body": "Del|fí|ny ži|jú v mo|ri. Rý|chlo plá|va|jú so sil|ným chvo|stom. Del|fín vie vy|sko|čiť vy|so|ko z vo|dy. Žbluňk! Del|fí|ny dý|cha|jú vzduch. Pre|to ča|sto vy|plá|va|jú na hla|di|nu. Ra|dy plá|va|jú spo|lu s ka|ma|rát|mi.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_skryta_chobotnica_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Kde je chobotnica?",
+      "body": "Chobotnica žije v mori. Má osem dlhých ramien. Táto chobotnica sa skrýva medzi skalami. Jej koža vyzerá ako kamene. Okolo pláva ryba. Chobotnicu vôbec nevidí!",
+      "syllable_body": "Cho|bot|ni|ca ži|je v mo|ri. Má o|sem dl|hých ra|mien. Tá|to cho|bot|ni|ca sa skrý|va me|dzi ska|la|mi. Jej ko|ža vy|ze|rá a|ko ka|me|ne. O|ko|lo plá|va ry|ba. Cho|bot|ni|cu vô|bec ne|vi|dí!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_skupina_delfinov_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Skupina delfínov",
+      "body": "Delfíny žijú spolu v skupinách. V skupine spolu plávajú, lovia a hrajú sa. Pozri, ako skáču a špliechajú! Pod vodou sa dva delfíny dotýkajú. Delfíny sa často o seba obtierajú, a tak zostávajú dobrými kamarátmi. Delfíny nie sú ryby. Dýchajú vzduch, a preto musia stále znova vyplávať na hladinu.",
+      "syllable_body": "Del|fí|ny ži|jú spo|lu v sku|pi|nách. V sku|pi|ne spo|lu plá|va|jú, lo|via a hra|jú sa. Po|zri, a|ko ská|ču a šplie|cha|jú! Pod vo|dou sa dva del|fí|ny do|tý|ka|jú. Del|fí|ny sa ča|sto o se|ba ob|tie|ra|jú, a tak zo|stá|va|jú do|brý|mi ka|ma|rát|mi. Del|fí|ny nie sú ry|by. Dý|cha|jú vzduch, a pre|to mu|sia stá|le zno|va vy|plá|vať na hla|di|nu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_chobotnica_ramena_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Osem šikovných ramien",
+      "body": "Chobotnica má osem ramien. Na každom ramene má veľa okrúhlych prísaviek. S prísavkami sa vie pevne pridržať. Dokáže nimi zdvihnúť mušľu alebo ju otvoriť. Prísavky dokonca cítia chuť! Keď sa chobotnica dotkne kraba, hneď vie, že je to potrava. Vtedy musí krab rýchlo utekať.",
+      "syllable_body": "Cho|bot|ni|ca má o|sem ra|mien. Na ka|ždom ra|me|ne má ve|ľa o|krú|hlych prí|sa|viek. S prí|sav|ka|mi sa vie pe|vne pri|dr|žať. Do|ká|že ni|mi zdvi|hnúť mu|šľu a|le|bo ju o|tvo|riť. Prí|sav|ky do|kon|ca cí|tia chuť! Keď sa cho|bot|ni|ca dot|kne kra|ba, hneď vie, že je to po|tra|va. Vte|dy mu|sí krab rý|chlo u|te|kať.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_mlady_delfin_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Mladý delfín sa učí loviť",
+      "body": "Mláďa delfína pije materské mlieko a niekoľko rokov zostáva blízko svojej mamy. Od nej sa učí, ako nájsť potravu.\n\nDelfíny lovia pomocou zvuku. Delfín vydáva rýchle cvakavé zvuky. Tie putujú vodou a odrážajú sa od rýb, skál a iných vecí. Delfín počúva ozvenu. Z nej spozná, kde sú ryby, aké sú veľké a ktorým smerom plávajú. Takto si nájde potravu aj v tmavej alebo kalnej vode. Zvukom dokáže odhaliť dokonca aj rybu zahrabanú v piesku.",
+      "syllable_body": "Mlá|ďa del|fí|na pi|je ma|ter|ské mlie|ko a nie|koľ|ko ro|kov zo|stá|va blíz|ko svo|jej ma|my. Od nej sa u|čí, a|ko nájsť po|tra|vu.\n\nDel|fí|ny lo|via po|mo|cou zvu|ku. Del|fín vy|dá|va rý|chle cva|ka|vé zvu|ky. Tie pu|tu|jú vo|dou a o|drá|ža|jú sa od rýb, skál a i|ných ve|cí. Del|fín po|čú|va o|zve|nu. Z nej spo|zná, kde sú ry|by, a|ké sú veľ|ké a kto|rým sme|rom plá|va|jú. Ta|kto si náj|de po|tra|vu aj v tma|vej a|le|bo kal|nej vo|de. Zvu|kom do|ká|že od|ha|liť do|kon|ca aj ry|bu za|hra|ba|nú v pie|sku.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_chameleon_oci_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Chameleónove múdre oči",
+      "body": "Chameleón sedí na konári úplne nehybne. Drží sa nohami a chvost má obtočený okolo dreva. Jeho oči sú zvláštne. Každé oko sa vie pohybovať samostatne, a tak chameleón môže jedným okom pozerať dopredu a druhým dozadu. Vidí takmer všetko okolo seba bez toho, aby otočil hlavu.\n\nZrazu sa priblíži mucha. Obe oči sa otočia k nej. Potom chameleón vystrelí svoj dlhý lepkavý jazyk. Za menej ako sekundu je mucha chytená! Chameleónov jazyk môže byť dlhší ako celé jeho telo.",
+      "syllable_body": "Cha|me|le|ón se|dí na ko|ná|ri ú|pl|ne ne|hyb|ne. Dr|ží sa no|ha|mi a chvost má ob|to|če|ný o|ko|lo dre|va. Je|ho o|či sú zvlášt|ne. Ka|ždé o|ko sa vie po|hy|bo|vať sa|mo|stat|ne, a tak cha|me|le|ón mô|že je|dným o|kom po|ze|rať do|pre|du a dru|hým do|za|du. Vi|dí tak|mer všet|ko o|ko|lo se|ba bez to|ho, a|by o|to|čil hla|vu.\n\nZra|zu sa pri|blí|ži mu|cha. O|be o|či sa o|to|čia k nej. Po|tom cha|me|le|ón vy|stre|lí svoj dl|hý lep|ka|vý ja|zyk. Za me|nej a|ko se|kun|du je mu|cha chy|te|ná! Cha|me|le|ó|nov ja|zyk mô|že byť dlh|ší a|ko ce|lé je|ho te|lo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfin_dychanie_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Dýchanie cez temeno hlavy",
+      "body": "Delfín dýcha cez otvor na temene hlavy. Keď sa vynorí, s hlasným fučaním vydýchne starý vzduch. Niekedy vidno aj malý vodotrysk. Potom sa rýchlo nadýchne čerstvého vzduchu a otvor pevne zavrie, skôr ako sa znova ponorí. Delfín dokáže zadržať dych niekoľko minút. Keď sa mláďa narodí, mama ho hneď vytlačí na hladinu, aby sa prvýkrát nadýchlo.\n\nAko však delfín spí, keď musí stále dýchať? Naraz odpočíva iba jedna polovica jeho mozgu. Druhá polovica zostáva bdelá, a preto delfín pomaly pláva a stále sa vynára, aby sa nadýchol. Do hlbokého spánku sa tak delfín nikdy neponorí celý.\n\nPod vodou hľadá delfín potravu pomocou zvuku. Vysiela cvakavé zvuky a počúva ozvenu, ktorá sa vracia. Neunikne mu ani ryba, ktorá sa skrýva za skalou!",
+      "syllable_body": "Del|fín dý|cha cez o|tvor na te|me|ne hla|vy. Keď sa vy|no|rí, s hla|sným fu|ča|ním vy|dých|ne sta|rý vzduch. Nie|ke|dy vi|dno aj ma|lý vo|do|trysk. Po|tom sa rý|chlo na|dých|ne čer|stvé|ho vzdu|chu a o|tvor pe|vne za|vrie, skôr a|ko sa zno|va po|no|rí. Del|fín do|ká|že za|dr|žať dych nie|koľ|ko mi|nút. Keď sa mlá|ďa na|ro|dí, ma|ma ho hneď vy|tla|čí na hla|di|nu, a|by sa pr|vý|krát na|dý|chlo.\n\nA|ko však del|fín spí, keď mu|sí stá|le dý|chať? Na|raz od|po|čí|va i|ba je|dna po|lo|vi|ca je|ho moz|gu. Dru|há po|lo|vi|ca zo|stá|va bde|lá, a pre|to del|fín po|ma|ly plá|va a stá|le sa vy|ná|ra, a|by sa na|dý|chol. Do hl|bo|ké|ho spán|ku sa tak del|fín ni|kdy ne|po|no|rí ce|lý.\n\nPod vo|dou hľa|dá del|fín po|tra|vu po|mo|cou zvu|ku. Vy|sie|la cva|ka|vé zvu|ky a po|čú|va o|zve|nu, kto|rá sa vra|cia. Neu|ni|kne mu a|ni ry|ba, kto|rá sa skrý|va za ska|lou!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_chobotnica_doma_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Chobotnica doma",
+      "body": "Chobotnica potrebuje bezpečný domov. Nájde si jaskynku medzi skalami alebo dieru pod kameňom a urobí si z nej úkryt. Niektoré chobotnice pred vchod dokonca nakopia mušle a kamienky, ako malý múrik.\n\nCez deň chobotnica často odpočíva vo svojom úkryte a veľkými očami pozoruje okolie. Keď sa zotmie, vyrazí na lov krabov, kreviet a mušlí. Ak sa k nej hladná ryba priblíži priveľmi, chobotnica vystrekne oblak tmavého atramentu. Kým je ryba zmätená, chobotnica rýchlo odpláva. Poháňa sa tak, že silno vystrekne vodu, skoro ako raketa.\n\nChobotnica mama nakladie vajíčka vo svojom úkryte. Celé týždne ich stráži, čistí a fúka na ne čerstvú vodu, kým sa z nich nevyliahnu drobné mláďatá.",
+      "syllable_body": "Cho|bot|ni|ca po|tre|bu|je bez|peč|ný do|mov. Náj|de si ja|skyn|ku me|dzi ska|la|mi a|le|bo die|ru pod ka|me|ňom a u|ro|bí si z nej ú|kryt. Nie|kto|ré cho|bot|ni|ce pred vchod do|kon|ca na|ko|pia mu|šle a ka|mien|ky, a|ko ma|lý mú|rik.\n\nCez deň cho|bot|ni|ca ča|sto od|po|čí|va vo svo|jom ú|kry|te a veľ|ký|mi o|ča|mi po|zo|ru|je o|ko|lie. Keď sa zot|mie, vy|ra|zí na lov kra|bov, kre|viet a mu|šlí. Ak sa k nej hla|dná ry|ba pri|blí|ži pri|veľ|mi, cho|bot|ni|ca vy|stre|kne o|blak tma|vé|ho a|tra|men|tu. Kým je ry|ba zmä|te|ná, cho|bot|ni|ca rý|chlo od|plá|va. Po|há|ňa sa tak, že sil|no vy|stre|kne vo|du, sko|ro a|ko ra|ke|ta.\n\nCho|bot|ni|ca ma|ma na|kla|die va|jíč|ka vo svo|jom ú|kry|te. Ce|lé týž|dne ich strá|ži, či|stí a fú|ka na ne čer|stvú vo|du, kým sa z nich ne|vy|lia|hnu drob|né mlá|ďa|tá.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_tri_srdcia_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Osem ramien a tri srdcia",
+      "body": "Chobotnica patrí medzi najzvláštnejšie živočíchy v mori. Má osem ramien a asi dvetisíc prísaviek, ktorými veci chytá, drží a dokonca ochutnáva. Jej telo je mäkké a nemá vôbec žiadne kosti. Tvrdý je iba jej zobák, a preto sa chobotnica pretlačí každou škárou, ktorá je väčšia ako jej zobák. V jej tele bijú tri srdcia. Dve poháňajú krv cez žiabre a tretie po zvyšku tela. Jej krv nie je červená, ale modrá!\n\nChobotnica dokáže za menej ako sekundu zmeniť farbu kože. Zhnedne, zbledne alebo sa pokryje škvrnami, aby sa podobala piesku a kameňom okolo seba. Dokáže dokonca zmeniť povrch kože na hrboľatý, takže vyzerá ako skala obrastená riasami. Chobotnice sú aj veľmi múdre. Vedci ich považujú za jedny z najmúdrejších bezstavovcov. V akváriách sa naučili odskrutkovať veko pohára, aby sa dostali ku krabovi vo vnútri. Niektoré dokonca v noci ušli zo svojej nádrže! Keď chobotnica príde o rameno, pomaly jej narastie nové. Väčšina chobotníc žije iba rok alebo dva.",
+      "syllable_body": "Cho|bot|ni|ca pa|trí me|dzi naj|zvlášt|nej|šie ži|vo|čí|chy v mo|ri. Má o|sem ra|mien a a|si dve|ti|síc prí|sa|viek, kto|rý|mi ve|ci chy|tá, dr|ží a do|kon|ca o|chut|ná|va. Jej te|lo je mäk|ké a ne|má vô|bec žia|dne ko|sti. Tvr|dý je i|ba jej zo|bák, a pre|to sa cho|bot|ni|ca pre|tla|čí ka|ždou šká|rou, kto|rá je väč|šia a|ko jej zo|bák. V jej te|le bi|jú tri srd|cia. Dve po|há|ňa|jú krv cez žia|bre a tre|tie po zvy|šku te|la. Jej krv nie je čer|ve|ná, a|le mo|drá!\n\nCho|bot|ni|ca do|ká|že za me|nej a|ko se|kun|du zme|niť far|bu ko|že. Zhne|dne, zble|dne a|le|bo sa po|kry|je škvr|na|mi, a|by sa po|do|ba|la pie|sku a ka|me|ňom o|ko|lo se|ba. Do|ká|že do|kon|ca zme|niť po|vrch ko|že na hr|bo|ľa|tý, tak|že vy|ze|rá a|ko ska|la o|bra|ste|ná ria|sa|mi. Cho|bot|ni|ce sú aj veľ|mi mú|dre. Ved|ci ich po|va|žu|jú za je|dny z naj|mú|drej|ších bez|sta|vov|cov. V a|kvá|ri|ách sa na|u|či|li od|skrut|ko|vať ve|ko po|há|ra, a|by sa do|sta|li ku kra|bo|vi vo vnú|tri. Nie|kto|ré do|kon|ca v no|ci u|šli zo svo|jej ná|dr|že! Keď cho|bot|ni|ca prí|de o ra|me|no, po|ma|ly jej na|ra|stie no|vé. Väč|ši|na cho|bot|níc ži|je i|ba rok a|le|bo dva.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_mnisik_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Mníšik a jeho rybky",
+      "body": "Mníšik bielobradý je malý morský vták s čiernym chrbtom, bielym bruchom a jasne oranžovými nohami. Na jar a v lete má veľký zobák s oranžovými, žltými a sivými pruhmi, preto ho ľudia niekedy volajú morský klaun. V zime vonkajšia farebná časť zobáka odpadne a zobák je potom menší a bledší.\n\nMníšiky trávia väčšinu roka ďaleko na otvorenom mori. Na jar sa vracajú na skalnaté ostrovy a útesy na severe, napríklad na Islande, v Nórsku a v Škótsku. Tam si pár vyhrabe v trávnatej pôde noru a znesie do nej jediné vajce. Keď sa mláďa vyliahne, obaja rodičia preň lovia ryby. Mníšik dokáže v zobáku naraz niesť desať aj viac malých rybiek. Pod vodou pláva pomocou krídel, akoby letel. Na súši pôsobí trochu nemotorne, no vo vode je veľmi obratný. Vo vzduchu máva krídlami veľmi rýchlo, až štyristokrát za minútu. Mnohé mníšiky sa každý rok vracajú do tej istej nory, často s tým istým partnerom. Mláďa nakoniec v noci samo odletí na more.",
+      "syllable_body": "Mní|šik bie|lo|bra|dý je ma|lý mor|ský vták s čier|nym chrb|tom, bie|lym bru|chom a ja|sne o|ran|žo|vý|mi no|ha|mi. Na jar a v le|te má veľ|ký zo|bák s o|ran|žo|vý|mi, žl|tý|mi a si|vý|mi pruh|mi, pre|to ho ľu|dia nie|ke|dy vo|la|jú mor|ský klaun. V zi|me von|kaj|šia fa|reb|ná časť zo|bá|ka od|pa|dne a zo|bák je po|tom men|ší a bled|ší.\n\nMní|ši|ky trá|via väč|ši|nu ro|ka ďa|le|ko na o|tvo|re|nom mo|ri. Na jar sa vra|ca|jú na skal|na|té o|stro|vy a ú|te|sy na se|ve|re, na|prí|klad na I|slan|de, v Nór|sku a v Škót|sku. Tam si pár vy|hra|be v trá|vna|tej pô|de no|ru a zne|sie do nej je|di|né vaj|ce. Keď sa mlá|ďa vy|lia|hne, o|ba|ja ro|di|čia preň lo|via ry|by. Mní|šik do|ká|že v zo|bá|ku na|raz niesť de|sať aj viac ma|lých ry|biek. Pod vo|dou plá|va po|mo|cou krí|del, a|ko|by le|tel. Na sú|ši pô|so|bí tro|chu ne|mo|tor|ne, no vo vo|de je veľ|mi o|brat|ný. Vo vzdu|chu má|va krí|dla|mi veľ|mi rý|chlo, až šty|ri|sto|krát za mi|nú|tu. Mno|hé mní|ši|ky sa ka|ždý rok vra|ca|jú do tej i|stej no|ry, ča|sto s tým i|stým part|ne|rom. Mlá|ďa na|ko|niec v no|ci sa|mo o|dle|tí na mo|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jez_v_noci_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Jež v noci",
+      "body": "V záhrade je noc. Na nebi svieti mesiac. Jež sa zobudí a hľadá potravu. Ňuchá po zemi. Tu je chrobák! A tam je dážďovka. Druhý jež ešte spí.",
+      "syllable_body": "V zá|hra|de je noc. Na ne|bi svie|ti me|siac. Jež sa zo|bu|dí a hľa|dá po|tra|vu. Ňu|chá po ze|mi. Tu je chro|bák! A tam je dáž|ďov|ka. Dru|hý jež e|šte spí.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_liska_kmen_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Líška na kmeni",
+      "body": "Líška kráča po kmeni stromu. Má dlhý, huňatý chvost s bielou špičkou. Veľkými ušami počuje každý zvuk. V zime líška spí v snehu. Teplým chvostom si zakryje ňufák.",
+      "syllable_body": "Lí|ška krá|ča po kme|ni stro|mu. Má dl|hý, hu|ňa|tý chvost s bie|lou špič|kou. Veľ|ký|mi u|ša|mi po|ču|je ka|ždý zvuk. V zi|me lí|ška spí v sne|hu. Te|plým chvo|stom si za|kry|je ňu|fák.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jez_klbko_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Jež sa stočí do klbka",
+      "body": "Jednej noci hľadá jež slimáky. Zrazu príde líška. Jež sa zľakne a stočí sa do klbka. Teraz mu vidno iba ostré pichliače. Líška klbko oňuchá a štuchne doň labkou. Au, to pichá! Líška to vzdá a odíde. Onedlho sa jež rozvinie a vráti sa k svojim slimákom.",
+      "syllable_body": "Je|dnej no|ci hľa|dá jež sli|má|ky. Zra|zu prí|de lí|ška. Jež sa zľa|kne a sto|čí sa do klb|ka. Te|raz mu vi|dno i|ba o|stré pi|chlia|če. Lí|ška klb|ko o|ňu|chá a štuch|ne doň lab|kou. Au, to pi|chá! Lí|ška to vzdá a o|dí|de. O|ne|dl|ho sa jež roz|vi|nie a vrá|ti sa k svo|jim sli|má|kom.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_lisci_chvost_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Líščí chvost",
+      "body": "Líščí chvost je dlhý a huňatý a na konci má bielu špičku. Môže byť dlhý ako tvoja ruka! Keď líška beží a skáče, chvost jej pomáha udržať rovnováhu. Chvostom líšky ukazujú aj iným líškam, ako sa cítia. V chladných dňoch sa líška stočí do klbka a mäkkým chvostom si zakryje ňufák.",
+      "syllable_body": "Líš|čí chvost je dl|hý a hu|ňa|tý a na kon|ci má bie|lu špič|ku. Mô|že byť dl|hý a|ko tvo|ja ru|ka! Keď lí|ška be|ží a ská|če, chvost jej po|má|ha u|dr|žať ro|vno|vá|hu. Chvo|stom lí|šky u|ka|zu|jú aj i|ným lí|škam, a|ko sa cí|tia. V chla|dných dňoch sa lí|ška sto|čí do klb|ka a mäk|kým chvo|stom si za|kry|je ňu|fák.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jez_priatel_zahrady_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Priateľ záhrady",
+      "body": "Ema a Adam večer často vidia v záhrade ježa. Ňuchá pod kríkmi a žerie slimáky, slizniaky, dážďovky a chrobáky. Mama hovorí, že je to skutočný priateľ záhrady, lebo zje slizniaky skôr, ako stihnú zjesť šalát.\n\nDeti chcú, aby jež zostal. Na spodku plota urobia malý otvor, aby mohol chodiť zo záhrady do záhrady. V tichom kúte nahromadia kopu lístia a konárikov. Tam môže jež prespať celú zimu. Postavia mu aj plytkú misku s vodou. Mlieko ježovi nikdy nedávajte, lebo mu škodí.",
+      "syllable_body": "E|ma a A|dam ve|čer ča|sto vi|dia v zá|hra|de je|ža. Ňu|chá pod krík|mi a že|rie sli|má|ky, sli|znia|ky, dáž|ďov|ky a chro|bá|ky. Ma|ma ho|vo|rí, že je to sku|toč|ný pria|teľ zá|hra|dy, le|bo zje sli|znia|ky skôr, a|ko sti|hnú zjesť ša|lát.\n\nDe|ti chcú, a|by jež zo|stal. Na spod|ku plo|ta u|ro|bia ma|lý o|tvor, a|by mo|hol cho|diť zo zá|hra|dy do zá|hra|dy. V ti|chom kú|te na|hro|ma|dia ko|pu lí|stia a ko|ná|ri|kov. Tam mô|že jež pre|spať ce|lú zi|mu. Po|sta|via mu aj plyt|kú mi|sku s vo|dou. Mlie|ko je|žo|vi ni|kdy ne|dá|vaj|te, le|bo mu ško|dí.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_liska_lov_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Líška ide na lov",
+      "body": "Keď zapadne slnko, líška opustí noru a vydá sa cez lúku. V dedine sa rozsvecujú svetlá, ale líška sa drží pri lese. Kráča pomaly a potichu. Zrazu zastane a nastraží uši. Počuje myš, ktorá šuchoce v tráve.\n\nLíška sa prikrčí k zemi. Potom vyskočí vysoko do vzduchu a dopadne prednými labkami priamo na myš. Takto líšky chytajú myši aj pod snehom. Líška však neje iba mäso. Cestou domov si pochutí aj na niekoľkých šťavnatých čučoriedkach.",
+      "syllable_body": "Keď za|pa|dne sln|ko, lí|ška o|pu|stí no|ru a vy|dá sa cez lú|ku. V de|di|ne sa roz|sve|cu|jú sve|tlá, a|le lí|ška sa dr|ží pri le|se. Krá|ča po|ma|ly a po|ti|chu. Zra|zu za|sta|ne a na|stra|ží u|ši. Po|ču|je myš, kto|rá šu|cho|ce v trá|ve.\n\nLí|ška sa pri|kr|čí k ze|mi. Po|tom vy|sko|čí vy|so|ko do vzdu|chu a do|pa|dne pre|dný|mi lab|ka|mi pria|mo na myš. Ta|kto lí|šky chy|ta|jú my|ši aj pod sne|hom. Lí|ška však ne|je i|ba mä|so. Ce|stou do|mov si po|chu|tí aj na nie|koľ|kých šťa|vna|tých ču|čo|ried|kach.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jez_nocny_putnik_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Nočný pútnik",
+      "body": "Jež je skutočný nočný pútnik. Kým my spíme, prejde aj kilometer či dva, zo záhrady do záhrady, a hľadá potravu. Na zviera s takými krátkymi nôžkami je to dlhá cesta!\n\nJež nevidí veľmi dobre, ale má výborný čuch a veľmi dobrý sluch. Zacíti chrobáka, ktorý sa skrýva pod lístím, aj dážďovku hlboko v zemi. Keď hľadá potravu, fučí a mľaská tak nahlas, že ho v tme niekedy počuť.\n\nV lete má ježia mama mláďatá v hniezde z lístia a trávy. Zvyčajne ich býva štyri alebo päť. Rodia sa s mäkkými bielymi pichliačmi, takže mamu neporania. Čoskoro im narastú tmavšie a tvrdšie pichliače. Keď majú mláďatá asi mesiac, idú s mamou prvý raz na nočnú prechádzku.",
+      "syllable_body": "Jež je sku|toč|ný noč|ný pút|nik. Kým my spí|me, prej|de aj ki|lo|me|ter či dva, zo zá|hra|dy do zá|hra|dy, a hľa|dá po|tra|vu. Na zvie|ra s ta|ký|mi krát|ky|mi nôž|ka|mi je to dl|há ce|sta!\n\nJež ne|vi|dí veľ|mi do|bre, a|le má vý|bor|ný čuch a veľ|mi do|brý sluch. Za|cí|ti chro|bá|ka, kto|rý sa skrý|va pod lí|stím, aj dáž|ďov|ku hl|bo|ko v ze|mi. Keď hľa|dá po|tra|vu, fu|čí a mľa|ská tak na|hlas, že ho v tme nie|ke|dy po|čuť.\n\nV le|te má je|žia ma|ma mlá|ďa|tá v hnie|zde z lí|stia a trá|vy. Zvy|čaj|ne ich bý|va šty|ri a|le|bo päť. Ro|dia sa s mäk|ký|mi bie|ly|mi pi|chlia|čmi, tak|že ma|mu ne|po|ra|nia. Čo|sko|ro im na|ra|stú tma|všie a tvrd|šie pi|chlia|če. Keď ma|jú mlá|ďa|tá a|si me|siac, i|dú s ma|mou pr|vý raz na noč|nú pre|chádz|ku.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_liska_vsade_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Líška je doma všade",
+      "body": "Líška hrdzavá žije na viac miestach než ktorákoľvek iná divoká šelma na Zemi. Nájdeme ju v lesoch a na poliach, vysoko v horách, na studených severských pobrežiach aj v horúcich, suchých krajinách. Niektoré líšky žijú dokonca vo veľkých mestách, medzi domami, v parkoch a pri železničných tratiach.\n\nAko môže jedno zviera žiť na toľkých miestach? Odpoveď je jednoduchá: líška zje takmer všetko. Loví myši, zajace a vtáky a z hniezd kradne vajcia. Žerie aj chrobáky, dážďovky, čerešne, slivky a lesné plody. V meste hľadá zvyšky jedla v smetných nádobách a v záhradách.\n\nLíšky sú navyše múdre a opatrné. Mestská líška sa naučí, kedy sú ulice tiché, a vychádza v noci, keď väčšina ľudí spí. Keď nájde viac potravy, než dokáže zjesť, zvyšok schová a neskôr sa poň vráti.",
+      "syllable_body": "Lí|ška hr|dza|vá ži|je na viac mie|stach než kto|rá|koľ|vek i|ná di|vo|ká šel|ma na Ze|mi. Náj|de|me ju v le|soch a na po|liach, vy|so|ko v ho|rách, na stu|de|ných se|ver|ských po|bre|žiach aj v ho|rú|cich, su|chých kra|ji|nách. Nie|kto|ré lí|šky ži|jú do|kon|ca vo veľ|kých me|stách, me|dzi do|ma|mi, v par|koch a pri že|le|znič|ných tra|tiach.\n\nA|ko mô|že je|dno zvie|ra žiť na toľ|kých mie|stach? Od|po|veď je je|dno|du|chá: lí|ška zje tak|mer všet|ko. Lo|ví my|ši, za|ja|ce a vtá|ky a z hniezd kra|dne vaj|cia. Že|rie aj chro|bá|ky, dáž|ďov|ky, če|re|šne, sliv|ky a le|sné plo|dy. V me|ste hľa|dá zvy|šky je|dla v smet|ných ná|do|bách a v zá|hra|dách.\n\nLí|šky sú na|vy|še mú|dre a o|pa|tr|né. Mest|ská lí|ška sa na|u|čí, ke|dy sú u|li|ce ti|ché, a vy|chá|dza v no|ci, keď väč|ši|na ľu|dí spí. Keď náj|de viac po|tra|vy, než do|ká|že zjesť, zvy|šok scho|vá a ne|skôr sa poň vrá|ti.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_liscie_zmysly_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Líščie zmysly",
+      "body": "Ako líška nájde potravu aj v tmavej noci? Pomáhajú jej zmysly, ktoré sú oveľa ostrejšie ako naše. Najdôležitejšie sú uši. Sú veľké a dokáže ich otáčať rôznymi smermi, trochu ako satelitné antény. Líška počuje pišťanie myši už zďaleka. Počuje dokonca aj myš, ktorá škriabe pod snehom. Vtedy pozorne načúva, vysoko vyskočí a hlavou napred sa vrhne do snehu. Niektorí vedci si všimli, že líšky chytia viac myší, keď skáču smerom na severovýchod. Možno cítia magnetické pole Zeme, akoby mali v sebe kompas, ale nikto to zatiaľ nevie naisto.\n\nAj líščí nos je výborný. Zacíti myši, vtáky, chrobáky a lesné plody, ale aj iné líšky. Líšky si pachom označujú svoje územie. Dlhé fúzy pomáhajú líške nájsť cestu v tme a jej oči dobre vidia, aj keď je svetla veľmi málo. Keď v noci na líšku posvietiš baterkou, oči sa jej rozžiaria.",
+      "syllable_body": "A|ko lí|ška náj|de po|tra|vu aj v tma|vej no|ci? Po|má|ha|jú jej zmy|sly, kto|ré sú o|ve|ľa o|strej|šie a|ko na|še. Naj|dô|le|ži|tej|šie sú u|ši. Sú veľ|ké a do|ká|že ich o|tá|čať rô|zny|mi smer|mi, tro|chu a|ko sa|te|lit|né an|té|ny. Lí|ška po|ču|je pi|šťa|nie my|ši už zďa|le|ka. Po|ču|je do|kon|ca aj myš, kto|rá škria|be pod sne|hom. Vte|dy po|zor|ne na|čú|va, vy|so|ko vy|sko|čí a hla|vou na|pred sa vr|hne do sne|hu. Nie|kto|rí ved|ci si vši|mli, že lí|šky chy|tia viac my|ší, keď ská|ču sme|rom na se|ve|ro|vý|chod. Mo|žno cí|tia mag|ne|tic|ké po|le Ze|me, a|ko|by ma|li v se|be kom|pas, a|le ni|kto to za|tiaľ ne|vie na|is|to.\n\nAj líš|čí nos je vý|bor|ný. Za|cí|ti my|ši, vtá|ky, chro|bá|ky a le|sné plo|dy, a|le aj i|né lí|šky. Lí|šky si pa|chom o|zna|ču|jú svo|je ú|ze|mie. Dl|hé fú|zy po|má|ha|jú lí|ške nájsť ce|stu v tme a jej o|či do|bre vi|dia, aj keď je sve|tla veľ|mi má|lo. Keď v no|ci na lí|šku po|svie|tiš ba|ter|kou, o|či sa jej roz|žia|ria.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_zima_medvedov_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Dlhá zima medveďov",
+      "body": "Vonku leží hlboký sneh a rieka je napoly zamrznutá. No v brlohu pod koreňmi veľkého stromu tvrdo spí medvedica so svojimi dvoma mláďatami. Na jeseň medvedica jedla a jedla: lesné plody, orechy, ovocie, korienky a všetko, čo našla. Veľmi stučnela, lebo celú zimu nebude nič jesť ani piť. Jej telo žije zo zásob tuku. Srdce jej bije oveľa pomalšie ako v lete a nadýchne sa len niekoľkokrát za minútu. Jej telo však zostáva dosť teplé, a keď ju niečo vyruší, môže sa zobudiť.\n\nMláďatá sa tu narodili uprostred zimy. Spočiatku boli drobné, slepé a takmer bez srsti a každé vážilo menej ako pol kila. Kým mama drieme, pijú jej výživné mlieko a rýchlo rastú. Keď príde jar a sneh sa začne topiť, rodina opustí brloh. Vtedy sú už mláďatá dosť silné na to, aby nasledovali mamu do lesa. Medvede hnedé žijú aj v slovenských horách.",
+      "syllable_body": "Von|ku le|ží hl|bo|ký sneh a rie|ka je na|po|ly za|mr|znu|tá. No v br|lo|hu pod ko|reň|mi veľ|ké|ho stro|mu tvr|do spí me|dve|di|ca so svo|ji|mi dvo|ma mlá|ďa|ta|mi. Na je|seň me|dve|di|ca je|dla a je|dla: le|sné plo|dy, o|re|chy, o|vo|cie, ko|rien|ky a všet|ko, čo na|šla. Veľ|mi stuč|ne|la, le|bo ce|lú zi|mu ne|bu|de nič jesť a|ni piť. Jej te|lo ži|je zo zá|sob tu|ku. Srd|ce jej bi|je o|ve|ľa po|mal|šie a|ko v le|te a na|dých|ne sa len nie|koľ|ko|krát za mi|nú|tu. Jej te|lo však zo|stá|va dosť te|plé, a keď ju nie|čo vy|ru|ší, mô|že sa zo|bu|diť.\n\nMlá|ďa|tá sa tu na|ro|di|li u|pro|stred zi|my. Spo|čiat|ku bo|li drob|né, sle|pé a tak|mer bez sr|sti a ka|ždé vá|ži|lo me|nej a|ko pol ki|la. Kým ma|ma drie|me, pi|jú jej vý|ži|vné mlie|ko a rý|chlo ra|stú. Keď prí|de jar a sneh sa zač|ne to|piť, ro|di|na o|pu|stí br|loh. Vte|dy sú už mlá|ďa|tá dosť sil|né na to, a|by na|sle|do|va|li ma|mu do le|sa. Me|dve|de hne|dé ži|jú aj v slo|ven|ských ho|rách.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_slonica_mama_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Sloníča a mama",
+      "body": "Tri slony kráčajú po suchej tráve. Sloníča ide tesne pri mame. Mama je veľká a má dlhé biele kly. Sloníča ešte nemá kly. Slony zostávajú vždy spolu so svojou rodinou.",
+      "syllable_body": "Tri slo|ny krá|ča|jú po su|chej trá|ve. Slo|ní|ča i|de te|sne pri ma|me. Ma|ma je veľ|ká a má dl|hé bie|le kly. Slo|ní|ča e|šte ne|má kly. Slo|ny zo|stá|va|jú vždy spo|lu so svo|jou ro|di|nou.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_tucniak_skace_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Tučniak skáče do vody",
+      "body": "Tučniaky stoja na ľade. Jeden tučniak čľupne do studenej vody. Pod vodou je veľmi rýchly. Máva krídlami ako vták na oblohe. Hľadá si ryby na obed.",
+      "syllable_body": "Tuč|nia|ky sto|ja na ľa|de. Je|den tuč|niak čľup|ne do stu|de|nej vo|dy. Pod vo|dou je veľ|mi rý|chly. Má|va krí|dla|mi a|ko vták na o|blo|he. Hľa|dá si ry|by na o|bed.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_vydra_kamen_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Vydra a jej kameň",
+      "body": "Vydra morská leží na chrbte na hladine mora. Brucho jej slúži ako stolík. Na bruchu má plochý kameň. Vydra udiera mušľou o kameň, kým sa mušľa nerozbije. Potom zje mäkkého živočícha, ktorý je vnútri. Pod každou prednou labkou má vydra vrecko z voľnej kože. Tam si schováva svoj obľúbený kameň!",
+      "syllable_body": "Vy|dra mor|ská le|ží na chrb|te na hla|di|ne mo|ra. Bru|cho jej slú|ži a|ko sto|lík. Na bru|chu má plo|chý ka|meň. Vy|dra u|die|ra mu|šľou o ka|meň, kým sa mu|šľa ne|ro|zbi|je. Po|tom zje mäk|ké|ho ži|vo|čí|cha, kto|rý je vnú|tri. Pod ka|ždou pre|dnou lab|kou má vy|dra vrec|ko z voľ|nej ko|že. Tam si scho|vá|va svoj ob|ľú|be|ný ka|meň!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_vceli_tanec_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Včelí tanec",
+      "body": "Včela našla kvet plný sladkého nektáru. Napije sa, koľko vládze, a letí domov do úľa. Ako však povie ostatným včelám, kde sú kvety? Urobí to tancom! Beží v tvare osmičky a vrtí pritom zadočkom. Tanec ukáže cestu. Onedlho letí na lúku veľa včiel.",
+      "syllable_body": "Vče|la na|šla kvet pl|ný slad|ké|ho ne|ktá|ru. Na|pi|je sa, koľ|ko vlá|dze, a le|tí do|mov do ú|ľa. A|ko však po|vie o|stat|ným vče|lám, kde sú kve|ty? U|ro|bí to tan|com! Be|ží v tva|re o|smič|ky a vr|tí pri|tom za|doč|kom. Ta|nec u|ká|že ce|stu. O|ne|dl|ho le|tí na lú|ku ve|ľa včiel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_mravce_silne_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Malé, ale silné",
+      "body": "Mravce sú drobné, ale veľmi silné. Mravec unesie list oveľa väčší ako on sám. Mravce žijú spolu v mravenisku. Vnútri je veľa komôrok. V jednej komôrke sa mravce starajú o vajíčka. V inej si odkladajú semienka a potravu. Každý mravec má svoju prácu a všetky pracujú spolu.",
+      "syllable_body": "Mrav|ce sú drob|né, a|le veľ|mi sil|né. Mra|vec u|ne|sie list o|ve|ľa väč|ší a|ko on sám. Mrav|ce ži|jú spo|lu v mra|ve|ni|sku. Vnú|tri je ve|ľa ko|mô|rok. V je|dnej ko|môr|ke sa mrav|ce sta|ra|jú o va|jíč|ka. V i|nej si od|kla|da|jú se|mien|ka a po|tra|vu. Ka|ždý mra|vec má svo|ju prá|cu a všet|ky pra|cu|jú spo|lu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_sova_lov_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Sova na love",
+      "body": "V lese je noc. Sova vyletí z dutiny v starom strome. Sadne si na konár a počúva. V lístí šuchoce myš! Sova roztiahne krídla a letí dolu k nej. Ale myš je rýchla. Práve včas vkĺzne do diery pod koreňmi. Sova odletí späť na svoj konár. Počká si na ďalšiu príležitosť.",
+      "syllable_body": "V le|se je noc. So|va vy|le|tí z du|ti|ny v sta|rom stro|me. Sa|dne si na ko|nár a po|čú|va. V lí|stí šu|cho|ce myš! So|va roz|tia|hne krí|dla a le|tí do|lu k nej. A|le myš je rý|chla. Prá|ve včas vkĺ|zne do die|ry pod ko|reň|mi. So|va o|dle|tí späť na svoj ko|nár. Poč|ká si na ďal|šiu prí|le|ži|tosť.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_mravce_zahradnici_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Mravce záhradníci",
+      "body": "V teplých lesoch Strednej a Južnej Ameriky žijú zvláštne mravce. Ostrými hryzadlami vystrihujú z listov kúsky. Potom ich v dlhom rade nesú domov a držia ich vysoko ako malé zelené zástavky.\n\nMravce však listy nejedia. Hlboko pod zemou ich rozžujú na mäkkú kašu. Na tejto kaši rastie biela huba a tá je pre mravce potravou. Tieto mravce sú teda záhradníci! Na listoch sa často vezú drobné mravčeky. Chránia nosičov pred muchami, ktoré by na nich chceli naklásť vajíčka.",
+      "syllable_body": "V te|plých le|soch Stre|dnej a Ju|žnej A|me|ri|ky ži|jú zvlášt|ne mrav|ce. O|strý|mi hry|za|dla|mi vy|stri|hu|jú z li|stov kú|sky. Po|tom ich v dl|hom ra|de ne|sú do|mov a dr|žia ich vy|so|ko a|ko ma|lé ze|le|né zá|stav|ky.\n\nMrav|ce však li|sty ne|je|dia. Hl|bo|ko pod ze|mou ich roz|žu|jú na mäk|kú ka|šu. Na tej|to ka|ši ra|stie bie|la hu|ba a tá je pre mrav|ce po|tra|vou. Tie|to mrav|ce sú te|da zá|hra|dní|ci! Na li|stoch sa ča|sto ve|zú drob|né mra|vče|ky. Chrá|nia no|si|čov pred mu|cha|mi, kto|ré by na nich chce|li na|klásť va|jíč|ka.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_ticha_plamienka_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Tichá plamienka",
+      "body": "Plamienka je sova, ktorá loví v noci, keď je takmer úplná tma. Jej okrúhla, plochá tvár má tvar srdca. Tvár funguje ako lievik: zachytí aj najtichšie zvuky a nasmeruje ich k ušiam. Preto sova počuje myš, ktorá sa pohybuje v tráve.\n\nJej perie má mäkké, strapkaté okraje, takže letí úplne potichu. Myš ju nepočuje prilietať. Sova nemôže hýbať očami. Namiesto toho otočí celú hlavu. Dokáže ju otočiť tak ďaleko, že sa pozrie za svoj chrbát.",
+      "syllable_body": "Pla|mien|ka je so|va, kto|rá lo|ví v no|ci, keď je tak|mer ú|pl|ná tma. Jej o|krú|hla, plo|chá tvár má tvar srd|ca. Tvár fun|gu|je a|ko lie|vik: za|chy|tí aj naj|tich|šie zvu|ky a na|sme|ru|je ich k u|šiam. Pre|to so|va po|ču|je myš, kto|rá sa po|hy|bu|je v trá|ve.\n\nJej pe|rie má mäk|ké, strap|ka|té o|kra|je, tak|že le|tí ú|pl|ne po|ti|chu. Myš ju ne|po|ču|je pri|lie|tať. So|va ne|mô|že hý|bať o|ča|mi. Na|mie|sto to|ho o|to|čí ce|lú hla|vu. Do|ká|že ju o|to|čiť tak ďa|le|ko, že sa po|zrie za svoj chr|bát.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_slonica_chobot_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Sloníča sa učí používať chobot",
+      "body": "Sloníča má chobot už od narodenia, ale spočiatku vôbec nevie, čo s ním. Chobot sa mu kýve sem a tam. Niekedy sa oň sloníča potkne a niekedy si ho cmúľa, tak ako bábätko cmúľa palec.\n\nKeď chce piť, mladé sloníča si kľakne k vode a pije ústami. Postupne pozoruje dospelé slony a napodobňuje ich. Cvičí, ako zdvihnúť palicu, vytrhnúť trávu a striekať vodu. Trvá veľa mesiacov, kým sloníča vie chobot dobre používať.\n\nChobot dospelého slona je neuveriteľne silný a šikovný. Zmestí sa doň asi osem litrov vody, dokáže stiahnuť konár a zdvihnúť jediný list. Slony sa chobotom aj objímajú. Keď sa sloníča zľakne, mama ho ovinie chobotom.",
+      "syllable_body": "Slo|ní|ča má cho|bot už od na|ro|de|nia, a|le spo|čiat|ku vô|bec ne|vie, čo s ním. Cho|bot sa mu ký|ve sem a tam. Nie|ke|dy sa oň slo|ní|ča pot|kne a nie|ke|dy si ho cmú|ľa, tak a|ko bá|bät|ko cmú|ľa pa|lec.\n\nKeď chce piť, mla|dé slo|ní|ča si kľa|kne k vo|de a pi|je ú|sta|mi. Po|stup|ne po|zo|ru|je do|spe|lé slo|ny a na|po|dob|ňu|je ich. Cvi|čí, a|ko zdvi|hnúť pa|li|cu, vy|tr|hnúť trá|vu a strie|kať vo|du. Tr|vá ve|ľa me|sia|cov, kým slo|ní|ča vie cho|bot do|bre po|u|ží|vať.\n\nCho|bot do|spe|lé|ho slo|na je neu|ve|ri|teľ|ne sil|ný a ši|ko|vný. Zme|stí sa doň a|si o|sem li|trov vo|dy, do|ká|že stia|hnuť ko|nár a zdvi|hnúť je|di|ný list. Slo|ny sa cho|bo|tom aj ob|jí|ma|jú. Keď sa slo|ní|ča zľa|kne, ma|ma ho o|vi|nie cho|bo|tom.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_korytnacky_plaz_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Dlhá cesta do mora",
+      "body": "Jednej teplej noci pripláva veľká morská korytnačka k tichej pláži. Vedci si myslia, že sa vracia na tú istú pláž, kde sa pred mnohými rokmi sama vyliahla. Pomaly sa plazí po piesku, ďaleko od vĺn. Zadnými plutvami vyhrabe hlbokú jamu a znesie do nej asi sto vajec, okrúhlych a bielych ako loptičky na stolný tenis. Potom ich zahrabe pieskom a vráti sa do mora. Svoje mláďatá nikdy neuvidí.\n\nTeplý piesok vajcia hreje asi dva mesiace. Teplota dokonca rozhodne, či sa vyliahnu samičky, alebo samčeky. Keď sa mláďatá vyliahnu, spoločne sa prehrabú na povrch, zvyčajne v noci. Potom sa ponáhľajú k najsvetlejšej časti oblohy, a to je zvyčajne more osvetlené mesiacom. Svetlá domov a ulíc ich môžu zmiasť, preto ľudia na mnohých plážach v tom čase zhasínajú svetlá. V mori na ne čakajú ryby, kraby a vtáky. Dospelosti sa dožije iba málo malých korytnačiek. Tie, ktorým sa to podarí, sa však možno raz vrátia práve na túto pláž, aby tu zniesli vlastné vajcia.",
+      "syllable_body": "Je|dnej te|plej no|ci pri|plá|va veľ|ká mor|ská ko|ryt|nač|ka k ti|chej plá|ži. Ved|ci si my|slia, že sa vra|cia na tú i|stú pláž, kde sa pred mno|hý|mi rok|mi sa|ma vy|lia|hla. Po|ma|ly sa pla|zí po pie|sku, ďa|le|ko od vĺn. Za|dný|mi plu|tva|mi vy|hra|be hl|bo|kú ja|mu a zne|sie do nej a|si sto va|jec, o|krú|hlych a bie|lych a|ko lo|ptič|ky na stol|ný te|nis. Po|tom ich za|hra|be pie|skom a vrá|ti sa do mo|ra. Svo|je mlá|ďa|tá ni|kdy neu|vi|dí.\n\nTe|plý pie|sok vaj|cia hre|je a|si dva me|sia|ce. Te|plo|ta do|kon|ca ro|zho|dne, či sa vy|lia|hnu sa|mič|ky, a|le|bo sam|če|ky. Keď sa mlá|ďa|tá vy|lia|hnu, spo|loč|ne sa pre|hra|bú na po|vrch, zvy|čaj|ne v no|ci. Po|tom sa po|ná|hľa|jú k naj|sve|tlej|šej ča|sti o|blo|hy, a to je zvy|čaj|ne mo|re o|sve|tle|né me|sia|com. Sve|tlá do|mov a u|líc ich mô|žu zmiasť, pre|to ľu|dia na mno|hých plá|žach v tom ča|se zha|sí|na|jú sve|tlá. V mo|ri na ne ča|ka|jú ry|by, kra|by a vtá|ky. Do|spe|lo|sti sa do|ži|je i|ba má|lo ma|lých ko|ryt|na|čiek. Tie, kto|rým sa to po|da|rí, sa však mo|žno raz vrá|tia prá|ve na tú|to pláž, a|by tu znie|sli vlast|né vaj|cia.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_zelezna_veza_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Železná veža v Paríži",
+      "body": "Deti stoja pri rieke v Paríži. Popri nich pláva loď. Za ňou vidia veľmi vysokú vežu. Je to Eiffelova veža. Je zo železa. Dá sa vyjsť až úplne hore!",
+      "syllable_body": "De|ti sto|ja pri rie|ke v Pa|rí|ži. Po|pri nich plá|va loď. Za ňou vi|dia veľ|mi vy|so|kú ve|žu. Je to Eif|fe|lo|va ve|ža. Je zo že|le|za. Dá sa vyjsť až ú|pl|ne ho|re!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_sydney_plachty_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Plachty pri mori",
+      "body": "Toto je opera v Sydney v Austrálii. Jej biele strechy vyzerajú ako plachty lode. Vnútri ľudia počúvajú hudbu. Za ňou je veľký most. Cez vodu sa plaví zelená loď so žltou strechou.",
+      "syllable_body": "To|to je o|pe|ra v Syd|ney v Au|strá|li|i. Jej bie|le stre|chy vy|ze|ra|jú a|ko plach|ty lo|de. Vnú|tri ľu|dia po|čú|va|jú hud|bu. Za ňou je veľ|ký most. Cez vo|du sa pla|ví ze|le|ná loď so žl|tou stre|chou.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_veza_trblieta_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Veža sa trblieta",
+      "body": "Adam je s mamou a otcom v Paríži. Je neskoro večer a Eiffelova veža žiari zlatým svetlom. Zrazu sa po celej veži rozblikajú tisíce malých svetielok. „Pozrite, trblieta sa!“ volá Adam. Otec mu povie, že po zotmení sa veža takto trblieta niekoľko minút každú hodinu. Adam by tam najradšej zostal celú noc.",
+      "syllable_body": "A|dam je s ma|mou a ot|com v Pa|rí|ži. Je ne|sko|ro ve|čer a Eif|fe|lo|va ve|ža žia|ri zla|tým sve|tlom. Zra|zu sa po ce|lej ve|ži roz|bli|ka|jú ti|sí|ce ma|lých sve|tie|lok. „Po|zri|te, tr|blie|ta sa!“ vo|lá A|dam. O|tec mu po|vie, že po zot|me|ní sa ve|ža ta|kto tr|blie|ta nie|koľ|ko mi|nút ka|ždú ho|di|nu. A|dam by tam naj|rad|šej zo|stal ce|lú noc.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_obrov_chodnik_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Obrov chodník",
+      "body": "Na pobreží Severného Írska stoja tisíce kamenných stĺpov tesne vedľa seba. Väčšina z nich má šesť strán ako bunky včelieho plástu. Vznikli dávno, keď horúca láva vychladla a popraskala. Stará povesť však hovorí niečo iné. Podľa nej ich postavil obor, aby si urobil cestu cez more!",
+      "syllable_body": "Na po|bre|ží Se|ver|né|ho Ír|ska sto|ja ti|sí|ce ka|men|ných stĺ|pov te|sne ved|ľa se|ba. Väč|ši|na z nich má šesť strán a|ko bun|ky vče|lie|ho plá|stu. Vzni|kli dá|vno, keď ho|rú|ca lá|va vy|chla|dla a po|pra|ska|la. Sta|rá po|vesť však ho|vo|rí nie|čo i|né. Pod|ľa nej ich po|sta|vil o|bor, a|by si u|ro|bil ce|stu cez mo|re!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_ceresne_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Pod rozkvitnutými čerešňami",
+      "body": "V Japonsku je jar a čerešne sú plné ružových kvetov. Rodiny sedia na dekách pod stromami a majú piknik. Okvetné lístky padajú ako sneh. V diaľke vidno horu Fudži s bielym vrcholom. Cez most sa rúti veľmi rýchly vlak. Je to jeden z najrýchlejších vlakov na svete!",
+      "syllable_body": "V Ja|pon|sku je jar a če|re|šne sú pl|né ru|žo|vých kve|tov. Ro|di|ny se|dia na de|kách pod stro|ma|mi a ma|jú pi|knik. O|kvet|né líst|ky pa|da|jú a|ko sneh. V diaľ|ke vi|dno ho|ru Fu|dži s bie|lym vr|cho|lom. Cez most sa rú|ti veľ|mi rý|chly vlak. Je to je|den z naj|rý|chlej|ších vla|kov na sve|te!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_galapagy_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Ostrovy obrovských korytnačiek",
+      "body": "Ďaleko v Tichom oceáne, asi tisíc kilometrov od Južnej Ameriky, ležia Galapágy. Vznikli zo sopiek a žije na nich veľa zvierat, ktoré nenájdeme nikde inde na Zemi.\n\nNajznámejšie sú obrovské korytnačky. Môžu vážiť viac ako dvesto kilogramov a dožiť sa viac ako sto rokov. V starej španielčine sa korytnačke hovorilo galápago, a tak ostrovy dostali svoje meno. Na čiernych skalách pri mori uvidíš aj morské leguány. Sú to jediné jašterice na svete, ktoré plávajú v mori a jedia riasy.",
+      "syllable_body": "Ďa|le|ko v Ti|chom o|ce|á|ne, a|si ti|síc ki|lo|me|trov od Ju|žnej A|me|ri|ky, le|žia Ga|la|pá|gy. Vzni|kli zo so|piek a ži|je na nich ve|ľa zvie|rat, kto|ré ne|náj|de|me ni|kde in|de na Ze|mi.\n\nNaj|zná|mej|šie sú o|brov|ské ko|ryt|nač|ky. Mô|žu vá|žiť viac a|ko dve|sto ki|lo|gra|mov a do|žiť sa viac a|ko sto ro|kov. V sta|rej špa|niel|či|ne sa ko|ryt|nač|ke ho|vo|ri|lo ga|lá|pa|go, a tak o|stro|vy do|sta|li svo|je me|no. Na čier|nych ska|lách pri mo|ri u|vi|díš aj mor|ské le|guá|ny. Sú to je|di|né ja|šte|ri|ce na sve|te, kto|ré plá|va|jú v mo|ri a je|dia ria|sy.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_eiffelov_plan_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Eiffelov plán",
+      "body": "V roku 1889 sa v Paríži konala veľká svetová výstava a mesto chcelo niečo, čo ešte nikto nevidel. Firma Gustava Eiffela nakreslila plán železnej veže vysokej tristo metrov.\n\nRobotníci ju stavali asi dva roky. Poskladali viac ako osemnásťtisíc železných dielov a spojili ich miliónmi malých kovových nitov. Keď bola veža hotová, bola najvyššou stavbou na svete. Ľudia sa na ňu chodili pozerať v zástupoch a mnohí vyšli po schodoch hore, aby sa pozreli na strechy Paríža pod sebou.",
+      "syllable_body": "V ro|ku 1889 sa v Pa|rí|ži ko|na|la veľ|ká sve|to|vá vý|sta|va a me|sto chce|lo nie|čo, čo e|šte ni|kto ne|vi|del. Fir|ma Gu|sta|va Eif|fe|la na|kre|sli|la plán že|le|znej ve|že vy|so|kej tri|sto me|trov.\n\nRo|bot|ní|ci ju sta|va|li a|si dva ro|ky. Po|skla|da|li viac a|ko o|sem|násť|ti|síc že|le|zných die|lov a spo|ji|li ich mi|li|ón|mi ma|lých ko|vo|vých ni|tov. Keď bo|la ve|ža ho|to|vá, bo|la naj|vyš|šou stav|bou na sve|te. Ľu|dia sa na ňu cho|di|li po|ze|rať v zá|stu|poch a mno|hí vy|šli po scho|doch ho|re, a|by sa po|zre|li na stre|chy Pa|rí|ža pod se|bou.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_angkor_vat_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Veže pri východe slnka",
+      "body": "Na severe Kambodže v juhovýchodnej Ázii stojí Angkor Vat. Tento chrám postavili asi pred deväťsto rokmi a je najväčší na svete. Jeho päť veží má tvar lotosových púčikov. Lotos je kvet, ktorý rastie v jazierkach okolo chrámu.\n\nChrám obklopuje široká vodná priekopa ako pri hrade. Jeho kamenné múry zdobia vytesané postavy bohov, tanečníc, zvierat a veľkých bitiek. Dlho okolo neho rástol les, ale ľudia naň nikdy nezabudli.\n\nDnes je Angkor Vat pre Kambodžu taký dôležitý, že je dokonca na jej vlajke. Mnohí návštevníci vstávajú veľmi skoro, aby videli, ako za vežami vychádza slnko a ako sa veže zrkadlia v pokojnej vode jazierka.",
+      "syllable_body": "Na se|ve|re Kam|bo|dže v ju|ho|vý|cho|dnej Á|zi|i sto|jí Ang|kor Vat. Ten|to chrám po|sta|vi|li a|si pred de|väť|sto rok|mi a je naj|väč|ší na sve|te. Je|ho päť ve|ží má tvar lo|to|so|vých pú|či|kov. Lo|tos je kvet, kto|rý ra|stie v ja|zier|kach o|ko|lo chrá|mu.\n\nChrám ob|klo|pu|je ši|ro|ká vo|dná prie|ko|pa a|ko pri hra|de. Je|ho ka|men|né mú|ry zdo|bia vy|te|sa|né po|sta|vy bo|hov, ta|neč|níc, zvie|rat a veľ|kých bi|tiek. Dl|ho o|ko|lo ne|ho rá|stol les, a|le ľu|dia naň ni|kdy ne|za|bu|dli.\n\nDnes je Ang|kor Vat pre Kam|bo|džu ta|ký dô|le|ži|tý, že je do|kon|ca na jej vlaj|ke. Mno|hí náv|šte|vní|ci vstá|va|jú veľ|mi sko|ro, a|by vi|de|li, a|ko za ve|ža|mi vy|chá|dza sln|ko a a|ko sa ve|že zr|ka|dlia v po|koj|nej vo|de ja|zier|ka.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_slovinsko_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Krásne Slovinsko",
+      "body": "Slovinsko je malá krajina uprostred Európy, medzi Alpami a Jadranským morom. Žijú v nej len asi dva milióny ľudí, no je tu trochu zo všetkého: vysoké hory, zelené lesy, rieky, jaskyne a krátke pobrežie.\n\nV Alpách sa po skalách šplhajú kozorožce a medzi kameňmi rastie plesnivec. Najvyššia hora je Triglav, čo znamená „tri hlavy“. Nájdeme ho dokonca aj na slovinskej vlajke. Viac ako polovicu krajiny pokrývajú lesy. Pod zemou sa skrývajú veľké jaskyne. Postojnskou jaskyňou sa dá dokonca previezť vláčikom.\n\nHlavné mesto Ľubľana má hrad na kopci a rieku s mnohými mostmi. Jej symbolom je drak. Pri mori leží mestečko Piran s červenými strechami a vysokou zvonicou hneď pri vode.",
+      "syllable_body": "Slo|vin|sko je ma|lá kra|ji|na u|pro|stred Eu|ró|py, me|dzi Al|pa|mi a Ja|dran|ským mo|rom. Ži|jú v nej len a|si dva mi|li|ó|ny ľu|dí, no je tu tro|chu zo všet|ké|ho: vy|so|ké ho|ry, ze|le|né le|sy, rie|ky, ja|sky|ne a krát|ke po|bre|žie.\n\nV Al|pách sa po ska|lách špl|ha|jú ko|zo|rož|ce a me|dzi ka|meň|mi ra|stie ple|sni|vec. Naj|vyš|šia ho|ra je Tri|glav, čo zna|me|ná „tri hla|vy“. Náj|de|me ho do|kon|ca aj na slo|vin|skej vlaj|ke. Viac a|ko po|lo|vi|cu kra|ji|ny po|krý|va|jú le|sy. Pod ze|mou sa skrý|va|jú veľ|ké ja|sky|ne. Po|stojn|skou ja|sky|ňou sa dá do|kon|ca pre|viezť vlá|či|kom.\n\nHla|vné me|sto Ľub|ľa|na má hrad na kop|ci a rie|ku s mno|hý|mi most|mi. Jej sym|bo|lom je drak. Pri mo|ri le|ží me|steč|ko Pi|ran s čer|ve|ný|mi stre|cha|mi a vy|so|kou zvo|ni|cou hneď pri vo|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_neziadana_veza_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Veža, ktorú nikto nechcel",
+      "body": "Keď robotníci v roku 1887 začali stavať Eiffelovu vežu, mnohí Parížania vôbec neboli nadšení. Niekoľko slávnych umelcov napísalo do novín nahnevaný list. Tvrdili, že vysoká železná veža bude škaredá a zbytočná a že pokazí ich krásne mesto. Iní sa báli, že spadne.\n\nVeža mala stáť iba dvadsať rokov a potom ju mali rozobrať. Gustave Eiffel ju však chcel zachrániť. Dovolil vedcom robiť na nej pokusy a čoskoro na jej vrchol umiestnili anténu. Odtiaľ sa rádiové signály dostali oveľa ďalej ako predtým. Veža sa stala príliš užitočnou na to, aby ju zbúrali.\n\nDnes si Paríž bez nej vieme len ťažko predstaviť. Každý rok ju navštívia milióny ľudí. Každých sedem rokov ju natrú nanovo a natierači ručne nanesú asi šesťdesiat ton farby. V horúcich letných dňoch sa železo roztiahne a veža narastie až o pätnásť centimetrov!",
+      "syllable_body": "Keď ro|bot|ní|ci v ro|ku 1887 za|ča|li sta|vať Eif|fe|lo|vu ve|žu, mno|hí Pa|rí|ža|nia vô|bec ne|bo|li nad|še|ní. Nie|koľ|ko slá|vnych u|mel|cov na|pí|sa|lo do no|vín na|hne|va|ný list. Tvr|di|li, že vy|so|ká že|le|zná ve|ža bu|de ška|re|dá a zby|toč|ná a že po|ka|zí ich krá|sne me|sto. I|ní sa bá|li, že spa|dne.\n\nVe|ža ma|la stáť i|ba dvad|sať ro|kov a po|tom ju ma|li ro|zo|brať. Gu|sta|ve Eif|fel ju však chcel za|chrá|niť. Do|vo|lil ved|com ro|biť na nej po|ku|sy a čo|sko|ro na jej vr|chol u|miest|ni|li an|té|nu. Od|tiaľ sa rá|di|o|vé sig|ná|ly do|sta|li o|ve|ľa ďa|lej a|ko pred|tým. Ve|ža sa sta|la prí|liš u|ži|toč|nou na to, a|by ju zbú|ra|li.\n\nDnes si Pa|ríž bez nej vie|me len ťaž|ko pred|sta|viť. Ka|ždý rok ju nav|ští|via mi|li|ó|ny ľu|dí. Ka|ždých se|dem ro|kov ju na|trú na|no|vo a na|tie|ra|či ruč|ne na|ne|sú a|si šesť|de|siat ton far|by. V ho|rú|cich let|ných dňoch sa že|le|zo roz|tia|hne a ve|ža na|ra|stie až o pät|násť cen|ti|me|trov!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_plavba_gondolou_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Plavba gondolou",
+      "body": "Ema a Adam sú v Benátkach. Sedia v čiernej lodičke, ktorej sa hovorí gondola. Gondoliér stojí vzadu a vesluje. Má na sebe pruhované tričko a slamený klobúk. Loďka kĺže popod biely most.",
+      "syllable_body": "E|ma a A|dam sú v Be|nát|kach. Se|dia v čier|nej lo|dič|ke, kto|rej sa ho|vo|rí gon|do|la. Gon|do|li|ér sto|jí vza|du a ve|slu|je. Má na se|be pru|ho|va|né trič|ko a sla|me|ný klo|búk. Loď|ka kĺ|že po|pod bie|ly most.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_je_tu_jar_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Konečne je tu jar",
+      "body": "Konečne je tu jar! Sneh sa roztopil. Zo zeme vykúkajú snežienky a šafrany. Na strome spieva červienka. Nad trávou letí motýľ. Pribehne malý zajačik a obzerá sa okolo.",
+      "syllable_body": "Ko|neč|ne je tu jar! Sneh sa roz|to|pil. Zo ze|me vy|kú|ka|jú sne|žien|ky a ša|fra|ny. Na stro|me spie|va čer|vien|ka. Nad trá|vou le|tí mo|týľ. Pri|be|hne ma|lý za|ja|čik a ob|ze|rá sa o|ko|lo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_nielen_piesok_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Nielen piesok",
+      "body": "Keď myslíme na Saharu, myslíme na piesok. Tu vidíš obrovské oranžové duny. Väčšina Sahary však vôbec nie je piesok! Pokrývajú ju kamene, štrk a holé skaly. Sú tam dokonca aj vysoké hory. Jašterica sa vyhrieva na kameni a osamelý strom dáva trochu tieňa.",
+      "syllable_body": "Keď my|slí|me na Sa|ha|ru, my|slí|me na pie|sok. Tu vi|díš o|brov|ské o|ran|žo|vé du|ny. Väč|ši|na Sa|ha|ry však vô|bec nie je pie|sok! Po|krý|va|jú ju ka|me|ne, štrk a ho|lé ska|ly. Sú tam do|kon|ca aj vy|so|ké ho|ry. Ja|šte|ri|ca sa vy|hrie|va na ka|me|ni a o|sa|me|lý strom dá|va tro|chu tie|ňa.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_dazd_prebudi_pust_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Dážď prebudí púšť",
+      "body": "Na púšti takmer nikdy neprší. Zem je suchá a hnedá. V pôde však čakajú drobné semienka. Môžu čakať aj celé roky! Jedného dňa konečne zaprší. Medzi kameňmi vzniknú mláky. O niekoľko dní je púšť plná žltých, bielych a fialových kvetov. Čoskoro z nich budú nové semienka na ďalší dážď.",
+      "syllable_body": "Na pú|šti tak|mer ni|kdy ne|pr|ší. Zem je su|chá a hne|dá. V pô|de však ča|ka|jú drob|né se|mien|ka. Mô|žu ča|kať aj ce|lé ro|ky! Je|dné|ho dňa ko|neč|ne za|pr|ší. Me|dzi ka|meň|mi vzni|knú mlá|ky. O nie|koľ|ko dní je púšť pl|ná žl|tých, bie|lych a fia|lo|vých kve|tov. Čo|sko|ro z nich bu|dú no|vé se|mien|ka na ďal|ší dážď.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_tajomstvo_gondoly_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Tajomstvo gondoly",
+      "body": "Gondola je úzka loďka, dlhá asi jedenásť metrov. Už stovky rokov sú gondoly v Benátkach natreté na čierno. Každú vyrábajú ručne asi z dvesto osemdesiatich kúskov dreva.\n\nAk sa dobre pozrieš, uvidíš, že gondola nie je celkom rovná. Jej ľavá strana je širšia ako pravá. To nie je chyba! Gondoliér vesluje iba jedným veslom a iba na jednej strane. Keďže jedna strana je trochu širšia, loďka sa netočí dookola, ale kĺže rovno dopredu.\n\nPod domami pri kanáli vidno hrubé drevené koly. Stojí na nich celé mesto.",
+      "syllable_body": "Gon|do|la je úz|ka loď|ka, dl|há a|si je|de|násť me|trov. Už stov|ky ro|kov sú gon|do|ly v Be|nát|kach na|tre|té na čier|no. Ka|ždú vy|rá|ba|jú ruč|ne a|si z dve|sto o|sem|de|sia|tich kú|skov dre|va.\n\nAk sa do|bre po|zrieš, u|vi|díš, že gon|do|la nie je cel|kom ro|vná. Jej ľa|vá stra|na je šir|šia a|ko pra|vá. To nie je chy|ba! Gon|do|li|ér ve|slu|je i|ba je|dným ve|slom a i|ba na je|dnej stra|ne. Keď|že je|dna stra|na je tro|chu šir|šia, loď|ka sa ne|to|čí do|o|ko|la, a|le kĺ|že ro|vno do|pre|du.\n\nPod do|ma|mi pri ka|ná|li vi|dno hru|bé dre|ve|né ko|ly. Sto|jí na nich ce|lé me|sto.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_oaza_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Voda uprostred púšte",
+      "body": "Piesok a skaly, kam len oko dovidí. A zrazu sa objaví jazierko s čistou modrou vodou a okolo neho vysoké palmy. Takému zelenému ostrovu uprostred púšte hovoríme oáza.\n\nAko môže byť voda tam, kde takmer nikdy neprší? Hlboko pod pieskom je voda, ktorá spadla ako dážď pred veľmi dávnymi časmi. Na niektorých miestach vystúpi na povrch a vytvorí prameň alebo jazierko. Datľové palmy majú takéto miesta veľmi rady. Ich sladké, lepkavé datle visia vo veľkých strapcoch. V tieni paliem rastú aj iné rastliny a pocestní sa tu zastavia, aby si oddýchli.",
+      "syllable_body": "Pie|sok a ska|ly, kam len o|ko do|vi|dí. A zra|zu sa ob|ja|ví ja|zier|ko s či|stou mo|drou vo|dou a o|ko|lo ne|ho vy|so|ké pal|my. Ta|ké|mu ze|le|né|mu o|stro|vu u|pro|stred pú|šte ho|vo|rí|me oá|za.\n\nA|ko mô|že byť vo|da tam, kde tak|mer ni|kdy ne|pr|ší? Hl|bo|ko pod pie|skom je vo|da, kto|rá spa|dla a|ko dážď pred veľ|mi dá|vny|mi ča|smi. Na nie|kto|rých mie|stach vy|stú|pi na po|vrch a vy|tvo|rí pra|meň a|le|bo ja|zier|ko. Dat|ľo|vé pal|my ma|jú ta|ké|to mie|sta veľ|mi ra|dy. Ich slad|ké, lep|ka|vé da|tle vi|sia vo veľ|kých strap|coch. V tie|ni pa|liem ra|stú aj i|né ra|stli|ny a po|cest|ní sa tu za|sta|via, a|by si od|dý|chli.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_pocestni_sahary_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Pocestní na Sahare",
+      "body": "Tuaregovia už stovky rokov putujú s ťavami cez Saharu. Mnohí nosia dlhé, voľné odevy a muži si okolo hlavy a tváre ovíjajú dlhú látku. Chráni ich pred pálivým slnkom aj pred pieskom, ktorý im vietor fúka do očí.\n\nŤava je ako stvorená pre púšť. Jej široké, mäkké chodidlá sa neboria do piesku. Dlhé mihalnice jej chránia oči a počas piesočnej búrky dokáže zavrieť nozdry. Mnohí si myslia, že jej hrb je plný vody, ale v skutočnosti je plný tuku. Keď je potravy málo, ťava žije z tohto tuku. A keď konečne nájde vodu, smädná ťava dokáže asi za desať minút vypiť celú vaňu vody!\n\nV oáze si pocestní oddychujú pod palmami. Zo skál ich pozoruje fenek s obrovskými ušami.",
+      "syllable_body": "Tu|a|re|go|via už stov|ky ro|kov pu|tu|jú s ťa|va|mi cez Sa|ha|ru. Mno|hí no|sia dl|hé, voľ|né o|de|vy a mu|ži si o|ko|lo hla|vy a tvá|re o|ví|ja|jú dl|hú lát|ku. Chrá|ni ich pred pá|li|vým sln|kom aj pred pie|skom, kto|rý im vie|tor fú|ka do o|čí.\n\nŤa|va je a|ko stvo|re|ná pre púšť. Jej ši|ro|ké, mäk|ké cho|di|dlá sa ne|bo|ria do pie|sku. Dl|hé mi|hal|ni|ce jej chrá|nia o|či a po|čas pie|soč|nej búr|ky do|ká|že za|vrieť no|zdry. Mno|hí si my|slia, že jej hrb je pl|ný vo|dy, a|le v sku|toč|no|sti je pl|ný tu|ku. Keď je po|tra|vy má|lo, ťa|va ži|je z toh|to tu|ku. A keď ko|neč|ne náj|de vo|du, smä|dná ťa|va do|ká|že a|si za de|sať mi|nút vy|piť ce|lú va|ňu vo|dy!\n\nV oá|ze si po|cest|ní od|dy|chu|jú pod pal|ma|mi. Zo skál ich po|zo|ru|je fe|nek s o|brov|ský|mi u|ša|mi.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_vcely_v_zime_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Včely v zime",
+      "body": "Keď príde zima, väčšina hmyzu sa až do jari ukryje. Včely však celú zimu zostávajú v úli a majú šikovný spôsob, ako sa zohriať.\n\nNatlačia sa k sebe do tesného chumáča a kráľovná je v bezpečí v strede. Potom sa začnú triasť. Hýbu silnými svalmi, ktorými lietajú, ale krídla nechávajú v pokoji. Tak vzniká teplo. V strede chumáča je teplo ako v letný deň, aj keď je vonku sneh. Včelám na kraji je chladnejšie, preto sa striedajú. Z času na čas sa pretlačia do stredu, aby sa zohriali, a iné sa presunú von.\n\nVšetko to trasenie je namáhavá práca, a preto včely potrebujú potravu. Jedia med, ktorý si v lete uložili. Tak v teplom úli čakajú na jar, keď znova rozkvitnú kvety.",
+      "syllable_body": "Keď prí|de zi|ma, väč|ši|na hmy|zu sa až do ja|ri u|kry|je. Vče|ly však ce|lú zi|mu zo|stá|va|jú v ú|li a ma|jú ši|ko|vný spô|sob, a|ko sa zo|hriať.\n\nNa|tla|čia sa k se|be do te|sné|ho chu|má|ča a krá|ľo|vná je v bez|pe|čí v stre|de. Po|tom sa zač|nú triasť. Hý|bu sil|ný|mi sval|mi, kto|rý|mi lie|ta|jú, a|le krí|dla ne|chá|va|jú v po|ko|ji. Tak vzni|ká te|plo. V stre|de chu|má|ča je te|plo a|ko v let|ný deň, aj keď je von|ku sneh. Vče|lám na kra|ji je chla|dnej|šie, pre|to sa strie|da|jú. Z ča|su na čas sa pre|tla|čia do stre|du, a|by sa zo|hria|li, a i|né sa pre|su|nú von.\n\nVšet|ko to tra|se|nie je na|má|ha|vá prá|ca, a pre|to vče|ly po|tre|bu|jú po|tra|vu. Je|dia med, kto|rý si v le|te u|lo|ži|li. Tak v te|plom ú|li ča|ka|jú na jar, keď zno|va roz|kvit|nú kve|ty.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_stavba_pyramid_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Ako stavali pyramídy",
+      "body": "Asi pred štyri a pol tisíc rokmi začali Egypťania stavať na púšti pri rieke Níl obrovské pyramídy. Najväčšia, Cheopsova pyramída, je postavená z viac ako dvoch miliónov kamenných blokov. Mnohé z nich sú ťažké ako auto.\n\nAko ľudia presúvali také ťažké kamene bez nákladných áut a žeriavov? Skupiny robotníkov uviazali okolo bloku laná a ťahali ho na drevených saniach. Na starej egyptskej maľbe je muž, ktorý leje vodu na piesok pred saňami. Mokrý piesok je pevnejší, a tak sane kĺžu oveľa ľahšie. Niektoré kamene pochádzali zďaleka a na lodiach ich privážali po Níle. Aby dostali bloky stále vyššie, stavitelia asi používali dlhé rampy, ale presne to nikto nevie.\n\nRobotníci neboli otroci, ako si ľudia kedysi mysleli. Bývali v dedine neďaleko pyramíd a za prácu dostávali chlieb a inú potravu. Takmer štyritisíc rokov bola Cheopsova pyramída najvyššou stavbou na svete.",
+      "syllable_body": "A|si pred šty|ri a pol ti|síc rok|mi za|ča|li E|gyp|ťa|nia sta|vať na pú|šti pri rie|ke Níl o|brov|ské py|ra|mí|dy. Naj|väč|šia, Che|op|so|va py|ra|mí|da, je po|sta|ve|ná z viac a|ko dvoch mi|li|ó|nov ka|men|ných blo|kov. Mno|hé z nich sú ťaž|ké a|ko au|to.\n\nA|ko ľu|dia pre|sú|va|li ta|ké ťaž|ké ka|me|ne bez ná|kla|dných áut a že|ria|vov? Sku|pi|ny ro|bot|ní|kov u|via|za|li o|ko|lo blo|ku la|ná a ťa|ha|li ho na dre|ve|ných sa|niach. Na sta|rej e|gypt|skej maľ|be je muž, kto|rý le|je vo|du na pie|sok pred sa|ňa|mi. Mo|krý pie|sok je pe|vnej|ší, a tak sa|ne kĺ|žu o|ve|ľa ľah|šie. Nie|kto|ré ka|me|ne po|chá|dza|li zďa|le|ka a na lo|diach ich pri|vá|ža|li po Ní|le. A|by do|sta|li blo|ky stá|le vyš|šie, sta|vi|te|lia a|si pou|ží|va|li dl|hé ram|py, a|le pre|sne to ni|kto ne|vie.\n\nRo|bot|ní|ci ne|bo|li o|tro|ci, a|ko si ľu|dia ke|dy|si my|sle|li. Bý|va|li v de|di|ne ne|ďa|le|ko py|ra|míd a za prá|cu do|stá|va|li chlieb a i|nú po|tra|vu. Tak|mer šty|ri|ti|síc ro|kov bo|la Che|op|so|va py|ra|mí|da naj|vyš|šou stav|bou na sve|te.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_zivot_v_oblakoch_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Život v oblakoch",
+      "body": "Machu Picchu postavili Inkovia pred viac ako päťsto rokmi, vysoko v Andách v Peru. Jeho stavitelia museli vyriešiť veľa problémov. Svahy hôr boli príliš strmé na polia, preto Inkovia postavili terasy: široké zelené schody podopreté kamennými múrmi. Pestovali na nich kukuricu a zemiaky. Pod každou terasou boli vrstvy kameňov a štrku, aby dažďová voda mohla odtiecť a pôda sa nezosunula z hory.\n\nV Peru sú časté zemetrasenia, preto Inkovia stavali múry mierne naklonené dovnútra. Dokonca aj dvere a okná sú hore užšie ako dole. Vďaka tomu boli budovy oveľa pevnejšie.\n\nInkom pomáhali aj lamy. Nosili náklady po horských chodníkoch a z ich mäkkej vlny sa vyrábalo teplé oblečenie. Inkovia nemali písmo, aké poznáme my. Namiesto toho si veci zaznamenávali pomocou šnúrok s uzlami. Farby šnúrok a uzly znamenali čísla a ďalšie údaje.",
+      "syllable_body": "Ma|chu Pic|chu po|sta|vi|li In|ko|via pred viac a|ko päť|sto rok|mi, vy|so|ko v An|dách v Pe|ru. Je|ho sta|vi|te|lia mu|se|li vy|rie|šiť ve|ľa pro|blé|mov. Sva|hy hôr bo|li prí|liš str|mé na po|lia, pre|to In|ko|via po|sta|vi|li te|ra|sy: ši|ro|ké ze|le|né scho|dy po|do|pre|té ka|men|ný|mi múr|mi. Pe|sto|va|li na nich ku|ku|ri|cu a ze|mia|ky. Pod ka|ždou te|ra|sou bo|li vr|stvy ka|me|ňov a štr|ku, a|by daž|ďo|vá vo|da mo|hla od|tiecť a pô|da sa ne|zo|su|nu|la z ho|ry.\n\nV Pe|ru sú ča|sté ze|me|tra|se|nia, pre|to In|ko|via sta|va|li mú|ry mier|ne na|klo|ne|né do|vnú|tra. Do|kon|ca aj dve|re a o|kná sú ho|re už|šie a|ko do|le. Vďa|ka to|mu bo|li bu|do|vy o|ve|ľa pe|vnej|šie.\n\nIn|kom po|má|ha|li aj la|my. No|si|li ná|kla|dy po hor|ských cho|dní|koch a z ich mäk|kej vl|ny sa vy|rá|ba|lo te|plé o|ble|če|nie. In|ko|via ne|ma|li pí|smo, a|ké po|zná|me my. Na|mie|sto to|ho si ve|ci za|zna|me|ná|va|li po|mo|cou šnú|rok s u|zla|mi. Far|by šnú|rok a u|zly zna|me|na|li čí|sla a ďal|šie ú|da|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_prechadzka_listie_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Prechádzka lístím",
+      "body": "Na jeseň ide Ema na prechádzku so svojím psom. Zo stromov padajú červené a žlté listy. Pod jej čižmami šuchocú. Pes skočí do veľkej kopy lístia. Listy letia na všetky strany.",
+      "syllable_body": "Na je|seň i|de E|ma na pre|chádz|ku so svo|jím psom. Zo stro|mov pa|da|jú čer|ve|né a žl|té li|sty. Pod jej či|žma|mi šu|cho|cú. Pes sko|čí do veľ|kej ko|py lí|stia. Li|sty le|tia na všet|ky stra|ny.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_jeden_strom_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Jeden strom, štyri ročné obdobia",
+      "body": "Na jar je strom plný ružových kvetov. V lete má husté zelené listy. Na jeseň listy oranžovejú a opadajú. V zime sú konáre holé a pokryté snehom. Potom znova príde jar.",
+      "syllable_body": "Na jar je strom pl|ný ru|žo|vých kve|tov. V le|te má hu|sté ze|le|né li|sty. Na je|seň li|sty o|ran|žo|ve|jú a o|pa|da|jú. V zi|me sú ko|ná|re ho|lé a po|kry|té sne|hom. Po|tom zno|va prí|de jar.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_voda_cestuje_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Voda cestuje",
+      "body": "Slnko zohreje more. Časť vody vystúpi do neba. Vysoko hore z nej vznikne oblak. Oblak zosivie a oťažie a na hory padá dážď. Rieka odnesie vodu späť do mora.",
+      "syllable_body": "Sln|ko zo|hre|je mo|re. Časť vo|dy vy|stú|pi do ne|ba. Vy|so|ko ho|re z nej vzni|kne o|blak. O|blak zo|si|vie a o|ťa|žie a na ho|ry pa|dá dážď. Rie|ka o|dne|sie vo|du späť do mo|ra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_koberec_listia_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Koberec z lístia",
+      "body": "V lete je list zelený. Na jeseň zožltne, potom oranžovie a sčervenie. Nakoniec zhnedne a spadne na zem. Čoskoro je pod stromom mäkký, šuchotavý koberec. Ukrývajú sa pod ním chrobáky, dážďovky, ba aj ježkovia. Lístie pomaly zhnije a stane sa z neho nová pôda. Na budúci rok pomôže stromu rásť.",
+      "syllable_body": "V le|te je list ze|le|ný. Na je|seň zo|žlt|ne, po|tom o|ran|žo|vie a sčer|ve|nie. Na|ko|niec zhne|dne a spa|dne na zem. Čo|sko|ro je pod stro|mom mäk|ký, šu|cho|ta|vý ko|be|rec. U|krý|va|jú sa pod ním chro|bá|ky, dáž|ďov|ky, ba aj jež|ko|via. Lí|stie po|ma|ly zhni|je a sta|ne sa z ne|ho no|vá pô|da. Na bu|dú|ci rok po|mô|že stro|mu rásť.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rok_jablone_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Rok jablone",
+      "body": "Na jar je jabloň obsypaná bielymi a ružovými kvetmi. Včely lietajú z kvetu na kvet. V lete tam, kde boli kvety, rastú malé zelené jabĺčka. Na jeseň sú jablká veľké, červené a sladké a po potravu príde veverička. V zime strom odpočíva. Jeho púčiky spia pod snehom až do jari.",
+      "syllable_body": "Na jar je ja|bloň ob|sy|pa|ná bie|ly|mi a ru|žo|vý|mi kvet|mi. Vče|ly lie|ta|jú z kve|tu na kvet. V le|te tam, kde bo|li kve|ty, ra|stú ma|lé ze|le|né ja|bĺč|ka. Na je|seň sú ja|bl|ká veľ|ké, čer|ve|né a slad|ké a po po|tra|vu prí|de ve|ve|rič|ka. V zi|me strom od|po|čí|va. Je|ho pú|či|ky spia pod sne|hom až do ja|ri.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_cesta_kvapky_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Dlhá cesta kvapky",
+      "body": "Malá kvapka vody žije v mori. Jedného slnečného dňa sa zohreje a vystúpi do vzduchu. Vysoko hore sa ochladí a v oblaku je z nej znova kvapka. Potom spadne ako dážď na horu. Ponáhľa sa dolu vodopádom a riekou až späť do mora. Vodu z tvojho pohára možno kedysi pil dinosaurus!",
+      "syllable_body": "Ma|lá kvap|ka vo|dy ži|je v mo|ri. Je|dné|ho sl|neč|né|ho dňa sa zo|hre|je a vy|stú|pi do vzdu|chu. Vy|so|ko ho|re sa o|chla|dí a v o|bla|ku je z nej zno|va kvap|ka. Po|tom spa|dne a|ko dážď na ho|ru. Po|ná|hľa sa do|lu vo|do|pá|dom a rie|kou až späť do mo|ra. Vo|du z tvoj|ho po|há|ra mo|žno ke|dy|si pil di|no|sau|rus!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_cervena_alebo_zlta_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Červená alebo žltá?",
+      "body": "Prečo na jeseň niektoré stromy zozlatnú a iné žiarivo sčervenejú?\n\nŽltá a oranžová farba sú v liste celé leto. Sú len ukryté pod zelenou. Keď zelená na jeseň vybledne, konečne ich vidno.\n\nS červenou je to inak. Niektoré stromy, napríklad mnohé javory, si červenú farbu na jeseň vyrábajú nanovo. Najviac jej je, keď sú dni slnečné a noci chladné, ale nie mrazivé. Po takej jeseni les žiari ako oheň. Po sivej, daždivej jeseni nie sú farby také živé. A úplne nakoniec každý list zhnedne.",
+      "syllable_body": "Pre|čo na je|seň nie|kto|ré stro|my zo|zlat|nú a i|né žia|ri|vo sčer|ve|ne|jú?\n\nŽl|tá a o|ran|žo|vá far|ba sú v li|ste ce|lé le|to. Sú len u|kry|té pod ze|le|nou. Keď ze|le|ná na je|seň vy|ble|dne, ko|neč|ne ich vi|dno.\n\nS čer|ve|nou je to i|nak. Nie|kto|ré stro|my, na|prí|klad mno|hé ja|vo|ry, si čer|ve|nú far|bu na je|seň vy|rá|ba|jú na|no|vo. Naj|viac jej je, keď sú dni sl|neč|né a no|ci chla|dné, a|le nie mra|zi|vé. Po ta|kej je|se|ni les žia|ri a|ko o|heň. Po si|vej, da|ždi|vej je|se|ni nie sú far|by ta|ké ži|vé. A ú|pl|ne na|ko|niec ka|ždý list zhne|dne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_koleso_roka_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Koleso roka",
+      "body": "Rok sa točí ako koleso a každé ročné obdobie trvá asi tri mesiace. V Európe sa každé začína v osobitný deň.\n\nJar sa začína okolo dvadsiateho marca. V ten deň sú deň a noc približne rovnako dlhé. Z Afriky sa vracajú lastovičky.\n\nLeto sa začína okolo dvadsiateho prvého júna. Je to najdlhší deň v roku a slnko zapadá veľmi neskoro.\n\nJeseň sa začína okolo dvadsiateho tretieho septembra. Deň a noc sú znova rovnako dlhé.\n\nZima sa začína okolo dvadsiateho prvého decembra. Je to najkratší deň v roku. Odvtedy je však každý deň o trochu dlhší a koleso sa znova otáča k jari.",
+      "syllable_body": "Rok sa to|čí a|ko ko|le|so a ka|ždé roč|né ob|do|bie tr|vá a|si tri me|sia|ce. V Eu|ró|pe sa ka|ždé za|čí|na v o|so|bit|ný deň.\n\nJar sa za|čí|na o|ko|lo dvad|sia|te|ho mar|ca. V ten deň sú deň a noc pri|bli|žne ro|vna|ko dl|hé. Z A|fri|ky sa vra|ca|jú la|sto|vič|ky.\n\nLe|to sa za|čí|na o|ko|lo dvad|sia|te|ho pr|vé|ho jú|na. Je to naj|dlh|ší deň v ro|ku a sln|ko za|pa|dá veľ|mi ne|sko|ro.\n\nJe|seň sa za|čí|na o|ko|lo dvad|sia|te|ho tre|tie|ho sep|tem|bra. Deň a noc sú zno|va ro|vna|ko dl|hé.\n\nZi|ma sa za|čí|na o|ko|lo dvad|sia|te|ho pr|vé|ho de|cem|bra. Je to naj|krat|ší deň v ro|ku. Od|vte|dy je však ka|ždý deň o tro|chu dlh|ší a ko|le|so sa zno|va o|tá|ča k ja|ri.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_zvierata_rokom_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Zvieratá počas roka",
+      "body": "Na jar sa domov vracajú lastovičky. Preleteli tisíce kilometrov z Afriky. Z blata si postavia hniezda a čoskoro kŕmia hladné mláďatá. Zajace hryzkajú čerstvú zelenú trávu.\n\nV lete sú lúky plné kvetov. Motýle pijú sladký nektár a mláďatá rýchlo rastú.\n\nNa jeseň lastovičky odletia späť do Afriky, lebo čoskoro tu nebude hmyz, ktorý by mohli chytať. Veverička sa pripravuje po svojom. Orechy a žalude zakopáva na veľa rôznych miestach. Všetky si nezapamätá a z niektorých zabudnutých orechov vyrastú nové stromy!\n\nV zime je ťažké nájsť potravu. Líške narástla hustá zimná srsť. Keď spí v snehu, stočí sa do klbka a huňatý chvost si položí cez ňufák ako teplý šál. Sova ticho sedí na strome a mäkké perie si načechrá, aby jej nebola zima.",
+      "syllable_body": "Na jar sa do|mov vra|ca|jú la|sto|vič|ky. Pre|le|te|li ti|sí|ce ki|lo|me|trov z A|fri|ky. Z bla|ta si po|sta|via hnie|zda a čo|sko|ro kŕ|mia hla|dné mlá|ďa|tá. Za|ja|ce hryz|ka|jú čer|stvú ze|le|nú trá|vu.\n\nV le|te sú lú|ky pl|né kve|tov. Mo|tý|le pi|jú slad|ký ne|ktár a mlá|ďa|tá rý|chlo ra|stú.\n\nNa je|seň la|sto|vič|ky o|dle|tia späť do A|fri|ky, le|bo čo|sko|ro tu ne|bu|de hmyz, kto|rý by mo|hli chy|tať. Ve|ve|rič|ka sa pri|pra|vu|je po svo|jom. O|re|chy a ža|lu|de za|ko|pá|va na ve|ľa rô|znych mie|stach. Všet|ky si ne|za|pa|mä|tá a z nie|kto|rých za|bu|dnu|tých o|re|chov vy|ra|stú no|vé stro|my!\n\nV zi|me je ťaž|ké nájsť po|tra|vu. Lí|ške na|rá|stla hu|stá zi|mná srsť. Keď spí v sne|hu, sto|čí sa do klb|ka a hu|ňa|tý chvost si po|lo|ží cez ňu|fák a|ko te|plý šál. So|va ti|cho se|dí na stro|me a mäk|ké pe|rie si na|če|chrá, a|by jej ne|bo|la zi|ma.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_stromy_puslaju_5",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 5,
+      "title": "Prečo stromy púšťajú listy",
+      "body": "Veľký strom každú jeseň zhodí tisíce listov. Nie je to škoda? Prečo si ich nenechá, ako si borovica nechá svoje ihličie?\n\nList je tenký a mäkký a do vzduchu stráca veľa vody. V zime je zem často zamrznutá, takže korene nemôžu piť. Strom plný listov by vyschol. Ťažký sneh na všetkých tých listoch by mu tiež mohol polámať konáre.\n\nPreto sa strom pripraví. Najprv si z listov vezme späť užitočné látky a uloží ich na budúci rok do konárov a koreňov. Vtedy listy menia farbu. Potom tam, kde sa stopka listu spája s vetvičkou, narastie tenká stena. List sa oddelí a spadne pri najmenšom vetríku a malá rana je už zavretá.\n\nAk sa dobre pozrieš na holú vetvičku, uvidíš malé púčiky. Sú v nich už poskladané listy na budúci rok a čakajú na jar. Borovicové ihlice sú úzke a pokryté vrstvičkou vosku, takže takmer nestrácajú vodu a môžu zostať na strome celú zimu.",
+      "syllable_body": "Veľ|ký strom ka|ždú je|seň zho|dí ti|sí|ce li|stov. Nie je to ško|da? Pre|čo si ich ne|ne|chá, a|ko si bo|ro|vi|ca ne|chá svo|je i|hli|čie?\n\nList je ten|ký a mäk|ký a do vzdu|chu strá|ca ve|ľa vo|dy. V zi|me je zem ča|sto za|mr|znu|tá, tak|že ko|re|ne ne|mô|žu piť. Strom pl|ný li|stov by vy|schol. Ťaž|ký sneh na všet|kých tých li|stoch by mu tiež mo|hol po|lá|mať ko|ná|re.\n\nPre|to sa strom pri|pra|ví. Naj|prv si z li|stov ve|zme späť u|ži|toč|né lát|ky a u|lo|ží ich na bu|dú|ci rok do ko|ná|rov a ko|re|ňov. Vte|dy li|sty me|nia far|bu. Po|tom tam, kde sa stop|ka li|stu spá|ja s ve|tvič|kou, na|ra|stie ten|ká ste|na. List sa od|de|lí a spa|dne pri naj|men|šom ve|trí|ku a ma|lá ra|na je už za|vre|tá.\n\nAk sa do|bre po|zrieš na ho|lú ve|tvič|ku, u|vi|díš ma|lé pú|či|ky. Sú v nich už po|skla|da|né li|sty na bu|dú|ci rok a ča|ka|jú na jar. Bo|ro|vi|co|vé i|hli|ce sú úz|ke a po|kry|té vr|stvič|kou vo|sku, tak|že tak|mer ne|strá|ca|jú vo|du a mô|žu zo|stať na stro|me ce|lú zi|mu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_skaci_losos_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Skákajúci losos",
+      "body": "Veľký losos pláva proti prúdu rieky. Voda sa valí dolu cez skaly. Losos sa nevzdáva. Vyskočí vysoko z vody a ponad vodopád. Vracia sa domov, do potoka, kde sa narodil.",
+      "syllable_body": "Veľ|ký lo|sos plá|va pro|ti prú|du rie|ky. Vo|da sa va|lí do|lu cez ska|ly. Lo|sos sa ne|vzdá|va. Vy|sko|čí vy|so|ko z vo|dy a po|nad vo|do|pád. Vra|cia sa do|mov, do po|to|ka, kde sa na|ro|dil.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_den_noc_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Deň a noc",
+      "body": "Zem sa točí ako lopta. Jedna strana je otočená k Slnku a tam je deň. Druhá strana je tmavá a tam je noc. Keď sa Zem otočí, z noci je znova deň.",
+      "syllable_body": "Zem sa to|čí a|ko lo|pta. Je|dna stra|na je o|to|če|ná k Sln|ku a tam je deň. Dru|há stra|na je tma|vá a tam je noc. Keď sa Zem o|to|čí, z no|ci je zno|va deň.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_polarna_ziara_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Svetlá na oblohe",
+      "body": "Ďaleko na severe sú zimné noci dlhé a tmavé. Niekedy však obloha začne žiariť. Zelené a fialové pásy svetla sa vlnia a tancujú nad snehom. To je polárna žiara. Drobné čiastočky zo Slnka letia k Zemi a vzduch vysoko nad nami sa rozžiari. Polárna líška sedí na skale a pozerá na oblohu.",
+      "syllable_body": "Ďa|le|ko na se|ve|re sú zi|mné no|ci dl|hé a tma|vé. Nie|ke|dy však o|blo|ha zač|ne žia|riť. Ze|le|né a fia|lo|vé pá|sy sve|tla sa vl|nia a tan|cu|jú nad sne|hom. To je po|lár|na žia|ra. Drob|né čia|stoč|ky zo Sln|ka le|tia k Ze|mi a vzduch vy|so|ko nad na|mi sa roz|žia|ri. Po|lár|na lí|ška se|dí na ska|le a po|ze|rá na o|blo|hu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_papierovy_most_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Most z papiera",
+      "body": "Udrží list papiera mince? Polož dve knihy kúsok od seba a cez medzeru polož hladký list papiera. Daj naň jednu mincu. Papier sa prehne a minca spadne! Teraz papier prekladaj sem a tam do cikcaku, ako vejár. Znova ho polož cez medzeru. Tentoraz udrží celú kôpku mincí. Vďaka záhybom je papier pevný a silný.",
+      "syllable_body": "U|dr|ží list pa|pie|ra min|ce? Po|lož dve kni|hy kú|sok od se|ba a cez me|dze|ru po|lož hlad|ký list pa|pie|ra. Daj naň je|dnu min|cu. Pa|pier sa pre|hne a min|ca spa|dne! Te|raz pa|pier pre|kla|daj sem a tam do cik|ca|ku, a|ko ve|jár. Zno|va ho po|lož cez me|dze|ru. Ten|to|raz u|dr|ží ce|lú kôp|ku min|cí. Vďa|ka zá|hy|bom je pa|pier pe|vný a sil|ný.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_od_snehu_k_rieke_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "Od snehu k rieke",
+      "body": "V zime vysoko v horách neprší, ale sneží. Na vrcholoch sa nahromadia hrubé vrstvy snehu a voda tam zostáva zamrznutá celé mesiace.\n\nNa jar slnko zosilnie a sneh sa začne topiť. Po svahoch stekajú drobné pramienky vody. Spájajú sa do potôčikov, potôčiky do riek a rieky sú stále širšie. Voda padá cez vodopády a vinie sa údoliami, až kým nedorazí k moru.\n\nPreto má veľa riek najviac vody na jar a začiatkom leta. Sneh v horách je ako obrovská nádrž na vodu, ktorá sa pomaly vyprázdňuje, keď sa oteplí.",
+      "syllable_body": "V zi|me vy|so|ko v ho|rách ne|pr|ší, a|le sne|ží. Na vr|cho|loch sa na|hro|ma|dia hru|bé vr|stvy sne|hu a vo|da tam zo|stá|va za|mr|znu|tá ce|lé me|sia|ce.\n\nNa jar sln|ko zo|sil|nie a sneh sa zač|ne to|piť. Po sva|hoch ste|ka|jú drob|né pra|mien|ky vo|dy. Spá|ja|jú sa do po|tô|či|kov, po|tô|či|ky do riek a rie|ky sú stá|le šir|šie. Vo|da pa|dá cez vo|do|pá|dy a vi|nie sa ú|do|lia|mi, až kým ne|do|ra|zí k mo|ru.\n\nPre|to má ve|ľa riek naj|viac vo|dy na jar a za|čiat|kom le|ta. Sneh v ho|rách je a|ko o|brov|ská ná|drž na vo|du, kto|rá sa po|ma|ly vy|práz|dňu|je, keď sa o|te|plí.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_mesiac_meni_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "Mesiac sa mení",
+      "body": "Ema a Adam sedia so psom na kopci a pozerajú na Mesiac. Minulý týždeň bol úzky kosáčik. Dnes večer je okrúhly a jasný.\n\nMesiac v skutočnosti nemení svoj tvar. Dokonca ani sám nesvieti. Žiari preto, lebo ho osvetľuje Slnko, tak ako baterka posvieti na loptu. Mesiac obieha okolo Zeme a počas cesty vidíme väčšiu alebo menšiu časť jeho osvetlenej strany. Keď ju vidíme celú, je spln. Keď z nej nevidíme nič, je nov. Celá cesta trvá asi mesiac.\n\nKedysi dávno sa na ten istý Mesiac pozerali dinosaury.",
+      "syllable_body": "E|ma a A|dam se|dia so psom na kop|ci a po|ze|ra|jú na Me|siac. Mi|nu|lý tý|ždeň bol úz|ky ko|sá|čik. Dnes ve|čer je o|krú|hly a ja|sný.\n\nMe|siac v sku|toč|no|sti ne|me|ní svoj tvar. Do|kon|ca a|ni sám ne|svie|ti. Žia|ri pre|to, le|bo ho o|svet|ľu|je Sln|ko, tak a|ko ba|ter|ka po|svie|ti na lo|ptu. Me|siac o|bie|ha o|ko|lo Ze|me a po|čas ce|sty vi|dí|me väč|šiu a|le|bo men|šiu časť je|ho o|sve|tle|nej stra|ny. Keď ju vi|dí|me ce|lú, je spln. Keď z nej ne|vi|dí|me nič, je nov. Ce|lá ce|sta tr|vá a|si me|siac.\n\nKe|dy|si dá|vno sa na ten i|stý Me|siac po|ze|ra|li di|no|sau|ry.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_kolobeh_doma_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Kolobeh vody doma",
+      "body": "Aby si videl kolobeh vody, nemusíš ísť k moru. Môžeš ho pozorovať aj doma!\n\nPo prehánke je na chodníku mláka. Keď vyjde slnko, mláka je stále menšia a do večera zmizne. Voda sa však nestratila. Zmenila sa na neviditeľnú paru a vystúpila do vzduchu, presne ako voda z mora.\n\nTeraz vyber z chladničky pohár veľmi studenej vody a nechaj ho na stole. Po niekoľkých minútach je pohár zvonka pokrytý drobnými kvapkami. Tie nie sú zvnútra pohára! Vo vzduchu je vždy trochu vodnej pary. Keď sa dotkne studeného pohára, ochladí sa a znova sa z nej stanú kvapky vody. Vysoko na oblohe sa deje to isté, keď vznikajú oblaky.\n\nVoda z mláky teda možno čoskoro bude súčasťou oblaku, potom dažďa a potom rieky.",
+      "syllable_body": "A|by si vi|del ko|lo|beh vo|dy, ne|mu|síš ísť k mo|ru. Mô|žeš ho po|zo|ro|vať aj do|ma!\n\nPo pre|hán|ke je na cho|dní|ku mlá|ka. Keď vyj|de sln|ko, mlá|ka je stá|le men|šia a do ve|če|ra zmi|zne. Vo|da sa však ne|stra|ti|la. Zme|ni|la sa na ne|vi|di|teľ|nú pa|ru a vy|stú|pi|la do vzdu|chu, pre|sne a|ko vo|da z mo|ra.\n\nTe|raz vy|ber z chla|dnič|ky po|hár veľ|mi stu|de|nej vo|dy a ne|chaj ho na sto|le. Po nie|koľ|kých mi|nú|tach je po|hár zvon|ka po|kry|tý drob|ný|mi kvap|ka|mi. Tie nie sú zvnú|tra po|há|ra! Vo vzdu|chu je vždy tro|chu vo|dnej pa|ry. Keď sa dot|kne stu|de|né|ho po|há|ra, o|chla|dí sa a zno|va sa z nej sta|nú kvap|ky vo|dy. Vy|so|ko na o|blo|he sa de|je to i|sté, keď vzni|ka|jú o|bla|ky.\n\nVo|da z mlá|ky te|da mo|žno čo|sko|ro bu|de sú|čas|ťou o|bla|ku, po|tom daž|ďa a po|tom rie|ky.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_tvoje_srdce_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Tvoje usilovné srdce",
+      "body": "Polož si ruku na ľavú stranu hrudníka a buď úplne potichu. Cítiš jemné búch, búch? To je tvoje srdce.\n\nSrdce je silný sval, veľký asi ako tvoja päsť. Funguje ako pumpa. Každým úderom tlačí krv dlhými tenkými trubičkami po celom tele, od temena hlavy až po končeky prstov na nohách. Krv nesie kyslík z pľúc a živiny z jedla do každej časti tela a svaly potrebujú na prácu oboje.\n\nTvoje srdce udrie asi stotisíckrát za deň, aj keď tvrdo spíš. Keď bežíš alebo sa hráš, svaly potrebujú viac kyslíka, a tak srdce bije rýchlejšie. Po pretekoch cítiš, ako ti búši! Srdcu pomôžeš zostať silné, keď sa veľa hýbeš a ješ ovocie a zeleninu.",
+      "syllable_body": "Po|lož si ru|ku na ľa|vú stra|nu hru|dní|ka a buď ú|pl|ne po|ti|chu. Cí|tiš je|mné búch, búch? To je tvo|je srd|ce.\n\nSrd|ce je sil|ný sval, veľ|ký a|si a|ko tvo|ja päsť. Fun|gu|je a|ko pum|pa. Ka|ždým ú|de|rom tla|čí krv dl|hý|mi ten|ký|mi tru|bič|ka|mi po ce|lom te|le, od te|me|na hla|vy až po kon|če|ky pr|stov na no|hách. Krv ne|sie ky|slík z pľúc a ži|vi|ny z je|dla do ka|ždej ča|sti te|la a sva|ly po|tre|bu|jú na prá|cu o|bo|je.\n\nTvo|je srd|ce u|drie a|si sto|ti|síc|krát za deň, aj keď tvr|do spíš. Keď be|žíš a|le|bo sa hráš, sva|ly po|tre|bu|jú viac ky|slí|ka, a tak srd|ce bi|je rý|chlej|šie. Po pre|te|koch cí|tiš, a|ko ti bú|ši! Srd|cu po|mô|žeš zo|stať sil|né, keď sa ve|ľa hý|beš a ješ o|vo|cie a ze|le|ni|nu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_preco_je_obloha_modra_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Prečo je obloha modrá?",
+      "body": "Za slnečného dňa leží Adam v tráve a pozerá hore. Obloha je žiarivo modrá. Večer, keď slnko zapadá nad jazerom, sa obloha sfarbí do oranžova, ružova a červena. Ako môže mať tá istá obloha také rôzne farby?\n\nSlnečné svetlo vyzerá biele, ale v skutočnosti je to zmes všetkých farieb dúhy. Keď prichádza k Zemi, musí prejsť vzduchom. Vzduch sa skladá z drobných čiastočiek, ktoré sú príliš malé, aby sme ich videli. Odrážajú svetlo na všetky strany, ale nie všetky farby rovnako. Modré svetlo odrážajú oveľa viac ako červené alebo oranžové. Preto sa modré svetlo rozptýli po celej oblohe a prichádza do našich očí zo všetkých strán. A tak vyzerá celá obloha modrá.\n\nVečer je slnko nízko. Jeho svetlo musí k nám prejsť oveľa dlhšiu cestu vzduchom. Po ceste sa väčšina modrého svetla odrazí nabok. Zostane len oranžové a červené svetlo, ktoré oblohu zafarbí teplými farbami. Na Mesiaci nie je vôbec vzduch, a tak je tam obloha čierna aj cez deň.",
+      "syllable_body": "Za sl|neč|né|ho dňa le|ží A|dam v trá|ve a po|ze|rá ho|re. O|blo|ha je žia|ri|vo mo|drá. Ve|čer, keď sln|ko za|pa|dá nad ja|ze|rom, sa o|blo|ha sfar|bí do o|ran|žo|va, ru|žo|va a čer|ve|na. A|ko mô|že mať tá i|stá o|blo|ha ta|ké rô|zne far|by?\n\nSl|neč|né sve|tlo vy|ze|rá bie|le, a|le v sku|toč|no|sti je to zmes všet|kých fa|rieb dú|hy. Keď pri|chá|dza k Ze|mi, mu|sí prejsť vzdu|chom. Vzduch sa skla|dá z drob|ných čia|sto|čiek, kto|ré sú prí|liš ma|lé, a|by sme ich vi|de|li. O|drá|ža|jú sve|tlo na všet|ky stra|ny, a|le nie všet|ky far|by ro|vna|ko. Mo|dré sve|tlo o|drá|ža|jú o|ve|ľa viac a|ko čer|ve|né a|le|bo o|ran|žo|vé. Pre|to sa mo|dré sve|tlo roz|ptý|li po ce|lej o|blo|he a pri|chá|dza do na|šich o|čí zo všet|kých strán. A tak vy|ze|rá ce|lá o|blo|ha mo|drá.\n\nVe|čer je sln|ko níz|ko. Je|ho sve|tlo mu|sí k nám prejsť o|ve|ľa dlh|šiu ce|stu vzdu|chom. Po ce|ste sa väč|ši|na mo|dré|ho sve|tla o|dra|zí na|bok. Zo|sta|ne len o|ran|žo|vé a čer|ve|né sve|tlo, kto|ré o|blo|hu za|far|bí te|plý|mi far|ba|mi. Na Me|sia|ci nie je vô|bec vzduch, a tak je tam o|blo|ha čier|na aj cez deň.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_vzacna_voda_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Vzácna voda",
+      "body": "Z vesmíru vyzerá Zem modrá, lebo ju z väčšej časti pokrýva voda. Prečo teda ľudia hovoria, že vodou nesmieme plytvať?\n\nPredstav si, že všetka voda na Zemi by sa zmestila do sto vedier. Deväťdesiatsedem z nich by bolo plných slanej morskej vody. Nemôžeme ju piť a ani rastliny na súši ju nemôžu využiť. Ďalšie dve vedrá by boli zamrznuté v ľade na severnom a južnom póle a v ľadovcoch vysoko v horách. Pre všetkých ľudí, zvieratá a rastliny na súši by zostalo menej ako jedno vedro. Je to sladká voda v riekach, jazerách a hlboko pod zemou.\n\nNašťastie nám kolobeh vody stále znova vyrába sladkú vodu. Keď slnko zohreje more, do vzduchu vystúpi iba voda. Soľ zostane v mori. Preto sú oblaky zo sladkej vody, a takisto aj dážď a sneh, ktoré z nich padajú. Tie znova a znova naplnia naše rieky a jazerá.\n\nDážď však nepadá všade rovnako a niekde ho je veľmi málo. Preto je dobré zatvoriť kohútik, keď si umývaš zuby.",
+      "syllable_body": "Z ve|smí|ru vy|ze|rá Zem mo|drá, le|bo ju z väč|šej ča|sti po|krý|va vo|da. Pre|čo te|da ľu|dia ho|vo|ria, že vo|dou ne|smie|me ply|tvať?\n\nPred|stav si, že všet|ka vo|da na Ze|mi by sa zme|sti|la do sto ve|dier. De|väť|de|siat|se|dem z nich by bo|lo pl|ných sla|nej mor|skej vo|dy. Ne|mô|že|me ju piť a a|ni ra|stli|ny na sú|ši ju ne|mô|žu vy|u|žiť. Ďal|šie dve ve|drá by bo|li za|mr|znu|té v ľa|de na se|ver|nom a ju|žnom pó|le a v ľa|dov|coch vy|so|ko v ho|rách. Pre všet|kých ľu|dí, zvie|ra|tá a ra|stli|ny na sú|ši by zo|sta|lo me|nej a|ko je|dno ve|dro. Je to slad|ká vo|da v rie|kach, ja|ze|rách a hl|bo|ko pod ze|mou.\n\nNa|šťa|stie nám ko|lo|beh vo|dy stá|le zno|va vy|rá|ba slad|kú vo|du. Keď sln|ko zo|hre|je mo|re, do vzdu|chu vy|stú|pi i|ba vo|da. Soľ zo|sta|ne v mo|ri. Pre|to sú o|bla|ky zo slad|kej vo|dy, a ta|ki|sto aj dážď a sneh, kto|ré z nich pa|da|jú. Tie zno|va a zno|va na|pl|nia na|še rie|ky a ja|ze|rá.\n\nDážď však ne|pa|dá vša|de ro|vna|ko a nie|kde ho je veľ|mi má|lo. Pre|to je do|bré za|tvo|riť ko|hú|tik, keď si u|mý|vaš zu|by.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_z_vajicka_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Z vajíčka",
+      "body": "Ema je u babky na gazdovstve. V slame leží vajíčko. Ťuk, ťuk, škrupinka praskne. Von vykukne malé žlté kuriatko. Ema aj babka sa usmievajú.",
+      "syllable_body": "E|ma je u bab|ky na gaz|dov|stve. V sla|me le|ží va|jíč|ko. Ťuk, ťuk, škru|pin|ka pras|kne. Von vy|ku|kne ma|lé žl|té ku|riat|ko. E|ma aj bab|ka sa u|smie|va|jú.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_velka_repa_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "O veľkej repe",
+      "body": "Dedko má obrovskú repu. Ťahá a ťahá, ale repa nejde von. Babka ťahá dedka. Ema ťahá babku. Pomáhajú aj pes a mačka. Hop, repa je vonku a všetci sa smejú!",
+      "syllable_body": "Ded|ko má o|brov|skú re|pu. Ťa|há a ťa|há, a|le re|pa nej|de von. Bab|ka ťa|há ded|ka. E|ma ťa|há bab|ku. Po|má|ha|jú aj pes a mač|ka. Hop, re|pa je von|ku a všet|ci sa sme|jú!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_v_teple_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "V teple",
+      "body": "Vonku stále prší. Doma je však teplo a útulne. Malé sivé mačiatko vypilo celú misku mlieka. Teraz leží na mäkkej modrej deke s obrázkami labiek. Ema ho veľmi jemne hladká po hlávke. Mačiatko zatvorí oči a priadie. Jeho nová myška na hranie musí počkať do zajtra.",
+      "syllable_body": "Von|ku stá|le pr|ší. Do|ma je však te|plo a ú|tul|ne. Ma|lé si|vé ma|čiat|ko vy|pi|lo ce|lú mi|sku mlie|ka. Te|raz le|ží na mäk|kej mo|drej de|ke s o|bráz|ka|mi la|biek. E|ma ho veľ|mi je|mne hlad|ká po hláv|ke. Ma|čiat|ko za|tvo|rí o|či a pria|die. Je|ho no|vá my|ška na hra|nie mu|sí poč|kať do zaj|tra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_svetluska_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Svetluška, ktorá sa bála tmy",
+      "body": "Svetluška Lucka sa bála tmy. Každý večer sa schovala pod veľký list. Jednej noci začula tichý hlások. „Stratil som sa,“ povedal malý chrobáčik. „Nevidím cestu domov.“ Lucka mu chcela pomôcť. Vyletela von a jej bruško sa rozsvietilo. Cesta bola jasná! Lucka odprevadila chrobáčika až k jeho okrúhlym dverám. Už sa tmy nebála.",
+      "syllable_body": "Sve|tlu|ška Luc|ka sa bá|la tmy. Ka|ždý ve|čer sa scho|va|la pod veľ|ký list. Je|dnej no|ci za|ču|la ti|chý hlá|sok. „Stra|til som sa,“ po|ve|dal ma|lý chro|bá|čik. „Ne|vi|dím ce|stu do|mov.“ Luc|ka mu chce|la po|môcť. Vy|le|te|la von a jej bru|ško sa roz|svie|ti|lo. Ce|sta bo|la ja|sná! Luc|ka od|pre|va|di|la chro|bá|či|ka až k je|ho o|krú|hlym dve|rám. Už sa tmy ne|bá|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_pod_lavickou_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Mačiatko pod lavičkou",
+      "body": "Ema sa v daždi vracala zo školy. Tesne pred domom začula tichučké mňau. Rozhliadla sa a pod drevenou lavičkou zbadala malé sivé mačiatko. Bolo celé premočené a triaslo sa od zimy.\n\n„Chudáčik,“ zašepkala Ema. Vyzliekla si teplý modrý sveter a zabalila doň mačiatko tak, že mu vykúkala iba hlávka. Mačiatko sa na ňu pozrelo veľkými zelenými očami. Nepokúšalo sa ujsť.\n\nEma ho opatrne vyniesla po schodoch k vchodovým dverám. „Mami!“ zavolala. „Pozri, koho som našla!“",
+      "syllable_body": "E|ma sa v da|ždi vra|ca|la zo ško|ly. Te|sne pred do|mom za|ču|la ti|chuč|ké mňau. Roz|hliad|la sa a pod dre|ve|nou la|vič|kou zba|da|la ma|lé si|vé ma|čiat|ko. Bo|lo ce|lé pre|mo|če|né a tria|slo sa od zi|my.\n\n„Chu|dá|čik,“ za|šep|ka|la E|ma. Vy|zlie|kla si te|plý mo|drý sve|ter a za|ba|li|la doň ma|čiat|ko tak, že mu vy|kú|ka|la i|ba hláv|ka. Ma|čiat|ko sa na ňu po|zre|lo veľ|ký|mi ze|le|ný|mi o|ča|mi. Ne|po|kú|ša|lo sa ujsť.\n\nE|ma ho o|pa|tr|ne vy|nie|sla po scho|doch k vcho|do|vým dve|rám. „Ma|mi!“ za|vo|la|la. „Po|zri, ko|ho som na|šla!“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_septajuca_musla_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Šepkajúca mušľa",
+      "body": "Ema našla na pláži veľkú pruhovanú mušľu. Ocko povedal: „Prilož si ju k uchu.“ Ema to urobila a začula tiché šumenie, ako vlny niekde ďaleko. „Mušľa si pamätá more!“ vykríkla.\n\nOcko sa usmial. „To je pekná myšlienka,“ povedal. „V skutočnosti však mušľa zachytáva zvuky okolo teba, vietor, vlny aj hlasy ľudí. Zvuky sa v nej odrážajú a vzniká to šumenie. Môžeš ho počuť dokonca aj v hrnčeku.“\n\nDoma si Ema priložila k uchu hrnček. Ocko mal pravdu. V noci si však mušľu aj tak dala pod vankúš, pre istotu, keby jej chcela prezradiť nejaké tajomstvo.",
+      "syllable_body": "E|ma na|šla na plá|ži veľ|kú pru|ho|va|nú mu|šľu. Oc|ko po|ve|dal: „Pri|lož si ju k u|chu.“ E|ma to u|ro|bi|la a za|ču|la ti|ché šu|me|nie, a|ko vl|ny nie|kde ďa|le|ko. „Mu|šľa si pa|mä|tá mo|re!“ vy|krí|kla.\n\nOc|ko sa u|smial. „To je pe|kná my|šlien|ka,“ po|ve|dal. „V sku|toč|no|sti však mu|šľa za|chy|tá|va zvu|ky o|ko|lo te|ba, vie|tor, vl|ny aj hla|sy ľu|dí. Zvu|ky sa v nej o|drá|ža|jú a vzni|ká to šu|me|nie. Mô|žeš ho po|čuť do|kon|ca aj v hrn|če|ku.“\n\nDo|ma si E|ma pri|lo|ži|la k u|chu hrn|ček. Oc|ko mal prav|du. V no|ci si však mu|šľu aj tak da|la pod van|kúš, pre i|sto|tu, ke|by jej chce|la pre|zra|diť ne|ja|ké ta|jom|stvo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nova_kamaratka_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Nová kamarátka",
+      "body": "Bol som malý, bol som sivý a bol som veľmi, veľmi mokrý. Celý deň pršalo a ja som sa skrýval pod lavičkou na ulici. Všetci sa ponáhľali okolo pod dáždnikmi. Nikto si ma nevšimol. Kožúšok som mal studený, bruško prázdne a nevedel som, kam ísť.\n\nVtom sa priamo predo mnou zastavili dve čierne čižmy. Dievčina v žltom pršiplášti si čupla a pozrela pod lavičku. „Ahoj, maličký,“ povedala nežne. Chcel som utiecť, ale jej hlas bol taký milý, že som zostal. Pomaly natiahla ruky a zdvihla ma. Pršiplášť mala mokrý, ale vnútri bolo teplo a počul som, ako jej bije srdce.\n\nVolá sa Ema. V ten večer mi dala teplé mlieko a mäkkú deku v košíku. Teraz v ňom spím každú noc, a keď Ema príde zo školy, bežím jej v ústrety k dverám. Mám domov a mám kamarátku.",
+      "syllable_body": "Bol som ma|lý, bol som si|vý a bol som veľ|mi, veľ|mi mo|krý. Ce|lý deň pr|ša|lo a ja som sa skrý|val pod la|vič|kou na u|li|ci. Všet|ci sa po|ná|hľa|li o|ko|lo pod dáž|dnik|mi. Ni|kto si ma ne|vši|mol. Ko|žú|šok som mal stu|de|ný, bru|ško práz|dne a ne|ve|del som, kam ísť.\n\nVtom sa pria|mo pre|do mnou za|sta|vi|li dve čier|ne či|žmy. Die|vči|na v žl|tom pr|ši|plá|šti si ču|pla a po|zre|la pod la|vič|ku. „A|hoj, ma|lič|ký,“ po|ve|da|la ne|žne. Chcel som u|tiecť, a|le jej hlas bol ta|ký mi|lý, že som zo|stal. Po|ma|ly na|tia|hla ru|ky a zdvi|hla ma. Pr|ši|plášť ma|la mo|krý, a|le vnú|tri bo|lo te|plo a po|čul som, a|ko jej bi|je srd|ce.\n\nVo|lá sa E|ma. V ten ve|čer mi da|la te|plé mlie|ko a mäk|kú de|ku v ko|ší|ku. Te|raz v ňom spím ka|ždú noc, a keď E|ma prí|de zo ško|ly, be|žím jej v ú|stre|ty k dve|rám. Mám do|mov a mám ka|ma|rát|ku.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_lampionovy_sprievod_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Lampiónový sprievod",
+      "body": "Jedného chladného jesenného večera sa celá škola vybrala na lampiónový sprievod popri rieke. Ema niesla sklený pohár ozdobený papierovými hviezdičkami. Jej malý braček Adam mal okrúhly lampión s modrým mesiacom. Vnútri svietili malé svetielka a suché lístie šuchotalo pod nohami.\n\nV polovici cesty k starému mostu Adamov lampión zrazu zhasol. Zatriasol ním, ale svetlo sa už nerozsvietilo. Adamovi sa začala triasť brada. „Teraz nemám lampión,“ povedal potichu.\n\nEma sa na chvíľu zamyslela. Potom mu podala svoj pohár s hviezdičkami. „Ponesieme môj spolu,“ povedala. Adam položil ruku na paličku vedľa jej ruky a kráčali ďalej bok po boku.\n\nKeď prišli k mostu, všetci sa zastavili a spievali. Adam sa pozrel hore a užasol. Nad kostolnou vežou visel veľký, okrúhly, zlatý mesiac. „Pozri, Ema!“ zašepkal. „To je najväčší lampión zo všetkých!“",
+      "syllable_body": "Je|dné|ho chla|dné|ho je|sen|né|ho ve|če|ra sa ce|lá ško|la vy|bra|la na lam|pi|ó|no|vý sprie|vod po|pri rie|ke. E|ma nie|sla skle|ný po|hár o|zdo|be|ný pa|pie|ro|vý|mi hvie|zdič|ka|mi. Jej ma|lý bra|ček A|dam mal o|krú|hly lam|pi|ón s mo|drým me|sia|com. Vnú|tri svie|ti|li ma|lé sve|tiel|ka a su|ché lí|stie šu|cho|ta|lo pod no|ha|mi.\n\nV po|lo|vi|ci ce|sty k sta|ré|mu mo|stu A|da|mov lam|pi|ón zra|zu zha|sol. Za|tria|sol ním, a|le sve|tlo sa už ne|roz|svie|ti|lo. A|da|mo|vi sa za|ča|la triasť bra|da. „Te|raz ne|mám lam|pi|ón,“ po|ve|dal po|ti|chu.\n\nE|ma sa na chví|ľu za|my|sle|la. Po|tom mu po|da|la svoj po|hár s hvie|zdič|ka|mi. „Po|ne|sie|me môj spo|lu,“ po|ve|da|la. A|dam po|lo|žil ru|ku na pa|lič|ku ved|ľa jej ru|ky a krá|ča|li ďa|lej bok po bo|ku.\n\nKeď pri|šli k mo|stu, všet|ci sa za|sta|vi|li a spie|va|li. A|dam sa po|zrel ho|re a u|ža|sol. Nad ko|stol|nou ve|žou vi|sel veľ|ký, o|krú|hly, zla|tý me|siac. „Po|zri, E|ma!“ za|šep|kal. „To je naj|väč|ší lam|pi|ón zo všet|kých!“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_leto_u_babky_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Leto u babky",
+      "body": "Kuriatko, ktoré sa vyliahlo v stodole, čoskoro dostalo meno. Ema ho nazvala Slniečko, lebo bolo žlté ako slnko. Už od prvého dňa si Slniečko myslelo, že Ema je jeho mama. Kamkoľvek Ema išla, Slniečko bežalo za ňou na svojich drobných nôžkach a hlasno pípalo.\n\nNasledovalo ju cez dvor, popri hrdom kohútovi na plote a bielych kačkách pri rybníku. Išlo za ňou dokonca aj na lúku, kde sa naň kravy začudovane pozerali zhora. Keď si Ema sadla na schod a jedla chlieb, Slniečko sa vyšplhalo na jej topánku a zaspalo.\n\nBabka sa zasmiala. „Kuriatka chodia za prvým zvieraťom, ktoré uvidia,“ vysvetlila. „Pre Slniečko si to bola ty.“\n\nLetné týždne ubehli ako voda. Slniečko podrástlo a jeho mäkké žlté páperie sa pomaly zmenilo na biele perie. Posledný deň mala Ema oči plné sĺz. „Slniečku tu bude dobre s ostatnými sliepkami,“ povedala babka nežne. „A budúce leto ťa už bude čakať.“",
+      "syllable_body": "Ku|riat|ko, kto|ré sa vy|lia|hlo v sto|do|le, čo|sko|ro do|sta|lo me|no. E|ma ho na|zva|la Sl|nieč|ko, le|bo bo|lo žl|té a|ko sln|ko. Už od pr|vé|ho dňa si Sl|nieč|ko my|sle|lo, že E|ma je je|ho ma|ma. Kam|koľ|vek E|ma i|šla, Sl|nieč|ko be|ža|lo za ňou na svo|jich drob|ných nôž|kach a hla|sno pí|pa|lo.\n\nNa|sle|do|va|lo ju cez dvor, po|pri hr|dom ko|hú|to|vi na plo|te a bie|lych kač|kách pri ryb|ní|ku. I|šlo za ňou do|kon|ca aj na lú|ku, kde sa naň kra|vy za|ču|do|va|ne po|ze|ra|li zho|ra. Keď si E|ma sa|dla na schod a je|dla chlieb, Sl|nieč|ko sa vy|špl|ha|lo na jej to|pán|ku a za|spa|lo.\n\nBab|ka sa za|smia|la. „Ku|riat|ka cho|dia za pr|vým zvie|ra|ťom, kto|ré u|vi|dia,“ vy|sve|tli|la. „Pre Sl|nieč|ko si to bo|la ty.“\n\nLet|né týž|dne u|be|hli a|ko vo|da. Sl|nieč|ko po|drá|stlo a je|ho mäk|ké žl|té pá|pe|rie sa po|ma|ly zme|ni|lo na bie|le pe|rie. Po|sle|dný deň ma|la E|ma o|či pl|né sĺz. „Sl|nieč|ku tu bu|de do|bre s o|stat|ný|mi sliep|ka|mi,“ po|ve|da|la bab|ka ne|žne. „A bu|dú|ce le|to ťa už bu|de ča|kať.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_pocital_hviezdy_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Chlapec, ktorý počítal hviezdy",
+      "body": "Posledný večer prázdnin vyšiel dedko s Adamom po rebríku na strechu starej stodoly. Aj pes šiel s nimi a stočil sa vedľa nich na teplých drevených šindľoch. Dolu v dedine zhasínali svetlá jedno za druhým a ovce na pasienku stíchli.\n\nPotom sa Adam pozrel hore. Ešte nikdy nevidel toľko hviezd! V meste ich bolo len zopár, ale tu bola obloha nimi posiata. „Všetky ich spočítam,“ povedal. „Jedna, dva, tri…“ Keď sa dostal k číslu sto dvanásť, pomýlil sa.\n\nDedko sa zasmial. „Za takej jasnej noci, ďaleko od mestských svetiel, môžeš vidieť zopár tisíc hviezd,“ povedal. „Ale oveľa viac je ich tak ďaleko, že ich naše oči nevidia. Ten bledý, hmlistý pás je Mliečna cesta. Je v nej viac hviezd, ako by ich ktokoľvek dokázal spočítať.“\n\nZrazu sa po oblohe mihla jasná čiara. „Padajúca hviezda!“ vykríkol Adam. „Niečo si zaželaj,“ zašepkal dedko. Adam zavrel oči a zaželal si, aby sa na budúce leto vrátili.",
+      "syllable_body": "Po|sle|dný ve|čer práz|dnin vy|šiel ded|ko s A|da|mom po re|brí|ku na stre|chu sta|rej sto|do|ly. Aj pes šiel s ni|mi a sto|čil sa ved|ľa nich na te|plých dre|ve|ných šind|ľoch. Do|lu v de|di|ne zha|sí|na|li sve|tlá je|dno za dru|hým a ov|ce na pa|sien|ku stí|chli.\n\nPo|tom sa A|dam po|zrel ho|re. E|šte ni|kdy ne|vi|del toľ|ko hviezd! V me|ste ich bo|lo len zo|pár, a|le tu bo|la o|blo|ha ni|mi po|sia|ta. „Všet|ky ich spo|čí|tam,“ po|ve|dal. „Je|dna, dva, tri…“ Keď sa do|stal k čí|slu sto dva|násť, po|mý|lil sa.\n\nDed|ko sa za|smial. „Za ta|kej ja|snej no|ci, ďa|le|ko od mest|ských sve|tiel, mô|žeš vi|dieť zo|pár ti|síc hviezd,“ po|ve|dal. „A|le o|ve|ľa viac je ich tak ďa|le|ko, že ich na|še o|či ne|vi|dia. Ten ble|dý, hmli|stý pás je Mlieč|na ce|sta. Je v nej viac hviezd, a|ko by ich kto|koľ|vek do|ká|zal spo|čí|tať.“\n\nZra|zu sa po o|blo|he mi|hla ja|sná čia|ra. „Pa|da|jú|ca hvie|zda!“ vy|krí|kol A|dam. „Nie|čo si za|že|laj,“ za|šep|kal ded|ko. A|dam za|vrel o|či a za|že|lal si, a|by sa na bu|dú|ce le|to vrá|ti|li.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_maly_oblacik_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Malý obláčik",
+      "body": "Ema má malý obláčik. Je mäkký a biely a vie sa usmievať. Margarétky na kopci sú smädné. Ema drží obláčik nad nimi. Kvap, kvap, na kvety prší. Teraz sú margarétky veselé.",
+      "syllable_body": "E|ma má ma|lý o|blá|čik. Je mäk|ký a bie|ly a vie sa u|smie|vať. Mar|ga|rét|ky na kop|ci sú smä|dné. E|ma dr|ží o|blá|čik nad ni|mi. Kvap, kvap, na kve|ty pr|ší. Te|raz sú mar|ga|rét|ky ve|se|lé.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nocne_pecenie_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Nočné pečenie",
+      "body": "Zajtra má mama narodeniny. Keď je vonku tma, Ema a babka pečú prekvapenie. Vo veľkej mise zamiesia múku, mlieko, maslo a droždie. Potom cesto rozvaľkajú a tvarujú malé rožky. Cesto odpočíva pod utierkou a do okna svieti mesiac. Ráno mamu zobudí vôňa teplých rožkov.",
+      "syllable_body": "Zaj|tra má ma|ma na|ro|de|ni|ny. Keď je von|ku tma, E|ma a bab|ka pe|čú pre|kva|pe|nie. Vo veľ|kej mi|se za|mie|sia mú|ku, mlie|ko, ma|slo a dro|ždie. Po|tom ce|sto ro|zvaľ|ka|jú a tva|ru|jú ma|lé rož|ky. Ce|sto od|po|čí|va pod u|tier|kou a do o|kna svie|ti me|siac. Rá|no ma|mu zo|bu|dí vô|ňa te|plých rož|kov.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_luc_v_pohari_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Slnečný lúč v pohári",
+      "body": "Ema postaví pohár vody na slnečný parapet. Pozri, na stene sa objaví jasná okrúhla škvrna svetla! Ako je to možné? Keď slnečné svetlo prechádza zakriveným sklom a vodou, láme sa. Zlomené svetlo sa zhromaždí do jednej malej, jasnej škvrny. Keď Ema pohár posunie, posunie sa aj škvrna. Lupa funguje rovnako.",
+      "syllable_body": "E|ma po|sta|ví po|hár vo|dy na sl|neč|ný pa|ra|pet. Po|zri, na ste|ne sa ob|ja|ví ja|sná o|krú|hla škvr|na sve|tla! A|ko je to mo|žné? Keď sl|neč|né sve|tlo pre|chá|dza za|kri|ve|ným sklom a vo|dou, lá|me sa. Zlo|me|né sve|tlo sa zhro|ma|ždí do je|dnej ma|lej, ja|snej škvr|ny. Keď E|ma po|hár po|su|nie, po|su|nie sa aj škvr|na. Lu|pa fun|gu|je ro|vna|ko.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_mechanicka_cervienka_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Mechanická červienka",
+      "body": "Na dedkovej povale našiel Adam v škatuli starú kovovú červienku. Mala červenú hruď, zlaté krídla a maličký kľúčik v chrbte. Keď však Adam otočil kľúčikom, nič sa nestalo.\n\n„Už päťdesiat rokov nezaspievala,“ povedal dedko. „Skúsime ju opraviť?“\n\nNa kuchynský stôl rozprestreli uterák. Adam otvoril dvierka na boku vtáčika. Vnútri boli desiatky drobných ozubených koliesok, ktoré do seba presne zapadali. Tenkým skrutkovačom Adam vyčistil prach a jedno ohnuté koliesko vrátil na svoje miesto.\n\nPotom znova otočil kľúčikom. Klik, klik, vrrr! Červienka zdvihla hlávku a začala spievať. A vonku za oknom jej odpovedala skutočná červienka.",
+      "syllable_body": "Na ded|ko|vej po|va|le na|šiel A|dam v ška|tu|li sta|rú ko|vo|vú čer|vien|ku. Ma|la čer|ve|nú hruď, zla|té krí|dla a ma|lič|ký kľú|čik v chrb|te. Keď však A|dam o|to|čil kľú|či|kom, nič sa ne|sta|lo.\n\n„Už päť|de|siat ro|kov ne|za|spie|va|la,“ po|ve|dal ded|ko. „Skú|si|me ju o|pra|viť?“\n\nNa ku|chyn|ský stôl roz|pre|stre|li u|te|rák. A|dam o|tvo|ril dvier|ka na bo|ku vtá|či|ka. Vnú|tri bo|li de|siat|ky drob|ných o|zu|be|ných ko|lie|sok, kto|ré do se|ba pre|sne za|pa|da|li. Ten|kým skrut|ko|va|čom A|dam vy|či|stil prach a je|dno o|hnu|té ko|lie|sko vrá|til na svo|je mie|sto.\n\nPo|tom zno|va o|to|čil kľú|či|kom. Klik, klik, vr|rr! Čer|vien|ka zdvi|hla hláv|ku a za|ča|la spie|vať. A von|ku za o|knom jej od|po|ve|da|la sku|toč|ná čer|vien|ka.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_posledny_lampion_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Posledný lampión",
+      "body": "V ten večer bola slávnosť lampiónov a Ema s Adamom vyrobili lampióny pre celú rodinu. Iba na jednom ešte chýbala zlatá hviezda.\n\nAdam natrel zadnú stranu hviezdy lepidlom a pritlačil ju na lampión. Len čo ju však pustil, hviezda skĺzla a spadla na stôl. Skúsili to znova. Plesk, zase odpadla.\n\n„Papier je príliš okrúhly,“ povedala Ema. Vystrihla tenký prúžok zlatého papiera a prilepila ho cez hviezdu ako náplasť. Tentoraz hviezda zostala na mieste.\n\nDo lampióna dali malé svetielko a cúvli o krok. Lampión svietil červeno, žlto, zeleno a modro a vpredu žiarila zlatá hviezda. Dolu pri rieke sa už pohybovali prvé lampióny.",
+      "syllable_body": "V ten ve|čer bo|la slá|vnosť lam|pi|ó|nov a E|ma s A|da|mom vy|ro|bi|li lam|pi|ó|ny pre ce|lú ro|di|nu. I|ba na je|dnom e|šte chý|ba|la zla|tá hvie|zda.\n\nA|dam na|trel za|dnú stra|nu hvie|zdy le|pi|dlom a pri|tla|čil ju na lam|pi|ón. Len čo ju však pu|stil, hvie|zda skĺ|zla a spa|dla na stôl. Skú|si|li to zno|va. Plesk, za|se od|pa|dla.\n\n„Pa|pier je prí|liš o|krú|hly,“ po|ve|da|la E|ma. Vy|stri|hla ten|ký prú|žok zla|té|ho pa|pie|ra a pri|le|pi|la ho cez hvie|zdu a|ko ná|plasť. Ten|to|raz hvie|zda zo|sta|la na mie|ste.\n\nDo lam|pi|ó|na da|li ma|lé sve|tiel|ko a cú|vli o krok. Lam|pi|ón svie|til čer|ve|no, žl|to, ze|le|no a mo|dro a vpre|du žia|ri|la zla|tá hvie|zda. Do|lu pri rie|ke sa už po|hy|bo|va|li pr|vé lam|pi|ó|ny.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_spolocna_zahrada_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Spoločná záhrada",
+      "body": "Za panelákmi bol kedysi prázdny pozemok plný buriny a starých odpadkov. Minulú jar sa susedia rozhodli, že ho zmenia. Spolu ho vyčistili, postavili drevené záhony a naplnili ich dobrou zeminou. Každá rodina dostala vlastný záhon, o ktorý sa mala starať.\n\nEma si vybrala paradajky a jej malý braček Adam šalát. Celé leto polievali rastliny, vytrhávali burinu a pozorovali, ako rastú. Babka Lena z prízemia im ukázala, ako priviazať paradajky ku kolíkom, aby sa neprevrátili. Dokonca aj Max, zlatý pes susedov, sa chodil pozerať, hoci nesmel kopať.\n\nDnes je deň zberu. Ocko nesie debničku mrkvy, Adam má plné náručie šalátu a Emin košík je plný červených paradajok a zelenej fazuľky. Babka Lena sa smeje. „Pozrite, čo všetko vyrastie, keď pracujeme spolu!“ Večer si všetci sadnú k jednému dlhému stolu a rozdelia si veľký šalát zo záhrady.",
+      "syllable_body": "Za pa|ne|lák|mi bol ke|dy|si práz|dny po|ze|mok pl|ný bu|ri|ny a sta|rých od|pad|kov. Mi|nu|lú jar sa su|se|dia ro|zho|dli, že ho zme|nia. Spo|lu ho vy|či|sti|li, po|sta|vi|li dre|ve|né zá|ho|ny a na|pl|ni|li ich do|brou ze|mi|nou. Ka|ždá ro|di|na do|sta|la vlast|ný zá|hon, o kto|rý sa ma|la sta|rať.\n\nE|ma si vy|bra|la pa|ra|daj|ky a jej ma|lý bra|ček A|dam ša|lát. Ce|lé le|to po|lie|va|li ra|stli|ny, vy|tr|há|va|li bu|ri|nu a po|zo|ro|va|li, a|ko ra|stú. Bab|ka Le|na z prí|ze|mia im u|ká|za|la, a|ko pri|via|zať pa|ra|daj|ky ku ko|lí|kom, a|by sa ne|pre|vrá|ti|li. Do|kon|ca aj Max, zla|tý pes su|se|dov, sa cho|dil po|ze|rať, ho|ci ne|smel ko|pať.\n\nDnes je deň zbe|ru. Oc|ko ne|sie deb|nič|ku mr|kvy, A|dam má pl|né ná|ru|čie ša|lá|tu a E|min ko|šík je pl|ný čer|ve|ných pa|ra|da|jok a ze|le|nej fa|zuľ|ky. Bab|ka Le|na sa sme|je. „Po|zri|te, čo všet|ko vy|ra|stie, keď pra|cu|je|me spo|lu!“ Ve|čer si všet|ci sa|dnú k je|dné|mu dl|hé|mu sto|lu a ro|zde|lia si veľ|ký ša|lát zo zá|hra|dy.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_stary_dom_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Starý dom",
+      "body": "Nový dom vôbec nebol nový. Mal viac ako sto rokov a už dlho v ňom nikto nebýval. Elektrina ešte nefungovala, a tak ocko zapálil starý lampáš a Ema ho držala za ruku, keď vošli dnu.\n\nDosky na podlahe vŕzgali. V svetle lampáša tancoval prach. V obývačke bol všetok nábytok schovaný pod bielymi plachtami. „Strašidlá!“ zachichotala sa Ema. Ocko so širokým gestom nadvihol plachtu. Pod ňou stálo veľké, mäkké kreslo so vzorom ruží.\n\nNa konci chodby boli úzke drevené dvere. Ema stlačila studenú mosadznú kľučku. Dvere sa otvorili s dlhým vŕzganím a za nimi bola malá izba s okrúhlym oknom. V kúte stálo niečo pod plachtou. Ema ju stiahla. Bol to starý drevený hojdací koník s červeným sedlom a dlhou bielou hrivou.\n\n„Ocko,“ povedala Ema, „myslím, že toto je moja izba.“",
+      "syllable_body": "No|vý dom vô|bec ne|bol no|vý. Mal viac a|ko sto ro|kov a už dl|ho v ňom ni|kto ne|bý|val. E|lek|tri|na e|šte ne|fun|go|va|la, a tak oc|ko za|pá|lil sta|rý lam|páš a E|ma ho dr|ža|la za ru|ku, keď vo|šli dnu.\n\nDo|sky na po|dla|he vŕz|ga|li. V sve|tle lam|pá|ša tan|co|val prach. V o|bý|vač|ke bol vše|tok ná|by|tok scho|va|ný pod bie|ly|mi plach|ta|mi. „Stra|ši|dlá!“ za|chi|cho|ta|la sa E|ma. Oc|ko so ši|ro|kým ge|stom na|dvi|hol plach|tu. Pod ňou stá|lo veľ|ké, mäk|ké kre|slo so vzo|rom ru|ží.\n\nNa kon|ci chod|by bo|li úz|ke dre|ve|né dve|re. E|ma stla|či|la stu|de|nú mo|sadz|nú kľuč|ku. Dve|re sa o|tvo|ri|li s dl|hým vŕz|ga|ním a za ni|mi bo|la ma|lá i|zba s o|krú|hlym o|knom. V kú|te stá|lo nie|čo pod plach|tou. E|ma ju stia|hla. Bol to sta|rý dre|ve|ný hoj|da|cí ko|ník s čer|ve|ným se|dlom a dl|hou bie|lou hri|vou.\n\n„Oc|ko,“ po|ve|da|la E|ma, „my|slím, že to|to je mo|ja i|zba.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_prve_rano_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Prvé ráno",
+      "body": "Prvé ráno v starom dome sa Ema zobudila skoro. Bola zima a v dome bolo veľké ticho. Vzala si svojho macka a išla hľadať ocka. Čupel pri veľkom kuchynskom okne a pozeral sa na holé stromy vonku.\n\nEma sa rozhliadla. Tapety sa odlupovali zo stien, podlaha bola ošúchaná a starý stôl sa zakýval, keď sa ho dotkla. „Ocko,“ zašepkala, „tento dom vyzerá smutne.“\n\nOcko ju objal. „Domy zosmutnejú, keď v nich dlho nikto nebýva,“ povedal. „Ale teraz tu bývame my. Vymaľujeme steny, opravíme stôl a pri dverách zasadíme kvety. Uvidíš.“\n\nPráve vtedy vyšlo slnko nad stromy. Jeho svetlo presvitlo cez pohár vody na parapete a na stene sa objavila malá zlatá škvrna. Chvela sa a trblietala ako drobná hviezdička.\n\n„Pozri!“ povedala Ema. „Dom na nás žmurká.“ Ocko sa zasmial. A stará kuchyňa sa po prvý raz zdala o trochu teplejšia.",
+      "syllable_body": "Pr|vé rá|no v sta|rom do|me sa E|ma zo|bu|di|la sko|ro. Bo|la zi|ma a v do|me bo|lo veľ|ké ti|cho. Vza|la si svoj|ho mac|ka a i|šla hľa|dať oc|ka. Ču|pel pri veľ|kom ku|chyn|skom o|kne a po|ze|ral sa na ho|lé stro|my von|ku.\n\nE|ma sa roz|hliad|la. Ta|pe|ty sa o|dlu|po|va|li zo stien, po|dla|ha bo|la o|šú|cha|ná a sta|rý stôl sa za|ký|val, keď sa ho dot|kla. „Oc|ko,“ za|šep|ka|la, „ten|to dom vy|ze|rá smut|ne.“\n\nOc|ko ju ob|jal. „Do|my zo|smut|ne|jú, keď v nich dl|ho ni|kto ne|bý|va,“ po|ve|dal. „A|le te|raz tu bý|va|me my. Vy|ma|ľu|je|me ste|ny, o|pra|ví|me stôl a pri dve|rách za|sa|dí|me kve|ty. U|vi|díš.“\n\nPrá|ve vte|dy vy|šlo sln|ko nad stro|my. Je|ho sve|tlo pre|svi|tlo cez po|hár vo|dy na pa|ra|pe|te a na ste|ne sa ob|ja|vi|la ma|lá zla|tá škvr|na. Chve|la sa a tr|blie|ta|la a|ko drob|ná hvie|zdič|ka.\n\n„Po|zri!“ po|ve|da|la E|ma. „Dom na nás žmur|ká.“ Oc|ko sa za|smial. A sta|rá ku|chy|ňa sa po pr|vý raz zda|la o tro|chu te|plej|šia.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

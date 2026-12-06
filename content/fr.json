@@ -1277,6 +1277,1672 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "stories_bateau_papier_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Le bateau en papier",
+      "body": "Il pleut. Chloé met son ciré jaune et ses bottes roses. Elle court vers une grande flaque. Elle pose un petit bateau en papier sur l'eau. Les gouttes tapent sur le bateau. Le bateau flotte. Chloé rit.",
+      "syllable_body": "Il pleut. Chlo|é met son ci|ré jau|ne et ses bot|tes ro|ses. El|le court vers u|ne gran|de fla|que. El|le po|se un pe|tit ba|teau en pa|pier sur l'eau. Les gout|tes ta|pent sur le ba|teau. Le ba|teau flot|te. Chlo|é rit.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cerf_volant_dragon_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Le cerf-volant dragon",
+      "body": "Chloé a un cerf-volant bleu. Il ressemble à un dragon. Aujourd'hui, le vent souffle fort. Le cerf-volant monte très haut. Puis il reste coincé dans un arbre ! Chloé court vers l'arbre. « Descends, petit dragon ! » crie-t-elle.",
+      "syllable_body": "Chlo|é a un cerf-vo|lant bleu. Il res|sem|ble à un dra|gon. Au|jourd'hui, le vent souf|fle fort. Le cerf-vo|lant mon|te très haut. Puis il res|te coin|cé dans un ar|bre ! Chlo|é court vers l'ar|bre. « Des|cends, pe|tit dra|gon ! » crie-t-el|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_chat_sac_a_dos_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Le chat et le sac à dos",
+      "body": "C'est l'heure de partir à l'école. Le sac à dos violet de Chloé attend près de la porte. Mais Pompon, le chat, a d'autres projets. Il frotte sa tête contre le sac et ronronne. Chloé s'accroupit et sourit. « Tu veux que je reste, hein ? » dit-elle. « Je rentre cet après-midi, Pompon. Après, on jouera. »",
+      "syllable_body": "C'est l'heu|re de par|tir à l'é|co|le. Le sac à dos vio|let de Chlo|é at|tend près de la por|te. Mais Pom|pon, le chat, a d'au|tres pro|jets. Il frot|te sa tê|te con|tre le sac et ron|ron|ne. Chlo|é s'ac|crou|pit et sou|rit. « Tu veux que je res|te, hein ? » dit-el|le. « Je ren|tre cet a|près-mi|di, Pom|pon. A|près, on joue|ra. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cerf_volant_sourit_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Un cerf-volant qui sourit",
+      "body": "Chloé a fabriqué un cerf-volant avec Papa. Il est bleu et il a un visage souriant. Sur sa queue, il y a de petits nœuds bleus. Maintenant, Chloé est dans le pré. Elle tient le cerf-volant bien haut et attend le vent. Le voilà ! Chloé lâche le cerf-volant, et il monte dans le ciel.",
+      "syllable_body": "Chlo|é a fa|bri|qué un cerf-vo|lant a|vec Pa|pa. Il est bleu et il a un vi|sa|ge sou|riant. Sur sa queue, il y a de pe|tits nœuds bleus. Main|te|nant, Chlo|é est dans le pré. El|le tient le cerf-vo|lant bien haut et at|tend le vent. Le voi|là ! Chlo|é lâ|che le cerf-vo|lant, et il mon|te dans le ciel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_mot_dans_livre_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Un mot dans le livre",
+      "body": "Chloé a lu trois fois le livre sur les planètes qu'elle a emprunté à la bibliothèque. Demain, elle doit le rapporter, et elle est un peu triste. Son chat dort déjà, mais Chloé est encore assise à son bureau, près de la fenêtre. La pleine lune brille au-dessus des maisons. Chloé prend un stylo et une feuille bleue. Elle veut écrire un petit mot pour le prochain lecteur. « Cher lecteur, écrit-elle, ce livre est génial ! À la page douze, tu découvriras de quoi sont faits les anneaux de Saturne. Quand tu auras fini, regarde la Lune. Bisous, Chloé. » Puis elle glisse le mot entre les pages.",
+      "syllable_body": "Chlo|é a lu trois fois le li|vre sur les pla|nè|tes qu'el|le a em|prun|té à la bi|blio|thè|que. De|main, el|le doit le rap|por|ter, et el|le est un peu tris|te. Son chat dort dé|jà, mais Chlo|é est en|co|re as|si|se à son bu|reau, près de la fe|nê|tre. La plei|ne lu|ne bril|le au-des|sus des mai|sons. Chlo|é prend un sty|lo et u|ne feuil|le bleue. El|le veut é|cri|re un pe|tit mot pour le pro|chain lec|teur. « Cher lec|teur, é|crit-el|le, ce li|vre est gé|nial ! À la pa|ge dou|ze, tu dé|cou|vri|ras de quoi sont faits les an|neaux de Sa|tur|ne. Quand tu au|ras fi|ni, re|gar|de la Lu|ne. Bi|sous, Chlo|é. » Puis el|le glis|se le mot en|tre les pa|ges.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_papi_rescousse_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Papi à la rescousse",
+      "body": "Chloé faisait voler son cerf-volant dragon quand la ficelle lui a glissé des mains. Le vent a emporté le cerf-volant au-dessus du pré, et il s'est accroché tout en haut d'un arbre. Chloé a couru chercher Papi. Papi est grand, mais le cerf-volant était encore plus haut. Il s'est mis sur la pointe des pieds et a tendu les bras. Chloé retenait son souffle. Doucement, Papi a dégagé le ruban jaune des branches. « Voilà ton dragon », a-t-il dit en souriant. « La prochaine fois, enroule la ficelle autour de ta main. » Chloé a hoché la tête et a serré son cerf-volant contre elle.",
+      "syllable_body": "Chlo|é fai|sait vo|ler son cerf-vo|lant dra|gon quand la fi|cel|le lui a glis|sé des mains. Le vent a em|por|té le cerf-vo|lant au-des|sus du pré, et il s'est ac|cro|ché tout en haut d'un ar|bre. Chlo|é a cou|ru cher|cher Pa|pi. Pa|pi est grand, mais le cerf-vo|lant é|tait en|co|re plus haut. Il s'est mis sur la poin|te des pieds et a ten|du les bras. Chlo|é re|te|nait son souf|fle. Dou|ce|ment, Pa|pi a dé|ga|gé le ru|ban jau|ne des bran|ches. « Voi|là ton dra|gon », a-t-il dit en sou|riant. « La pro|chai|ne fois, en|rou|le la fi|cel|le au|tour de ta main. » Chlo|é a ho|ché la tê|te et a ser|ré son cerf-vo|lant con|tre el|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_panier_madame_rose_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Un panier pour Madame Rose",
+      "body": "Cet automne, le vieux pommier du jardin de Chloé croulait sous les fruits. Il y avait des pommes rouges et des pommes jaunes, bien plus que la famille ne pouvait en manger. « Madame Rose, la voisine, adore les pommes, a dit Maman, mais elle ne peut plus monter sur une échelle. » Alors Chloé a eu une idée.\n\nElle a choisi les plus belles pommes et les a posées dans un panier, sur une serviette à carreaux rouges et blancs. Elle a ajouté quelques brins de menthe, parce qu'ils sentaient si bon. Le panier dans les deux mains, elle est allée chez la voisine et elle a sonné.\n\nQuand Madame Rose a ouvert la porte, elle a posé les mains sur son cœur. « C'est vraiment pour moi ? » a-t-elle demandé. Son chat gris a passé la tête derrière son tablier. « Merci, Chloé ! Reviens dimanche, et nous ferons une tarte aux pommes ensemble. »",
+      "syllable_body": "Cet au|tom|ne, le vieux pom|mier du jar|din de Chlo|é crou|lait sous les fruits. Il y a|vait des pom|mes rou|ges et des pom|mes jau|nes, bien plus que la fa|mil|le ne pou|vait en man|ger. « Ma|da|me Ro|se, la voi|si|ne, a|do|re les pom|mes, a dit Ma|man, mais el|le ne peut plus mon|ter sur u|ne é|chel|le. » A|lors Chlo|é a eu u|ne i|dée.\n\nEl|le a choi|si les plus bel|les pom|mes et les a po|sées dans un pa|nier, sur u|ne ser|viet|te à car|reaux rou|ges et blancs. El|le a a|jou|té quel|ques brins de men|the, par|ce qu'ils sen|taient si bon. Le pa|nier dans les deux mains, el|le est al|lée chez la voi|si|ne et el|le a son|né.\n\nQuand Ma|da|me Ro|se a ou|vert la por|te, el|le a po|sé les mains sur son cœur. « C'est vrai|ment pour moi ? » a-t-el|le de|man|dé. Son chat gris a pas|sé la tê|te der|riè|re son ta|blier. « Mer|ci, Chlo|é ! Re|viens di|man|che, et nous fe|rons u|ne tar|te aux pom|mes en|sem|ble. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_coffre_cartes_postales_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Le coffre aux cartes postales",
+      "body": "Chaque été, Hugo passait une semaine chez Mamie, dans sa petite maison au bord de la mer. Le dernier après-midi, Mamie a sorti un vieux coffre en bois de l'étagère. Il avait une serrure en laiton, et elle l'a ouvert avec une minuscule clé qu'elle portait au cou.\n\nLe coffre était plein de cartes postales. Certaines étaient vieilles et brunies sur les bords. « J'ai gardé une carte de chaque endroit que j'ai visité », a dit Mamie. Elle en a montré une : une petite ville au bord de la mer, avec un haut clocher et des maisons blanches. « C'est là que je suis partie en voyage pour la première fois. J'avais douze ans, et j'y suis allée en bateau avec ma tante. »\n\nHugo, le menton dans les mains, a écouté ses histoires jusqu'au coucher du soleil. Avant d'aller au lit, il a fait une promesse à Mamie : partout où il irait, il lui enverrait une carte pour le coffre.",
+      "syllable_body": "Cha|que é|té, Hu|go pas|sait u|ne se|mai|ne chez Ma|mie, dans sa pe|ti|te mai|son au bord de la mer. Le der|nier a|près-mi|di, Ma|mie a sor|ti un vieux cof|fre en bois de l'é|ta|gè|re. Il a|vait u|ne ser|ru|re en lai|ton, et el|le l'a ou|vert a|vec u|ne mi|nus|cu|le clé qu'el|le por|tait au cou.\n\nLe cof|fre é|tait plein de car|tes pos|ta|les. Cer|tai|nes é|taient vieil|les et bru|nies sur les bords. « J'ai gar|dé u|ne car|te de cha|que en|droit que j'ai vi|si|té », a dit Ma|mie. El|le en a mon|tré u|ne : u|ne pe|ti|te vil|le au bord de la mer, a|vec un haut clo|cher et des mai|sons blan|ches. « C'est là que je suis par|tie en vo|ya|ge pour la pre|miè|re fois. J'a|vais dou|ze ans, et j'y suis al|lée en ba|teau a|vec ma tan|te. »\n\nHu|go, le men|ton dans les mains, a é|cou|té ses his|toi|res jus|qu'au cou|cher du so|leil. A|vant d'al|ler au lit, il a fait u|ne pro|mes|se à Ma|mie : par|tout où il i|rait, il lui en|ver|rait u|ne car|te pour le cof|fre.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_bus_bleu_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Le bus bleu",
+      "body": "La maîtresse avait donné un travail spécial à la classe : « Découvrez comment on voyageait quand vos grands-parents étaient jeunes. » Alors, samedi, Hugo est allé voir Mamie.\n\nMamie a souri et elle est allée chercher sa vieille boîte de voyage en bois. Elle a déplié une carte sur la table et en a sorti une photo : un bus bleu clair garé au bord de la mer. « Quand j'étais petite, nous n'avions pas de voiture, a-t-elle raconté. Chaque été, ma famille prenait ce bus pour aller à la mer. Le voyage durait toute une journée, parce que le bus s'arrêtait dans chaque village. Les gens emportaient des paniers de pain et de fromage, et parfois, tout le monde chantait. » Du bout du doigt, elle a suivi la route sur la carte, par-dessus les montagnes et jusqu'à la côte. Puis elle a pris un petit coquillage. « Je l'ai trouvé sur la plage, le tout premier matin. Je le garde depuis plus de soixante ans. »\n\nLundi, Hugo s'est présenté devant sa classe avec la photo, la carte et le coquillage. Quand il a eu fini, tout le monde voulait en savoir plus sur le bus bleu.",
+      "syllable_body": "La maî|tres|se a|vait don|né un tra|vail spé|cial à la clas|se : « Dé|cou|vrez com|ment on vo|ya|geait quand vos grands-pa|rents é|taient jeu|nes. » A|lors, sa|me|di, Hu|go est al|lé voir Ma|mie.\n\nMa|mie a sou|ri et el|le est al|lée cher|cher sa vieil|le boî|te de vo|ya|ge en bois. El|le a dé|plié u|ne car|te sur la ta|ble et en a sor|ti u|ne pho|to : un bus bleu clair ga|ré au bord de la mer. « Quand j'é|tais pe|ti|te, nous n'a|vions pas de voi|tu|re, a-t-el|le ra|con|té. Cha|que é|té, ma fa|mil|le pre|nait ce bus pour al|ler à la mer. Le vo|ya|ge du|rait tou|te u|ne jour|née, par|ce que le bus s'ar|rê|tait dans cha|que vil|la|ge. Les gens em|por|taient des pa|niers de pain et de fro|ma|ge, et par|fois, tout le mon|de chan|tait. » Du bout du doigt, el|le a sui|vi la rou|te sur la car|te, par-des|sus les mon|ta|gnes et jus|qu'à la cô|te. Puis el|le a pris un pe|tit co|quil|la|ge. « Je l'ai trou|vé sur la pla|ge, le tout pre|mier ma|tin. Je le gar|de de|puis plus de soi|xan|te ans. »\n\nLun|di, Hu|go s'est pré|sen|té de|vant sa clas|se a|vec la pho|to, la car|te et le co|quil|la|ge. Quand il a eu fi|ni, tout le mon|de vou|lait en sa|voir plus sur le bus bleu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_champ_jaune_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Au-dessus du champ jaune",
+      "body": "Le premier samedi chaud du printemps, Chloé et son petit frère Hugo sont partis à vélo jusqu'au bout du village. Derrière les dernières maisons, les champs étaient tout jaunes de colza en fleurs. C'était l'endroit idéal pour faire voler leur nouveau cerf-volant bleu. Au début, tout allait bien. Le vent a soulevé le cerf-volant très haut, et sa longue queue jaune dansait dans le ciel. Mais soudain, une rafale l'a tiré sur le côté. Avant qu'Hugo puisse faire quoi que ce soit, le cerf-volant a plongé dans un petit arbre au bord du champ. « Il est coincé ! » a crié Hugo. Le cerf-volant pendait en haut des branches, juste trop haut pour eux. Chloé s'est mise sur la pointe des pieds et a attrapé le bout de la queue. Hugo a doucement baissé une branche pour que le cerf-volant ne se déchire pas. Lentement, ensemble, ils l'ont libéré. Il n'avait qu'une petite égratignure.\n\n« Cette fois, éloignons-nous des arbres », a dit Chloé. Ils ont suivi le chemin entre les champs jaunes, et bientôt, le cerf-volant volait de nouveau, plus haut que jamais.",
+      "syllable_body": "Le pre|mier sa|me|di chaud du prin|temps, Chlo|é et son pe|tit frè|re Hu|go sont par|tis à vé|lo jus|qu'au bout du vil|la|ge. Der|riè|re les der|niè|res mai|sons, les champs é|taient tout jau|nes de col|za en fleurs. C'é|tait l'en|droit i|dé|al pour fai|re vo|ler leur nou|veau cerf-vo|lant bleu. Au dé|but, tout al|lait bien. Le vent a sou|le|vé le cerf-vo|lant très haut, et sa lon|gue queue jau|ne dan|sait dans le ciel. Mais sou|dain, u|ne ra|fa|le l'a ti|ré sur le cô|té. A|vant qu'Hu|go puis|se fai|re quoi que ce soit, le cerf-vo|lant a plon|gé dans un pe|tit ar|bre au bord du champ. « Il est coin|cé ! » a crié Hu|go. Le cerf-vo|lant pen|dait en haut des bran|ches, jus|te trop haut pour eux. Chlo|é s'est mi|se sur la poin|te des pieds et a at|tra|pé le bout de la queue. Hu|go a dou|ce|ment bais|sé u|ne bran|che pour que le cerf-vo|lant ne se dé|chi|re pas. Len|te|ment, en|sem|ble, ils l'ont li|bé|ré. Il n'a|vait qu'u|ne pe|ti|te é|gra|ti|gnu|re.\n\n« Cet|te fois, é|loi|gnons-nous des ar|bres », a dit Chlo|é. Ils ont sui|vi le che|min en|tre les champs jau|nes, et bien|tôt, le cerf-vo|lant vo|lait de nou|veau, plus haut que ja|mais.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_dauphins_mer_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Les dauphins dans la mer",
+      "body": "Les dauphins vivent dans la mer. Ils nagent vite grâce à leur queue puissante. Un dauphin peut sauter haut hors de l'eau. Plouf ! Les dauphins respirent de l'air. Ils remontent souvent à la surface. Ils aiment nager avec leurs amis.",
+      "syllable_body": "Les dau|phins vi|vent dans la mer. Ils na|gent vi|te grâ|ce à leur queue puis|san|te. Un dau|phin peut sau|ter haut hors de l'eau. Plouf ! Les dau|phins res|pi|rent de l'air. Ils re|mon|tent sou|vent à la sur|fa|ce. Ils ai|ment na|ger a|vec leurs a|mis.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pieuvre_cachee_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Où est la pieuvre ?",
+      "body": "La pieuvre vit dans la mer. Elle a huit longs bras. Cette pieuvre se cache entre les rochers. Sa peau ressemble aux pierres. Un poisson passe tout près. Il ne voit pas la pieuvre !",
+      "syllable_body": "La pieu|vre vit dans la mer. El|le a huit longs bras. Cet|te pieu|vre se ca|che en|tre les ro|chers. Sa peau res|sem|ble aux pier|res. Un pois|son pas|se tout près. Il ne voit pas la pieu|vre !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_groupe_dauphins_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Un groupe de dauphins",
+      "body": "Les dauphins vivent ensemble, en groupe. Dans le groupe, ils nagent, chassent et jouent. Regarde comme ils sautent et éclaboussent ! Sous l'eau, deux dauphins se touchent. Les dauphins se frottent souvent l'un contre l'autre pour rester amis. Les dauphins ne sont pas des poissons. Ils respirent de l'air, alors ils doivent souvent remonter à la surface.",
+      "syllable_body": "Les dau|phins vi|vent en|sem|ble, en grou|pe. Dans le grou|pe, ils na|gent, chas|sent et jouent. Re|gar|de com|me ils sau|tent et é|cla|bous|sent ! Sous l'eau, deux dau|phins se tou|chent. Les dau|phins se frot|tent sou|vent l'un con|tre l'au|tre pour res|ter a|mis. Les dau|phins ne sont pas des pois|sons. Ils res|pi|rent de l'air, a|lors ils doi|vent sou|vent re|mon|ter à la sur|fa|ce.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pieuvre_bras_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Huit bras bien occupés",
+      "body": "La pieuvre a huit bras. Chaque bras porte beaucoup de ventouses rondes. Avec ses ventouses, la pieuvre peut s'accrocher très fort. Elle peut ramasser un coquillage ou l'ouvrir. Ses ventouses peuvent même goûter ! Quand la pieuvre touche un crabe, elle sait tout de suite que c'est à manger. Alors, le crabe doit vite se sauver.",
+      "syllable_body": "La pieu|vre a huit bras. Cha|que bras por|te beau|coup de ven|tou|ses ron|des. A|vec ses ven|tou|ses, la pieu|vre peut s'ac|cro|cher très fort. El|le peut ra|mas|ser un co|quil|la|ge ou l'ou|vrir. Ses ven|tou|ses peu|vent mê|me goû|ter ! Quand la pieu|vre tou|che un cra|be, el|le sait tout de sui|te que c'est à man|ger. A|lors, le cra|be doit vi|te se sau|ver.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_jeune_dauphin_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Le jeune dauphin apprend à chasser",
+      "body": "Le petit du dauphin boit le lait de sa mère et reste près d'elle pendant plusieurs années. Avec sa mère, il apprend à trouver de la nourriture.\n\nLes dauphins chassent grâce aux sons. Le dauphin fait de petits clics très rapides. Les clics traversent l'eau et rebondissent sur les poissons, les rochers et les autres objets. Le dauphin écoute leur écho. Il sait alors où se trouvent les poissons, leur taille et dans quelle direction ils nagent. Ainsi, il trouve son repas même dans une eau sombre ou trouble.",
+      "syllable_body": "Le pe|tit du dau|phin boit le lait de sa mè|re et res|te près d'el|le pen|dant plu|sieurs an|nées. A|vec sa mè|re, il ap|prend à trou|ver de la nour|ri|tu|re.\n\nLes dau|phins chas|sent grâ|ce aux sons. Le dau|phin fait de pe|tits clics très ra|pi|des. Les clics tra|ver|sent l'eau et re|bon|dis|sent sur les pois|sons, les ro|chers et les au|tres ob|jets. Le dau|phin é|cou|te leur é|cho. Il sait a|lors où se trou|vent les pois|sons, leur tail|le et dans quel|le di|rec|tion ils na|gent. Ain|si, il trou|ve son re|pas mê|me dans u|ne eau som|bre ou trou|ble.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_cameleon_yeux_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Les yeux malins du caméléon",
+      "body": "Le caméléon est immobile sur une branche. Il s'accroche avec ses pattes et enroule sa queue autour du bois. Ses yeux sont étonnants. Chaque œil bouge tout seul : le caméléon peut regarder devant lui avec un œil et derrière lui avec l'autre. Il voit presque tout autour de lui sans tourner la tête.\n\nSoudain, une mouche s'approche. Les deux yeux se tournent vers elle. Alors, le caméléon projette sa longue langue collante. En moins d'une seconde, la mouche est attrapée ! La langue d'un caméléon peut être plus longue que tout son corps.",
+      "syllable_body": "Le ca|mé|lé|on est im|mo|bi|le sur u|ne bran|che. Il s'ac|cro|che a|vec ses pat|tes et en|rou|le sa queue au|tour du bois. Ses yeux sont é|ton|nants. Cha|que œil bou|ge tout seul : le ca|mé|lé|on peut re|gar|der de|vant lui a|vec un œil et der|riè|re lui a|vec l'au|tre. Il voit pres|que tout au|tour de lui sans tour|ner la tê|te.\n\nSou|dain, u|ne mou|che s'ap|pro|che. Les deux yeux se tour|nent vers el|le. A|lors, le ca|mé|lé|on pro|jet|te sa lon|gue lan|gue col|lan|te. En moins d'u|ne se|con|de, la mou|che est at|tra|pée ! La lan|gue d'un ca|mé|lé|on peut ê|tre plus lon|gue que tout son corps.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_dauphin_event_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Respirer par le haut de la tête",
+      "body": "Le dauphin respire par un trou situé sur le haut de sa tête : l'évent. Quand il remonte, il rejette l'air usé avec un grand souffle. On voit parfois un petit jet d'eau. Puis il inspire vite de l'air frais et ferme bien son évent avant de replonger. Un dauphin peut retenir son souffle pendant plusieurs minutes.\n\nMais comment un dauphin peut-il dormir s'il doit continuer à respirer ? Il ne laisse se reposer qu'une moitié de son cerveau à la fois. L'autre moitié reste éveillée. Ainsi, le dauphin nage lentement et remonte quand même respirer.\n\nSous l'eau, le dauphin trouve sa nourriture grâce aux sons. Il envoie des clics et écoute l'écho qui revient. Même un poisson caché derrière un rocher ne lui échappe pas !",
+      "syllable_body": "Le dau|phin res|pi|re par un trou si|tué sur le haut de sa tê|te : l'é|vent. Quand il re|mon|te, il re|jet|te l'air u|sé a|vec un grand souf|fle. On voit par|fois un pe|tit jet d'eau. Puis il ins|pi|re vi|te de l'air frais et fer|me bien son é|vent a|vant de re|plon|ger. Un dau|phin peut re|te|nir son souf|fle pen|dant plu|sieurs mi|nu|tes.\n\nMais com|ment un dau|phin peut-il dor|mir s'il doit con|ti|nuer à res|pi|rer ? Il ne lais|se se re|po|ser qu'u|ne moi|tié de son cer|veau à la fois. L'au|tre moi|tié res|te é|veil|lée. Ain|si, le dau|phin na|ge len|te|ment et re|mon|te quand mê|me res|pi|rer.\n\nSous l'eau, le dau|phin trou|ve sa nour|ri|tu|re grâ|ce aux sons. Il en|voie des clics et é|cou|te l'é|cho qui re|vient. Mê|me un pois|son ca|ché der|riè|re un ro|cher ne lui é|chap|pe pas !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pieuvre_maison_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "La pieuvre chez elle",
+      "body": "La pieuvre a besoin d'un abri sûr. Elle trouve une grotte entre les rochers ou un trou sous une pierre et en fait son repaire. Certaines pieuvres empilent même des coquillages et des cailloux devant l'entrée, comme un petit mur.\n\nLe jour, la pieuvre se repose souvent dans son repaire et observe les alentours avec ses grands yeux. Quand la nuit tombe, elle part chasser les crabes, les crevettes et les coquillages. Si un poisson affamé s'approche trop, la pieuvre crache un nuage d'encre noire. Pendant que le poisson ne voit plus rien, elle file à toute vitesse.\n\nLa maman pieuvre pond ses œufs dans son repaire. Pendant des semaines, elle les garde, les nettoie et souffle de l'eau fraîche sur eux, jusqu'à ce que les minuscules petits éclosent.",
+      "syllable_body": "La pieu|vre a be|soin d'un a|bri sûr. El|le trou|ve u|ne grot|te en|tre les ro|chers ou un trou sous u|ne pier|re et en fait son re|pai|re. Cer|tai|nes pieu|vres em|pi|lent mê|me des co|quil|la|ges et des cail|loux de|vant l'en|trée, com|me un pe|tit mur.\n\nLe jour, la pieu|vre se re|po|se sou|vent dans son re|pai|re et ob|ser|ve les a|len|tours a|vec ses grands yeux. Quand la nuit tom|be, el|le part chas|ser les cra|bes, les cre|vet|tes et les co|quil|la|ges. Si un pois|son af|fa|mé s'ap|pro|che trop, la pieu|vre cra|che un nu|a|ge d'en|cre noi|re. Pen|dant que le pois|son ne voit plus rien, el|le fi|le à tou|te vi|tes|se.\n\nLa ma|man pieu|vre pond ses œufs dans son re|pai|re. Pen|dant des se|mai|nes, el|le les gar|de, les net|toie et souf|fle de l'eau fraî|che sur eux, jus|qu'à ce que les mi|nus|cu|les pe|tits é|clo|sent.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_trois_coeurs_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Huit bras et trois cœurs",
+      "body": "La pieuvre est l'un des animaux les plus étranges de la mer. Elle a huit bras et environ deux mille ventouses, qui lui servent à attraper, à tenir et même à goûter. Son corps est mou et n'a aucun os. Seul son bec est dur : une pieuvre peut donc se faufiler dans n'importe quelle fente plus grande que son bec. Dans son corps battent trois cœurs. Deux font passer le sang dans les branchies, et le troisième l'envoie dans le reste du corps. Son sang n'est pas rouge, mais bleu !\n\nLa pieuvre peut changer la couleur de sa peau en moins d'une seconde. Elle devient brune, tachetée ou pâle, comme le sable et les pierres autour d'elle. Elle peut même rendre sa peau bosselée, comme un rocher couvert d'algues. Les pieuvres sont aussi très intelligentes. Dans les aquariums, elles ont appris à dévisser le couvercle d'un bocal pour attraper le crabe qui est dedans. Certaines se sont même échappées de leur bassin pendant la nuit ! Si une pieuvre perd un bras, un nouveau bras repousse lentement. La plupart des pieuvres ne vivent qu'un ou deux ans.",
+      "syllable_body": "La pieu|vre est l'un des a|ni|maux les plus é|tran|ges de la mer. El|le a huit bras et en|vi|ron deux mil|le ven|tou|ses, qui lui ser|vent à at|tra|per, à te|nir et mê|me à goû|ter. Son corps est mou et n'a au|cun os. Seul son bec est dur : u|ne pieu|vre peut donc se fau|fi|ler dans n'im|por|te quel|le fen|te plus gran|de que son bec. Dans son corps bat|tent trois cœurs. Deux font pas|ser le sang dans les bran|chies, et le troi|siè|me l'en|voie dans le res|te du corps. Son sang n'est pas rou|ge, mais bleu !\n\nLa pieu|vre peut chan|ger la cou|leur de sa peau en moins d'u|ne se|con|de. El|le de|vient bru|ne, ta|che|tée ou pâ|le, com|me le sa|ble et les pier|res au|tour d'el|le. El|le peut mê|me ren|dre sa peau bos|se|lée, com|me un ro|cher cou|vert d'al|gues. Les pieu|vres sont aus|si très in|tel|li|gen|tes. Dans les a|qua|riums, el|les ont ap|pris à dé|vis|ser le cou|ver|cle d'un bo|cal pour at|tra|per le cra|be qui est de|dans. Cer|tai|nes se sont mê|me é|chap|pées de leur bas|sin pen|dant la nuit ! Si u|ne pieu|vre perd un bras, un nou|veau bras re|pous|se len|te|ment. La plu|part des pieu|vres ne vi|vent qu'un ou deux ans.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_macareux_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Le macareux et ses poissons",
+      "body": "Le macareux moine est un petit oiseau de mer au dos noir, au ventre blanc et aux pattes orange vif. Au printemps et en été, son gros bec est rayé d'orange, de jaune et de gris. C'est pourquoi on l'appelle parfois le clown des mers. En hiver, la partie colorée du bec tombe, et le bec devient plus petit et plus terne.\n\nLes macareux passent la plus grande partie de l'année en pleine mer. Au printemps, ils reviennent sur les îles rocheuses et les falaises du Nord, par exemple en Islande, en Norvège et en Écosse. Là, un couple creuse un terrier dans l'herbe et pond un seul œuf. Quand le poussin est né, les deux parents pêchent pour lui. Un macareux peut porter dix petits poissons ou plus dans son bec en même temps. Sous l'eau, il nage avec ses ailes, comme s'il volait. Dans les airs, il bat des ailes très vite, jusqu'à quatre cents fois par minute. Beaucoup de macareux reviennent chaque année dans le même terrier, souvent avec le même partenaire.",
+      "syllable_body": "Le ma|ca|reux moi|ne est un pe|tit oi|seau de mer au dos noir, au ven|tre blanc et aux pat|tes o|ran|ge vif. Au prin|temps et en é|té, son gros bec est ra|yé d'o|ran|ge, de jau|ne et de gris. C'est pour|quoi on l'ap|pel|le par|fois le clown des mers. En hi|ver, la par|tie co|lo|rée du bec tom|be, et le bec de|vient plus pe|tit et plus ter|ne.\n\nLes ma|ca|reux pas|sent la plus gran|de par|tie de l'an|née en plei|ne mer. Au prin|temps, ils re|vien|nent sur les î|les ro|cheu|ses et les fa|lai|ses du Nord, par e|xem|ple en Is|lan|de, en Nor|vè|ge et en É|cos|se. Là, un cou|ple creu|se un ter|rier dans l'her|be et pond un seul œuf. Quand le pous|sin est né, les deux pa|rents pê|chent pour lui. Un ma|ca|reux peut por|ter dix pe|tits pois|sons ou plus dans son bec en mê|me temps. Sous l'eau, il na|ge a|vec ses ai|les, com|me s'il vo|lait. Dans les airs, il bat des ai|les très vi|te, jus|qu'à qua|tre cents fois par mi|nu|te. Beau|coup de ma|ca|reux re|vien|nent cha|que an|née dans le mê|me ter|rier, sou|vent a|vec le mê|me par|te|nai|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_herisson_nuit_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Un hérisson dans la nuit",
+      "body": "C'est la nuit dans le jardin. La lune brille. Un hérisson se réveille et cherche à manger. Il renifle le sol. Voilà un scarabée ! Et là, un ver de terre. L'autre hérisson dort encore.",
+      "syllable_body": "C'est la nuit dans le jar|din. La lu|ne bril|le. Un hé|ris|son se ré|veil|le et cher|che à man|ger. Il re|ni|fle le sol. Voi|là un sca|ra|bée ! Et là, un ver de ter|re. L'au|tre hé|ris|son dort en|co|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_renard_tronc_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Le renard sur le tronc",
+      "body": "Un renard marche sur un tronc d'arbre. Il a une longue queue touffue au bout blanc. Ses grandes oreilles entendent le moindre bruit. En hiver, le renard dort dans la neige. Il cache son nez sous sa queue bien chaude.",
+      "syllable_body": "Un re|nard mar|che sur un tronc d'ar|bre. Il a u|ne lon|gue queue touf|fue au bout blanc. Ses gran|des o|reil|les en|ten|dent le moin|dre bruit. En hi|ver, le re|nard dort dans la nei|ge. Il ca|che son nez sous sa queue bien chau|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_herisson_boule_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Le hérisson se met en boule",
+      "body": "Une nuit, un hérisson cherche des escargots. Soudain, un renard arrive. Le hérisson a peur et se roule en boule. Maintenant, on ne voit plus que ses piquants pointus. Le renard renifle la boule et la touche avec sa patte. Aïe, ça pique ! Le renard abandonne et s'en va. Bientôt, le hérisson se déroule et retourne à ses escargots.",
+      "syllable_body": "U|ne nuit, un hé|ris|son cher|che des es|car|gots. Sou|dain, un re|nard ar|ri|ve. Le hé|ris|son a peur et se rou|le en bou|le. Main|te|nant, on ne voit plus que ses pi|quants poin|tus. Le re|nard re|ni|fle la bou|le et la tou|che a|vec sa pat|te. Aïe, ça pi|que ! Le re|nard a|ban|don|ne et s'en va. Bien|tôt, le hé|ris|son se dé|rou|le et re|tour|ne à ses es|car|gots.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_queue_renard_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "La queue du renard",
+      "body": "La queue du renard est longue et touffue, avec un bout blanc. Elle peut être aussi longue que ton bras ! Quand le renard court et saute, sa queue l'aide à garder l'équilibre. Avec leur queue, les renards montrent aussi aux autres renards comment ils se sentent. Les jours de grand froid, le renard se roule en boule et cache son nez sous sa queue toute douce.",
+      "syllable_body": "La queue du re|nard est lon|gue et touf|fue, a|vec un bout blanc. El|le peut ê|tre aus|si lon|gue que ton bras ! Quand le re|nard court et sau|te, sa queue l'ai|de à gar|der l'é|qui|li|bre. A|vec leur queue, les re|nards mon|trent aus|si aux au|tres re|nards com|ment ils se sen|tent. Les jours de grand froid, le re|nard se rou|le en bou|le et ca|che son nez sous sa queue tou|te dou|ce.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_herisson_ami_jardin_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Un ami du jardin",
+      "body": "Le soir, Chloé et Hugo voient souvent un hérisson dans leur jardin. Il fouille sous les buissons et mange des escargots, des limaces et des scarabées. Maman dit que c'est un vrai ami du jardin, car il mange les limaces avant qu'elles ne mangent la salade.\n\nLes enfants voudraient que le hérisson reste. En bas de la clôture, ils font un petit passage pour qu'il puisse aller d'un jardin à l'autre. Dans un coin tranquille, ils entassent des feuilles mortes et des branches. Le hérisson pourra y dormir tout l'hiver. Ils posent aussi une coupelle d'eau. Il ne faut jamais donner de lait à un hérisson : ça le rend malade.",
+      "syllable_body": "Le soir, Chlo|é et Hu|go voient sou|vent un hé|ris|son dans leur jar|din. Il fouil|le sous les buis|sons et man|ge des es|car|gots, des li|ma|ces et des sca|ra|bées. Ma|man dit que c'est un vrai a|mi du jar|din, car il man|ge les li|ma|ces a|vant qu'el|les ne man|gent la sa|la|de.\n\nLes en|fants vou|draient que le hé|ris|son res|te. En bas de la clô|tu|re, ils font un pe|tit pas|sa|ge pour qu'il puis|se al|ler d'un jar|din à l'au|tre. Dans un coin tran|quil|le, ils en|tas|sent des feuil|les mor|tes et des bran|ches. Le hé|ris|son pour|ra y dor|mir tout l'hi|ver. Ils po|sent aus|si u|ne cou|pel|le d'eau. Il ne faut ja|mais don|ner de lait à un hé|ris|son : ça le rend ma|la|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_renard_chasse_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Le renard part à la chasse",
+      "body": "Quand le soleil se couche, le renard sort de son terrier et traverse la prairie. Au village, les lumières s'allument, mais le renard reste près de la forêt. Il avance lentement, sans bruit. Soudain, il s'arrête et dresse les oreilles. Il entend une souris qui bouge dans l'herbe.\n\nLe renard se tapit dans l'herbe. Puis il saute très haut et retombe sur la souris avec ses pattes avant. C'est ainsi que les renards attrapent même des souris sous la neige. Mais le renard ne mange pas que de la viande. Sur le chemin du retour, il croque aussi quelques myrtilles bien juteuses.",
+      "syllable_body": "Quand le so|leil se cou|che, le re|nard sort de son ter|rier et tra|ver|se la prai|rie. Au vil|la|ge, les lu|miè|res s'al|lu|ment, mais le re|nard res|te près de la fo|rêt. Il a|van|ce len|te|ment, sans bruit. Sou|dain, il s'ar|rê|te et dres|se les o|reil|les. Il en|tend u|ne sou|ris qui bou|ge dans l'her|be.\n\nLe re|nard se ta|pit dans l'her|be. Puis il sau|te très haut et re|tom|be sur la sou|ris a|vec ses pat|tes a|vant. C'est ain|si que les re|nards at|tra|pent mê|me des sou|ris sous la nei|ge. Mais le re|nard ne man|ge pas que de la vian|de. Sur le che|min du re|tour, il cro|que aus|si quel|ques myr|til|les bien ju|teu|ses.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_herisson_voyageur_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Le voyageur de la nuit",
+      "body": "Le hérisson est un vrai voyageur de la nuit. Pendant que nous dormons, il peut parcourir un ou deux kilomètres, de jardin en jardin, pour trouver à manger. C'est un long chemin pour un animal aux pattes si courtes !\n\nLe hérisson ne voit pas très bien, mais il a un excellent odorat et une très bonne ouïe. Il sent un scarabée caché sous les feuilles ou un ver enfoui dans la terre. Quand il cherche sa nourriture, il renifle et grogne si fort qu'on peut parfois l'entendre dans le noir.\n\nEn été, la maman hérisson a ses bébés dans un nid de feuilles et d'herbe. En général, il y en a quatre ou cinq. À la naissance, leurs piquants sont blancs et tout mous, alors ils ne blessent pas leur mère. Bientôt, des piquants plus sombres et plus durs poussent. Vers l'âge d'un mois, les petits suivent leur maman pour leur première promenade nocturne.",
+      "syllable_body": "Le hé|ris|son est un vrai vo|ya|geur de la nuit. Pen|dant que nous dor|mons, il peut par|cou|rir un ou deux ki|lo|mè|tres, de jar|din en jar|din, pour trou|ver à man|ger. C'est un long che|min pour un a|ni|mal aux pat|tes si cour|tes !\n\nLe hé|ris|son ne voit pas très bien, mais il a un ex|cel|lent o|do|rat et u|ne très bon|ne ouïe. Il sent un sca|ra|bée ca|ché sous les feuil|les ou un ver en|foui dans la ter|re. Quand il cher|che sa nour|ri|tu|re, il re|ni|fle et gro|gne si fort qu'on peut par|fois l'en|ten|dre dans le noir.\n\nEn é|té, la ma|man hé|ris|son a ses bé|bés dans un nid de feuil|les et d'her|be. En gé|né|ral, il y en a qua|tre ou cinq. À la nais|san|ce, leurs pi|quants sont blancs et tout mous, a|lors ils ne bles|sent pas leur mè|re. Bien|tôt, des pi|quants plus som|bres et plus durs pous|sent. Vers l'â|ge d'un mois, les pe|tits sui|vent leur ma|man pour leur pre|miè|re pro|me|na|de noc|tur|ne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_renard_partout_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Le renard est chez lui partout",
+      "body": "Le renard roux vit dans plus d'endroits que n'importe quel autre carnivore sauvage sur Terre. On le trouve dans les forêts et les champs, en montagne, au bord de la mer et dans des pays chauds et secs. Certains renards vivent même dans de grandes villes, entre les maisons, dans les parcs et le long des voies ferrées.\n\nComment un seul animal peut-il vivre dans autant d'endroits ? La réponse est simple : le renard mange presque de tout. Il chasse les souris, les lapins et les oiseaux, et il vole des œufs dans les nids. Il mange aussi des vers, des pommes, des cerises et des baies. En ville, il cherche des restes dans les poubelles et les jardins.\n\nLes renards sont aussi malins et prudents. Le renard des villes sort surtout la nuit, quand les rues sont calmes. Quand il trouve plus de nourriture qu'il ne peut en manger, il cache le reste et revient le chercher plus tard.",
+      "syllable_body": "Le re|nard roux vit dans plus d'en|droits que n'im|por|te quel au|tre car|ni|vo|re sau|va|ge sur Ter|re. On le trou|ve dans les fo|rêts et les champs, en mon|ta|gne, au bord de la mer et dans des pays chauds et secs. Cer|tains re|nards vi|vent mê|me dans de gran|des vil|les, en|tre les mai|sons, dans les parcs et le long des voies fer|rées.\n\nCom|ment un seul a|ni|mal peut-il vi|vre dans au|tant d'en|droits ? La ré|pon|se est sim|ple : le re|nard man|ge pres|que de tout. Il chas|se les sou|ris, les la|pins et les oi|seaux, et il vo|le des œufs dans les nids. Il man|ge aus|si des vers, des pom|mes, des ce|ri|ses et des baies. En vil|le, il cher|che des res|tes dans les pou|bel|les et les jar|dins.\n\nLes re|nards sont aus|si ma|lins et pru|dents. Le re|nard des vil|les sort sur|tout la nuit, quand les rues sont cal|mes. Quand il trou|ve plus de nour|ri|tu|re qu'il ne peut en man|ger, il ca|che le res|te et re|vient le cher|cher plus tard.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_renard_sens_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Les sens du renard",
+      "body": "Comment le renard trouve-t-il sa nourriture, même par une nuit noire ? Ses sens sont bien plus fins que les nôtres. Les plus importants sont ses oreilles. Elles sont grandes et peuvent tourner dans différentes directions, un peu comme des antennes paraboliques. Le renard entend une souris couiner de très loin. Il entend même une souris gratter sous la neige. Alors il écoute attentivement, saute très haut et plonge la tête la première dans la neige. Des scientifiques ont remarqué que les renards attrapent plus de souris quand ils sautent vers le nord-est. Peut-être sentent-ils le champ magnétique de la Terre, comme une boussole intégrée, mais personne n'en est encore sûr.\n\nLe renard a aussi un excellent odorat. Il sent les souris, les oiseaux, les scarabées et les baies, et aussi les autres renards. Ses longues moustaches aident le renard à trouver son chemin dans le noir, et ses yeux voient bien même quand il y a très peu de lumière. Si on éclaire un renard avec une lampe de poche la nuit, ses yeux brillent.",
+      "syllable_body": "Com|ment le re|nard trou|ve-t-il sa nour|ri|tu|re, mê|me par u|ne nuit noi|re ? Ses sens sont bien plus fins que les nô|tres. Les plus im|por|tants sont ses o|reil|les. El|les sont gran|des et peu|vent tour|ner dans dif|fé|ren|tes di|rec|tions, un peu com|me des an|ten|nes pa|ra|bo|li|ques. Le re|nard en|tend u|ne sou|ris coui|ner de très loin. Il en|tend mê|me u|ne sou|ris grat|ter sous la nei|ge. A|lors il é|cou|te at|ten|ti|ve|ment, sau|te très haut et plon|ge la tê|te la pre|miè|re dans la nei|ge. Des scien|ti|fi|ques ont re|mar|qué que les re|nards at|tra|pent plus de sou|ris quand ils sau|tent vers le nord-est. Peut-ê|tre sen|tent-ils le champ ma|gné|ti|que de la Ter|re, com|me u|ne bous|so|le in|té|grée, mais per|son|ne n'en est en|co|re sûr.\n\nLe re|nard a aus|si un ex|cel|lent o|do|rat. Il sent les sou|ris, les oi|seaux, les sca|ra|bées et les baies, et aus|si les au|tres re|nards. Ses lon|gues mous|ta|ches ai|dent le re|nard à trou|ver son che|min dans le noir, et ses yeux voient bien mê|me quand il y a très peu de lu|miè|re. Si on é|clai|re un re|nard a|vec u|ne lam|pe de po|che la nuit, ses yeux bril|lent.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hiver_ours_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Le long hiver des ours",
+      "body": "Dehors, la neige est épaisse et la rivière est à moitié gelée. Mais dans une tanière sous les racines d'un grand arbre, une ourse et ses deux oursons dorment profondément. En automne, l'ourse a mangé, mangé et encore mangé : des baies, des noisettes, des pommes, des racines et tout ce qu'elle pouvait trouver. Elle est devenue très grosse, car pendant tout l'hiver, elle ne mangera rien et ne boira rien. Son corps vit de ses réserves de graisse. Son cœur bat beaucoup plus lentement qu'en été, et elle ne respire que quelques fois par minute. Pourtant, son corps reste assez chaud, et si quelque chose la dérange, elle peut se réveiller.\n\nLes oursons sont nés ici, en plein hiver. Au début, ils étaient minuscules, aveugles et presque sans poils, et chacun pesait moins d'un demi-kilo. Pendant que leur mère somnole, ils boivent son lait très riche et grandissent vite. Quand le printemps arrive et que la neige commence à fondre, la famille sort de la tanière. Les oursons sont alors assez forts pour suivre leur mère dans la forêt.",
+      "syllable_body": "De|hors, la nei|ge est é|pais|se et la ri|viè|re est à moi|tié ge|lée. Mais dans u|ne ta|niè|re sous les ra|ci|nes d'un grand ar|bre, u|ne our|se et ses deux our|sons dor|ment pro|fon|dé|ment. En au|tom|ne, l'our|se a man|gé, man|gé et en|co|re man|gé : des baies, des noi|set|tes, des pom|mes, des ra|ci|nes et tout ce qu'el|le pou|vait trou|ver. El|le est de|ve|nue très gros|se, car pen|dant tout l'hi|ver, el|le ne man|ge|ra rien et ne boi|ra rien. Son corps vit de ses ré|ser|ves de grais|se. Son cœur bat beau|coup plus len|te|ment qu'en é|té, et el|le ne res|pi|re que quel|ques fois par mi|nu|te. Pour|tant, son corps res|te as|sez chaud, et si quel|que cho|se la dé|ran|ge, el|le peut se ré|veil|ler.\n\nLes our|sons sont nés i|ci, en plein hi|ver. Au dé|but, ils é|taient mi|nus|cu|les, a|veu|gles et pres|que sans poils, et cha|cun pe|sait moins d'un de|mi-ki|lo. Pen|dant que leur mè|re som|no|le, ils boi|vent son lait très ri|che et gran|dis|sent vi|te. Quand le prin|temps ar|ri|ve et que la nei|ge com|men|ce à fon|dre, la fa|mil|le sort de la ta|niè|re. Les our|sons sont a|lors as|sez forts pour sui|vre leur mè|re dans la fo|rêt.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_petit_elephant_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Le petit éléphant",
+      "body": "Trois éléphants marchent dans l'herbe sèche. L'éléphanteau reste tout près de sa maman. Sa maman est grande et a de longues défenses blanches. L'éléphanteau n'a pas encore de défenses. Les éléphants restent toujours avec leur famille.",
+      "syllable_body": "Trois é|lé|phants mar|chent dans l'her|be sè|che. L'é|lé|phan|teau res|te tout près de sa ma|man. Sa ma|man est gran|de et a de lon|gues dé|fen|ses blan|ches. L'é|lé|phan|teau n'a pas en|co|re de dé|fen|ses. Les é|lé|phants res|tent tou|jours a|vec leur fa|mil|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_manchot_plonge_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Le manchot plonge",
+      "body": "Les manchots sont debout sur la glace. Un manchot plonge dans l'eau froide avec un grand plouf. Sous l'eau, il va très vite. Il bat des ailes comme un oiseau dans le ciel. Il cherche des poissons pour son repas.",
+      "syllable_body": "Les man|chots sont de|bout sur la gla|ce. Un man|chot plon|ge dans l'eau froi|de a|vec un grand plouf. Sous l'eau, il va très vi|te. Il bat des ai|les com|me un oi|seau dans le ciel. Il cher|che des pois|sons pour son re|pas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_loutre_pierre_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "La loutre et sa pierre",
+      "body": "Une loutre de mer flotte sur le dos. Son ventre lui sert de table. Dessus, elle a posé une pierre plate. La loutre tape un coquillage contre la pierre jusqu'à ce qu'il se casse. Puis elle mange l'animal tout mou qui est dedans. Sous chaque patte avant, la loutre a une poche de peau. C'est là qu'elle garde sa pierre préférée !",
+      "syllable_body": "U|ne lou|tre de mer flot|te sur le dos. Son ven|tre lui sert de ta|ble. Des|sus, el|le a po|sé u|ne pier|re pla|te. La lou|tre ta|pe un co|quil|la|ge con|tre la pier|re jus|qu'à ce qu'il se cas|se. Puis el|le man|ge l'a|ni|mal tout mou qui est de|dans. Sous cha|que pat|te a|vant, la lou|tre a u|ne po|che de peau. C'est là qu'el|le gar|de sa pier|re pré|fé|rée !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_abeille_danse_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "La danse de l'abeille",
+      "body": "Une abeille a trouvé une fleur pleine de nectar sucré. Elle en boit autant qu'elle peut et rentre à la ruche. Mais comment dire aux autres abeilles où sont les fleurs ? Elle se met à danser ! Elle trace un huit en courant et remue son ventre. La danse montre le chemin. Bientôt, beaucoup d'abeilles s'envolent vers la prairie.",
+      "syllable_body": "U|ne a|beil|le a trou|vé u|ne fleur plei|ne de nec|tar su|cré. El|le en boit au|tant qu'el|le peut et ren|tre à la ru|che. Mais com|ment di|re aux au|tres a|beil|les où sont les fleurs ? El|le se met à dan|ser ! El|le tra|ce un huit en cou|rant et re|mue son ven|tre. La dan|se mon|tre le che|min. Bien|tôt, beau|coup d'a|beil|les s'en|vo|lent vers la prai|rie.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fourmis_fortes_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Petites mais fortes",
+      "body": "Les fourmis sont minuscules, mais très fortes. Une fourmi peut porter une feuille bien plus grande qu'elle. Les fourmis vivent ensemble dans une fourmilière. À l'intérieur, il y a beaucoup de petites salles. Dans une salle, les fourmis s'occupent des œufs. Dans une autre, elles rangent des graines et de la nourriture. Chaque fourmi a un travail, et toutes travaillent ensemble.",
+      "syllable_body": "Les four|mis sont mi|nus|cu|les, mais très for|tes. U|ne four|mi peut por|ter u|ne feuil|le bien plus gran|de qu'el|le. Les four|mis vi|vent en|sem|ble dans u|ne four|mi|liè|re. À l'in|té|rieur, il y a beau|coup de pe|ti|tes sal|les. Dans u|ne sal|le, les four|mis s'oc|cu|pent des œufs. Dans u|ne au|tre, el|les ran|gent des grai|nes et de la nour|ri|tu|re. Cha|que four|mi a un tra|vail, et tou|tes tra|vail|lent en|sem|ble.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_chouette_chasse_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "La chouette part à la chasse",
+      "body": "C'est la nuit dans la forêt. Une chouette sort d'un trou dans un vieil arbre. Elle se pose sur une branche et écoute. Une souris bouge dans les feuilles ! La chouette ouvre ses ailes et descend vers elle. Mais la souris est rapide. Juste à temps, elle se glisse dans un trou sous les racines. La chouette retourne sur sa branche. Elle attendra une autre occasion.",
+      "syllable_body": "C'est la nuit dans la fo|rêt. U|ne chouet|te sort d'un trou dans un vieil ar|bre. El|le se po|se sur u|ne bran|che et é|cou|te. U|ne sou|ris bou|ge dans les feuil|les ! La chouet|te ou|vre ses ai|les et des|cend vers el|le. Mais la sou|ris est ra|pi|de. Jus|te à temps, el|le se glis|se dans un trou sous les ra|ci|nes. La chouet|te re|tour|ne sur sa bran|che. El|le at|ten|dra u|ne au|tre oc|ca|sion.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_fourmis_jardinieres_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Les fourmis jardinières",
+      "body": "Dans les forêts chaudes d'Amérique centrale et d'Amérique du Sud vivent les fourmis coupeuses de feuilles. Avec leurs mâchoires tranchantes, elles découpent des morceaux de feuilles. Puis elles les rapportent chez elles en une longue file, en les tenant bien haut comme de petits drapeaux verts.\n\nMais les fourmis ne mangent pas les feuilles. Tout au fond de leur nid, elles les mâchent pour en faire une pâte molle. Sur cette pâte pousse un champignon blanc, et c'est ce champignon que mangent les fourmis. Ce sont de vraies jardinières ! De toutes petites fourmis voyagent souvent sur les feuilles. Elles protègent les porteuses contre des mouches qui veulent pondre sur elles.",
+      "syllable_body": "Dans les fo|rêts chau|des d'A|mé|ri|que cen|tra|le et d'A|mé|ri|que du Sud vi|vent les four|mis cou|peu|ses de feuil|les. A|vec leurs mâ|choi|res tran|chan|tes, el|les dé|cou|pent des mor|ceaux de feuil|les. Puis el|les les rap|por|tent chez el|les en u|ne lon|gue fi|le, en les te|nant bien haut com|me de pe|tits dra|peaux verts.\n\nMais les four|mis ne man|gent pas les feuil|les. Tout au fond de leur nid, el|les les mâ|chent pour en fai|re u|ne pâ|te mol|le. Sur cet|te pâ|te pous|se un cham|pi|gnon blanc, et c'est ce cham|pi|gnon que man|gent les four|mis. Ce sont de vraies jar|di|niè|res ! De tou|tes pe|ti|tes four|mis vo|ya|gent sou|vent sur les feuil|les. El|les pro|tè|gent les por|teu|ses con|tre des mou|ches qui veu|lent pon|dre sur el|les.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_effraie_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "La chouette silencieuse",
+      "body": "La chouette effraie chasse la nuit, quand il fait presque tout noir. Son visage rond et plat a la forme d'un cœur. Il fonctionne comme un entonnoir : il capte les bruits les plus faibles et les dirige vers ses oreilles. Ainsi, la chouette entend une souris qui bouge dans l'herbe.\n\nSes plumes ont des bords doux et frangés, alors elle vole sans faire de bruit. La souris ne l'entend pas arriver. Une chouette ne peut pas bouger les yeux. Elle tourne donc toute la tête. Elle peut la tourner si loin qu'elle voit derrière elle.",
+      "syllable_body": "La chouet|te ef|fraie chas|se la nuit, quand il fait pres|que tout noir. Son vi|sa|ge rond et plat a la for|me d'un cœur. Il fonc|tion|ne com|me un en|ton|noir : il cap|te les bruits les plus fai|bles et les di|ri|ge vers ses o|reil|les. Ain|si, la chouet|te en|tend u|ne sou|ris qui bou|ge dans l'her|be.\n\nSes plu|mes ont des bords doux et fran|gés, a|lors el|le vo|le sans fai|re de bruit. La sou|ris ne l'en|tend pas ar|ri|ver. U|ne chouet|te ne peut pas bou|ger les yeux. El|le tour|ne donc tou|te la tê|te. El|le peut la tour|ner si loin qu'el|le voit der|riè|re el|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_trompe_apprendre_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "L'éléphanteau et sa trompe",
+      "body": "Un éléphanteau a une trompe dès sa naissance, mais au début, il ne sait pas du tout quoi en faire. Sa trompe se balance dans tous les sens. Parfois, il trébuche dessus, et parfois il la suce, comme un bébé suce son pouce.\n\nPour boire, le jeune éléphanteau s'agenouille au bord de l'eau et boit avec sa bouche. Peu à peu, il observe les adultes et les imite. Il s'entraîne à ramasser des bâtons, à arracher de l'herbe et à projeter de l'eau. Il lui faut de longs mois avant de bien se servir de sa trompe.\n\nLa trompe d'un éléphant adulte est incroyablement forte et habile. Elle peut contenir environ huit litres d'eau, tirer une branche vers le bas et ramasser une seule feuille. Les éléphants se servent aussi de leur trompe pour se faire des câlins. Quand un éléphanteau a peur, sa mère l'entoure de sa trompe.",
+      "syllable_body": "Un é|lé|phan|teau a u|ne trom|pe dès sa nais|san|ce, mais au dé|but, il ne sait pas du tout quoi en fai|re. Sa trom|pe se ba|lan|ce dans tous les sens. Par|fois, il tré|bu|che des|sus, et par|fois il la su|ce, com|me un bé|bé su|ce son pou|ce.\n\nPour boi|re, le jeu|ne é|lé|phan|teau s'a|ge|nouil|le au bord de l'eau et boit a|vec sa bou|che. Peu à peu, il ob|ser|ve les a|dul|tes et les i|mi|te. Il s'en|traî|ne à ra|mas|ser des bâ|tons, à ar|ra|cher de l'her|be et à pro|je|ter de l'eau. Il lui faut de longs mois a|vant de bien se ser|vir de sa trom|pe.\n\nLa trom|pe d'un é|lé|phant a|dul|te est in|cro|ya|ble|ment for|te et ha|bi|le. El|le peut con|te|nir en|vi|ron huit li|tres d'eau, ti|rer u|ne bran|che vers le bas et ra|mas|ser u|ne seu|le feuil|le. Les é|lé|phants se ser|vent aus|si de leur trom|pe pour se fai|re des câ|lins. Quand un é|lé|phan|teau a peur, sa mè|re l'en|tou|re de sa trom|pe.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_tortues_plage_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Le long chemin vers la mer",
+      "body": "Par une nuit chaude, une grande tortue marine nage jusqu'à une plage tranquille. Les scientifiques pensent qu'elle revient sur la plage où elle est née, il y a de nombreuses années. Avec ses nageoires arrière, elle creuse un trou profond et y pond une centaine d'œufs, ronds et blancs comme des balles de ping-pong. Puis elle les recouvre de sable et retourne dans la mer. Elle ne verra jamais ses petits.\n\nLe sable chaud garde les œufs au chaud pendant environ deux mois. La température décide même si les bébés seront des femelles ou des mâles. Après l'éclosion, les petites tortues creusent ensemble pour remonter à la surface, le plus souvent la nuit. Elles se dépêchent vers la partie la plus claire du ciel, qui est normalement la mer éclairée par la lune. Les lumières des maisons et des rues peuvent les tromper, alors sur beaucoup de plages, on éteint les lumières à cette période. Peu de petites tortues deviendront adultes. Mais celles qui y arrivent reviendront peut-être un jour sur cette même plage pour pondre à leur tour.",
+      "syllable_body": "Par u|ne nuit chau|de, u|ne gran|de tor|tue ma|ri|ne na|ge jus|qu'à u|ne pla|ge tran|quil|le. Les scien|ti|fi|ques pen|sent qu'el|le re|vient sur la pla|ge où el|le est née, il y a de nom|breu|ses an|nées. A|vec ses na|geoi|res ar|riè|re, el|le creu|se un trou pro|fond et y pond u|ne cen|tai|ne d'œufs, ronds et blancs com|me des bal|les de ping-pong. Puis el|le les re|cou|vre de sa|ble et re|tour|ne dans la mer. El|le ne ver|ra ja|mais ses pe|tits.\n\nLe sa|ble chaud gar|de les œufs au chaud pen|dant en|vi|ron deux mois. La tem|pé|ra|tu|re dé|ci|de mê|me si les bé|bés se|ront des fe|mel|les ou des mâ|les. A|près l'é|clo|sion, les pe|ti|tes tor|tues creu|sent en|sem|ble pour re|mon|ter à la sur|fa|ce, le plus sou|vent la nuit. El|les se dé|pê|chent vers la par|tie la plus clai|re du ciel, qui est nor|ma|le|ment la mer é|clai|rée par la lu|ne. Les lu|miè|res des mai|sons et des rues peu|vent les trom|per, a|lors sur beau|coup de pla|ges, on é|teint les lu|miè|res à cet|te pé|rio|de. Peu de pe|ti|tes tor|tues de|vien|dront a|dul|tes. Mais cel|les qui y ar|ri|vent re|vien|dront peut-ê|tre un jour sur cet|te mê|me pla|ge pour pon|dre à leur tour.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_tour_de_fer_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "La tour de fer",
+      "body": "Les enfants sont au bord de la Seine, à Paris. Un bateau passe. Derrière, ils voient une très grande tour. C'est la tour Eiffel. Elle est en fer. On peut monter tout en haut !",
+      "syllable_body": "Les en|fants sont au bord de la Sei|ne, à Pa|ris. Un ba|teau pas|se. Der|riè|re, ils voient u|ne très gran|de tour. C'est la tour Eif|fel. El|le est en fer. On peut mon|ter tout en haut !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_sydney_voiles_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Des voiles au bord de la mer",
+      "body": "Voici l'opéra de Sydney, en Australie. Ses toits blancs ressemblent à des voiles de bateau. À l'intérieur, les gens écoutent de la musique. Derrière, il y a un grand pont. Un ferry vert et jaune traverse l'eau.",
+      "syllable_body": "Voi|ci l'o|pé|ra de Syd|ney, en Aus|tra|lie. Ses toits blancs res|sem|blent à des voi|les de ba|teau. À l'in|té|rieur, les gens é|cou|tent de la mu|si|que. Der|riè|re, il y a un grand pont. Un fer|ry vert et jau|ne tra|ver|se l'eau.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_tour_scintille_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "La tour scintille",
+      "body": "Hugo est à Paris avec ses parents. Il est tard le soir, et la tour Eiffel brille d'une lumière dorée. Tout à coup, des milliers de petites lumières se mettent à scintiller sur toute la tour. « Regardez, elle scintille ! » crie Hugo. Papa explique que, la nuit, la tour scintille comme ça pendant quelques minutes toutes les heures. Hugo aimerait rester là toute la nuit.",
+      "syllable_body": "Hu|go est à Pa|ris a|vec ses pa|rents. Il est tard le soir, et la tour Eif|fel bril|le d'u|ne lu|miè|re do|rée. Tout à coup, des mil|liers de pe|ti|tes lu|miè|res se met|tent à scin|til|ler sur tou|te la tour. « Re|gar|dez, el|le scin|til|le ! » crie Hu|go. Pa|pa ex|pli|que que, la nuit, la tour scin|til|le com|me ça pen|dant quel|ques mi|nu|tes tou|tes les heu|res. Hu|go ai|me|rait res|ter là tou|te la nuit.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_chaussee_geants_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "La Chaussée des Géants",
+      "body": "Sur la côte de l'Irlande du Nord, des milliers de colonnes de pierre se serrent les unes contre les autres. La plupart ont six côtés, comme les cases d'un rayon de miel. Elles se sont formées il y a très longtemps, quand de la lave brûlante a refroidi et s'est fendue. Mais une vieille légende raconte autre chose. Elle dit qu'un géant les a construites pour traverser la mer !",
+      "syllable_body": "Sur la cô|te de l'Ir|lan|de du Nord, des mil|liers de co|lon|nes de pier|re se ser|rent les u|nes con|tre les au|tres. La plu|part ont six cô|tés, com|me les ca|ses d'un ra|yon de miel. El|les se sont for|mées il y a très long|temps, quand de la la|ve brû|lan|te a re|froi|di et s'est fen|due. Mais u|ne vieil|le lé|gen|de ra|con|te au|tre cho|se. El|le dit qu'un gé|ant les a cons|trui|tes pour tra|ver|ser la mer !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_cerisiers_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Sous les cerisiers en fleurs",
+      "body": "C'est le printemps au Japon, et les cerisiers sont couverts de fleurs roses. Des familles pique-niquent sur des couvertures sous les arbres. Les pétales tombent comme de la neige. Au loin, on voit le mont Fuji, une montagne au sommet blanc. Un train très rapide file sur un pont. C'est l'un des trains les plus rapides du monde !",
+      "syllable_body": "C'est le prin|temps au Ja|pon, et les ce|ri|siers sont cou|verts de fleurs ro|ses. Des fa|mil|les pi|que-ni|quent sur des cou|ver|tu|res sous les ar|bres. Les pé|ta|les tom|bent com|me de la nei|ge. Au loin, on voit le mont Fu|ji, u|ne mon|ta|gne au som|met blanc. Un train très ra|pi|de fi|le sur un pont. C'est l'un des trains les plus ra|pi|des du mon|de !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_galapagos_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Les îles des tortues géantes",
+      "body": "Loin dans l'océan Pacifique, à environ mille kilomètres de l'Amérique du Sud, se trouvent les îles Galápagos. Elles sont nées de volcans, et beaucoup d'animaux qui y vivent n'existent nulle part ailleurs sur Terre.\n\nLes plus célèbres sont les tortues géantes. Elles peuvent peser plus de deux cents kilos et vivre plus de cent ans. En vieil espagnol, une tortue s'appelait un galápago : c'est de là que vient le nom des îles. Sur les rochers noirs au bord de la mer, on voit aussi des iguanes marins. Ce sont les seuls lézards du monde qui nagent dans la mer et mangent des algues.",
+      "syllable_body": "Loin dans l'o|cé|an Pa|ci|fi|que, à en|vi|ron mil|le ki|lo|mè|tres de l'A|mé|ri|que du Sud, se trou|vent les î|les Ga|lá|pa|gos. El|les sont nées de vol|cans, et beau|coup d'a|ni|maux qui y vi|vent n'e|xis|tent nul|le part ail|leurs sur Ter|re.\n\nLes plus cé|lè|bres sont les tor|tues gé|an|tes. El|les peu|vent pe|ser plus de deux cents ki|los et vi|vre plus de cent ans. En vieil es|pa|gnol, u|ne tor|tue s'ap|pe|lait un ga|lá|pa|go : c'est de là que vient le nom des î|les. Sur les ro|chers noirs au bord de la mer, on voit aus|si des i|gua|nes ma|rins. Ce sont les seuls lé|zards du mon|de qui na|gent dans la mer et man|gent des al|gues.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_plan_eiffel_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Le projet de Gustave Eiffel",
+      "body": "En 1889, Paris a accueilli une grande Exposition universelle, et la ville voulait quelque chose que personne n'avait jamais vu. L'entreprise de Gustave Eiffel a dessiné le plan d'une tour en fer haute de trois cents mètres.\n\nLes ouvriers ont mis environ deux ans à la construire. Ils ont assemblé plus de dix-huit mille pièces de fer et les ont fixées avec des millions de petits clous de métal, les rivets. Une fois terminée, la tour était le plus haut bâtiment du monde. Les visiteurs sont venus en foule, et beaucoup ont monté les escaliers pour admirer les toits de Paris.",
+      "syllable_body": "En 1889, Pa|ris a ac|cueil|li u|ne gran|de Ex|po|si|tion u|ni|ver|sel|le, et la vil|le vou|lait quel|que cho|se que per|son|ne n'a|vait ja|mais vu. L'en|tre|pri|se de Gus|ta|ve Eif|fel a des|si|né le plan d'u|ne tour en fer hau|te de trois cents mè|tres.\n\nLes ou|vriers ont mis en|vi|ron deux ans à la cons|trui|re. Ils ont as|sem|blé plus de dix-huit mil|le piè|ces de fer et les ont fi|xées a|vec des mil|lions de pe|tits clous de mé|tal, les ri|vets. U|ne fois ter|mi|née, la tour é|tait le plus haut bâ|ti|ment du mon|de. Les vi|si|teurs sont ve|nus en fou|le, et beau|coup ont mon|té les es|ca|liers pour ad|mi|rer les toits de Pa|ris.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_angkor_vat_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Des tours au lever du soleil",
+      "body": "Au nord du Cambodge, en Asie du Sud-Est, se dresse Angkor Vat. Ce temple a été construit il y a environ neuf cents ans, et c'est le plus grand temple du monde. Ses cinq tours ont la forme de boutons de lotus, les fleurs qui poussent dans les bassins tout autour.\n\nLe temple est entouré d'un large fossé rempli d'eau, comme un château fort. Ses murs de pierre sont couverts de sculptures de dieux, de danseuses, d'animaux et de grandes batailles. Pendant longtemps, la forêt a poussé autour de lui, mais les gens ne l'ont jamais oublié.\n\nAujourd'hui, Angkor Vat est si important pour le Cambodge qu'il figure sur le drapeau du pays. Beaucoup de visiteurs se lèvent très tôt pour voir le soleil se lever derrière les tours, qui se reflètent dans l'eau calme du bassin.",
+      "syllable_body": "Au nord du Cam|bod|ge, en A|sie du Sud-Est, se dres|se Ang|kor Vat. Ce tem|ple a é|té cons|truit il y a en|vi|ron neuf cents ans, et c'est le plus grand tem|ple du mon|de. Ses cinq tours ont la for|me de bou|tons de lo|tus, les fleurs qui pous|sent dans les bas|sins tout au|tour.\n\nLe tem|ple est en|tou|ré d'un lar|ge fos|sé rem|pli d'eau, com|me un châ|teau fort. Ses murs de pier|re sont cou|verts de sculp|tu|res de dieux, de dan|seu|ses, d'a|ni|maux et de gran|des ba|tail|les. Pen|dant long|temps, la fo|rêt a pous|sé au|tour de lui, mais les gens ne l'ont ja|mais ou|blié.\n\nAu|jourd'hui, Ang|kor Vat est si im|por|tant pour le Cam|bod|ge qu'il fi|gu|re sur le dra|peau du pays. Beau|coup de vi|si|teurs se lè|vent très tôt pour voir le so|leil se le|ver der|riè|re les tours, qui se re|flè|tent dans l'eau cal|me du bas|sin.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_slovenie_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "La belle Slovénie",
+      "body": "La Slovénie est un petit pays au cœur de l'Europe, entre les Alpes et la mer Adriatique. Elle n'a qu'environ deux millions d'habitants, mais on y trouve un peu de tout : de hautes montagnes, des forêts vertes, des rivières, des grottes et un petit bout de côte.\n\nDans les Alpes, les bouquetins grimpent sur les rochers et l'edelweiss pousse entre les pierres. La plus haute montagne est le Triglav, ce qui veut dire « trois têtes ». On la voit même sur le drapeau slovène. Plus de la moitié du pays est couverte de forêts.\n\nLa capitale, Ljubljana, a un château sur une colline et une rivière avec beaucoup de ponts. Son symbole est un dragon. Au bord de la mer se trouve la petite ville de Piran, avec ses toits rouges et un grand clocher tout près de l'eau.",
+      "syllable_body": "La Slo|vé|nie est un pe|tit pays au cœur de l'Eu|ro|pe, en|tre les Al|pes et la mer A|dria|ti|que. El|le n'a qu'en|vi|ron deux mil|lions d'ha|bi|tants, mais on y trou|ve un peu de tout : de hau|tes mon|ta|gnes, des fo|rêts ver|tes, des ri|viè|res, des grot|tes et un pe|tit bout de cô|te.\n\nDans les Al|pes, les bou|que|tins grim|pent sur les ro|chers et l'e|del|weiss pous|se en|tre les pier|res. La plus hau|te mon|ta|gne est le Tri|glav, ce qui veut di|re « trois tê|tes ». On la voit mê|me sur le dra|peau slo|vè|ne. Plus de la moi|tié du pays est cou|ver|te de fo|rêts.\n\nLa ca|pi|ta|le, Ljub|lja|na, a un châ|teau sur u|ne col|li|ne et u|ne ri|viè|re a|vec beau|coup de ponts. Son sym|bo|le est un dra|gon. Au bord de la mer se trou|ve la pe|ti|te vil|le de Pi|ran, a|vec ses toits rou|ges et un grand clo|cher tout près de l'eau.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_tour_mal_aimee_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "La tour que personne ne voulait",
+      "body": "Quand les ouvriers ont commencé à construire la tour Eiffel en 1887, beaucoup de Parisiens n'étaient pas contents du tout. Des artistes célèbres ont écrit une lettre en colère dans un journal. Selon eux, cette grande tour de fer serait laide et inutile, et qu'elle gâcherait leur belle ville. D'autres avaient peur qu'elle s'écroule.\n\nLa tour ne devait rester que vingt ans, puis être démontée. Mais Gustave Eiffel voulait la sauver. Il a laissé des savants y faire des expériences, et bientôt, on a installé une antenne au sommet. De là-haut, les signaux radio allaient beaucoup plus loin qu'avant. La tour était devenue trop utile pour être démolie.\n\nAujourd'hui, on imagine mal Paris sans elle. Des millions de visiteurs y montent chaque année. Tous les sept ans, on la repeint, et les peintres étalent à la main environ soixante tonnes de peinture. Les jours de grande chaleur, le fer se dilate, et la tour grandit jusqu'à quinze centimètres !",
+      "syllable_body": "Quand les ou|vriers ont com|men|cé à cons|trui|re la tour Eif|fel en 1887, beau|coup de Pa|ri|siens n'é|taient pas con|tents du tout. Des ar|tis|tes cé|lè|bres ont é|crit u|ne let|tre en co|lè|re dans un jour|nal. Se|lon eux, cet|te gran|de tour de fer se|rait lai|de et i|nu|ti|le, et qu'el|le gâ|che|rait leur bel|le vil|le. D'au|tres a|vaient peur qu'el|le s'é|crou|le.\n\nLa tour ne de|vait res|ter que vingt ans, puis ê|tre dé|mon|tée. Mais Gus|ta|ve Eif|fel vou|lait la sau|ver. Il a lais|sé des sa|vants y fai|re des ex|pé|rien|ces, et bien|tôt, on a ins|tal|lé u|ne an|ten|ne au som|met. De là-haut, les si|gnaux ra|dio al|laient beau|coup plus loin qu'a|vant. La tour é|tait de|ve|nue trop u|ti|le pour ê|tre dé|mo|lie.\n\nAu|jourd'hui, on i|ma|gi|ne mal Pa|ris sans el|le. Des mil|lions de vi|si|teurs y mon|tent cha|que an|née. Tous les sept ans, on la re|peint, et les pein|tres é|ta|lent à la main en|vi|ron soi|xan|te ton|nes de pein|tu|re. Les jours de gran|de cha|leur, le fer se di|la|te, et la tour gran|dit jus|qu'à quin|ze cen|ti|mè|tres !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_promenade_gondole_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Une promenade en gondole",
+      "body": "Chloé et Hugo sont à Venise. Ils sont assis dans un bateau noir qu'on appelle une gondole. Le gondolier rame debout à l'arrière. Il porte un maillot rayé et un chapeau de paille. La gondole glisse sous un pont blanc.",
+      "syllable_body": "Chlo|é et Hu|go sont à Ve|ni|se. Ils sont as|sis dans un ba|teau noir qu'on ap|pel|le u|ne gon|do|le. Le gon|do|lier ra|me de|bout à l'ar|riè|re. Il por|te un mail|lot ra|yé et un cha|peau de pail|le. La gon|do|le glis|se sous un pont blanc.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_printemps_la_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Le printemps est là",
+      "body": "Le printemps est là ! La neige a fondu. Les perce-neige et les crocus sortent de terre. Un rouge-gorge chante dans l'arbre. Un papillon vole au-dessus de l'herbe. Un petit lapin arrive et regarde autour de lui.",
+      "syllable_body": "Le prin|temps est là ! La nei|ge a fon|du. Les per|ce-nei|ge et les cro|cus sor|tent de ter|re. Un rou|ge-gor|ge chan|te dans l'ar|bre. Un pa|pil|lon vo|le au-des|sus de l'her|be. Un pe|tit la|pin ar|ri|ve et re|gar|de au|tour de lui.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_pas_que_du_sable_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Pas seulement du sable",
+      "body": "Quand on pense au Sahara, on pense au sable. Ici, tu vois d'immenses dunes orange. Mais la plus grande partie du Sahara n'est pas du tout faite de sable ! Elle est couverte de cailloux, de graviers et de roche nue. Il y a même de hautes montagnes. Un lézard se chauffe sur une pierre, et un arbre solitaire donne un peu d'ombre.",
+      "syllable_body": "Quand on pen|se au Sa|ha|ra, on pen|se au sa|ble. I|ci, tu vois d'im|men|ses du|nes o|ran|ge. Mais la plus gran|de par|tie du Sa|ha|ra n'est pas du tout fai|te de sa|ble ! El|le est cou|ver|te de cail|loux, de gra|viers et de ro|che nue. Il y a mê|me de hau|tes mon|ta|gnes. Un lé|zard se chauf|fe sur u|ne pier|re, et un ar|bre so|li|tai|re don|ne un peu d'om|bre.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_pluie_reveille_desert_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "La pluie réveille le désert",
+      "body": "Dans le désert, il ne pleut presque jamais. Le sol est sec et brun. Mais de minuscules graines attendent dans la terre. Elles peuvent attendre des années ! Un jour, enfin, il pleut. Des flaques se forment entre les pierres. Quelques jours plus tard, le désert est couvert de fleurs jaunes, blanches et violettes. Bientôt, elles font de nouvelles graines pour la prochaine pluie.",
+      "syllable_body": "Dans le dé|sert, il ne pleut pres|que ja|mais. Le sol est sec et brun. Mais de mi|nus|cu|les grai|nes at|ten|dent dans la ter|re. El|les peu|vent at|ten|dre des an|nées ! Un jour, en|fin, il pleut. Des fla|ques se for|ment en|tre les pier|res. Quel|ques jours plus tard, le dé|sert est cou|vert de fleurs jau|nes, blan|ches et vio|let|tes. Bien|tôt, el|les font de nou|vel|les grai|nes pour la pro|chai|ne pluie.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_secret_gondole_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Le secret de la gondole",
+      "body": "Une gondole est un bateau étroit, long d'environ onze mètres. Depuis des centaines d'années, les gondoles de Venise sont peintes en noir. Chacune est fabriquée à la main avec environ deux cent quatre-vingts pièces de bois.\n\nSi tu regardes bien, tu verras qu'une gondole n'est pas tout à fait droite. Son côté gauche est plus large que le droit. Ce n'est pas une erreur ! Le gondolier rame avec une seule rame, d'un seul côté. Comme un côté est un peu plus large, le bateau ne tourne pas en rond, mais avance tout droit.\n\nSous les maisons du canal, on voit d'épais pieux de bois. Toute la ville repose dessus.",
+      "syllable_body": "U|ne gon|do|le est un ba|teau é|troit, long d'en|vi|ron on|ze mè|tres. De|puis des cen|tai|nes d'an|nées, les gon|do|les de Ve|ni|se sont pein|tes en noir. Cha|cu|ne est fa|bri|quée à la main a|vec en|vi|ron deux cent qua|tre-vingts piè|ces de bois.\n\nSi tu re|gar|des bien, tu ver|ras qu'u|ne gon|do|le n'est pas tout à fait droi|te. Son cô|té gau|che est plus lar|ge que le droit. Ce n'est pas u|ne er|reur ! Le gon|do|lier ra|me a|vec u|ne seu|le ra|me, d'un seul cô|té. Com|me un cô|té est un peu plus lar|ge, le ba|teau ne tour|ne pas en rond, mais a|van|ce tout droit.\n\nSous les mai|sons du ca|nal, on voit d'é|pais pieux de bois. Tou|te la vil|le re|po|se des|sus.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_oasis_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "De l'eau dans le désert",
+      "body": "Du sable et des rochers à perte de vue. Tout à coup, apparaît un bassin d'eau bleue et claire, entouré de grands palmiers. Cette île verte au milieu du désert s'appelle une oasis.\n\nComment peut-il y avoir de l'eau là où il ne pleut presque jamais ? Loin sous le sable, il y a de l'eau tombée en pluie il y a très longtemps. À certains endroits, elle remonte à la surface et forme une source ou un bassin. Les palmiers dattiers adorent ces endroits. Leurs dattes sucrées et collantes pendent en grosses grappes. À l'ombre des palmiers, d'autres plantes peuvent pousser, et les voyageurs s'y arrêtent pour se reposer.",
+      "syllable_body": "Du sa|ble et des ro|chers à per|te de vue. Tout à coup, ap|pa|raît un bas|sin d'eau bleue et clai|re, en|tou|ré de grands pal|miers. Cet|te î|le ver|te au mi|lieu du dé|sert s'ap|pel|le u|ne o|a|sis.\n\nCom|ment peut-il y a|voir de l'eau là où il ne pleut pres|que ja|mais ? Loin sous le sa|ble, il y a de l'eau tom|bée en pluie il y a très long|temps. À cer|tains en|droits, el|le re|mon|te à la sur|fa|ce et for|me u|ne sour|ce ou un bas|sin. Les pal|miers dat|tiers a|do|rent ces en|droits. Leurs dat|tes su|crées et col|lan|tes pen|dent en gros|ses grap|pes. À l'om|bre des pal|miers, d'au|tres plan|tes peu|vent pous|ser, et les vo|ya|geurs s'y ar|rê|tent pour se re|po|ser.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_voyageurs_sahara_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Les voyageurs du Sahara",
+      "body": "Depuis des centaines d'années, les Touareg traversent le Sahara avec leurs dromadaires. Beaucoup portent de longs vêtements amples, et les hommes enroulent un long tissu autour de leur tête et de leur visage. Il les protège du soleil brûlant et du sable que le vent leur souffle dans les yeux.\n\nLe dromadaire est l'animal parfait pour le désert. Ses larges pieds tout mous ne s'enfoncent pas dans le sable. De longs cils protègent ses yeux, et il peut fermer ses narines pendant une tempête de sable. Beaucoup de gens croient que sa bosse est pleine d'eau, mais en réalité, elle est pleine de graisse. Quand la nourriture manque, le dromadaire vit de cette graisse. Et quand il trouve enfin de l'eau, un dromadaire assoiffé peut boire l'équivalent d'une baignoire en une dizaine de minutes !\n\nÀ l'oasis, les voyageurs se reposent sous les palmiers. Un fennec aux oreilles immenses les observe depuis les rochers.",
+      "syllable_body": "De|puis des cen|tai|nes d'an|nées, les Tou|a|reg tra|ver|sent le Sa|ha|ra a|vec leurs dro|ma|dai|res. Beau|coup por|tent de longs vê|te|ments am|ples, et les hom|mes en|rou|lent un long tis|su au|tour de leur tê|te et de leur vi|sa|ge. Il les pro|tè|ge du so|leil brû|lant et du sa|ble que le vent leur souf|fle dans les yeux.\n\nLe dro|ma|dai|re est l'a|ni|mal par|fait pour le dé|sert. Ses lar|ges pieds tout mous ne s'en|fon|cent pas dans le sa|ble. De longs cils pro|tè|gent ses yeux, et il peut fer|mer ses na|ri|nes pen|dant u|ne tem|pê|te de sa|ble. Beau|coup de gens croient que sa bos|se est plei|ne d'eau, mais en ré|a|li|té, el|le est plei|ne de grais|se. Quand la nour|ri|tu|re man|que, le dro|ma|dai|re vit de cet|te grais|se. Et quand il trou|ve en|fin de l'eau, un dro|ma|dai|re as|soif|fé peut boi|re l'é|qui|va|lent d'u|ne bai|gnoi|re en u|ne di|zai|ne de mi|nu|tes !\n\nÀ l'o|a|sis, les vo|ya|geurs se re|po|sent sous les pal|miers. Un fen|nec aux o|reil|les im|men|ses les ob|ser|ve de|puis les ro|chers.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_abeilles_hiver_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Les abeilles en hiver",
+      "body": "Quand l'hiver arrive, la plupart des insectes se cachent jusqu'au printemps. Les abeilles, elles, restent dans leur ruche tout l'hiver, et elles ont une astuce pour avoir chaud.\n\nElles se serrent les unes contre les autres en une boule bien compacte, avec la reine à l'abri au milieu. Puis elles frissonnent. Elles font bouger les muscles puissants qui leur servent à voler, mais leurs ailes restent immobiles. Cela produit de la chaleur. Au milieu de la boule, il fait aussi chaud qu'un jour d'été, même quand il neige dehors. Les abeilles du bord ont plus froid, alors elles se relaient. De temps en temps, elles se glissent vers le centre pour se réchauffer, et d'autres vont vers l'extérieur.\n\nTous ces frissons demandent beaucoup d'efforts, alors les abeilles ont besoin de nourriture. Elles mangent le miel qu'elles ont mis de côté en été. Ainsi, bien au chaud, elles attendent le printemps et le retour des fleurs.",
+      "syllable_body": "Quand l'hi|ver ar|ri|ve, la plu|part des in|sec|tes se ca|chent jus|qu'au prin|temps. Les a|beil|les, el|les, res|tent dans leur ru|che tout l'hi|ver, et el|les ont u|ne as|tu|ce pour a|voir chaud.\n\nEl|les se ser|rent les u|nes con|tre les au|tres en u|ne bou|le bien com|pac|te, a|vec la rei|ne à l'a|bri au mi|lieu. Puis el|les fris|son|nent. El|les font bou|ger les mus|cles puis|sants qui leur ser|vent à vo|ler, mais leurs ai|les res|tent im|mo|bi|les. Ce|la pro|duit de la cha|leur. Au mi|lieu de la bou|le, il fait aus|si chaud qu'un jour d'é|té, mê|me quand il nei|ge de|hors. Les a|beil|les du bord ont plus froid, a|lors el|les se re|laient. De temps en temps, el|les se glis|sent vers le cen|tre pour se ré|chauf|fer, et d'au|tres vont vers l'ex|té|rieur.\n\nTous ces fris|sons de|man|dent beau|coup d'ef|forts, a|lors les a|beil|les ont be|soin de nour|ri|tu|re. El|les man|gent le miel qu'el|les ont mis de cô|té en é|té. Ain|si, bien au chaud, el|les at|ten|dent le prin|temps et le re|tour des fleurs.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_construction_pyramides_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Comment on a construit les pyramides",
+      "body": "Il y a environ quatre mille cinq cents ans, les Égyptiens ont commencé à construire d'immenses pyramides dans le désert, au bord du Nil. La plus grande, la pyramide de Khéops, est faite de plus de deux millions de blocs de pierre. Beaucoup pèsent autant qu'une voiture. Comment déplacer des pierres aussi lourdes sans camions ni grues ? Des équipes d'ouvriers attachaient des cordes autour d'un bloc et le tiraient sur un traîneau en bois. Une ancienne peinture égyptienne montre un homme qui verse de l'eau sur le sable devant le traîneau. Le sable mouillé est plus dur, alors le traîneau glisse beaucoup mieux. Pour monter les blocs toujours plus haut, les bâtisseurs utilisaient sans doute de longues rampes, mais personne ne sait exactement comment.\n\nLes ouvriers n'étaient pas des esclaves, comme on l'a longtemps cru. Ils vivaient dans un village près des pyramides et recevaient du pain et d'autres aliments pour leur travail. Pendant près de quatre mille ans, la pyramide de Khéops a été le plus haut bâtiment du monde.",
+      "syllable_body": "Il y a en|vi|ron qua|tre mil|le cinq cents ans, les É|gyp|tiens ont com|men|cé à cons|trui|re d'im|men|ses py|ra|mi|des dans le dé|sert, au bord du Nil. La plus gran|de, la py|ra|mi|de de Khé|ops, est fai|te de plus de deux mil|lions de blocs de pier|re. Beau|coup pè|sent au|tant qu'u|ne voi|tu|re. Com|ment dé|pla|cer des pier|res aus|si lour|des sans ca|mions ni grues ? Des é|qui|pes d'ou|vriers at|ta|chaient des cor|des au|tour d'un bloc et le ti|raient sur un traî|neau en bois. U|ne an|cien|ne pein|tu|re é|gyp|tien|ne mon|tre un hom|me qui ver|se de l'eau sur le sa|ble de|vant le traî|neau. Le sa|ble mouil|lé est plus dur, a|lors le traî|neau glis|se beau|coup mieux. Pour mon|ter les blocs tou|jours plus haut, les bâ|tis|seurs u|ti|li|saient sans dou|te de lon|gues ram|pes, mais per|son|ne ne sait e|xac|te|ment com|ment.\n\nLes ou|vriers n'é|taient pas des es|cla|ves, com|me on l'a long|temps cru. Ils vi|vaient dans un vil|la|ge près des py|ra|mi|des et re|ce|vaient du pain et d'au|tres a|li|ments pour leur tra|vail. Pen|dant près de qua|tre mil|le ans, la py|ra|mi|de de Khé|ops a é|té le plus haut bâ|ti|ment du mon|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_vie_nuages_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "La vie dans les nuages",
+      "body": "Machu Picchu a été construit par les Incas il y a plus de cinq cents ans, très haut dans les Andes, au Pérou. Les pentes des montagnes étaient bien trop raides pour des champs, alors les Incas ont construit des terrasses : de larges marches vertes soutenues par des murs de pierre. Ils y cultivaient du maïs et des pommes de terre. Sous chaque terrasse, il y avait des couches de pierres et de gravier. Ainsi, l'eau de pluie s'écoulait, et la terre ne glissait pas le long de la montagne. Au Pérou, il y a souvent des tremblements de terre. C'est pourquoi les Incas construisaient leurs murs légèrement penchés vers l'intérieur : ils étaient ainsi beaucoup plus solides.\n\nLes lamas aidaient aussi les Incas. Ils portaient des charges sur les sentiers de montagne, et avec leur laine douce, on faisait des vêtements chauds. Les Incas n'avaient pas d'écriture comme la nôtre. Ils notaient les choses avec des cordelettes à nœuds. Les couleurs des cordelettes et les nœuds représentaient des nombres et d'autres informations.",
+      "syllable_body": "Ma|chu Pic|chu a é|té cons|truit par les In|cas il y a plus de cinq cents ans, très haut dans les An|des, au Pé|rou. Les pen|tes des mon|ta|gnes é|taient bien trop rai|des pour des champs, a|lors les In|cas ont cons|truit des ter|ras|ses : de lar|ges mar|ches ver|tes sou|te|nues par des murs de pier|re. Ils y cul|ti|vaient du ma|ïs et des pom|mes de ter|re. Sous cha|que ter|ras|se, il y a|vait des cou|ches de pier|res et de gra|vier. Ain|si, l'eau de pluie s'é|cou|lait, et la ter|re ne glis|sait pas le long de la mon|ta|gne. Au Pé|rou, il y a sou|vent des trem|ble|ments de ter|re. C'est pour|quoi les In|cas cons|trui|saient leurs murs lé|gè|re|ment pen|chés vers l'in|té|rieur : ils é|taient ain|si beau|coup plus so|li|des.\n\nLes la|mas ai|daient aus|si les In|cas. Ils por|taient des char|ges sur les sen|tiers de mon|ta|gne, et a|vec leur lai|ne dou|ce, on fai|sait des vê|te|ments chauds. Les In|cas n'a|vaient pas d'é|cri|tu|re com|me la nô|tre. Ils no|taient les cho|ses a|vec des cor|de|let|tes à nœuds. Les cou|leurs des cor|de|let|tes et les nœuds re|pré|sen|taient des nom|bres et d'au|tres in|for|ma|tions.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_promenade_feuilles_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Promenade dans les feuilles",
+      "body": "C'est l'automne, et Chloé se promène avec son chien. Des feuilles rouges et jaunes tombent des arbres. Elles craquent sous ses bottes. Le chien saute dans un gros tas de feuilles. Les feuilles s'envolent partout.",
+      "syllable_body": "C'est l'au|tom|ne, et Chlo|é se pro|mè|ne a|vec son chien. Des feuil|les rou|ges et jau|nes tom|bent des ar|bres. El|les cra|quent sous ses bot|tes. Le chien sau|te dans un gros tas de feuil|les. Les feuil|les s'en|vo|lent par|tout.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_un_arbre_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Un arbre, quatre saisons",
+      "body": "Au printemps, l'arbre est couvert de fleurs roses. En été, il a des feuilles vertes et serrées. En automne, les feuilles deviennent orange et tombent. En hiver, les branches sont nues et couvertes de neige. Puis le printemps revient.",
+      "syllable_body": "Au prin|temps, l'ar|bre est cou|vert de fleurs ro|ses. En é|té, il a des feuil|les ver|tes et ser|rées. En au|tom|ne, les feuil|les de|vien|nent o|ran|ge et tom|bent. En hi|ver, les bran|ches sont nues et cou|ver|tes de nei|ge. Puis le prin|temps re|vient.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_eau_voyage_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "L'eau voyage",
+      "body": "Le soleil chauffe la mer. Une partie de l'eau monte dans le ciel. Tout en haut, elle forme un nuage. Le nuage devient gris et lourd, et il pleut sur les montagnes. Une rivière ramène l'eau jusqu'à la mer.",
+      "syllable_body": "Le so|leil chauf|fe la mer. U|ne par|tie de l'eau mon|te dans le ciel. Tout en haut, el|le for|me un nu|a|ge. Le nu|a|ge de|vient gris et lourd, et il pleut sur les mon|ta|gnes. U|ne ri|viè|re ra|mè|ne l'eau jus|qu'à la mer.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_tapis_feuilles_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Un tapis de feuilles",
+      "body": "En été, une feuille est verte. En automne, elle devient jaune, puis orange, puis rouge. Enfin, elle brunit et tombe par terre. Bientôt, il y a sous l'arbre un tapis doux qui craque sous les pieds. Des scarabées, des vers et même des hérissons se cachent dessous. Peu à peu, les feuilles pourrissent et deviennent de la terre. L'année suivante, elle aidera l'arbre à pousser.",
+      "syllable_body": "En é|té, u|ne feuil|le est ver|te. En au|tom|ne, el|le de|vient jau|ne, puis o|ran|ge, puis rou|ge. En|fin, el|le bru|nit et tom|be par ter|re. Bien|tôt, il y a sous l'ar|bre un ta|pis doux qui cra|que sous les pieds. Des sca|ra|bées, des vers et mê|me des hé|ris|sons se ca|chent des|sous. Peu à peu, les feuil|les pour|ris|sent et de|vien|nent de la ter|re. L'an|née sui|van|te, el|le ai|de|ra l'ar|bre à pous|ser.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_annee_pommier_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "L'année du pommier",
+      "body": "Au printemps, le pommier est couvert de fleurs blanches et roses. Les abeilles volent de fleur en fleur. En été, de petites pommes vertes poussent là où étaient les fleurs. En automne, les pommes sont grosses, rouges et sucrées, et un écureuil vient chercher à manger. En hiver, l'arbre se repose. Ses bourgeons dorment sous la neige jusqu'au printemps.",
+      "syllable_body": "Au prin|temps, le pom|mier est cou|vert de fleurs blan|ches et ro|ses. Les a|beil|les vo|lent de fleur en fleur. En é|té, de pe|ti|tes pom|mes ver|tes pous|sent là où é|taient les fleurs. En au|tom|ne, les pom|mes sont gros|ses, rou|ges et su|crées, et un é|cu|reuil vient cher|cher à man|ger. En hi|ver, l'ar|bre se re|po|se. Ses bour|geons dor|ment sous la nei|ge jus|qu'au prin|temps.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_voyage_goutte_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Le long voyage d'une goutte",
+      "body": "Une petite goutte d'eau vit dans la mer. Un jour de soleil, elle se réchauffe et monte dans l'air. Tout en haut, elle refroidit et redevient une goutte, dans un nuage. Puis elle tombe en pluie sur une montagne. Elle dévale une cascade et suit une rivière jusqu'à la mer. L'eau de ton verre a peut-être été bue par un dinosaure !",
+      "syllable_body": "U|ne pe|ti|te gout|te d'eau vit dans la mer. Un jour de so|leil, el|le se ré|chauf|fe et mon|te dans l'air. Tout en haut, el|le re|froi|dit et re|de|vient u|ne gout|te, dans un nu|a|ge. Puis el|le tom|be en pluie sur u|ne mon|ta|gne. El|le dé|va|le u|ne cas|ca|de et suit u|ne ri|viè|re jus|qu'à la mer. L'eau de ton ver|re a peut-ê|tre é|té bue par un di|no|sau|re !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rouge_ou_jaune_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "Rouge ou jaune ?",
+      "body": "Pourquoi, en automne, certains arbres deviennent-ils jaune doré, et d'autres rouge vif ?\n\nLe jaune et l'orange sont dans la feuille tout l'été. Ils sont seulement cachés sous le vert. Quand le vert s'efface en automne, on peut enfin les voir.\n\nLe rouge, c'est différent. Certains arbres, comme beaucoup d'érables, fabriquent du rouge tout neuf en automne. Ils en font le plus quand les journées sont ensoleillées et les nuits froides, mais sans gel. Après un automne comme celui-là, la forêt brille comme du feu. Après un automne gris et pluvieux, les couleurs sont moins vives. Et tout à la fin, chaque feuille devient brune.",
+      "syllable_body": "Pour|quoi, en au|tom|ne, cer|tains ar|bres de|vien|nent-ils jau|ne do|ré, et d'au|tres rou|ge vif ?\n\nLe jau|ne et l'o|ran|ge sont dans la feuil|le tout l'é|té. Ils sont seu|le|ment ca|chés sous le vert. Quand le vert s'ef|fa|ce en au|tom|ne, on peut en|fin les voir.\n\nLe rou|ge, c'est dif|fé|rent. Cer|tains ar|bres, com|me beau|coup d'é|ra|bles, fa|bri|quent du rou|ge tout neuf en au|tom|ne. Ils en font le plus quand les jour|nées sont en|so|leil|lées et les nuits froi|des, mais sans gel. A|près un au|tom|ne com|me ce|lui-là, la fo|rêt bril|le com|me du feu. A|près un au|tom|ne gris et plu|vieux, les cou|leurs sont moins vi|ves. Et tout à la fin, cha|que feuil|le de|vient bru|ne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_roue_annee_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "La roue de l'année",
+      "body": "L'année tourne comme une roue, et chaque saison dure environ trois mois. En Europe, chacune commence un jour bien particulier.\n\nLe printemps commence vers le vingt mars. Ce jour-là, le jour et la nuit ont à peu près la même durée. Les hirondelles reviennent d'Afrique.\n\nL'été commence vers le vingt et un juin. C'est le jour le plus long de l'année, et le soleil se couche très tard.\n\nL'automne commence vers le vingt-trois septembre. Le jour et la nuit ont de nouveau la même durée.\n\nL'hiver commence vers le vingt et un décembre. C'est le jour le plus court de l'année. Mais à partir de là, chaque jour est un peu plus long, et la roue tourne de nouveau vers le printemps.",
+      "syllable_body": "L'an|née tour|ne com|me u|ne roue, et cha|que sai|son du|re en|vi|ron trois mois. En Eu|ro|pe, cha|cu|ne com|men|ce un jour bien par|ti|cu|lier.\n\nLe prin|temps com|men|ce vers le vingt mars. Ce jour-là, le jour et la nuit ont à peu près la mê|me du|rée. Les hi|ron|del|les re|vien|nent d'A|fri|que.\n\nL'é|té com|men|ce vers le vingt et un juin. C'est le jour le plus long de l'an|née, et le so|leil se cou|che très tard.\n\nL'au|tom|ne com|men|ce vers le vingt-trois sep|tem|bre. Le jour et la nuit ont de nou|veau la mê|me du|rée.\n\nL'hi|ver com|men|ce vers le vingt et un dé|cem|bre. C'est le jour le plus court de l'an|née. Mais à par|tir de là, cha|que jour est un peu plus long, et la roue tour|ne de nou|veau vers le prin|temps.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_animaux_annee_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Les animaux au fil de l'année",
+      "body": "Au printemps, les hirondelles rentrent à la maison. Elles ont parcouru des milliers de kilomètres depuis l'Afrique. Elles construisent des nids de boue et nourrissent bientôt leurs petits affamés. Les lapins grignotent l'herbe fraîche.\n\nEn été, les prairies sont pleines de fleurs. Les papillons boivent le nectar sucré, et les jeunes animaux grandissent vite.\n\nEn automne, les hirondelles repartent en Afrique, car il n'y aura bientôt plus d'insectes à attraper. L'écureuil se prépare à sa manière. Il enterre des noisettes et des glands à plein d'endroits différents. Il ne se souvient pas de tous, et certaines noisettes oubliées deviennent de nouveaux arbres !\n\nEn hiver, la nourriture est difficile à trouver. Le renard porte un épais manteau d'hiver. Quand il dort dans la neige, il se roule en boule et pose sa queue touffue sur son museau, comme une écharpe bien chaude. La chouette reste immobile dans un arbre, ses plumes douces gonflées contre le froid.",
+      "syllable_body": "Au prin|temps, les hi|ron|del|les ren|trent à la mai|son. El|les ont par|cou|ru des mil|liers de ki|lo|mè|tres de|puis l'A|fri|que. El|les cons|trui|sent des nids de boue et nour|ris|sent bien|tôt leurs pe|tits af|fa|més. Les la|pins gri|gno|tent l'her|be fraî|che.\n\nEn é|té, les prai|ries sont plei|nes de fleurs. Les pa|pil|lons boi|vent le nec|tar su|cré, et les jeu|nes a|ni|maux gran|dis|sent vi|te.\n\nEn au|tom|ne, les hi|ron|del|les re|par|tent en A|fri|que, car il n'y au|ra bien|tôt plus d'in|sec|tes à at|tra|per. L'é|cu|reuil se pré|pa|re à sa ma|niè|re. Il en|ter|re des noi|set|tes et des glands à plein d'en|droits dif|fé|rents. Il ne se sou|vient pas de tous, et cer|tai|nes noi|set|tes ou|bliées de|vien|nent de nou|veaux ar|bres !\n\nEn hi|ver, la nour|ri|tu|re est dif|fi|ci|le à trou|ver. Le re|nard por|te un é|pais man|teau d'hi|ver. Quand il dort dans la nei|ge, il se rou|le en bou|le et po|se sa queue touf|fue sur son mu|seau, com|me u|ne é|char|pe bien chau|de. La chouet|te res|te im|mo|bi|le dans un ar|bre, ses plu|mes dou|ces gon|flées con|tre le froid.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_arbres_lachent_5",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 5,
+      "title": "Pourquoi les arbres lâchent leurs feuilles",
+      "body": "Chaque automne, un grand arbre perd des milliers de feuilles. N'est-ce pas du gaspillage ? Pourquoi ne les garde-t-il pas, comme le pin garde ses aiguilles ? Une feuille est fine et molle, et elle perd beaucoup d'eau dans l'air. En hiver, le sol est souvent gelé, et les racines ne peuvent plus boire. Un arbre couvert de feuilles se dessécherait. Alors l'arbre se prépare. D'abord, il reprend les choses utiles de ses feuilles et les range dans ses branches et ses racines pour l'année suivante. C'est à ce moment-là que les feuilles changent de couleur. Ensuite, il fait pousser une fine paroi là où la tige de la feuille touche la branche. La feuille est coupée et tombe au moindre coup de vent, et la petite blessure est déjà refermée.\n\nRegarde bien une branche nue : tu verras de petits bourgeons. Les feuilles de l'année prochaine y sont déjà pliées et attendent le printemps. Les aiguilles du pin sont étroites et couvertes de cire. Elles perdent donc très peu d'eau et restent sur l'arbre tout l'hiver.",
+      "syllable_body": "Cha|que au|tom|ne, un grand ar|bre perd des mil|liers de feuil|les. N'est-ce pas du gas|pil|la|ge ? Pour|quoi ne les gar|de-t-il pas, com|me le pin gar|de ses ai|guil|les ? U|ne feuil|le est fi|ne et mol|le, et el|le perd beau|coup d'eau dans l'air. En hi|ver, le sol est sou|vent ge|lé, et les ra|ci|nes ne peu|vent plus boi|re. Un ar|bre cou|vert de feuil|les se des|sé|che|rait. A|lors l'ar|bre se pré|pa|re. D'a|bord, il re|prend les cho|ses u|ti|les de ses feuil|les et les ran|ge dans ses bran|ches et ses ra|ci|nes pour l'an|née sui|van|te. C'est à ce mo|ment-là que les feuil|les chan|gent de cou|leur. En|sui|te, il fait pous|ser u|ne fi|ne pa|roi là où la ti|ge de la feuil|le tou|che la bran|che. La feuil|le est cou|pée et tom|be au moin|dre coup de vent, et la pe|ti|te bles|su|re est dé|jà re|fer|mée.\n\nRe|gar|de bien u|ne bran|che nue : tu ver|ras de pe|tits bour|geons. Les feuil|les de l'an|née pro|chai|ne y sont dé|jà pliées et at|ten|dent le prin|temps. Les ai|guil|les du pin sont é|troi|tes et cou|ver|tes de ci|re. El|les per|dent donc très peu d'eau et res|tent sur l'ar|bre tout l'hi|ver.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_saumon_saute_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Le saumon sauteur",
+      "body": "Un gros saumon remonte la rivière. L'eau dévale sur les rochers. Le saumon n'abandonne pas. Il saute très haut hors de l'eau et passe par-dessus la cascade. Il rentre chez lui, dans le ruisseau où il est né.",
+      "syllable_body": "Un gros sau|mon re|mon|te la ri|viè|re. L'eau dé|va|le sur les ro|chers. Le sau|mon n'a|ban|don|ne pas. Il sau|te très haut hors de l'eau et pas|se par-des|sus la cas|ca|de. Il ren|tre chez lui, dans le ruis|seau où il est né.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_jour_nuit_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "Le jour et la nuit",
+      "body": "La Terre tourne sur elle-même comme une balle. Un côté est tourné vers le Soleil : là, il fait jour. L'autre côté est sombre : là, il fait nuit. Comme la Terre tourne, après la nuit revient le jour.",
+      "syllable_body": "La Ter|re tour|ne sur el|le-mê|me com|me u|ne bal|le. Un cô|té est tour|né vers le So|leil : là, il fait jour. L'au|tre cô|té est som|bre : là, il fait nuit. Com|me la Ter|re tour|ne, a|près la nuit re|vient le jour.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_aurore_boreale_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Des lumières dans le ciel",
+      "body": "Tout au nord, les nuits d'hiver sont longues et noires. Mais parfois, le ciel se met à briller. Des rubans de lumière verts et violets ondulent et dansent au-dessus de la neige. C'est une aurore boréale. De minuscules particules venues du Soleil arrivent vers la Terre et font briller l'air tout là-haut. Un renard polaire, assis sur un rocher, regarde le ciel.",
+      "syllable_body": "Tout au nord, les nuits d'hi|ver sont lon|gues et noi|res. Mais par|fois, le ciel se met à bril|ler. Des ru|bans de lu|miè|re verts et vio|lets on|du|lent et dan|sent au-des|sus de la nei|ge. C'est u|ne au|ro|re bo|ré|a|le. De mi|nus|cu|les par|ti|cu|les ve|nues du So|leil ar|ri|vent vers la Ter|re et font bril|ler l'air tout là-haut. Un re|nard po|lai|re, as|sis sur un ro|cher, re|gar|de le ciel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_pont_papier_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Un pont en papier",
+      "body": "Une feuille de papier peut-elle porter des pièces ? Pose deux livres un peu écartés et place une feuille bien à plat au-dessus du vide. Mets une pièce dessus. Le papier plie et la pièce tombe ! Maintenant, plie la feuille en zigzag, comme un éventail. Pose-la de nouveau entre les livres. Cette fois, elle porte toute une pile de pièces. Les plis rendent le papier rigide et solide.",
+      "syllable_body": "U|ne feuil|le de pa|pier peut-el|le por|ter des piè|ces ? Po|se deux li|vres un peu é|car|tés et pla|ce u|ne feuil|le bien à plat au-des|sus du vi|de. Mets u|ne piè|ce des|sus. Le pa|pier plie et la piè|ce tom|be ! Main|te|nant, plie la feuil|le en zig|zag, com|me un é|ven|tail. Po|se-la de nou|veau en|tre les li|vres. Cet|te fois, el|le por|te tou|te u|ne pi|le de piè|ces. Les plis ren|dent le pa|pier ri|gi|de et so|li|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_neige_riviere_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "De la neige à la rivière",
+      "body": "En hiver, en haute montagne, il ne pleut pas : il neige. D'épaisses couches de neige s'entassent sur les sommets, et l'eau y reste gelée pendant des mois.\n\nAu printemps, le soleil devient plus fort et la neige commence à fondre. De minuscules filets d'eau descendent les pentes. Ils se rejoignent en ruisseaux, les ruisseaux en rivières, et les rivières deviennent de plus en plus larges. L'eau dévale des cascades et serpente dans les vallées jusqu'à la mer.\n\nC'est pour cela que beaucoup de rivières sont les plus pleines au printemps et au début de l'été. La neige des montagnes est comme un réservoir géant qui se vide doucement quand il fait chaud.",
+      "syllable_body": "En hi|ver, en hau|te mon|ta|gne, il ne pleut pas : il nei|ge. D'é|pais|ses cou|ches de nei|ge s'en|tas|sent sur les som|mets, et l'eau y res|te ge|lée pen|dant des mois.\n\nAu prin|temps, le so|leil de|vient plus fort et la nei|ge com|men|ce à fon|dre. De mi|nus|cu|les fi|lets d'eau des|cen|dent les pen|tes. Ils se re|joi|gnent en ruis|seaux, les ruis|seaux en ri|viè|res, et les ri|viè|res de|vien|nent de plus en plus lar|ges. L'eau dé|va|le des cas|ca|des et ser|pen|te dans les val|lées jus|qu'à la mer.\n\nC'est pour ce|la que beau|coup de ri|viè|res sont les plus plei|nes au prin|temps et au dé|but de l'é|té. La nei|ge des mon|ta|gnes est com|me un ré|ser|voir gé|ant qui se vi|de dou|ce|ment quand il fait chaud.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_lune_change_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "La Lune qui change",
+      "body": "Chloé et Hugo sont assis sur une colline avec leur chien et regardent la Lune. La semaine dernière, c'était un mince croissant. Ce soir, elle est ronde et brillante.\n\nEn réalité, la Lune ne change pas de forme. Elle ne fait même pas sa propre lumière. Elle brille parce que le Soleil l'éclaire, comme une lampe de poche éclaire un ballon. La Lune tourne autour de la Terre, et pendant ce voyage, on voit plus ou moins sa face éclairée. Quand on la voit en entier, c'est la pleine lune. Quand on ne la voit pas du tout, c'est la nouvelle lune. Le voyage complet dure environ un mois.\n\nIl y a très longtemps, les dinosaures regardaient déjà cette même Lune.",
+      "syllable_body": "Chlo|é et Hu|go sont as|sis sur u|ne col|li|ne a|vec leur chien et re|gar|dent la Lu|ne. La se|mai|ne der|niè|re, c'é|tait un min|ce crois|sant. Ce soir, el|le est ron|de et bril|lan|te.\n\nEn ré|a|li|té, la Lu|ne ne chan|ge pas de for|me. El|le ne fait mê|me pas sa pro|pre lu|miè|re. El|le bril|le par|ce que le So|leil l'é|clai|re, com|me u|ne lam|pe de po|che é|clai|re un bal|lon. La Lu|ne tour|ne au|tour de la Ter|re, et pen|dant ce vo|ya|ge, on voit plus ou moins sa fa|ce é|clai|rée. Quand on la voit en en|tier, c'est la plei|ne lu|ne. Quand on ne la voit pas du tout, c'est la nou|vel|le lu|ne. Le vo|ya|ge com|plet du|re en|vi|ron un mois.\n\nIl y a très long|temps, les di|no|sau|res re|gar|daient dé|jà cet|te mê|me Lu|ne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_cycle_maison_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Le cycle de l'eau à la maison",
+      "body": "Pas besoin d'aller à la mer pour voir le cycle de l'eau. Tu peux l'observer à la maison !\n\nAprès une averse, il y a une flaque sur le trottoir. Quand le soleil revient, la flaque devient de plus en plus petite, et le soir, elle a disparu. L'eau ne s'est pas volatilisée. Elle s'est transformée en vapeur invisible et elle est montée dans l'air, exactement comme l'eau de la mer.\n\nMaintenant, sors du frigo un verre d'eau bien froide et laisse-le sur la table. Après quelques minutes, l'extérieur du verre est couvert de minuscules gouttes. Elles ne viennent pas de l'intérieur du verre ! Il y a toujours un peu de vapeur dans l'air. Quand elle touche le verre froid, elle refroidit et redevient des gouttes d'eau. Tout là-haut dans le ciel, c'est la même chose qui se passe quand les nuages se forment.\n\nL'eau d'une flaque fera donc peut-être bientôt partie d'un nuage, puis de la pluie, puis d'une rivière.",
+      "syllable_body": "Pas be|soin d'al|ler à la mer pour voir le cy|cle de l'eau. Tu peux l'ob|ser|ver à la mai|son !\n\nA|près u|ne a|ver|se, il y a u|ne fla|que sur le trot|toir. Quand le so|leil re|vient, la fla|que de|vient de plus en plus pe|ti|te, et le soir, el|le a dis|pa|ru. L'eau ne s'est pas vo|la|ti|li|sée. El|le s'est trans|for|mée en va|peur in|vi|si|ble et el|le est mon|tée dans l'air, e|xac|te|ment com|me l'eau de la mer.\n\nMain|te|nant, sors du fri|go un ver|re d'eau bien froi|de et lais|se-le sur la ta|ble. A|près quel|ques mi|nu|tes, l'ex|té|rieur du ver|re est cou|vert de mi|nus|cu|les gout|tes. El|les ne vien|nent pas de l'in|té|rieur du ver|re ! Il y a tou|jours un peu de va|peur dans l'air. Quand el|le tou|che le ver|re froid, el|le re|froi|dit et re|de|vient des gout|tes d'eau. Tout là-haut dans le ciel, c'est la mê|me cho|se qui se pas|se quand les nu|a|ges se for|ment.\n\nL'eau d'u|ne fla|que fe|ra donc peut-ê|tre bien|tôt par|tie d'un nu|a|ge, puis de la pluie, puis d'u|ne ri|viè|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_ton_coeur_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Ton cœur travailleur",
+      "body": "Pose ta main sur le côté gauche de ta poitrine et reste bien immobile. Tu sens un petit boum, boum ? C'est ton cœur.\n\nTon cœur est un muscle puissant, à peu près de la taille de ton poing. Il fonctionne comme une pompe. À chaque battement, il pousse le sang dans de longs tuyaux fins partout dans ton corps, du haut de ta tête jusqu'au bout de tes orteils. Le sang apporte l'oxygène de tes poumons et la nourriture de tes repas à chaque partie de ton corps, et tes muscles ont besoin des deux pour travailler.\n\nTon cœur bat environ cent mille fois par jour, même quand tu dors profondément. Quand tu cours ou que tu joues, tes muscles ont besoin de plus d'oxygène, alors ton cœur bat plus vite. Après une course, tu le sens cogner ! Pour garder un cœur solide, bouge beaucoup et mange des fruits et des légumes.",
+      "syllable_body": "Po|se ta main sur le cô|té gau|che de ta poi|tri|ne et res|te bien im|mo|bi|le. Tu sens un pe|tit boum, boum ? C'est ton cœur.\n\nTon cœur est un mus|cle puis|sant, à peu près de la tail|le de ton poing. Il fonc|tion|ne com|me u|ne pom|pe. À cha|que bat|te|ment, il pous|se le sang dans de longs tu|yaux fins par|tout dans ton corps, du haut de ta tê|te jus|qu'au bout de tes or|teils. Le sang ap|por|te l'o|xy|gè|ne de tes pou|mons et la nour|ri|tu|re de tes re|pas à cha|que par|tie de ton corps, et tes mus|cles ont be|soin des deux pour tra|vail|ler.\n\nTon cœur bat en|vi|ron cent mil|le fois par jour, mê|me quand tu dors pro|fon|dé|ment. Quand tu cours ou que tu joues, tes mus|cles ont be|soin de plus d'o|xy|gè|ne, a|lors ton cœur bat plus vi|te. A|près u|ne cour|se, tu le sens co|gner ! Pour gar|der un cœur so|li|de, bou|ge beau|coup et man|ge des fruits et des lé|gu|mes.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_ciel_bleu_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Pourquoi le ciel est-il bleu ?",
+      "body": "Par une journée ensoleillée, Hugo est allongé dans l'herbe et regarde en l'air. Le ciel est d'un bleu éclatant. Le soir, quand le soleil se couche sur le lac, le ciel devient orange, rose et rouge. Comment le même ciel peut-il avoir des couleurs si différentes ? La lumière du soleil semble blanche, mais c'est en réalité un mélange de toutes les couleurs de l'arc-en-ciel. Pour arriver jusqu'à nous, elle doit traverser l'air. L'air est fait de minuscules particules, beaucoup trop petites pour être vues. Elles font rebondir la lumière dans tous les sens, mais pas toutes les couleurs de la même façon. La lumière bleue rebondit beaucoup plus que la rouge ou l'orange. Elle se disperse donc dans tout le ciel et arrive dans nos yeux de partout. C'est pour cela que tout le ciel paraît bleu. Le soir, le soleil est bas. Sa lumière doit faire un chemin beaucoup plus long dans l'air pour arriver jusqu'à nous. En route, presque toute la lumière bleue part sur les côtés. Il ne reste que l'orange et le rouge, qui peignent le ciel de couleurs chaudes.",
+      "syllable_body": "Par u|ne jour|née en|so|leil|lée, Hu|go est al|lon|gé dans l'her|be et re|gar|de en l'air. Le ciel est d'un bleu é|cla|tant. Le soir, quand le so|leil se cou|che sur le lac, le ciel de|vient o|ran|ge, ro|se et rou|ge. Com|ment le mê|me ciel peut-il a|voir des cou|leurs si dif|fé|ren|tes ? La lu|miè|re du so|leil sem|ble blan|che, mais c'est en ré|a|li|té un mé|lan|ge de tou|tes les cou|leurs de l'arc-en-ciel. Pour ar|ri|ver jus|qu'à nous, el|le doit tra|ver|ser l'air. L'air est fait de mi|nus|cu|les par|ti|cu|les, beau|coup trop pe|ti|tes pour ê|tre vues. El|les font re|bon|dir la lu|miè|re dans tous les sens, mais pas tou|tes les cou|leurs de la mê|me fa|çon. La lu|miè|re bleue re|bon|dit beau|coup plus que la rou|ge ou l'o|ran|ge. El|le se dis|per|se donc dans tout le ciel et ar|ri|ve dans nos yeux de par|tout. C'est pour ce|la que tout le ciel pa|raît bleu. Le soir, le so|leil est bas. Sa lu|miè|re doit fai|re un che|min beau|coup plus long dans l'air pour ar|ri|ver jus|qu'à nous. En rou|te, pres|que tou|te la lu|miè|re bleue part sur les cô|tés. Il ne res|te que l'o|ran|ge et le rou|ge, qui pei|gnent le ciel de cou|leurs chau|des.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_eau_precieuse_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "Une eau précieuse",
+      "body": "Vue de l'espace, la Terre est bleue, car l'eau en recouvre la plus grande partie. Alors pourquoi dit-on qu'il ne faut pas gaspiller l'eau ?\n\nImagine que toute l'eau de la Terre tienne dans cent seaux. Quatre-vingt-dix-sept seaux seraient remplis d'eau de mer salée. Nous ne pouvons pas la boire. Deux autres seaux seraient gelés dans la glace des pôles Nord et Sud et dans les glaciers des hautes montagnes. Il resterait moins d'un seau pour tous les gens, les animaux et les plantes sur la terre ferme. C'est l'eau douce des rivières, des lacs et des profondeurs du sol. Heureusement, le cycle de l'eau fabrique sans cesse de l'eau douce pour nous. Quand le soleil chauffe la mer, seule l'eau monte dans l'air. Le sel reste dans la mer. Les nuages sont donc faits d'eau douce, tout comme la pluie et la neige qui en tombent. Mais il ne pleut pas autant partout, et à certains endroits, il pleut très peu. C'est pour cela qu'il est bien de fermer le robinet pendant qu'on se brosse les dents.",
+      "syllable_body": "Vue de l'es|pa|ce, la Ter|re est bleue, car l'eau en re|cou|vre la plus gran|de par|tie. A|lors pour|quoi dit-on qu'il ne faut pas gas|pil|ler l'eau ?\n\nI|ma|gi|ne que tou|te l'eau de la Ter|re tien|ne dans cent seaux. Qua|tre-vingt-dix-sept seaux se|raient rem|plis d'eau de mer sa|lée. Nous ne pou|vons pas la boi|re. Deux au|tres seaux se|raient ge|lés dans la gla|ce des pô|les Nord et Sud et dans les gla|ciers des hau|tes mon|ta|gnes. Il res|te|rait moins d'un seau pour tous les gens, les a|ni|maux et les plan|tes sur la ter|re fer|me. C'est l'eau dou|ce des ri|viè|res, des lacs et des pro|fon|deurs du sol. Heu|reu|se|ment, le cy|cle de l'eau fa|bri|que sans ces|se de l'eau dou|ce pour nous. Quand le so|leil chauf|fe la mer, seu|le l'eau mon|te dans l'air. Le sel res|te dans la mer. Les nu|a|ges sont donc faits d'eau dou|ce, tout com|me la pluie et la nei|ge qui en tom|bent. Mais il ne pleut pas au|tant par|tout, et à cer|tains en|droits, il pleut très peu. C'est pour ce|la qu'il est bien de fer|mer le ro|bi|net pen|dant qu'on se bros|se les dents.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_sorti_oeuf_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Sorti de l'œuf",
+      "body": "Chloé est à la ferme de Mamie. Un œuf est posé dans la paille. Toc, toc, la coquille se casse. Un petit poussin jaune sort la tête. Chloé et Mamie sourient.",
+      "syllable_body": "Chlo|é est à la fer|me de Ma|mie. Un œuf est po|sé dans la pail|le. Toc, toc, la co|quil|le se cas|se. Un pe|tit pous|sin jau|ne sort la tê|te. Chlo|é et Ma|mie sou|rient.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_navet_geant_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Le navet géant",
+      "body": "Papi a un navet énorme. Il tire, il tire, mais le navet ne sort pas. Mamie tire Papi. Chloé tire Mamie. Le chien et le chat aident aussi. Hop, le navet sort, et tout le monde rit !",
+      "syllable_body": "Pa|pi a un na|vet é|nor|me. Il ti|re, il ti|re, mais le na|vet ne sort pas. Ma|mie ti|re Pa|pi. Chlo|é ti|re Ma|mie. Le chien et le chat ai|dent aus|si. Hop, le na|vet sort, et tout le mon|de rit !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_au_chaud_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Bien au chaud",
+      "body": "Dehors, il pleut toujours. Mais à l'intérieur, il fait chaud et on est bien. Le petit chaton gris a bu tout un bol de lait. Maintenant, il est couché sur une douce couverture bleue avec des empreintes de pattes. Chloé lui caresse tout doucement la tête. Le chaton ferme les yeux et ronronne. Sa nouvelle souris en tissu attendra demain.",
+      "syllable_body": "De|hors, il pleut tou|jours. Mais à l'in|té|rieur, il fait chaud et on est bien. Le pe|tit cha|ton gris a bu tout un bol de lait. Main|te|nant, il est cou|ché sur u|ne dou|ce cou|ver|tu|re bleue a|vec des em|prein|tes de pat|tes. Chlo|é lui ca|res|se tout dou|ce|ment la tê|te. Le cha|ton fer|me les yeux et ron|ron|ne. Sa nou|vel|le sou|ris en tis|su at|ten|dra de|main.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_luciole_noir_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "La luciole qui avait peur du noir",
+      "body": "Lili la luciole avait peur du noir. Chaque soir, elle se cachait sous une grande feuille. Une nuit, elle entendit une petite voix. « Je suis perdu, dit un petit scarabée. Je ne vois pas le chemin de ma maison. » Lili voulut l'aider. Elle s'envola, et son ventre se mit à briller. Le chemin était tout éclairé ! Lili accompagna le scarabée jusqu'à sa porte ronde. Elle n'avait plus peur du noir.",
+      "syllable_body": "Li|li la lu|cio|le a|vait peur du noir. Cha|que soir, el|le se ca|chait sous u|ne gran|de feuil|le. U|ne nuit, el|le en|ten|dit u|ne pe|ti|te voix. « Je suis per|du, dit un pe|tit sca|ra|bée. Je ne vois pas le che|min de ma mai|son. » Li|li vou|lut l'ai|der. El|le s'en|vo|la, et son ven|tre se mit à bril|ler. Le che|min é|tait tout é|clai|ré ! Li|li ac|com|pa|gna le sca|ra|bée jus|qu'à sa por|te ron|de. El|le n'a|vait plus peur du noir.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_sous_banc_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Le chaton sous le banc",
+      "body": "Chloé rentrait de l'école sous la pluie. Juste devant sa maison, elle entendit un tout petit miaulement. Elle regarda autour d'elle et trouva un petit chaton gris sous le banc en bois. Il était trempé et tremblait de froid.\n\n« Pauvre petit », murmura Chloé. Elle enleva son pull bleu bien chaud et y enveloppa le chaton, si bien que seule sa tête dépassait. Le chaton la regarda avec de grands yeux verts. Il n'essaya pas de s'enfuir.\n\nChloé le porta avec précaution jusqu'à la porte d'entrée. « Maman ! appela-t-elle. Regarde qui j'ai trouvé ! »",
+      "syllable_body": "Chlo|é ren|trait de l'é|co|le sous la pluie. Jus|te de|vant sa mai|son, el|le en|ten|dit un tout pe|tit miau|le|ment. El|le re|gar|da au|tour d'el|le et trou|va un pe|tit cha|ton gris sous le banc en bois. Il é|tait trem|pé et trem|blait de froid.\n\n« Pau|vre pe|tit », mur|mu|ra Chlo|é. El|le en|le|va son pull bleu bien chaud et y en|ve|lop|pa le cha|ton, si bien que seu|le sa tê|te dé|pas|sait. Le cha|ton la re|gar|da a|vec de grands yeux verts. Il n'es|sa|ya pas de s'en|fuir.\n\nChlo|é le por|ta a|vec pré|cau|tion jus|qu'à la por|te d'en|trée. « Ma|man ! ap|pe|la-t-el|le. Re|gar|de qui j'ai trou|vé ! »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_coquillage_murmure_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Le coquillage qui murmure",
+      "body": "Chloé trouva un gros coquillage rayé sur la plage. Papa lui dit : « Mets-le contre ton oreille. » Chloé le fit et entendit un doux bruissement, comme des vagues au loin. « Le coquillage se souvient de la mer ! » s'écria-t-elle.\n\nPapa lui sourit. « C'est une jolie idée, dit-il. Mais en vrai, le coquillage attrape les bruits autour de toi : le vent, les vagues, les gens qui parlent. Les sons rebondissent à l'intérieur et font ce bruissement. Tu peux même l'entendre dans une tasse. »\n\nÀ la maison, Chloé mit une tasse contre son oreille. Papa avait raison. Mais le soir, elle glissa quand même le coquillage sous son oreiller, au cas où il aurait un secret à lui confier.",
+      "syllable_body": "Chlo|é trou|va un gros co|quil|la|ge ra|yé sur la pla|ge. Pa|pa lui dit : « Mets-le con|tre ton o|reil|le. » Chlo|é le fit et en|ten|dit un doux bruis|se|ment, com|me des va|gues au loin. « Le co|quil|la|ge se sou|vient de la mer ! » s'é|cria-t-el|le.\n\nPa|pa lui sou|rit. « C'est u|ne jo|lie i|dée, dit-il. Mais en vrai, le co|quil|la|ge at|tra|pe les bruits au|tour de toi : le vent, les va|gues, les gens qui par|lent. Les sons re|bon|dis|sent à l'in|té|rieur et font ce bruis|se|ment. Tu peux mê|me l'en|ten|dre dans u|ne tas|se. »\n\nÀ la mai|son, Chlo|é mit u|ne tas|se con|tre son o|reil|le. Pa|pa a|vait rai|son. Mais le soir, el|le glis|sa quand mê|me le co|quil|la|ge sous son o|reil|ler, au cas où il au|rait un se|cret à lui con|fier.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nouvelle_amie_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Une nouvelle amie",
+      "body": "J'étais petit, j'étais gris, et j'étais très, très mouillé. Il pleuvait depuis le matin, et je me cachais sous un banc dans la rue. Tout le monde passait vite sous son parapluie. Personne ne me voyait. Mon poil était froid, mon ventre était vide, et je ne savais pas où aller.\n\nAlors, deux bottes noires se sont arrêtées juste devant moi. Une fille en imperméable jaune s'est accroupie et a regardé sous le banc. « Bonjour, mon petit », a-t-elle dit doucement. Je voulais m'enfuir, mais sa voix était si gentille que je suis resté. Lentement, elle a tendu les mains et m'a soulevé. Son imperméable était mouillé, mais dedans, il faisait chaud, et j'entendais battre son cœur.\n\nElle s'appelle Chloé. Ce soir-là, elle m'a donné du lait tiède et une couverture douce dans un panier. Maintenant, j'y dors toutes les nuits, et quand Chloé rentre de l'école, je cours l'accueillir à la porte. J'ai une maison, et j'ai une amie.",
+      "syllable_body": "J'é|tais pe|tit, j'é|tais gris, et j'é|tais très, très mouil|lé. Il pleu|vait de|puis le ma|tin, et je me ca|chais sous un banc dans la rue. Tout le mon|de pas|sait vi|te sous son pa|ra|pluie. Per|son|ne ne me vo|yait. Mon poil é|tait froid, mon ven|tre é|tait vi|de, et je ne sa|vais pas où al|ler.\n\nA|lors, deux bot|tes noi|res se sont ar|rê|tées jus|te de|vant moi. U|ne fil|le en im|per|mé|a|ble jau|ne s'est ac|crou|pie et a re|gar|dé sous le banc. « Bon|jour, mon pe|tit », a-t-el|le dit dou|ce|ment. Je vou|lais m'en|fuir, mais sa voix é|tait si gen|til|le que je suis res|té. Len|te|ment, el|le a ten|du les mains et m'a sou|le|vé. Son im|per|mé|a|ble é|tait mouil|lé, mais de|dans, il fai|sait chaud, et j'en|ten|dais bat|tre son cœur.\n\nEl|le s'ap|pel|le Chlo|é. Ce soir-là, el|le m'a don|né du lait tiè|de et u|ne cou|ver|tu|re dou|ce dans un pa|nier. Main|te|nant, j'y dors tou|tes les nuits, et quand Chlo|é ren|tre de l'é|co|le, je cours l'ac|cueil|lir à la por|te. J'ai u|ne mai|son, et j'ai u|ne a|mie.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_defile_lanternes_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Le défilé des lanternes",
+      "body": "Par une fraîche soirée d'automne, toute l'école partit pour un défilé des lanternes le long de la rivière. Chloé portait un bocal en verre décoré d'étoiles en papier. Son petit frère Hugo avait une lanterne ronde avec une lune bleue dessus. De petites lumières brillaient à l'intérieur, et les feuilles sèches craquaient sous les pieds.\n\nÀ mi-chemin du vieux pont, la lanterne d'Hugo s'éteignit tout à coup. Il la secoua, mais la lumière ne revint pas. Le menton d'Hugo se mit à trembler. « Maintenant, je n'ai plus de lanterne », dit-il tout bas.\n\nChloé réfléchit un instant. Puis elle lui tendit son bocal étoilé. « On va porter la mienne ensemble », dit-elle. Hugo posa sa main sur le bâton, à côté de la sienne, et ils continuèrent côte à côte.\n\nArrivés au pont, tout le monde s'arrêta pour chanter. Hugo leva les yeux et resta bouche bée. Au-dessus du clocher brillait une grande lune ronde et dorée. « Regarde, Chloé ! chuchota-t-il. C'est la plus grande lanterne de toutes ! »",
+      "syllable_body": "Par u|ne fraî|che soi|rée d'au|tom|ne, tou|te l'é|co|le par|tit pour un dé|fi|lé des lan|ter|nes le long de la ri|viè|re. Chlo|é por|tait un bo|cal en ver|re dé|co|ré d'é|toi|les en pa|pier. Son pe|tit frè|re Hu|go a|vait u|ne lan|ter|ne ron|de a|vec u|ne lu|ne bleue des|sus. De pe|ti|tes lu|miè|res bril|laient à l'in|té|rieur, et les feuil|les sè|ches cra|quaient sous les pieds.\n\nÀ mi-che|min du vieux pont, la lan|ter|ne d'Hu|go s'é|tei|gnit tout à coup. Il la se|cou|a, mais la lu|miè|re ne re|vint pas. Le men|ton d'Hu|go se mit à trem|bler. « Main|te|nant, je n'ai plus de lan|ter|ne », dit-il tout bas.\n\nChlo|é ré|flé|chit un ins|tant. Puis el|le lui ten|dit son bo|cal é|toi|lé. « On va por|ter la mien|ne en|sem|ble », dit-el|le. Hu|go po|sa sa main sur le bâ|ton, à cô|té de la sien|ne, et ils con|ti|nuè|rent cô|te à cô|te.\n\nAr|ri|vés au pont, tout le mon|de s'ar|rê|ta pour chan|ter. Hu|go le|va les yeux et res|ta bou|che bée. Au-des|sus du clo|cher bril|lait u|ne gran|de lu|ne ron|de et do|rée. « Re|gar|de, Chlo|é ! chu|cho|ta-t-il. C'est la plus gran|de lan|ter|ne de tou|tes ! »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_ete_chez_mamie_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "L'été chez Mamie",
+      "body": "Le petit poussin né dans la grange eut bientôt un nom. Chloé l'appela Soleil, parce qu'il était jaune comme le soleil. Dès le premier jour, Soleil crut que Chloé était sa maman. Partout où allait Chloé, Soleil courait derrière elle sur ses petites pattes en piaillant très fort.\n\nIl la suivait dans la cour, devant le coq fier perché sur la barrière et les canards blancs près de la mare. Il la suivait même jusqu'au pré, où les vaches le regardaient d'en haut, tout étonnées. Quand Chloé s'asseyait sur la marche pour manger son pain, Soleil grimpait sur sa chaussure et s'endormait. Mamie riait. « Les poussins suivent le premier animal qu'ils voient, expliqua-t-elle. Pour Soleil, c'était toi. »\n\nLes semaines d'été passèrent très vite. Soleil grandit, et son duvet jaune se changea peu à peu en plumes blanches. Le dernier jour, Chloé avait les yeux pleins de larmes. « Soleil sera heureuse ici avec les autres poules, dit doucement Mamie. Et l'été prochain, elle t'attendra. »",
+      "syllable_body": "Le pe|tit pous|sin né dans la gran|ge eut bien|tôt un nom. Chlo|é l'ap|pe|la So|leil, par|ce qu'il é|tait jau|ne com|me le so|leil. Dès le pre|mier jour, So|leil crut que Chlo|é é|tait sa ma|man. Par|tout où al|lait Chlo|é, So|leil cou|rait der|riè|re el|le sur ses pe|ti|tes pat|tes en piail|lant très fort.\n\nIl la sui|vait dans la cour, de|vant le coq fier per|ché sur la bar|riè|re et les ca|nards blancs près de la ma|re. Il la sui|vait mê|me jus|qu'au pré, où les va|ches le re|gar|daient d'en haut, tout é|ton|nées. Quand Chlo|é s'as|se|yait sur la mar|che pour man|ger son pain, So|leil grim|pait sur sa chaus|su|re et s'en|dor|mait. Ma|mie riait. « Les pous|sins sui|vent le pre|mier a|ni|mal qu'ils voient, ex|pli|qua-t-el|le. Pour So|leil, c'é|tait toi. »\n\nLes se|mai|nes d'é|té pas|sè|rent très vi|te. So|leil gran|dit, et son du|vet jau|ne se chan|gea peu à peu en plu|mes blan|ches. Le der|nier jour, Chlo|é a|vait les yeux pleins de lar|mes. « So|leil se|ra heu|reu|se i|ci a|vec les au|tres pou|les, dit dou|ce|ment Ma|mie. Et l'é|té pro|chain, el|le t'at|ten|dra. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_compter_etoiles_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Le garçon qui comptait les étoiles",
+      "body": "Le dernier soir des vacances, Papi monta avec Hugo par l'échelle sur le toit de la vieille grange. Le chien les suivit et se roula en boule à côté d'eux sur les bardeaux de bois encore tièdes.\n\nAlors Hugo leva les yeux. Il n'avait jamais vu autant d'étoiles ! « Je vais toutes les compter, dit-il. Une, deux, trois… » Arrivé à cent douze, il s'embrouilla. Papi rit doucement. « Par une nuit claire comme celle-ci, loin des lumières de la ville, on peut voir quelques milliers d'étoiles, dit-il. Mais il y en a beaucoup d'autres, trop loin pour nos yeux. Cette bande pâle, comme un nuage, c'est la Voie lactée. Elle contient plus d'étoiles que personne ne pourra jamais en compter. »\n\nSoudain, un trait lumineux traversa le ciel. « Une étoile filante ! s'écria Hugo. — Fais un vœu », chuchota Papi. Hugo ferma les yeux et souhaita revenir l'été prochain.",
+      "syllable_body": "Le der|nier soir des va|can|ces, Pa|pi mon|ta a|vec Hu|go par l'é|chel|le sur le toit de la vieil|le gran|ge. Le chien les sui|vit et se rou|la en bou|le à cô|té d'eux sur les bar|deaux de bois en|co|re tiè|des.\n\nA|lors Hu|go le|va les yeux. Il n'a|vait ja|mais vu au|tant d'é|toi|les ! « Je vais tou|tes les comp|ter, dit-il. U|ne, deux, trois… » Ar|ri|vé à cent dou|ze, il s'em|brouil|la. Pa|pi rit dou|ce|ment. « Par u|ne nuit clai|re com|me cel|le-ci, loin des lu|miè|res de la vil|le, on peut voir quel|ques mil|liers d'é|toi|les, dit-il. Mais il y en a beau|coup d'au|tres, trop loin pour nos yeux. Cet|te ban|de pâ|le, com|me un nu|a|ge, c'est la Voie lac|tée. El|le con|tient plus d'é|toi|les que per|son|ne ne pour|ra ja|mais en comp|ter. »\n\nSou|dain, un trait lu|mi|neux tra|ver|sa le ciel. « U|ne é|toi|le fi|lan|te ! s'é|cria Hu|go. — Fais un vœu », chu|cho|ta Pa|pi. Hu|go fer|ma les yeux et sou|hai|ta re|ve|nir l'é|té pro|chain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_petit_nuage_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Le petit nuage",
+      "body": "Chloé a un petit nuage. Il est doux et blanc, et il sait sourire. Les marguerites sur la colline ont soif. Chloé tient le nuage au-dessus d'elles. Plic, ploc, il pleut sur les fleurs. Maintenant, les marguerites sont contentes.",
+      "syllable_body": "Chlo|é a un pe|tit nu|a|ge. Il est doux et blanc, et il sait sou|ri|re. Les mar|gue|ri|tes sur la col|li|ne ont soif. Chlo|é tient le nu|a|ge au-des|sus d'el|les. Plic, ploc, il pleut sur les fleurs. Main|te|nant, les mar|gue|ri|tes sont con|ten|tes.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cuisine_nuit_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Une surprise dans la nuit",
+      "body": "Demain, c'est l'anniversaire de Maman. Quand il fait nuit dehors, Chloé et Mamie préparent une surprise. Dans un grand saladier, elles mélangent la farine, le lait, le beurre et la levure. Puis elles étalent la pâte et forment de petits croissants. La pâte repose sous un torchon pendant que la lune brille à la fenêtre. Le matin, l'odeur des croissants chauds réveille Maman.",
+      "syllable_body": "De|main, c'est l'an|ni|ver|sai|re de Ma|man. Quand il fait nuit de|hors, Chlo|é et Ma|mie pré|pa|rent u|ne sur|pri|se. Dans un grand sa|la|dier, el|les mé|lan|gent la fa|ri|ne, le lait, le beur|re et la le|vu|re. Puis el|les é|ta|lent la pâ|te et for|ment de pe|tits crois|sants. La pâ|te re|po|se sous un tor|chon pen|dant que la lu|ne bril|le à la fe|nê|tre. Le ma|tin, l'o|deur des crois|sants chauds ré|veil|le Ma|man.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_rayon_verre_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Un rayon de soleil dans un verre",
+      "body": "Chloé pose un verre d'eau sur le rebord ensoleillé de la fenêtre. Regarde, une tache de lumière ronde et brillante apparaît sur le mur ! Comment est-ce possible ? Quand la lumière du soleil traverse le verre arrondi et l'eau, elle est déviée. La lumière déviée se rassemble en une petite tache brillante. Si Chloé déplace le verre, la tache bouge aussi. Une loupe fonctionne de la même façon.",
+      "syllable_body": "Chlo|é po|se un ver|re d'eau sur le re|bord en|so|leil|lé de la fe|nê|tre. Re|gar|de, u|ne ta|che de lu|miè|re ron|de et bril|lan|te ap|pa|raît sur le mur ! Com|ment est-ce pos|si|ble ? Quand la lu|miè|re du so|leil tra|ver|se le ver|re ar|ron|di et l'eau, el|le est dé|viée. La lu|miè|re dé|viée se ras|sem|ble en u|ne pe|ti|te ta|che bril|lan|te. Si Chlo|é dé|pla|ce le ver|re, la ta|che bou|ge aus|si. U|ne lou|pe fonc|tion|ne de la mê|me fa|çon.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_rouge_gorge_mecanique_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Le rouge-gorge mécanique",
+      "body": "Dans le grenier de Papi, Hugo trouva dans une boîte un vieux rouge-gorge en métal. Il avait la gorge rouge, des ailes dorées et une toute petite clé dans le dos. Mais quand Hugo tourna la clé, il ne se passa rien.\n\n« Il n'a pas chanté depuis cinquante ans, dit Papi. On essaie de le réparer ? »\n\nIls étalèrent une serviette sur la table de la cuisine. Hugo ouvrit une petite porte sur le côté de l'oiseau. Dedans, il y avait des dizaines de minuscules roues dentées qui s'emboîtaient parfaitement. Avec un tournevis fin, Hugo enleva la poussière et remit à sa place une roue tordue.\n\nPuis il tourna de nouveau la clé. Clic, clic, vrrr ! Le rouge-gorge leva la tête et se mit à chanter. Et dehors, devant la fenêtre, un vrai rouge-gorge lui répondit.",
+      "syllable_body": "Dans le gre|nier de Pa|pi, Hu|go trou|va dans u|ne boî|te un vieux rou|ge-gor|ge en mé|tal. Il a|vait la gor|ge rou|ge, des ai|les do|rées et u|ne tou|te pe|ti|te clé dans le dos. Mais quand Hu|go tour|na la clé, il ne se pas|sa rien.\n\n« Il n'a pas chan|té de|puis cin|quan|te ans, dit Pa|pi. On es|saie de le ré|pa|rer ? »\n\nIls é|ta|lè|rent u|ne ser|viet|te sur la ta|ble de la cui|si|ne. Hu|go ou|vrit u|ne pe|ti|te por|te sur le cô|té de l'oi|seau. De|dans, il y a|vait des di|zai|nes de mi|nus|cu|les roues den|tées qui s'em|boî|taient par|fai|te|ment. A|vec un tour|ne|vis fin, Hu|go en|le|va la pous|siè|re et re|mit à sa pla|ce u|ne roue tor|due.\n\nPuis il tour|na de nou|veau la clé. Clic, clic, vrrr ! Le rou|ge-gor|ge le|va la tê|te et se mit à chan|ter. Et de|hors, de|vant la fe|nê|tre, un vrai rou|ge-gor|ge lui ré|pon|dit.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_derniere_lanterne_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "La dernière lanterne",
+      "body": "Ce soir-là, c'était la fête des lanternes, et Chloé et Hugo avaient fabriqué des lanternes pour toute la famille. Il manquait encore l'étoile dorée sur la dernière.\n\nHugo mit de la colle au dos de l'étoile et la pressa sur la lanterne. Mais dès qu'il la lâcha, l'étoile glissa et tomba sur la table. Ils essayèrent encore. Plop, elle retomba.\n\n« Le papier est trop rond », dit Chloé. Elle découpa une fine bande de papier doré et la colla sur l'étoile comme un pansement. Cette fois, l'étoile resta en place.\n\nIls mirent une petite lumière à l'intérieur et reculèrent d'un pas. La lanterne brillait de rouge, de jaune, de vert et de bleu, et l'étoile dorée étincelait devant. En bas, au bord de la rivière, les premières lanternes avançaient déjà.",
+      "syllable_body": "Ce soir-là, c'é|tait la fê|te des lan|ter|nes, et Chlo|é et Hu|go a|vaient fa|bri|qué des lan|ter|nes pour tou|te la fa|mil|le. Il man|quait en|co|re l'é|toi|le do|rée sur la der|niè|re.\n\nHu|go mit de la col|le au dos de l'é|toi|le et la pres|sa sur la lan|ter|ne. Mais dès qu'il la lâ|cha, l'é|toi|le glis|sa et tom|ba sur la ta|ble. Ils es|sa|yè|rent en|co|re. Plop, el|le re|tom|ba.\n\n« Le pa|pier est trop rond », dit Chlo|é. El|le dé|cou|pa u|ne fi|ne ban|de de pa|pier do|ré et la col|la sur l'é|toi|le com|me un pan|se|ment. Cet|te fois, l'é|toi|le res|ta en pla|ce.\n\nIls mi|rent u|ne pe|ti|te lu|miè|re à l'in|té|rieur et re|cu|lè|rent d'un pas. La lan|ter|ne bril|lait de rou|ge, de jau|ne, de vert et de bleu, et l'é|toi|le do|rée é|tin|ce|lait de|vant. En bas, au bord de la ri|viè|re, les pre|miè|res lan|ter|nes a|van|çaient dé|jà.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_jardin_partage_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Le jardin partagé",
+      "body": "Derrière les immeubles, il y avait autrefois un terrain vide, plein de mauvaises herbes et de vieux déchets. Au printemps dernier, les voisins ont décidé de le transformer. Ensemble, ils l'ont nettoyé, ont construit des bacs en bois et les ont remplis de bonne terre. Chaque famille a reçu son propre bac à entretenir. Chloé a choisi des tomates, et son petit frère Hugo de la salade. Tout l'été, ils ont arrosé leurs plantes, arraché les mauvaises herbes et regardé pousser leurs légumes. Mamie Lena, du rez-de-chaussée, leur a montré comment attacher les tomates à des tuteurs pour qu'elles ne tombent pas.\n\nAujourd'hui, c'est le jour de la récolte. Papa porte une caisse de carottes, Hugo a les bras pleins de salade, et le panier de Chloé déborde de tomates rouges et de haricots verts. Mamie Lena rit. « Regardez tout ce qu'on peut faire pousser quand on travaille ensemble ! » Le soir, tout le monde s'assoit à une grande table et partage une énorme salade du jardin.",
+      "syllable_body": "Der|riè|re les im|meu|bles, il y a|vait au|tre|fois un ter|rain vi|de, plein de mau|vai|ses her|bes et de vieux dé|chets. Au prin|temps der|nier, les voi|sins ont dé|ci|dé de le trans|for|mer. En|sem|ble, ils l'ont net|to|yé, ont cons|truit des bacs en bois et les ont rem|plis de bon|ne ter|re. Cha|que fa|mil|le a re|çu son pro|pre bac à en|tre|te|nir. Chlo|é a choi|si des to|ma|tes, et son pe|tit frè|re Hu|go de la sa|la|de. Tout l'é|té, ils ont ar|ro|sé leurs plan|tes, ar|ra|ché les mau|vai|ses her|bes et re|gar|dé pous|ser leurs lé|gu|mes. Ma|mie Le|na, du rez-de-chaus|sée, leur a mon|tré com|ment at|ta|cher les to|ma|tes à des tu|teurs pour qu'el|les ne tom|bent pas.\n\nAu|jourd'hui, c'est le jour de la ré|col|te. Pa|pa por|te u|ne cais|se de ca|rot|tes, Hu|go a les bras pleins de sa|la|de, et le pa|nier de Chlo|é dé|bor|de de to|ma|tes rou|ges et de ha|ri|cots verts. Ma|mie Le|na rit. « Re|gar|dez tout ce qu'on peut fai|re pous|ser quand on tra|vail|le en|sem|ble ! » Le soir, tout le mon|de s'as|soit à u|ne gran|de ta|ble et par|ta|ge u|ne é|nor|me sa|la|de du jar|din.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_vieille_maison_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "La vieille maison",
+      "body": "La nouvelle maison n'était pas neuve du tout. Elle avait plus de cent ans, et personne n'y avait habité depuis longtemps. L'électricité ne marchait pas encore, alors Papa alluma une vieille lanterne, et Chloé lui tint la main en entrant.\n\nLe plancher craquait. La poussière dansait dans la lumière de la lanterne. Dans le salon, tous les meubles étaient cachés sous des draps blancs. « Des fantômes ! » pouffa Chloé. Papa souleva un drap d'un grand geste. Dessous, il y avait un gros fauteuil moelleux couvert de roses.\n\nAu bout du couloir, il y avait une porte en bois étroite. Chloé tourna la poignée de cuivre froide. La porte s'ouvrit en grinçant longuement, et derrière se trouvait une petite chambre avec une fenêtre ronde. Dans le coin, quelque chose était caché sous un drap. Chloé le tira. C'était un vieux cheval à bascule en bois, avec une selle rouge et une longue crinière blanche.\n\n« Papa, dit Chloé, je crois que c'est ma chambre. »",
+      "syllable_body": "La nou|vel|le mai|son n'é|tait pas neu|ve du tout. El|le a|vait plus de cent ans, et per|son|ne n'y a|vait ha|bi|té de|puis long|temps. L'é|lec|tri|ci|té ne mar|chait pas en|co|re, a|lors Pa|pa al|lu|ma u|ne vieil|le lan|ter|ne, et Chlo|é lui tint la main en en|trant.\n\nLe plan|cher cra|quait. La pous|siè|re dan|sait dans la lu|miè|re de la lan|ter|ne. Dans le sa|lon, tous les meu|bles é|taient ca|chés sous des draps blancs. « Des fan|tô|mes ! » pouf|fa Chlo|é. Pa|pa sou|le|va un drap d'un grand ges|te. Des|sous, il y a|vait un gros fau|teuil moel|leux cou|vert de ro|ses.\n\nAu bout du cou|loir, il y a|vait u|ne por|te en bois é|troi|te. Chlo|é tour|na la poi|gnée de cui|vre froi|de. La por|te s'ou|vrit en grin|çant lon|gue|ment, et der|riè|re se trou|vait u|ne pe|ti|te cham|bre a|vec u|ne fe|nê|tre ron|de. Dans le coin, quel|que cho|se é|tait ca|ché sous un drap. Chlo|é le ti|ra. C'é|tait un vieux che|val à bas|cu|le en bois, a|vec u|ne sel|le rou|ge et u|ne lon|gue cri|niè|re blan|che.\n\n« Pa|pa, dit Chlo|é, je crois que c'est ma cham|bre. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_premier_matin_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Le premier matin",
+      "body": "Le premier matin dans la vieille maison, Chloé se réveilla tôt. Elle prit son ours en peluche et alla chercher Papa. Il était accroupi près de la grande fenêtre de la cuisine et regardait les arbres nus.\n\nChloé regarda autour d'elle. Le papier peint se décollait des murs, le plancher était usé, et la vieille table bougeait quand elle la touchait. « Papa, chuchota-t-elle, cette maison a l'air triste. » Papa passa son bras autour d'elle. « Les maisons deviennent tristes quand personne n'y vit pendant longtemps, dit-il. Mais maintenant, nous habitons ici. Nous allons peindre les murs, réparer la table et planter des fleurs près de la porte. Tu verras. »\n\nJuste à ce moment-là, le soleil se leva au-dessus des arbres. Sa lumière traversa le verre d'eau posé sur le rebord de la fenêtre, et une petite tache dorée apparut sur le mur. « Regarde ! dit Chloé. La maison nous fait un clin d'œil. » Papa rit. Et pour la première fois, la vieille cuisine sembla un peu plus chaude.",
+      "syllable_body": "Le pre|mier ma|tin dans la vieil|le mai|son, Chlo|é se ré|veil|la tôt. El|le prit son ours en pe|lu|che et al|la cher|cher Pa|pa. Il é|tait ac|crou|pi près de la gran|de fe|nê|tre de la cui|si|ne et re|gar|dait les ar|bres nus.\n\nChlo|é re|gar|da au|tour d'el|le. Le pa|pier peint se dé|col|lait des murs, le plan|cher é|tait u|sé, et la vieil|le ta|ble bou|geait quand el|le la tou|chait. « Pa|pa, chu|cho|ta-t-el|le, cet|te mai|son a l'air tris|te. » Pa|pa pas|sa son bras au|tour d'el|le. « Les mai|sons de|vien|nent tris|tes quand per|son|ne n'y vit pen|dant long|temps, dit-il. Mais main|te|nant, nous ha|bi|tons i|ci. Nous al|lons pein|dre les murs, ré|pa|rer la ta|ble et plan|ter des fleurs près de la por|te. Tu ver|ras. »\n\nJus|te à ce mo|ment-là, le so|leil se le|va au-des|sus des ar|bres. Sa lu|miè|re tra|ver|sa le ver|re d'eau po|sé sur le re|bord de la fe|nê|tre, et u|ne pe|ti|te ta|che do|rée ap|pa|rut sur le mur. « Re|gar|de ! dit Chlo|é. La mai|son nous fait un clin d'œil. » Pa|pa rit. Et pour la pre|miè|re fois, la vieil|le cui|si|ne sem|bla un peu plus chau|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

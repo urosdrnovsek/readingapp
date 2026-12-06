@@ -38,27 +38,27 @@ The passage flows when the tablet rotates, the browser zooms or the child enlarg
 
 ## Which texts belong in the library
 
-Use the entries that meet **both** conditions at the same Text Generator revision. The language is registered and its pack is bundled from `content/<language>.json`. The entry carries `review.status == "reviewed"`. This makes “accepted and used” reproducible when the library is refreshed. At source revision `5504627`, the generator bundles 668 entries, including 50 Slovenian drafts. The intersection gives these 618 passages. [Upstream pack build](https://github.com/urosdrnovsek/textgenerator/blob/5504627c69f04c27b9f6c56dee509792cf5920d6/scripts/build.mjs#L50-L64) · [Upstream review status definitions](https://github.com/urosdrnovsek/textgenerator/blob/5504627c69f04c27b9f6c56dee509792cf5920d6/docs/content-guide.md#review-provenance)
+Use the entries that meet **both** conditions at the same Text Generator revision. The language is registered and its pack is bundled from `content/<language>.json`. The entry carries `review.status == "reviewed"`. This makes “accepted and used” reproducible when the library is refreshed. Source revision `3e0f36e` contains 1,402 reviewed passages and 50 Slovenian drafts. [Text Generator snapshot](https://github.com/urosdrnovsek/textgenerator/tree/3e0f36e17374fb6cef29afa9cc8c412a44915e72/content) · [Upstream review status definitions](https://github.com/urosdrnovsek/textgenerator/blob/3e0f36e17374fb6cef29afa9cc8c412a44915e72/docs/content-guide.md#review-provenance)
 
 | Passage language | Pack | Accepted passages |
 | --- | --- | ---: |
-| Croatian | hr | 75 |
-| English | en | 118 |
-| French | fr | 75 |
-| German | de | 75 |
-| Romanian | ro | 75 |
-| Slovak | sk | 75 |
-| Slovenian | sl | 50 |
-| Spanish | es | 75 |
-| **Total** | | **618** |
+| Croatian | hr | 173 |
+| English | en | 216 |
+| French | fr | 173 |
+| German | de | 173 |
+| Romanian | ro | 173 |
+| Slovak | sk | 173 |
+| Slovenian | sl | 148 |
+| Spanish | es | 173 |
+| **Total** | | **1,402** |
 
 Each language covers five levels in each of five themes. The themes are stories, animal facts, around the world, amazing science, and nature and seasons. Keep the source order, IDs, versions, titles, text, syllable boundaries and review records. The raw `Texts collection/` is an upstream authoring pool and falls outside the bundled library.
 
-All 618 marked-up passages reproduce their plain text exactly when `|` is stripped. Text Generator records a separate syllable review for 568. Its 50 accepted Slovenian passages include authored divisions with `syllablesReviewed: false`. Use those divisions when the reader enables syllables, and make their review status available in the adult-facing tools. [Passage packs](../content/)
+All 1,402 marked-up passages reproduce their plain text exactly when `|` is stripped. Text Generator records a separate syllable review for 1,352. The 50 earlier Slovenian passages carry authored divisions with `syllablesReviewed: false`. Use those divisions when the reader enables syllables, and make their review status available in the adult-facing tools. [Passage packs](../content/)
 
 ## Implementation design
 
-- **Delivery and offline reading.** Build a static TypeScript progressive web app with semantic HTML and CSS. The same URL opens in iPad Safari, Android Chrome and desktop browsers. Support adding it to the Home Screen on iPad and installing it where Android offers installation. The eight JSON packs together are about 1 MB, so a service worker can save the app and the whole library together. Show **Ready offline** after every required file is cached. Activate an update only when its complete set is available, between reading sessions.
+- **Delivery and offline reading.** Build a static TypeScript progressive web app with semantic HTML and CSS. The same URL opens in iPad Safari, Android Chrome and desktop browsers. Support adding it to the Home Screen on iPad and installing it where Android offers installation. Use a service worker to save the app and all eight language packs together. Show **Ready offline** after every required file is cached. Activate an update only when its complete set is available, between reading sessions.
 - **Passage rendering.** Use `body` as the text displayed, selected and spoken. Derive syllable boundaries from `syllable_body` and positions for words and sentences from the passage language. Split visual spans only at the boundaries needed by active tools. Draw guide bars, underlines and ticks as decoration. Keep the passage in natural reading order and set its HTML `lang` to the passage language.
 - **Progress and highlights.** Store the language, entry ID and entry version with each bookmark or highlight in IndexedDB. Anchor to offsets in the original body (UTF-16, start inclusive and end exclusive), snapped to whole words for marking. Save the selected quotation with each mark. After a passage changes version, reattach a mark only when its quotation matches unambiguously at word boundaries. Keep an unmatched quotation in saved highlights. This also lets the reader change font size or orientation without moving a mark.
 - **Personal and shared tablets.** Remember display preferences and reading progress on this browser. Offer **Guest reading** on a shared tablet, with temporary marks and an explicit **End session**. The adult tools can clear saved reading data. All passage rendering and annotation work on the device.

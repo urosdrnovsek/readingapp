@@ -1,6 +1,6 @@
 # Reading app
 
-A tablet and web reader for children. Its library contains 618 reviewed passages in eight languages from Text Generator.
+A tablet and web reader for children. Its library contains 1,402 reviewed passages in eight languages from Text Generator.
 
 [Deploy Reading Room (bralna soba) to urosedu.com](DEPLOY.md)
 

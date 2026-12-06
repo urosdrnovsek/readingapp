@@ -1277,6 +1277,1672 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "stories_barquito_papel_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "El barquito de papel",
+      "body": "Llueve. Lucía se pone el impermeable amarillo y las botas rosas. Sale corriendo hasta un charco grande. Pone un barquito de papel en el agua. Las gotas caen sobre el barquito. El barquito sigue flotando. Lucía se ríe.",
+      "syllable_body": "Llue|ve. Lu|cí|a se po|ne el im|per|me|a|ble a|ma|ri|llo y las bo|tas ro|sas. Sa|le co|rrien|do has|ta un char|co gran|de. Po|ne un bar|qui|to de pa|pel en el a|gua. Las go|tas ca|en so|bre el bar|qui|to. El bar|qui|to si|gue flo|tan|do. Lu|cí|a se rí|e.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cometa_dragon_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "La cometa dragón",
+      "body": "Lucía tiene una cometa azul. Parece un dragón. Hoy sopla un viento muy fuerte. La cometa sube muy alto. ¡De pronto, se queda enganchada en un árbol! Lucía corre hacia el árbol. «¡Baja, dragoncito!», grita.",
+      "syllable_body": "Lu|cí|a tie|ne u|na co|me|ta a|zul. Pa|re|ce un dra|gón. Hoy so|pla un vien|to muy fuer|te. La co|me|ta su|be muy al|to. ¡De pron|to, se que|da en|gan|cha|da en un ár|bol! Lu|cí|a co|rre ha|cia el ár|bol. «¡Ba|ja, dra|gon|ci|to!», gri|ta.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_gato_mochila_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "El gato y la mochila",
+      "body": "Es hora de ir al colegio. La mochila morada de Lucía ya está junto a la puerta. Pero el gato Bigotes tiene otros planes. Frota la cabeza contra la mochila y ronronea. Lucía se agacha y sonríe. «Quieres que me quede, ¿verdad?», le dice. «Vuelvo esta tarde, Bigotes. Luego jugamos».",
+      "syllable_body": "Es ho|ra de ir al co|le|gio. La mo|chi|la mo|ra|da de Lu|cí|a ya es|tá jun|to a la puer|ta. Pe|ro el ga|to Bi|go|tes tie|ne o|tros pla|nes. Fro|ta la ca|be|za con|tra la mo|chi|la y ron|ro|ne|a. Lu|cí|a se a|ga|cha y son|rí|e. «Quie|res que me que|de, ¿ver|dad?», le di|ce. «Vuel|vo es|ta tar|de, Bi|go|tes. Lue|go ju|ga|mos».",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cometa_sonriente_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Una cometa sonriente",
+      "body": "Lucía ha hecho una cometa con su papá. Es azul y tiene una cara sonriente. En la cola lleva lacitos azules. Ahora Lucía está en el prado. Levanta la cometa bien alto y espera el viento. ¡Ahí viene! Lucía la suelta, y la cometa empieza a subir hacia el cielo.",
+      "syllable_body": "Lu|cí|a ha he|cho u|na co|me|ta con su pa|pá. Es a|zul y tie|ne u|na ca|ra son|rien|te. En la co|la lle|va la|ci|tos a|zu|les. A|ho|ra Lu|cí|a es|tá en el pra|do. Le|van|ta la co|me|ta bien al|to y es|pe|ra el vien|to. ¡A|hí vie|ne! Lu|cí|a la suel|ta, y la co|me|ta em|pie|za a su|bir ha|cia el cie|lo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nota_en_libro_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "Una nota en el libro",
+      "body": "Lucía ha leído tres veces el libro de los planetas que sacó de la biblioteca. Mañana tiene que devolverlo, y eso la pone un poco triste. Su gato ya duerme, pero Lucía sigue sentada en su escritorio, junto a la ventana. La luna llena brilla sobre las casas. Lucía coge un bolígrafo y un papel azul. Quiere escribir una nota para el próximo lector. «Querido lector», escribe, «¡este libro es genial! En la página doce descubrirás de qué están hechos los anillos de Saturno. Cuando lo termines, mira la Luna. Un abrazo, Lucía». Después mete la nota entre las páginas.",
+      "syllable_body": "Lu|cí|a ha le|í|do tres ve|ces el li|bro de los pla|ne|tas que sa|có de la bi|blio|te|ca. Ma|ña|na tie|ne que de|vol|ver|lo, y e|so la po|ne un po|co tris|te. Su ga|to ya duer|me, pe|ro Lu|cí|a si|gue sen|ta|da en su es|cri|to|rio, jun|to a la ven|ta|na. La lu|na lle|na bri|lla so|bre las ca|sas. Lu|cí|a co|ge un bo|lí|gra|fo y un pa|pel a|zul. Quie|re es|cri|bir u|na no|ta pa|ra el pró|xi|mo lec|tor. «Que|ri|do lec|tor», es|cri|be, «¡es|te li|bro es ge|nial! En la pá|gi|na do|ce des|cu|bri|rás de qué es|tán he|chos los a|ni|llos de Sa|tur|no. Cuan|do lo ter|mi|nes, mi|ra la Lu|na. Un a|bra|zo, Lu|cí|a». Des|pués me|te la no|ta en|tre las pá|gi|nas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_abuelo_rescate_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "El abuelo al rescate",
+      "body": "Lucía estaba volando su cometa dragón cuando el hilo se le escapó de la mano. El viento llevó la cometa por encima del prado, y se quedó enganchada en lo alto de un árbol. Lucía fue corriendo a buscar al abuelo. El abuelo es alto, pero la cometa estaba todavía más alta. Se puso de puntillas y estiró los brazos. Lucía contuvo la respiración. Con cuidado, el abuelo soltó la cinta amarilla de las ramas. «Aquí tienes tu dragón», dijo sonriendo. «La próxima vez, enróllate el hilo en la mano». Lucía asintió y abrazó su cometa.",
+      "syllable_body": "Lu|cí|a es|ta|ba vo|lan|do su co|me|ta dra|gón cuan|do el hi|lo se le es|ca|pó de la ma|no. El vien|to lle|vó la co|me|ta por en|ci|ma del pra|do, y se que|dó en|gan|cha|da en lo al|to de un ár|bol. Lu|cí|a fue co|rrien|do a bus|car al a|bue|lo. El a|bue|lo es al|to, pe|ro la co|me|ta es|ta|ba to|da|ví|a más al|ta. Se pu|so de pun|ti|llas y es|ti|ró los bra|zos. Lu|cí|a con|tu|vo la res|pi|ra|ción. Con cui|da|do, el a|bue|lo sol|tó la cin|ta a|ma|ri|lla de las ra|mas. «A|quí tie|nes tu dra|gón», di|jo son|rien|do. «La pró|xi|ma vez, en|ró|lla|te el hi|lo en la ma|no». Lu|cí|a a|sin|tió y a|bra|zó su co|me|ta.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_cesta_dona_rosa_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Una cesta para doña Rosa",
+      "body": "Aquel otoño, el viejo manzano del jardín de Lucía estaba lleno de fruta. Había manzanas rojas y amarillas, muchas más de las que la familia podía comer. «A doña Rosa, la vecina, le encantan las manzanas», dijo mamá, «pero ya no puede subirse a una escalera». Entonces, a Lucía se le ocurrió una idea.\n\nEligió las manzanas más bonitas y las colocó en una cesta, sobre un paño de cuadros rojos y blancos. Después cortó unas ramitas de menta, porque olían muy bien. Con la cesta en las dos manos, fue a la casa de al lado y llamó al timbre.\n\nCuando doña Rosa abrió la puerta, se llevó las manos al corazón. «¿De verdad son para mí?», preguntó. Detrás de su delantal asomó la cabeza su gato gris. «¡Gracias, Lucía! Ven el domingo y haremos juntas una tarta de manzana».",
+      "syllable_body": "A|quel o|to|ño, el vie|jo man|za|no del jar|dín de Lu|cí|a es|ta|ba lle|no de fru|ta. Ha|bí|a man|za|nas ro|jas y a|ma|ri|llas, mu|chas más de las que la fa|mi|lia po|dí|a co|mer. «A do|ña Ro|sa, la ve|ci|na, le en|can|tan las man|za|nas», di|jo ma|má, «pe|ro ya no pue|de su|bir|se a u|na es|ca|le|ra». En|ton|ces, a Lu|cí|a se le o|cu|rrió u|na i|de|a.\n\nE|li|gió las man|za|nas más bo|ni|tas y las co|lo|có en u|na ces|ta, so|bre un pa|ño de cua|dros ro|jos y blan|cos. Des|pués cor|tó u|nas ra|mi|tas de men|ta, por|que o|lí|an muy bien. Con la ces|ta en las dos ma|nos, fue a la ca|sa de al la|do y lla|mó al tim|bre.\n\nCuan|do do|ña Ro|sa a|brió la puer|ta, se lle|vó las ma|nos al co|ra|zón. «¿De ver|dad son pa|ra mí?», pre|gun|tó. De|trás de su de|lan|tal a|so|mó la ca|be|za su ga|to gris. «¡Gra|cias, Lu|cí|a! Ven el do|min|go y ha|re|mos jun|tas u|na tar|ta de man|za|na».",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_baul_postales_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "El baúl de las postales",
+      "body": "Cada verano, Pablo pasaba una semana con su abuela en su casita junto al mar. La última tarde, la abuela bajó de la estantería un viejo baúl de madera. Tenía una cerradura de latón, y la abuela lo abrió con una llave diminuta que llevaba colgada al cuello con una cinta.\n\nEl baúl estaba lleno de postales. Algunas eran viejas y tenían los bordes amarillentos. «He guardado una postal de cada lugar que he visitado», dijo la abuela. Levantó una. En ella se veía un pueblo junto al mar, con un campanario alto y casas blancas. «Aquí fue mi primer viaje. Tenía doce años y fui en barco con mi tía».\n\nPablo apoyó la barbilla en las manos y escuchó sus historias hasta que se puso el sol. Antes de irse a dormir, le hizo una promesa: fuera adonde fuera, le mandaría una postal para el baúl.",
+      "syllable_body": "Ca|da ve|ra|no, Pa|blo pa|sa|ba u|na se|ma|na con su a|bue|la en su ca|si|ta jun|to al mar. La úl|ti|ma tar|de, la a|bue|la ba|jó de la es|tan|te|rí|a un vie|jo ba|úl de ma|de|ra. Te|ní|a u|na ce|rra|du|ra de la|tón, y la a|bue|la lo a|brió con u|na lla|ve di|mi|nu|ta que lle|va|ba col|ga|da al cue|llo con u|na cin|ta.\n\nEl ba|úl es|ta|ba lle|no de pos|ta|les. Al|gu|nas e|ran vie|jas y te|ní|an los bor|des a|ma|ri|llen|tos. «He guar|da|do u|na pos|tal de ca|da lu|gar que he vi|si|ta|do», di|jo la a|bue|la. Le|van|tó u|na. En e|lla se ve|í|a un pue|blo jun|to al mar, con un cam|pa|na|rio al|to y ca|sas blan|cas. «A|quí fue mi pri|mer via|je. Te|ní|a do|ce a|ños y fui en bar|co con mi tí|a».\n\nPa|blo a|po|yó la bar|bi|lla en las ma|nos y es|cu|chó sus his|to|rias has|ta que se pu|so el sol. An|tes de ir|se a dor|mir, le hi|zo u|na pro|me|sa: fue|ra a|don|de fue|ra, le man|da|rí|a u|na pos|tal pa|ra el ba|úl.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_autobus_azul_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "El autobús azul",
+      "body": "La maestra había puesto una tarea especial a la clase: «Averiguad cómo viajaba la gente cuando vuestros abuelos eran jóvenes». Así que el sábado, Pablo fue a ver a su abuela. La abuela sonrió y fue a buscar su vieja caja de madera con recuerdos de viajes. Extendió un mapa sobre la mesa y sacó una foto de un autobús azul claro aparcado junto al mar. «Cuando yo era pequeña, no teníamos coche», le contó. «Cada verano, mi familia iba en este autobús a la playa. El viaje duraba un día entero, porque el autobús paraba en todos los pueblos. La gente llevaba cestas con pan y queso, y a veces todos cantaban juntos». Con el dedo, siguió la carretera en el mapa, por encima de las montañas y bajando hasta la costa. Después cogió una pequeña concha. «La encontré en la playa la primera mañana. La guardo desde hace más de sesenta años».\n\nEl lunes, Pablo se puso delante de la clase con la foto, el mapa y la concha. Cuando terminó, todos querían saber más sobre el autobús azul.",
+      "syllable_body": "La ma|es|tra ha|bí|a pues|to u|na ta|re|a es|pe|cial a la cla|se: «A|ve|ri|guad có|mo via|ja|ba la gen|te cuan|do vues|tros a|bue|los e|ran jó|ve|nes». A|sí que el sá|ba|do, Pa|blo fue a ver a su a|bue|la. La a|bue|la son|rió y fue a bus|car su vie|ja ca|ja de ma|de|ra con re|cuer|dos de via|jes. Ex|ten|dió un ma|pa so|bre la me|sa y sa|có u|na fo|to de un au|to|bús a|zul cla|ro a|par|ca|do jun|to al mar. «Cuan|do yo e|ra pe|que|ña, no te|ní|a|mos co|che», le con|tó. «Ca|da ve|ra|no, mi fa|mi|lia i|ba en es|te au|to|bús a la pla|ya. El via|je du|ra|ba un dí|a en|te|ro, por|que el au|to|bús pa|ra|ba en to|dos los pue|blos. La gen|te lle|va|ba ces|tas con pan y que|so, y a ve|ces to|dos can|ta|ban jun|tos». Con el de|do, si|guió la ca|rre|te|ra en el ma|pa, por en|ci|ma de las mon|ta|ñas y ba|jan|do has|ta la cos|ta. Des|pués co|gió u|na pe|que|ña con|cha. «La en|con|tré en la pla|ya la pri|me|ra ma|ña|na. La guar|do des|de ha|ce más de se|sen|ta a|ños».\n\nEl lu|nes, Pa|blo se pu|so de|lan|te de la cla|se con la fo|to, el ma|pa y la con|cha. Cuan|do ter|mi|nó, to|dos que|rí|an sa|ber más so|bre el au|to|bús a|zul.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_campo_amarillo_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Sobre el campo amarillo",
+      "body": "El primer sábado de calor de la primavera, Lucía y su hermano pequeño Pablo fueron en bicicleta hasta las afueras del pueblo. Detrás de las últimas casas, los campos estaban amarillos de colza en flor. Era el lugar perfecto para volar su nueva cometa azul.\n\nAl principio, todo iba bien. El viento levantó la cometa muy alto, y su larga cola amarilla bailaba en el cielo. Pero, de pronto, una ráfaga la empujó hacia un lado y, antes de que Pablo pudiera hacer nada, la cometa cayó en picado sobre un arbolito al borde del campo.\n\n«¡Se ha enganchado!», gritó Pablo. La cometa colgaba en lo alto de las ramas, justo fuera de su alcance. Lucía se puso de puntillas y agarró el final de la cola. Pablo bajó una rama con cuidado para que la cometa no se rompiera. Poco a poco, entre los dos, la soltaron. Solo tenía un pequeño arañazo.\n\n«Esta vez nos alejamos de los árboles», dijo Lucía. Siguieron el camino entre los campos amarillos y pronto la cometa volvía a volar, más alto que nunca.",
+      "syllable_body": "El pri|mer sá|ba|do de ca|lor de la pri|ma|ve|ra, Lu|cí|a y su her|ma|no pe|que|ño Pa|blo fue|ron en bi|ci|cle|ta has|ta las a|fue|ras del pue|blo. De|trás de las úl|ti|mas ca|sas, los cam|pos es|ta|ban a|ma|ri|llos de col|za en flor. E|ra el lu|gar per|fec|to pa|ra vo|lar su nue|va co|me|ta a|zul.\n\nAl prin|ci|pio, to|do i|ba bien. El vien|to le|van|tó la co|me|ta muy al|to, y su lar|ga co|la a|ma|ri|lla bai|la|ba en el cie|lo. Pe|ro, de pron|to, u|na rá|fa|ga la em|pu|jó ha|cia un la|do y, an|tes de que Pa|blo pu|die|ra ha|cer na|da, la co|me|ta ca|yó en pi|ca|do so|bre un ar|bo|li|to al bor|de del cam|po.\n\n«¡Se ha en|gan|cha|do!», gri|tó Pa|blo. La co|me|ta col|ga|ba en lo al|to de las ra|mas, jus|to fue|ra de su al|can|ce. Lu|cí|a se pu|so de pun|ti|llas y a|ga|rró el fi|nal de la co|la. Pa|blo ba|jó u|na ra|ma con cui|da|do pa|ra que la co|me|ta no se rom|pie|ra. Po|co a po|co, en|tre los dos, la sol|ta|ron. So|lo te|ní|a un pe|que|ño a|ra|ña|zo.\n\n«Es|ta vez nos a|le|ja|mos de los ár|bo|les», di|jo Lu|cí|a. Si|guie|ron el ca|mi|no en|tre los cam|pos a|ma|ri|llos y pron|to la co|me|ta vol|ví|a a vo|lar, más al|to que nun|ca.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfines_mar_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Delfines en el mar",
+      "body": "Los delfines viven en el mar. Nadan deprisa con su fuerte cola. Un delfín puede saltar muy alto fuera del agua. ¡Plaf! Los delfines respiran aire. Por eso suben a menudo a la superficie. Les gusta nadar con sus amigos.",
+      "syllable_body": "Los del|fi|nes vi|ven en el mar. Na|dan de|pri|sa con su fuer|te co|la. Un del|fín pue|de sal|tar muy al|to fue|ra del a|gua. ¡Plaf! Los del|fi|nes res|pi|ran ai|re. Por e|so su|ben a me|nu|do a la su|per|fi|cie. Les gus|ta na|dar con sus a|mi|gos.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pulpo_escondido_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "¿Dónde está el pulpo?",
+      "body": "El pulpo vive en el mar. Tiene ocho brazos largos. Este pulpo se esconde entre las rocas. Su piel parece de piedra. Un pez pasa nadando. ¡No ve al pulpo!",
+      "syllable_body": "El pul|po vi|ve en el mar. Tie|ne o|cho bra|zos lar|gos. Es|te pul|po se es|con|de en|tre las ro|cas. Su piel pa|re|ce de pie|dra. Un pez pa|sa na|dan|do. ¡No ve al pul|po!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_grupo_delfines_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Un grupo de delfines",
+      "body": "Los delfines viven juntos en grupos. En el grupo nadan, cazan y juegan. ¡Mira cómo saltan y salpican! Bajo el agua, dos delfines se tocan. Los delfines se frotan a menudo unos con otros para seguir siendo buenos amigos. Los delfines no son peces. Respiran aire, así que tienen que subir a la superficie una y otra vez.",
+      "syllable_body": "Los del|fi|nes vi|ven jun|tos en gru|pos. En el gru|po na|dan, ca|zan y jue|gan. ¡Mi|ra có|mo sal|tan y sal|pi|can! Ba|jo el a|gua, dos del|fi|nes se to|can. Los del|fi|nes se fro|tan a me|nu|do u|nos con o|tros pa|ra se|guir sien|do bue|nos a|mi|gos. Los del|fi|nes no son pe|ces. Res|pi|ran ai|re, a|sí que tie|nen que su|bir a la su|per|fi|cie u|na y o|tra vez.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pulpo_brazos_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Ocho brazos muy hábiles",
+      "body": "El pulpo tiene ocho brazos. Cada brazo tiene muchas ventosas redondas. Con las ventosas, el pulpo se agarra con fuerza. Puede coger una concha o abrirla. ¡Las ventosas incluso pueden saborear! Cuando el pulpo toca un cangrejo, sabe enseguida que es comida. Entonces el cangrejo tiene que huir muy deprisa.",
+      "syllable_body": "El pul|po tie|ne o|cho bra|zos. Ca|da bra|zo tie|ne mu|chas ven|to|sas re|don|das. Con las ven|to|sas, el pul|po se a|ga|rra con fuer|za. Pue|de co|ger u|na con|cha o a|brir|la. ¡Las ven|to|sas in|clu|so pue|den sa|bo|re|ar! Cuan|do el pul|po to|ca un can|gre|jo, sa|be en|se|gui|da que es co|mi|da. En|ton|ces el can|gre|jo tie|ne que huir muy de|pri|sa.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfin_joven_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "El delfín joven aprende a cazar",
+      "body": "La cría de delfín toma la leche de su madre y se queda cerca de ella durante varios años. De su madre aprende a encontrar comida.\n\nLos delfines cazan con sonidos. El delfín hace unos chasquidos muy rápidos. Los chasquidos viajan por el agua y rebotan en los peces, las rocas y otras cosas. El delfín escucha el eco. Así sabe dónde están los peces, qué tamaño tienen y hacia dónde nadan. De este modo encuentra comida incluso en el agua oscura o turbia.",
+      "syllable_body": "La crí|a de del|fín to|ma la le|che de su ma|dre y se que|da cer|ca de e|lla du|ran|te va|rios a|ños. De su ma|dre a|pren|de a en|con|trar co|mi|da.\n\nLos del|fi|nes ca|zan con so|ni|dos. El del|fín ha|ce u|nos chas|qui|dos muy rá|pi|dos. Los chas|qui|dos via|jan por el a|gua y re|bo|tan en los pe|ces, las ro|cas y o|tras co|sas. El del|fín es|cu|cha el e|co. A|sí sa|be dón|de es|tán los pe|ces, qué ta|ma|ño tie|nen y ha|cia dón|de na|dan. De es|te mo|do en|cuen|tra co|mi|da in|clu|so en el a|gua os|cu|ra o tur|bia.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_camaleon_ojos_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Los ojos del camaleón",
+      "body": "El camaleón está muy quieto sobre una rama. Se agarra con las patas y enrolla la cola alrededor de la madera. Sus ojos son especiales. Cada ojo se mueve por su cuenta, así que el camaleón puede mirar hacia delante con un ojo y hacia atrás con el otro. Ve casi todo lo que tiene alrededor sin girar la cabeza.\n\nDe pronto, se acerca una mosca. Los dos ojos se vuelven hacia ella. Entonces, el camaleón lanza su lengua larga y pegajosa. ¡En menos de un segundo, la mosca queda atrapada! La lengua de un camaleón puede ser más larga que todo su cuerpo.",
+      "syllable_body": "El ca|ma|le|ón es|tá muy quie|to so|bre u|na ra|ma. Se a|ga|rra con las pa|tas y en|ro|lla la co|la al|re|de|dor de la ma|de|ra. Sus o|jos son es|pe|cia|les. Ca|da o|jo se mue|ve por su cuen|ta, a|sí que el ca|ma|le|ón pue|de mi|rar ha|cia de|lan|te con un o|jo y ha|cia a|trás con el o|tro. Ve ca|si to|do lo que tie|ne al|re|de|dor sin gi|rar la ca|be|za.\n\nDe pron|to, se a|cer|ca u|na mos|ca. Los dos o|jos se vuel|ven ha|cia e|lla. En|ton|ces, el ca|ma|le|ón lan|za su len|gua lar|ga y pe|ga|jo|sa. ¡En me|nos de un se|gun|do, la mos|ca que|da a|tra|pa|da! La len|gua de un ca|ma|le|ón pue|de ser más lar|ga que to|do su cuer|po.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_delfin_espiraculo_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "Respirar por la cabeza",
+      "body": "El delfín respira por un agujero que tiene en lo alto de la cabeza: el espiráculo. Cuando sube a la superficie, expulsa el aire viejo con un fuerte soplido. A veces se ve un pequeño chorro de agua. Después toma aire fresco muy deprisa y cierra bien el espiráculo antes de sumergirse otra vez. Un delfín puede aguantar la respiración varios minutos.\n\nPero ¿cómo duerme un delfín si tiene que seguir respirando? Deja descansar solo una mitad del cerebro cada vez. La otra mitad sigue despierta, así que el delfín nada despacio y sigue subiendo a respirar.\n\nBajo el agua, el delfín encuentra comida con sonidos. Lanza chasquidos y escucha el eco que vuelve. ¡Ni siquiera un pez escondido detrás de una roca se le escapa!",
+      "syllable_body": "El del|fín res|pi|ra por un a|gu|je|ro que tie|ne en lo al|to de la ca|be|za: el es|pi|rá|cu|lo. Cuan|do su|be a la su|per|fi|cie, ex|pul|sa el ai|re vie|jo con un fuer|te so|pli|do. A ve|ces se ve un pe|que|ño cho|rro de a|gua. Des|pués to|ma ai|re fres|co muy de|pri|sa y cie|rra bien el es|pi|rá|cu|lo an|tes de su|mer|gir|se o|tra vez. Un del|fín pue|de a|guan|tar la res|pi|ra|ción va|rios mi|nu|tos.\n\nPe|ro ¿có|mo duer|me un del|fín si tie|ne que se|guir res|pi|ran|do? De|ja des|can|sar so|lo u|na mi|tad del ce|re|bro ca|da vez. La o|tra mi|tad si|gue des|pier|ta, a|sí que el del|fín na|da des|pa|cio y si|gue su|bien|do a res|pi|rar.\n\nBa|jo el a|gua, el del|fín en|cuen|tra co|mi|da con so|ni|dos. Lan|za chas|qui|dos y es|cu|cha el e|co que vuel|ve. ¡Ni si|quie|ra un pez es|con|di|do de|trás de u|na ro|ca se le es|ca|pa!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pulpo_casa_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "El pulpo en casa",
+      "body": "El pulpo necesita un hogar seguro. Busca una cueva entre las rocas o un agujero bajo una piedra y lo convierte en su guarida. Algunos pulpos incluso amontonan conchas y piedrecitas en la entrada, como un pequeño muro.\n\nDurante el día, el pulpo suele descansar en su guarida y observa lo que pasa con sus grandes ojos. Cuando oscurece, sale a cazar cangrejos, gambas y almejas. Si un pez hambriento se acerca demasiado, el pulpo suelta una nube de tinta oscura. Mientras el pez está confundido, el pulpo se aleja a toda velocidad.\n\nLa mamá pulpo pone sus huevos dentro de la guarida. Durante semanas los vigila, los limpia y les echa agua limpia hasta que nacen las diminutas crías.",
+      "syllable_body": "El pul|po ne|ce|si|ta un ho|gar se|gu|ro. Bus|ca u|na cue|va en|tre las ro|cas o un a|gu|je|ro ba|jo u|na pie|dra y lo con|vier|te en su gua|ri|da. Al|gu|nos pul|pos in|clu|so a|mon|to|nan con|chas y pie|dre|ci|tas en la en|tra|da, co|mo un pe|que|ño mu|ro.\n\nDu|ran|te el dí|a, el pul|po sue|le des|can|sar en su gua|ri|da y ob|ser|va lo que pa|sa con sus gran|des o|jos. Cuan|do os|cu|re|ce, sa|le a ca|zar can|gre|jos, gam|bas y al|me|jas. Si un pez ham|brien|to se a|cer|ca de|ma|sia|do, el pul|po suel|ta u|na nu|be de tin|ta os|cu|ra. Mien|tras el pez es|tá con|fun|di|do, el pul|po se a|le|ja a to|da ve|lo|ci|dad.\n\nLa ma|má pul|po po|ne sus hue|vos den|tro de la gua|ri|da. Du|ran|te se|ma|nas los vi|gi|la, los lim|pia y les e|cha a|gua lim|pia has|ta que na|cen las di|mi|nu|tas crí|as.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_tres_corazones_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Ocho brazos y tres corazones",
+      "body": "El pulpo es uno de los animales más extraños del mar. Tiene ocho brazos y unas dos mil ventosas, que usa para agarrar, sujetar e incluso saborear las cosas. Su cuerpo es blando y no tiene ningún hueso. Solo su pico es duro, así que un pulpo puede colarse por cualquier rendija que sea más grande que su pico. Dentro de su cuerpo laten tres corazones. Dos bombean la sangre por las branquias, y el tercero la lleva al resto del cuerpo. ¡Su sangre no es roja, sino azul!\n\nEl pulpo puede cambiar el color de su piel en menos de un segundo. Se vuelve marrón, moteado o pálido para parecerse a la arena y a las piedras que lo rodean. Incluso puede volver su piel rugosa, como una roca cubierta de algas. Además, los pulpos son muy listos. En los acuarios, han aprendido a desenroscar la tapa de un tarro para sacar un cangrejo. ¡Algunos incluso se han escapado de su tanque por la noche! Si un pulpo pierde un brazo, le vuelve a crecer poco a poco. La mayoría de los pulpos solo vive uno o dos años.",
+      "syllable_body": "El pul|po es u|no de los a|ni|ma|les más ex|tra|ños del mar. Tie|ne o|cho bra|zos y u|nas dos mil ven|to|sas, que u|sa pa|ra a|ga|rrar, su|je|tar e in|clu|so sa|bo|re|ar las co|sas. Su cuer|po es blan|do y no tie|ne nin|gún hue|so. So|lo su pi|co es du|ro, a|sí que un pul|po pue|de co|lar|se por cual|quier ren|di|ja que se|a más gran|de que su pi|co. Den|tro de su cuer|po la|ten tres co|ra|zo|nes. Dos bom|be|an la san|gre por las bran|quias, y el ter|ce|ro la lle|va al res|to del cuer|po. ¡Su san|gre no es ro|ja, si|no a|zul!\n\nEl pul|po pue|de cam|biar el co|lor de su piel en me|nos de un se|gun|do. Se vuel|ve ma|rrón, mo|te|a|do o pá|li|do pa|ra pa|re|cer|se a la a|re|na y a las pie|dras que lo ro|de|an. In|clu|so pue|de vol|ver su piel ru|go|sa, co|mo u|na ro|ca cu|bier|ta de al|gas. A|de|más, los pul|pos son muy lis|tos. En los a|cua|rios, han a|pren|di|do a de|sen|ros|car la ta|pa de un ta|rro pa|ra sa|car un can|gre|jo. ¡Al|gu|nos in|clu|so se han es|ca|pa|do de su tan|que por la no|che! Si un pul|po pier|de un bra|zo, le vuel|ve a cre|cer po|co a po|co. La ma|yo|rí|a de los pul|pos so|lo vi|ve u|no o dos a|ños.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_frailecillo_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "El frailecillo y sus peces",
+      "body": "El frailecillo atlántico es un ave marina pequeña, con la espalda negra, la barriga blanca y las patas de color naranja intenso. En primavera y verano, su gran pico tiene rayas naranjas, amarillas y grises, y por eso a veces lo llaman el payaso del mar. En invierno, la parte exterior y colorida del pico se le cae, y el pico se vuelve más pequeño y apagado.\n\nLos frailecillos pasan la mayor parte del año en alta mar. En primavera vuelven a las islas rocosas y los acantilados del norte, por ejemplo, en Islandia, Noruega y Escocia. Allí, cada pareja excava una madriguera en el suelo cubierto de hierba y pone un solo huevo. Cuando nace el polluelo, los dos padres salen a pescar para él. Un frailecillo puede llevar diez peces pequeños o más en el pico a la vez. Bajo el agua, nada con las alas, como si volara. En el aire, bate las alas muy deprisa, hasta cuatrocientas veces por minuto. Muchos frailecillos vuelven cada año a la misma madriguera, a menudo con la misma pareja.",
+      "syllable_body": "El frai|le|ci|llo at|lán|ti|co es un a|ve ma|ri|na pe|que|ña, con la es|pal|da ne|gra, la ba|rri|ga blan|ca y las pa|tas de co|lor na|ran|ja in|ten|so. En pri|ma|ve|ra y ve|ra|no, su gran pi|co tie|ne ra|yas na|ran|jas, a|ma|ri|llas y gri|ses, y por e|so a ve|ces lo lla|man el pa|ya|so del mar. En in|vier|no, la par|te ex|te|rior y co|lo|ri|da del pi|co se le ca|e, y el pi|co se vuel|ve más pe|que|ño y a|pa|ga|do.\n\nLos frai|le|ci|llos pa|san la ma|yor par|te del a|ño en al|ta mar. En pri|ma|ve|ra vuel|ven a las is|las ro|co|sas y los a|can|ti|la|dos del nor|te, por e|jem|plo, en Is|lan|dia, No|rue|ga y Es|co|cia. A|llí, ca|da pa|re|ja ex|ca|va u|na ma|dri|gue|ra en el sue|lo cu|bier|to de hier|ba y po|ne un so|lo hue|vo. Cuan|do na|ce el po|llue|lo, los dos pa|dres sa|len a pes|car pa|ra él. Un frai|le|ci|llo pue|de lle|var diez pe|ces pe|que|ños o más en el pi|co a la vez. Ba|jo el a|gua, na|da con las a|las, co|mo si vo|la|ra. En el ai|re, ba|te las a|las muy de|pri|sa, has|ta cua|tro|cien|tas ve|ces por mi|nu|to. Mu|chos frai|le|ci|llos vuel|ven ca|da a|ño a la mis|ma ma|dri|gue|ra, a me|nu|do con la mis|ma pa|re|ja.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_erizo_noche_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "Un erizo de noche",
+      "body": "Es de noche en el jardín. Brilla la luna. Un erizo se despierta y busca comida. Olfatea el suelo. ¡Aquí hay un escarabajo! Y allí hay una lombriz. El otro erizo todavía duerme.",
+      "syllable_body": "Es de no|che en el jar|dín. Bri|lla la lu|na. Un e|ri|zo se des|pier|ta y bus|ca co|mi|da. Ol|fa|te|a el sue|lo. ¡A|quí hay un es|ca|ra|ba|jo! Y a|llí hay u|na lom|briz. El o|tro e|ri|zo to|da|ví|a duer|me.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_zorro_tronco_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "El zorro del tronco",
+      "body": "Un zorro camina por un tronco. Tiene una cola larga y peluda con la punta blanca. Con sus grandes orejas oye cualquier ruido. En invierno, el zorro duerme en la nieve. Se tapa el hocico con su cola calentita.",
+      "syllable_body": "Un zo|rro ca|mi|na por un tron|co. Tie|ne u|na co|la lar|ga y pe|lu|da con la pun|ta blan|ca. Con sus gran|des o|re|jas o|ye cual|quier rui|do. En in|vier|no, el zo|rro duer|me en la nie|ve. Se ta|pa el ho|ci|co con su co|la ca|len|ti|ta.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_erizo_bola_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "El erizo se hace una bola",
+      "body": "Una noche, un erizo busca caracoles. De repente aparece un zorro. El erizo se asusta y se hace una bola. Ahora solo se ven sus púas afiladas. El zorro olfatea la bola y la toca con la pata. ¡Ay, cómo pincha! El zorro se rinde y se marcha. Poco después, el erizo se desenrolla y vuelve a buscar caracoles.",
+      "syllable_body": "U|na no|che, un e|ri|zo bus|ca ca|ra|co|les. De re|pen|te a|pa|re|ce un zo|rro. El e|ri|zo se a|sus|ta y se ha|ce u|na bo|la. A|ho|ra so|lo se ven sus pú|as a|fi|la|das. El zo|rro ol|fa|te|a la bo|la y la to|ca con la pa|ta. ¡Ay, có|mo pin|cha! El zo|rro se rin|de y se mar|cha. Po|co des|pués, el e|ri|zo se de|sen|ro|lla y vuel|ve a bus|car ca|ra|co|les.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_cola_zorro_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "La cola del zorro",
+      "body": "La cola del zorro es larga y peluda, y tiene la punta blanca. ¡Puede ser tan larga como tu brazo! Cuando el zorro corre y salta, la cola le ayuda a mantener el equilibrio. Con la cola, los zorros también muestran a otros zorros cómo se sienten. Los días de frío, el zorro se hace un ovillo y se tapa el hocico con su suave cola.",
+      "syllable_body": "La co|la del zo|rro es lar|ga y pe|lu|da, y tie|ne la pun|ta blan|ca. ¡Pue|de ser tan lar|ga co|mo tu bra|zo! Cuan|do el zo|rro co|rre y sal|ta, la co|la le a|yu|da a man|te|ner el e|qui|li|brio. Con la co|la, los zo|rros tam|bién mues|tran a o|tros zo|rros có|mo se sien|ten. Los dí|as de frí|o, el zo|rro se ha|ce un o|vi|llo y se ta|pa el ho|ci|co con su sua|ve co|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_erizo_amigo_jardin_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Un amigo del jardín",
+      "body": "Al anochecer, Lucía y Pablo ven a menudo un erizo en su jardín. Hurga debajo de los arbustos y come caracoles, babosas, lombrices y escarabajos. Mamá dice que es un buen amigo del jardín, porque se come las babosas antes de que ellas se coman la lechuga.\n\nLos niños quieren que el erizo se quede. Abren un pequeño hueco debajo de la valla para que pueda pasar de un jardín a otro. En un rincón tranquilo amontonan hojas secas y ramas. Allí el erizo podrá pasar el invierno durmiendo. También le dejan un plato bajo con agua. Nunca hay que darle leche a un erizo, porque le sienta mal.",
+      "syllable_body": "Al a|no|che|cer, Lu|cí|a y Pa|blo ven a me|nu|do un e|ri|zo en su jar|dín. Hur|ga de|ba|jo de los ar|bus|tos y co|me ca|ra|co|les, ba|bo|sas, lom|bri|ces y es|ca|ra|ba|jos. Ma|má di|ce que es un buen a|mi|go del jar|dín, por|que se co|me las ba|bo|sas an|tes de que e|llas se co|man la le|chu|ga.\n\nLos ni|ños quie|ren que el e|ri|zo se que|de. A|bren un pe|que|ño hue|co de|ba|jo de la va|lla pa|ra que pue|da pa|sar de un jar|dín a o|tro. En un rin|cón tran|qui|lo a|mon|to|nan ho|jas se|cas y ra|mas. A|llí el e|ri|zo po|drá pa|sar el in|vier|no dur|mien|do. Tam|bién le de|jan un pla|to ba|jo con a|gua. Nun|ca hay que dar|le le|che a un e|ri|zo, por|que le sien|ta mal.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_zorro_caza_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "El zorro sale a cazar",
+      "body": "Cuando se pone el sol, el zorro sale de su madriguera y cruza el prado. En el pueblo se encienden las luces, pero el zorro no se aleja del bosque. Camina despacio y sin hacer ruido. De pronto se para y levanta las orejas. Oye un ratón que se mueve entre la hierba.\n\nEl zorro se agacha pegado al suelo. Luego da un salto muy alto y cae sobre el ratón con las patas delanteras. Así los zorros cazan ratones incluso debajo de la nieve. Pero el zorro no solo come carne. De vuelta a casa, también se come unos cuantos arándanos jugosos.",
+      "syllable_body": "Cuan|do se po|ne el sol, el zo|rro sa|le de su ma|dri|gue|ra y cru|za el pra|do. En el pue|blo se en|cien|den las lu|ces, pe|ro el zo|rro no se a|le|ja del bos|que. Ca|mi|na des|pa|cio y sin ha|cer rui|do. De pron|to se pa|ra y le|van|ta las o|re|jas. O|ye un ra|tón que se mue|ve en|tre la hier|ba.\n\nEl zo|rro se a|ga|cha pe|ga|do al sue|lo. Lue|go da un sal|to muy al|to y ca|e so|bre el ra|tón con las pa|tas de|lan|te|ras. A|sí los zo|rros ca|zan ra|to|nes in|clu|so de|ba|jo de la nie|ve. Pe|ro el zo|rro no so|lo co|me car|ne. De vuel|ta a ca|sa, tam|bién se co|me u|nos cuan|tos a|rán|da|nos ju|go|sos.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_erizo_viajero_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "El viajero nocturno",
+      "body": "El erizo es un auténtico viajero nocturno. Mientras nosotros dormimos, puede recorrer uno o dos kilómetros, de jardín en jardín, buscando comida. ¡Es un camino muy largo para un animal con unas patas tan cortas!\n\nEl erizo no ve muy bien, pero tiene un olfato excelente y un oído muy fino. Huele un escarabajo escondido bajo las hojas o una lombriz enterrada en el suelo. Mientras busca comida, resopla y gruñe tan fuerte que a veces se le oye en la oscuridad.\n\nEn verano, la mamá erizo tiene sus crías en un nido de hojas y hierba. Normalmente nacen cuatro o cinco. Al nacer tienen las púas blancas y blanditas, así que no hacen daño a su madre. Pronto les salen púas más oscuras y duras. Cuando tienen más o menos un mes, siguen a su madre en su primer paseo nocturno.",
+      "syllable_body": "El e|ri|zo es un au|tén|ti|co via|je|ro noc|tur|no. Mien|tras no|so|tros dor|mi|mos, pue|de re|co|rrer u|no o dos ki|ló|me|tros, de jar|dín en jar|dín, bus|can|do co|mi|da. ¡Es un ca|mi|no muy lar|go pa|ra un a|ni|mal con u|nas pa|tas tan cor|tas!\n\nEl e|ri|zo no ve muy bien, pe|ro tie|ne un ol|fa|to ex|ce|len|te y un o|í|do muy fi|no. Hue|le un es|ca|ra|ba|jo es|con|di|do ba|jo las ho|jas o u|na lom|briz en|te|rra|da en el sue|lo. Mien|tras bus|ca co|mi|da, re|so|pla y gru|ñe tan fuer|te que a ve|ces se le o|ye en la os|cu|ri|dad.\n\nEn ve|ra|no, la ma|má e|ri|zo tie|ne sus crí|as en un ni|do de ho|jas y hier|ba. Nor|mal|men|te na|cen cua|tro o cin|co. Al na|cer tie|nen las pú|as blan|cas y blan|di|tas, a|sí que no ha|cen da|ño a su ma|dre. Pron|to les sa|len pú|as más os|cu|ras y du|ras. Cuan|do tie|nen más o me|nos un mes, si|guen a su ma|dre en su pri|mer pa|se|o noc|tur|no.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_zorro_todas_partes_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "El zorro está en todas partes",
+      "body": "El zorro rojo vive en más lugares que cualquier otro carnívoro salvaje de la Tierra. Se encuentra en bosques y campos, en lo alto de las montañas, en frías costas del norte y en tierras secas y calurosas. Algunos zorros viven incluso en grandes ciudades, entre casas, en parques y junto a las vías del tren.\n\n¿Cómo puede un solo animal vivir en tantos sitios? La respuesta es sencilla: el zorro come casi de todo. Caza ratones, conejos y pájaros, y roba huevos de los nidos. También come escarabajos, lombrices, manzanas, cerezas y bayas. En la ciudad busca restos de comida en los cubos de basura y en los jardines.\n\nAdemás, los zorros son listos y prudentes. Un zorro de ciudad aprende cuándo están tranquilas las calles y sale de noche, cuando casi todo el mundo duerme. Si encuentra más comida de la que puede comer, esconde el resto y vuelve a buscarlo más tarde.",
+      "syllable_body": "El zo|rro ro|jo vi|ve en más lu|ga|res que cual|quier o|tro car|ní|vo|ro sal|va|je de la Tie|rra. Se en|cuen|tra en bos|ques y cam|pos, en lo al|to de las mon|ta|ñas, en frí|as cos|tas del nor|te y en tie|rras se|cas y ca|lu|ro|sas. Al|gu|nos zo|rros vi|ven in|clu|so en gran|des ciu|da|des, en|tre ca|sas, en par|ques y jun|to a las ví|as del tren.\n\n¿Có|mo pue|de un so|lo a|ni|mal vi|vir en tan|tos si|tios? La res|pues|ta es sen|ci|lla: el zo|rro co|me ca|si de to|do. Ca|za ra|to|nes, co|ne|jos y pá|ja|ros, y ro|ba hue|vos de los ni|dos. Tam|bién co|me es|ca|ra|ba|jos, lom|bri|ces, man|za|nas, ce|re|zas y ba|yas. En la ciu|dad bus|ca res|tos de co|mi|da en los cu|bos de ba|su|ra y en los jar|di|nes.\n\nA|de|más, los zo|rros son lis|tos y pru|den|tes. Un zo|rro de ciu|dad a|pren|de cuán|do es|tán tran|qui|las las ca|lles y sa|le de no|che, cuan|do ca|si to|do el mun|do duer|me. Si en|cuen|tra más co|mi|da de la que pue|de co|mer, es|con|de el res|to y vuel|ve a bus|car|lo más tar|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_zorro_sentidos_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "Los sentidos del zorro",
+      "body": "¿Cómo encuentra el zorro su comida, incluso en una noche oscura? Usa sus sentidos, que son mucho más finos que los nuestros. Los más importantes son las orejas. Son grandes y puede girarlas en distintas direcciones, un poco como si fueran antenas parabólicas. El zorro oye chillar a un ratón desde muy lejos. Incluso oye a un ratón que escarba bajo la nieve. Entonces escucha con atención, da un gran salto y se lanza de cabeza a la nieve. Algunos científicos han observado que los zorros cazan más ratones cuando saltan hacia el nordeste. Quizá notan el campo magnético de la Tierra, como si llevaran una brújula dentro, pero todavía nadie lo sabe con seguridad.\n\nEl olfato del zorro también es excelente. Huele ratones, pájaros, escarabajos y bayas, y también a otros zorros. Los zorros marcan su territorio con su olor. Sus largos bigotes le ayudan a orientarse en la oscuridad, y sus ojos ven bien aunque haya muy poca luz. Si de noche alumbras a un zorro con una linterna, sus ojos brillan.",
+      "syllable_body": "¿Có|mo en|cuen|tra el zo|rro su co|mi|da, in|clu|so en u|na no|che os|cu|ra? U|sa sus sen|ti|dos, que son mu|cho más fi|nos que los nues|tros. Los más im|por|tan|tes son las o|re|jas. Son gran|des y pue|de gi|rar|las en dis|tin|tas di|rec|cio|nes, un po|co co|mo si fue|ran an|te|nas pa|ra|bó|li|cas. El zo|rro o|ye chi|llar a un ra|tón des|de muy le|jos. In|clu|so o|ye a un ra|tón que es|car|ba ba|jo la nie|ve. En|ton|ces es|cu|cha con a|ten|ción, da un gran sal|to y se lan|za de ca|be|za a la nie|ve. Al|gu|nos cien|tí|fi|cos han ob|ser|va|do que los zo|rros ca|zan más ra|to|nes cuan|do sal|tan ha|cia el nor|des|te. Qui|zá no|tan el cam|po ma|gné|ti|co de la Tie|rra, co|mo si lle|va|ran u|na brú|ju|la den|tro, pe|ro to|da|ví|a na|die lo sa|be con se|gu|ri|dad.\n\nEl ol|fa|to del zo|rro tam|bién es ex|ce|len|te. Hue|le ra|to|nes, pá|ja|ros, es|ca|ra|ba|jos y ba|yas, y tam|bién a o|tros zo|rros. Los zo|rros mar|can su te|rri|to|rio con su o|lor. Sus lar|gos bi|go|tes le a|yu|dan a o|rien|tar|se en la os|cu|ri|dad, y sus o|jos ven bien aun|que ha|ya muy po|ca luz. Si de no|che a|lum|bras a un zo|rro con u|na lin|ter|na, sus o|jos bri|llan.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_invierno_osos_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "El largo invierno de los osos",
+      "body": "Fuera hay mucha nieve y el río está medio helado. Pero en una osera, bajo las raíces de un gran árbol, una osa y sus dos oseznos duermen profundamente. En otoño, la osa comió sin parar: bayas, frutos secos, manzanas, raíces y todo lo que encontraba. Engordó muchísimo, porque en todo el invierno no va a comer ni beber nada. Su cuerpo vive de la grasa que ha acumulado. Su corazón late mucho más despacio que en verano, y solo respira unas pocas veces por minuto. Aun así, su cuerpo se mantiene bastante caliente, y si algo la molesta, puede despertarse.\n\nLos oseznos nacieron aquí, en pleno invierno. Al principio eran diminutos, ciegos y casi sin pelo, y cada uno pesaba menos de medio kilo. Mientras su madre dormita, ellos beben su leche, muy nutritiva, y crecen deprisa. Cuando llega la primavera y la nieve empieza a derretirse, la familia sale de la osera. Para entonces, los oseznos ya son lo bastante fuertes para seguir a su madre por el bosque.",
+      "syllable_body": "Fue|ra hay mu|cha nie|ve y el rí|o es|tá me|dio he|la|do. Pe|ro en u|na o|se|ra, ba|jo las ra|í|ces de un gran ár|bol, u|na o|sa y sus dos o|sez|nos duer|men pro|fun|da|men|te. En o|to|ño, la o|sa co|mió sin pa|rar: ba|yas, fru|tos se|cos, man|za|nas, ra|í|ces y to|do lo que en|con|tra|ba. En|gor|dó mu|chí|si|mo, por|que en to|do el in|vier|no no va a co|mer ni be|ber na|da. Su cuer|po vi|ve de la gra|sa que ha a|cu|mu|la|do. Su co|ra|zón la|te mu|cho más des|pa|cio que en ve|ra|no, y so|lo res|pi|ra u|nas po|cas ve|ces por mi|nu|to. Aun a|sí, su cuer|po se man|tie|ne bas|tan|te ca|lien|te, y si al|go la mo|les|ta, pue|de des|per|tar|se.\n\nLos o|sez|nos na|cie|ron a|quí, en ple|no in|vier|no. Al prin|ci|pio e|ran di|mi|nu|tos, cie|gos y ca|si sin pe|lo, y ca|da u|no pe|sa|ba me|nos de me|dio ki|lo. Mien|tras su ma|dre dor|mi|ta, e|llos be|ben su le|che, muy nu|tri|ti|va, y cre|cen de|pri|sa. Cuan|do lle|ga la pri|ma|ve|ra y la nie|ve em|pie|za a de|rre|tir|se, la fa|mi|lia sa|le de la o|se|ra. Pa|ra en|ton|ces, los o|sez|nos ya son lo bas|tan|te fuer|tes pa|ra se|guir a su ma|dre por el bos|que.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_cria_elefante_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "La cría de elefante",
+      "body": "Tres elefantes caminan por la hierba seca. La cría va muy pegada a su mamá. La mamá es grande y tiene unos colmillos largos y blancos. La cría todavía no tiene colmillos. Los elefantes siempre están con su familia.",
+      "syllable_body": "Tres e|le|fan|tes ca|mi|nan por la hier|ba se|ca. La crí|a va muy pe|ga|da a su ma|má. La ma|má es gran|de y tie|ne u|nos col|mi|llos lar|gos y blan|cos. La crí|a to|da|ví|a no tie|ne col|mi|llos. Los e|le|fan|tes siem|pre es|tán con su fa|mi|lia.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_pinguino_salta_1",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 1,
+      "title": "El pingüino se tira al agua",
+      "body": "Los pingüinos están sobre el hielo. Un pingüino se tira al agua fría con un gran chapuzón. Debajo del agua es muy rápido. Mueve las alas como un pájaro en el cielo. Busca peces para comer.",
+      "syllable_body": "Los pin|güi|nos es|tán so|bre el hie|lo. Un pin|güi|no se ti|ra al a|gua frí|a con un gran cha|pu|zón. De|ba|jo del a|gua es muy rá|pi|do. Mue|ve las a|las co|mo un pá|ja|ro en el cie|lo. Bus|ca pe|ces pa|ra co|mer.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_nutria_piedra_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "La nutria y su piedra",
+      "body": "Una nutria marina flota boca arriba en el mar. Usa la barriga como mesa. Encima tiene una piedra plana. La nutria golpea una concha contra la piedra hasta que se rompe. Después se come el animalito blando que hay dentro. Debajo de cada pata delantera, la nutria tiene un bolsillo de piel. ¡Allí guarda su piedra favorita!",
+      "syllable_body": "U|na nu|tria ma|ri|na flo|ta bo|ca a|rri|ba en el mar. U|sa la ba|rri|ga co|mo me|sa. En|ci|ma tie|ne u|na pie|dra pla|na. La nu|tria gol|pe|a u|na con|cha con|tra la pie|dra has|ta que se rom|pe. Des|pués se co|me el a|ni|ma|li|to blan|do que hay den|tro. De|ba|jo de ca|da pa|ta de|lan|te|ra, la nu|tria tie|ne un bol|si|llo de piel. ¡A|llí guar|da su pie|dra fa|vo|ri|ta!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_abeja_baila_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "La abeja que baila",
+      "body": "Una abeja ha encontrado una flor llena de néctar dulce. Bebe todo lo que puede y vuelve volando a la colmena. Pero ¿cómo les dice a las otras abejas dónde están las flores? ¡Se pone a bailar! Corre dibujando un ocho y mueve la barriga de un lado a otro. El baile les enseña el camino. Pronto muchas abejas vuelan hacia el prado.",
+      "syllable_body": "U|na a|be|ja ha en|con|tra|do u|na flor lle|na de néc|tar dul|ce. Be|be to|do lo que pue|de y vuel|ve vo|lan|do a la col|me|na. Pe|ro ¿có|mo les di|ce a las o|tras a|be|jas dón|de es|tán las flo|res? ¡Se po|ne a bai|lar! Co|rre di|bu|jan|do un o|cho y mue|ve la ba|rri|ga de un la|do a o|tro. El bai|le les en|se|ña el ca|mi|no. Pron|to mu|chas a|be|jas vue|lan ha|cia el pra|do.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hormigas_fuertes_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "Pequeñas pero fuertes",
+      "body": "Las hormigas son diminutas, pero muy fuertes. Una hormiga puede llevar una hoja mucho más grande que ella. Las hormigas viven juntas en un hormiguero. Dentro hay muchas salas pequeñas. En una sala, las hormigas cuidan los huevos. En otra guardan semillas y comida. Cada hormiga tiene su tarea, y todas trabajan juntas.",
+      "syllable_body": "Las hor|mi|gas son di|mi|nu|tas, pe|ro muy fuer|tes. U|na hor|mi|ga pue|de lle|var u|na ho|ja mu|cho más gran|de que e|lla. Las hor|mi|gas vi|ven jun|tas en un hor|mi|gue|ro. Den|tro hay mu|chas sa|las pe|que|ñas. En u|na sa|la, las hor|mi|gas cui|dan los hue|vos. En o|tra guar|dan se|mi|llas y co|mi|da. Ca|da hor|mi|ga tie|ne su ta|re|a, y to|das tra|ba|jan jun|tas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_buho_caza_2",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 2,
+      "title": "El búho sale a cazar",
+      "body": "Es de noche en el bosque. Un búho sale volando del hueco de un árbol viejo. Se posa en una rama y escucha. ¡Un ratón se mueve entre las hojas! El búho abre las alas y baja hacia él. Pero el ratón es rápido. Justo a tiempo, se mete en un agujero bajo las raíces. El búho vuelve a su rama. Esperará otra oportunidad.",
+      "syllable_body": "Es de no|che en el bos|que. Un bú|ho sa|le vo|lan|do del hue|co de un ár|bol vie|jo. Se po|sa en u|na ra|ma y es|cu|cha. ¡Un ra|tón se mue|ve en|tre las ho|jas! El bú|ho a|bre las a|las y ba|ja ha|cia él. Pe|ro el ra|tón es rá|pi|do. Jus|to a tiem|po, se me|te en un a|gu|je|ro ba|jo las ra|í|ces. El bú|ho vuel|ve a su ra|ma. Es|pe|ra|rá o|tra o|por|tu|ni|dad.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_hormigas_jardineras_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "Hormigas jardineras",
+      "body": "En los bosques cálidos de Centroamérica y Sudamérica viven las hormigas cortadoras de hojas. Con sus mandíbulas afiladas cortan trozos de hojas. Luego los llevan a casa en una larga fila, sujetándolos en alto como pequeñas banderas verdes.\n\nPero las hormigas no se comen las hojas. En lo más hondo del hormiguero, las mastican hasta hacer una pasta blanda. Sobre esa pasta crece un hongo blanco, y ese hongo es su comida. ¡Las hormigas cortadoras son jardineras! Muchas veces, hormigas diminutas viajan encima de las hojas. Protegen a las porteadoras de unas moscas que quieren poner sus huevos sobre ellas.",
+      "syllable_body": "En los bos|ques cá|li|dos de Cen|tro|a|mé|ri|ca y Su|da|mé|ri|ca vi|ven las hor|mi|gas cor|ta|do|ras de ho|jas. Con sus man|dí|bu|las a|fi|la|das cor|tan tro|zos de ho|jas. Lue|go los lle|van a ca|sa en u|na lar|ga fi|la, su|je|tán|do|los en al|to co|mo pe|que|ñas ban|de|ras ver|des.\n\nPe|ro las hor|mi|gas no se co|men las ho|jas. En lo más hon|do del hor|mi|gue|ro, las mas|ti|can has|ta ha|cer u|na pas|ta blan|da. So|bre e|sa pas|ta cre|ce un hon|go blan|co, y e|se hon|go es su co|mi|da. ¡Las hor|mi|gas cor|ta|do|ras son jar|di|ne|ras! Mu|chas ve|ces, hor|mi|gas di|mi|nu|tas via|jan en|ci|ma de las ho|jas. Pro|te|gen a las por|te|a|do|ras de u|nas mos|cas que quie|ren po|ner sus hue|vos so|bre e|llas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_lechuza_3",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 3,
+      "title": "La lechuza silenciosa",
+      "body": "La lechuza caza de noche, cuando está casi todo oscuro. Su cara redonda y plana tiene forma de corazón. Funciona como un embudo: recoge hasta los ruidos más débiles y los lleva hacia sus oídos. Así, la lechuza oye a un ratón que se mueve entre la hierba.\n\nSus plumas tienen los bordes suaves y con flecos, por eso vuela sin hacer ruido. El ratón no la oye llegar. La lechuza no puede mover los ojos. Por eso gira toda la cabeza. Puede girarla tanto que llega a mirar hacia atrás por encima de la espalda.",
+      "syllable_body": "La le|chu|za ca|za de no|che, cuan|do es|tá ca|si to|do os|cu|ro. Su ca|ra re|don|da y pla|na tie|ne for|ma de co|ra|zón. Fun|cio|na co|mo un em|bu|do: re|co|ge has|ta los rui|dos más dé|bi|les y los lle|va ha|cia sus o|í|dos. A|sí, la le|chu|za o|ye a un ra|tón que se mue|ve en|tre la hier|ba.\n\nSus plu|mas tie|nen los bor|des sua|ves y con fle|cos, por e|so vue|la sin ha|cer rui|do. El ra|tón no la o|ye lle|gar. La le|chu|za no pue|de mo|ver los o|jos. Por e|so gi|ra to|da la ca|be|za. Pue|de gi|rar|la tan|to que lle|ga a mi|rar ha|cia a|trás por en|ci|ma de la es|pal|da.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_cria_trompa_4",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 4,
+      "title": "La cría aprende a usar la trompa",
+      "body": "Una cría de elefante tiene trompa desde que nace, pero al principio no sabe qué hacer con ella. La trompa se le bambolea de un lado a otro. A veces la cría tropieza con ella, y a veces se la chupa, igual que un bebé se chupa el dedo.\n\nPara beber, la cría se arrodilla junto al agua y bebe con la boca. Poco a poco, observa a los mayores y los imita. Practica cómo coger palos, arrancar hierba y echar chorros de agua. Pasan muchos meses hasta que la cría sabe usar bien la trompa.\n\nLa trompa de un elefante adulto es increíblemente fuerte y hábil. Le caben unos ocho litros de agua, puede bajar una rama y coger una sola hoja. Los elefantes también se abrazan con la trompa. Cuando una cría tiene miedo, su madre la rodea con la trompa.",
+      "syllable_body": "U|na crí|a de e|le|fan|te tie|ne trom|pa des|de que na|ce, pe|ro al prin|ci|pio no sa|be qué ha|cer con e|lla. La trom|pa se le bam|bo|le|a de un la|do a o|tro. A ve|ces la crí|a tro|pie|za con e|lla, y a ve|ces se la chu|pa, i|gual que un be|bé se chu|pa el de|do.\n\nPa|ra be|ber, la crí|a se a|rro|di|lla jun|to al a|gua y be|be con la bo|ca. Po|co a po|co, ob|ser|va a los ma|yo|res y los i|mi|ta. Prac|ti|ca có|mo co|ger pa|los, a|rran|car hier|ba y e|char cho|rros de a|gua. Pa|san mu|chos me|ses has|ta que la crí|a sa|be u|sar bien la trom|pa.\n\nLa trom|pa de un e|le|fan|te a|dul|to es in|cre|í|ble|men|te fuer|te y há|bil. Le ca|ben u|nos o|cho li|tros de a|gua, pue|de ba|jar u|na ra|ma y co|ger u|na so|la ho|ja. Los e|le|fan|tes tam|bién se a|bra|zan con la trom|pa. Cuan|do u|na crí|a tie|ne mie|do, su ma|dre la ro|de|a con la trom|pa.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "animal_facts_tortugas_playa_5",
+      "version": 1,
+      "theme": "animal_facts",
+      "level": 5,
+      "title": "El largo camino hacia el mar",
+      "body": "Una noche cálida, una gran tortuga marina nada hasta una playa tranquila. Los científicos creen que vuelve a la misma playa donde nació hace muchos años. Despacio, se arrastra por la arena, lejos de las olas. Con las aletas traseras cava un hoyo profundo y pone unos cien huevos, redondos y blancos como pelotas de pimpón. Después los tapa con arena y vuelve al mar. Nunca verá a sus crías.\n\nLa arena caliente mantiene los huevos calentitos durante unos dos meses. La temperatura decide incluso si las crías serán hembras o machos. Cuando los huevos se abren, las tortuguitas excavan juntas hacia arriba, casi siempre de noche. Luego corren hacia la parte más clara del cielo, que normalmente es el mar iluminado por la luna. Las luces de las casas y las calles pueden despistarlas, por eso en muchas playas la gente apaga las luces en esa época. En el mar las esperan peces, cangrejos y aves. Solo unas pocas tortuguitas llegarán a adultas. Pero las que lo consigan quizá vuelvan algún día a esta misma playa para poner sus propios huevos.",
+      "syllable_body": "U|na no|che cá|li|da, u|na gran tor|tu|ga ma|ri|na na|da has|ta u|na pla|ya tran|qui|la. Los cien|tí|fi|cos cre|en que vuel|ve a la mis|ma pla|ya don|de na|ció ha|ce mu|chos a|ños. Des|pa|cio, se a|rras|tra por la a|re|na, le|jos de las o|las. Con las a|le|tas tra|se|ras ca|va un ho|yo pro|fun|do y po|ne u|nos cien hue|vos, re|don|dos y blan|cos co|mo pe|lo|tas de pim|pón. Des|pués los ta|pa con a|re|na y vuel|ve al mar. Nun|ca ve|rá a sus crí|as.\n\nLa a|re|na ca|lien|te man|tie|ne los hue|vos ca|len|ti|tos du|ran|te u|nos dos me|ses. La tem|pe|ra|tu|ra de|ci|de in|clu|so si las crí|as se|rán hem|bras o ma|chos. Cuan|do los hue|vos se a|bren, las tor|tu|gui|tas ex|ca|van jun|tas ha|cia a|rri|ba, ca|si siem|pre de no|che. Lue|go co|rren ha|cia la par|te más cla|ra del cie|lo, que nor|mal|men|te es el mar i|lu|mi|na|do por la lu|na. Las lu|ces de las ca|sas y las ca|lles pue|den des|pis|tar|las, por e|so en mu|chas pla|yas la gen|te a|pa|ga las lu|ces en e|sa é|po|ca. En el mar las es|pe|ran pe|ces, can|gre|jos y a|ves. So|lo u|nas po|cas tor|tu|gui|tas lle|ga|rán a a|dul|tas. Pe|ro las que lo con|si|gan qui|zá vuel|van al|gún dí|a a es|ta mis|ma pla|ya pa|ra po|ner sus pro|pios hue|vos.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_torre_hierro_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "La torre de hierro",
+      "body": "Los niños están junto al río, en París. Pasa un barco. Detrás ven una torre altísima. Es la torre Eiffel. Está hecha de hierro. ¡Se puede subir hasta arriba del todo!",
+      "syllable_body": "Los ni|ños es|tán jun|to al rí|o, en Pa|rís. Pa|sa un bar|co. De|trás ven u|na to|rre al|tí|si|ma. Es la to|rre Eif|fel. Es|tá he|cha de hie|rro. ¡Se pue|de su|bir has|ta a|rri|ba del to|do!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_sidney_velas_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Velas junto al mar",
+      "body": "Esta es la Ópera de Sídney, en Australia. Sus tejados blancos parecen las velas de un barco. Dentro, la gente escucha música. Detrás hay un puente muy grande. Un ferri verde y amarillo cruza el agua.",
+      "syllable_body": "Es|ta es la Ó|pe|ra de Síd|ney, en Aus|tra|lia. Sus te|ja|dos blan|cos pa|re|cen las ve|las de un bar|co. Den|tro, la gen|te es|cu|cha mú|si|ca. De|trás hay un puen|te muy gran|de. Un fe|rri ver|de y a|ma|ri|llo cru|za el a|gua.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_torre_brilla_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "La torre que brilla",
+      "body": "Pablo está en París con sus padres. Es tarde y la torre Eiffel brilla con una luz dorada. De repente, miles de lucecitas empiezan a centellear por toda la torre. «¡Mirad, está brillando!», grita Pablo. Papá le cuenta que, de noche, la torre centellea así unos minutos cada hora. A Pablo le gustaría quedarse allí toda la noche.",
+      "syllable_body": "Pa|blo es|tá en Pa|rís con sus pa|dres. Es tar|de y la to|rre Eif|fel bri|lla con u|na luz do|ra|da. De re|pen|te, mi|les de lu|ce|ci|tas em|pie|zan a cen|te|lle|ar por to|da la to|rre. «¡Mi|rad, es|tá bri|llan|do!», gri|ta Pa|blo. Pa|pá le cuen|ta que, de no|che, la to|rre cen|te|lle|a a|sí u|nos mi|nu|tos ca|da ho|ra. A Pa|blo le gus|ta|rí|a que|dar|se a|llí to|da la no|che.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_calzada_gigante_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "La Calzada del Gigante",
+      "body": "En la costa de Irlanda del Norte hay miles de columnas de piedra, una al lado de otra. Casi todas tienen seis lados, como las celdas de un panal. Se formaron hace muchísimo tiempo, cuando la lava caliente se enfrió y se agrietó. Pero una vieja leyenda cuenta otra cosa. ¡Dice que las construyó un gigante para cruzar el mar!",
+      "syllable_body": "En la cos|ta de Ir|lan|da del Nor|te hay mi|les de co|lum|nas de pie|dra, u|na al la|do de o|tra. Ca|si to|das tie|nen seis la|dos, co|mo las cel|das de un pa|nal. Se for|ma|ron ha|ce mu|chí|si|mo tiem|po, cuan|do la la|va ca|lien|te se en|frió y se a|grie|tó. Pe|ro u|na vie|ja le|yen|da cuen|ta o|tra co|sa. ¡Di|ce que las cons|tru|yó un gi|gan|te pa|ra cru|zar el mar!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_cerezos_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "Bajo los cerezos",
+      "body": "Es primavera en Japón y los cerezos están llenos de flores rosas. Las familias se sientan sobre mantas debajo de los árboles y hacen un pícnic. Los pétalos caen como si fueran nieve. A lo lejos se ve el monte Fuji, una montaña con la cima blanca. Un tren rapidísimo cruza un puente. ¡Es uno de los trenes más rápidos del mundo!",
+      "syllable_body": "Es pri|ma|ve|ra en Ja|pón y los ce|re|zos es|tán lle|nos de flo|res ro|sas. Las fa|mi|lias se sien|tan so|bre man|tas de|ba|jo de los ár|bo|les y ha|cen un píc|nic. Los pé|ta|los ca|en co|mo si fue|ran nie|ve. A lo le|jos se ve el mon|te Fu|ji, u|na mon|ta|ña con la ci|ma blan|ca. Un tren ra|pi|dí|si|mo cru|za un puen|te. ¡Es u|no de los tre|nes más rá|pi|dos del mun|do!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_galapagos_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Las islas de las tortugas",
+      "body": "Muy lejos, en el océano Pacífico, a unos mil kilómetros de América del Sur, están las islas Galápagos. Se formaron a partir de volcanes, y muchos de sus animales no viven en ningún otro lugar de la Tierra.\n\nLos más famosos son las tortugas gigantes. Pueden pesar más de doscientos kilos y vivir más de cien años. Antiguamente, en español, a una tortuga se la llamaba galápago, y de ahí viene el nombre de las islas. En las rocas negras junto al mar también se ven iguanas marinas. Son los únicos lagartos del mundo que nadan en el mar y comen algas.",
+      "syllable_body": "Muy le|jos, en el o|cé|a|no Pa|cí|fi|co, a u|nos mil ki|ló|me|tros de A|mé|ri|ca del Sur, es|tán las is|las Ga|lá|pa|gos. Se for|ma|ron a par|tir de vol|ca|nes, y mu|chos de sus a|ni|ma|les no vi|ven en nin|gún o|tro lu|gar de la Tie|rra.\n\nLos más fa|mo|sos son las tor|tu|gas gi|gan|tes. Pue|den pe|sar más de dos|cien|tos ki|los y vi|vir más de cien a|ños. An|ti|gua|men|te, en es|pa|ñol, a u|na tor|tu|ga se la lla|ma|ba ga|lá|pa|go, y de a|hí vie|ne el nom|bre de las is|las. En las ro|cas ne|gras jun|to al mar tam|bién se ven i|gua|nas ma|ri|nas. Son los ú|ni|cos la|gar|tos del mun|do que na|dan en el mar y co|men al|gas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_plan_eiffel_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "El plan del señor Eiffel",
+      "body": "En 1889, París celebró una gran exposición universal, y la ciudad quería algo que nadie hubiera visto antes. La empresa de Gustave Eiffel dibujó el plano de una torre de hierro de trescientos metros de altura.\n\nLos obreros tardaron unos dos años en construirla. Unieron más de dieciocho mil piezas de hierro y las sujetaron con millones de clavos de metal llamados remaches. Cuando la terminaron, era el edificio más alto del mundo. Muchísima gente fue a verla, y muchos subieron por las escaleras para contemplar los tejados de París desde arriba.",
+      "syllable_body": "En 1889, Pa|rís ce|le|bró u|na gran ex|po|si|ción u|ni|ver|sal, y la ciu|dad que|rí|a al|go que na|die hu|bie|ra vis|to an|tes. La em|pre|sa de Gus|ta|ve Eif|fel di|bu|jó el pla|no de u|na to|rre de hie|rro de tres|cien|tos me|tros de al|tu|ra.\n\nLos o|bre|ros tar|da|ron u|nos dos a|ños en cons|truir|la. U|nie|ron más de die|cio|cho mil pie|zas de hie|rro y las su|je|ta|ron con mi|llo|nes de cla|vos de me|tal lla|ma|dos re|ma|ches. Cuan|do la ter|mi|na|ron, e|ra el e|di|fi|cio más al|to del mun|do. Mu|chí|si|ma gen|te fue a ver|la, y mu|chos su|bie|ron por las es|ca|le|ras pa|ra con|tem|plar los te|ja|dos de Pa|rís des|de a|rri|ba.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_angkor_wat_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Torres al amanecer",
+      "body": "En el norte de Camboya, en el sudeste asiático, se encuentra Angkor Wat. Este templo se construyó hace unos novecientos años y es el más grande del mundo. Sus cinco torres tienen forma de capullos de loto, las flores que crecen en los estanques de alrededor.\n\nEl templo está rodeado por un foso ancho lleno de agua, como un castillo. Sus muros de piedra están cubiertos de figuras talladas de dioses, bailarinas, animales y grandes batallas. Durante mucho tiempo, la selva creció a su alrededor, pero la gente nunca lo olvidó.\n\nHoy Angkor Wat es tan importante para Camboya que aparece en la bandera del país. Muchos visitantes se levantan muy temprano para ver salir el sol detrás de las torres y verlas reflejadas en el agua tranquila del estanque.",
+      "syllable_body": "En el nor|te de Cam|bo|ya, en el su|des|te a|siá|ti|co, se en|cuen|tra Ang|kor Wat. Es|te tem|plo se cons|tru|yó ha|ce u|nos no|ve|cien|tos a|ños y es el más gran|de del mun|do. Sus cin|co to|rres tie|nen for|ma de ca|pu|llos de lo|to, las flo|res que cre|cen en los es|tan|ques de al|re|de|dor.\n\nEl tem|plo es|tá ro|de|a|do por un fo|so an|cho lle|no de a|gua, co|mo un cas|ti|llo. Sus mu|ros de pie|dra es|tán cu|bier|tos de fi|gu|ras ta|lla|das de dio|ses, bai|la|ri|nas, a|ni|ma|les y gran|des ba|ta|llas. Du|ran|te mu|cho tiem|po, la sel|va cre|ció a su al|re|de|dor, pe|ro la gen|te nun|ca lo ol|vi|dó.\n\nHoy Ang|kor Wat es tan im|por|tan|te pa|ra Cam|bo|ya que a|pa|re|ce en la ban|de|ra del pa|ís. Mu|chos vi|si|tan|tes se le|van|tan muy tem|pra|no pa|ra ver sa|lir el sol de|trás de las to|rres y ver|las re|fle|ja|das en el a|gua tran|qui|la del es|tan|que.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_eslovenia_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "La bonita Eslovenia",
+      "body": "Eslovenia es un país pequeño en el centro de Europa, entre los Alpes y el mar Adriático. Solo tiene unos dos millones de habitantes, pero hay un poco de todo: montañas altas, bosques verdes, ríos, cuevas y un trocito de costa.\n\nEn los Alpes, las cabras montesas trepan por las rocas y la flor de las nieves crece entre las piedras. La montaña más alta es el Triglav, que significa «tres cabezas». Aparece incluso en la bandera eslovena. Más de la mitad del país está cubierta de bosques.\n\nLa capital, Liubliana, tiene un castillo en una colina y un río con muchos puentes. Su símbolo es un dragón. Junto al mar está el pueblecito de Piran, con tejados rojos y un alto campanario justo al lado del agua.",
+      "syllable_body": "Es|lo|ve|nia es un pa|ís pe|que|ño en el cen|tro de Eu|ro|pa, en|tre los Al|pes y el mar A|driá|ti|co. So|lo tie|ne u|nos dos mi|llo|nes de ha|bi|tan|tes, pe|ro hay un po|co de to|do: mon|ta|ñas al|tas, bos|ques ver|des, rí|os, cue|vas y un tro|ci|to de cos|ta.\n\nEn los Al|pes, las ca|bras mon|te|sas tre|pan por las ro|cas y la flor de las nie|ves cre|ce en|tre las pie|dras. La mon|ta|ña más al|ta es el Tri|glav, que si|gni|fi|ca «tres ca|be|zas». A|pa|re|ce in|clu|so en la ban|de|ra es|lo|ve|na. Más de la mi|tad del pa|ís es|tá cu|bier|ta de bos|ques.\n\nLa ca|pi|tal, Liu|blia|na, tie|ne un cas|ti|llo en u|na co|li|na y un rí|o con mu|chos puen|tes. Su sím|bo|lo es un dra|gón. Jun|to al mar es|tá el pue|ble|ci|to de Pi|ran, con te|ja|dos ro|jos y un al|to cam|pa|na|rio jus|to al la|do del a|gua.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_torre_nadie_queria_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "La torre que nadie quería",
+      "body": "Cuando los obreros empezaron a construir la torre Eiffel en 1887, a muchos parisinos no les gustó nada. Algunos artistas famosos escribieron una carta muy enfadada a un periódico. Decían que aquella torre de hierro tan alta sería fea e inútil, y que estropearía su preciosa ciudad. Otros tenían miedo de que se cayera.\n\nLa torre solo iba a durar veinte años, y después la desmontarían. Pero Gustave Eiffel quería salvarla. Dejó que los científicos hicieran experimentos en ella, y pronto colocaron una antena en lo alto. Desde allí arriba, las señales de radio llegaban mucho más lejos que antes. La torre se había vuelto demasiado útil para derribarla.\n\nHoy es difícil imaginar París sin ella. Millones de personas la visitan cada año. Cada siete años la pintan de nuevo, y los pintores extienden a mano unas sesenta toneladas de pintura. En los días de calor, el hierro se dilata, ¡y la torre crece hasta quince centímetros!",
+      "syllable_body": "Cuan|do los o|bre|ros em|pe|za|ron a cons|truir la to|rre Eif|fel en 1887, a mu|chos pa|ri|si|nos no les gus|tó na|da. Al|gu|nos ar|tis|tas fa|mo|sos es|cri|bie|ron u|na car|ta muy en|fa|da|da a un pe|rió|di|co. De|cí|an que a|que|lla to|rre de hie|rro tan al|ta se|rí|a fe|a e i|nú|til, y que es|tro|pe|a|rí|a su pre|cio|sa ciu|dad. O|tros te|ní|an mie|do de que se ca|ye|ra.\n\nLa to|rre so|lo i|ba a du|rar vein|te a|ños, y des|pués la des|mon|ta|rí|an. Pe|ro Gus|ta|ve Eif|fel que|rí|a sal|var|la. De|jó que los cien|tí|fi|cos hi|cie|ran ex|pe|ri|men|tos en e|lla, y pron|to co|lo|ca|ron u|na an|te|na en lo al|to. Des|de a|llí a|rri|ba, las se|ña|les de ra|dio lle|ga|ban mu|cho más le|jos que an|tes. La to|rre se ha|bí|a vuel|to de|ma|sia|do ú|til pa|ra de|rri|bar|la.\n\nHoy es di|fí|cil i|ma|gi|nar Pa|rís sin e|lla. Mi|llo|nes de per|so|nas la vi|si|tan ca|da a|ño. Ca|da sie|te a|ños la pin|tan de nue|vo, y los pin|to|res ex|tien|den a ma|no u|nas se|sen|ta to|ne|la|das de pin|tu|ra. En los dí|as de ca|lor, el hie|rro se di|la|ta, ¡y la to|rre cre|ce has|ta quin|ce cen|tí|me|tros!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_paseo_gondola_1",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 1,
+      "title": "Un paseo en góndola",
+      "body": "Lucía y Pablo están en Venecia. Van en una barca negra llamada góndola. El gondolero va de pie detrás y rema. Lleva una camiseta de rayas y un sombrero de paja. La góndola pasa bajo un puente blanco.",
+      "syllable_body": "Lu|cí|a y Pa|blo es|tán en Ve|ne|cia. Van en u|na bar|ca ne|gra lla|ma|da gón|do|la. El gon|do|le|ro va de pie de|trás y re|ma. Lle|va u|na ca|mi|se|ta de ra|yas y un som|bre|ro de pa|ja. La gón|do|la pa|sa ba|jo un puen|te blan|co.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_ya_es_primavera_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "¡Ya es primavera!",
+      "body": "¡Ya es primavera! La nieve se ha derretido. Las campanillas de invierno y los azafranes salen de la tierra. Un petirrojo canta en el árbol. Una mariposa vuela sobre la hierba. Un conejito sale a mirar.",
+      "syllable_body": "¡Ya es pri|ma|ve|ra! La nie|ve se ha de|rre|ti|do. Las cam|pa|ni|llas de in|vier|no y los a|za|fra|nes sa|len de la tie|rra. Un pe|ti|rro|jo can|ta en el ár|bol. U|na ma|ri|po|sa vue|la so|bre la hier|ba. Un co|ne|ji|to sa|le a mi|rar.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_no_solo_arena_2",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 2,
+      "title": "No solo arena",
+      "body": "Cuando pensamos en el Sáhara, pensamos en arena. Aquí ves unas dunas naranjas enormes. ¡Pero la mayor parte del Sáhara no es arena! Está cubierta de piedras, grava y roca desnuda. Hay incluso montañas altas. Un lagarto toma el sol sobre una piedra, y un árbol solitario da un poco de sombra.",
+      "syllable_body": "Cuan|do pen|sa|mos en el Sá|ha|ra, pen|sa|mos en a|re|na. A|quí ves u|nas du|nas na|ran|jas e|nor|mes. ¡Pe|ro la ma|yor par|te del Sá|ha|ra no es a|re|na! Es|tá cu|bier|ta de pie|dras, gra|va y ro|ca des|nu|da. Hay in|clu|so mon|ta|ñas al|tas. Un la|gar|to to|ma el sol so|bre u|na pie|dra, y un ár|bol so|li|ta|rio da un po|co de som|bra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_lluvia_despierta_desierto_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "La lluvia despierta el desierto",
+      "body": "En el desierto casi nunca llueve. El suelo está seco y marrón. Pero en la tierra esperan unas semillas diminutas. ¡Pueden esperar durante años! Un día, por fin, llueve. Entre las piedras se forman charcos. Pocos días después, el desierto se llena de flores amarillas, blancas y moradas. Pronto dan nuevas semillas para la próxima lluvia.",
+      "syllable_body": "En el de|sier|to ca|si nun|ca llue|ve. El sue|lo es|tá se|co y ma|rrón. Pe|ro en la tie|rra es|pe|ran u|nas se|mi|llas di|mi|nu|tas. ¡Pue|den es|pe|rar du|ran|te a|ños! Un dí|a, por fin, llue|ve. En|tre las pie|dras se for|man char|cos. Po|cos dí|as des|pués, el de|sier|to se lle|na de flo|res a|ma|ri|llas, blan|cas y mo|ra|das. Pron|to dan nue|vas se|mi|llas pa|ra la pró|xi|ma llu|via.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_secreto_gondola_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "El secreto de la góndola",
+      "body": "Una góndola es una barca estrecha de unos once metros de largo. Desde hace cientos de años, las góndolas de Venecia son negras. Cada una se fabrica a mano con unas doscientas ochenta piezas de madera.\n\nSi te fijas bien, verás que la góndola no es del todo recta. Su lado izquierdo es más ancho que el derecho. ¡No es un error! El gondolero rema con un solo remo y solo por un lado. Como un lado es un poco más ancho, la barca no da vueltas, sino que avanza recta.\n\nBajo las casas del canal se ven gruesos postes de madera. Toda la ciudad se apoya sobre ellos.",
+      "syllable_body": "U|na gón|do|la es u|na bar|ca es|tre|cha de u|nos on|ce me|tros de lar|go. Des|de ha|ce cien|tos de a|ños, las gón|do|las de Ve|ne|cia son ne|gras. Ca|da u|na se fa|bri|ca a ma|no con u|nas dos|cien|tas o|chen|ta pie|zas de ma|de|ra.\n\nSi te fi|jas bien, ve|rás que la gón|do|la no es del to|do rec|ta. Su la|do iz|quier|do es más an|cho que el de|re|cho. ¡No es un e|rror! El gon|do|le|ro re|ma con un so|lo re|mo y so|lo por un la|do. Co|mo un la|do es un po|co más an|cho, la bar|ca no da vuel|tas, si|no que a|van|za rec|ta.\n\nBa|jo las ca|sas del ca|nal se ven grue|sos pos|tes de ma|de|ra. To|da la ciu|dad se a|po|ya so|bre e|llos.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_oasis_3",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 3,
+      "title": "Agua en el desierto",
+      "body": "Arena y rocas hasta donde alcanza la vista. Y de pronto aparece un estanque de agua azul y transparente, rodeado de palmeras altas. Esta isla verde en medio del desierto se llama oasis.\n\n¿Cómo puede haber agua donde casi nunca llueve? Muy por debajo de la arena hay agua que cayó como lluvia hace muchísimo tiempo. En algunos lugares sube hasta la superficie y forma un manantial o un estanque. A las palmeras datileras les encantan estos sitios. Sus dátiles, dulces y pegajosos, cuelgan en grandes racimos. A la sombra de las palmeras crecen también otras plantas, y los viajeros se paran a descansar.",
+      "syllable_body": "A|re|na y ro|cas has|ta don|de al|can|za la vis|ta. Y de pron|to a|pa|re|ce un es|tan|que de a|gua a|zul y trans|pa|ren|te, ro|de|a|do de pal|me|ras al|tas. Es|ta is|la ver|de en me|dio del de|sier|to se lla|ma o|a|sis.\n\n¿Có|mo pue|de ha|ber a|gua don|de ca|si nun|ca llue|ve? Muy por de|ba|jo de la a|re|na hay a|gua que ca|yó co|mo llu|via ha|ce mu|chí|si|mo tiem|po. En al|gu|nos lu|ga|res su|be has|ta la su|per|fi|cie y for|ma un ma|nan|tial o un es|tan|que. A las pal|me|ras da|ti|le|ras les en|can|tan es|tos si|tios. Sus dá|ti|les, dul|ces y pe|ga|jo|sos, cuel|gan en gran|des ra|ci|mos. A la som|bra de las pal|me|ras cre|cen tam|bién o|tras plan|tas, y los via|je|ros se pa|ran a des|can|sar.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_viajeros_sahara_4",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 4,
+      "title": "Viajeros del Sáhara",
+      "body": "Desde hace cientos de años, los tuaregs cruzan el Sáhara con sus dromedarios. Muchos llevan ropas largas y anchas, y los hombres se envuelven la cabeza y la cara con una tela larga. Así se protegen del sol abrasador y de la arena que el viento les mete en los ojos.\n\nEl dromedario es el animal perfecto para el desierto. Sus patas anchas y blandas no se hunden en la arena. Unas pestañas largas le protegen los ojos, y durante una tormenta de arena puede cerrar los orificios de la nariz. Mucha gente cree que su joroba está llena de agua, pero en realidad está llena de grasa. Cuando hay poca comida, el dromedario vive de esa grasa. Y cuando por fin encuentra agua, ¡un dromedario sediento puede beberse una bañera entera en unos diez minutos!\n\nEn el oasis, los viajeros descansan bajo las palmeras. Un fénec de orejas enormes los observa desde las rocas.",
+      "syllable_body": "Des|de ha|ce cien|tos de a|ños, los tua|regs cru|zan el Sá|ha|ra con sus dro|me|da|rios. Mu|chos lle|van ro|pas lar|gas y an|chas, y los hom|bres se en|vuel|ven la ca|be|za y la ca|ra con u|na te|la lar|ga. A|sí se pro|te|gen del sol a|bra|sa|dor y de la a|re|na que el vien|to les me|te en los o|jos.\n\nEl dro|me|da|rio es el a|ni|mal per|fec|to pa|ra el de|sier|to. Sus pa|tas an|chas y blan|das no se hun|den en la a|re|na. U|nas pes|ta|ñas lar|gas le pro|te|gen los o|jos, y du|ran|te u|na tor|men|ta de a|re|na pue|de ce|rrar los o|ri|fi|cios de la na|riz. Mu|cha gen|te cre|e que su jo|ro|ba es|tá lle|na de a|gua, pe|ro en re|a|li|dad es|tá lle|na de gra|sa. Cuan|do hay po|ca co|mi|da, el dro|me|da|rio vi|ve de e|sa gra|sa. Y cuan|do por fin en|cuen|tra a|gua, ¡un dro|me|da|rio se|dien|to pue|de be|ber|se u|na ba|ñe|ra en|te|ra en u|nos diez mi|nu|tos!\n\nEn el o|a|sis, los via|je|ros des|can|san ba|jo las pal|me|ras. Un fé|nec de o|re|jas e|nor|mes los ob|ser|va des|de las ro|cas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_abejas_invierno_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Las abejas en invierno",
+      "body": "Cuando llega el invierno, la mayoría de los insectos se esconden hasta la primavera. Pero las abejas se quedan todo el invierno en su colmena, y tienen un truco muy listo para no pasar frío.\n\nSe apiñan formando una bola muy apretada, con la reina protegida en el centro. Luego empiezan a temblar. Mueven los fuertes músculos que usan para volar, pero dejan las alas quietas. Así producen calor. En el centro de la bola hace tanto calor como en un día de verano, aunque fuera haya nieve. Las abejas de fuera tienen más frío, así que se turnan. De vez en cuando se abren paso hacia el centro para calentarse, y otras pasan al borde.\n\nTanto temblar cansa mucho, así que las abejas necesitan comida. Se comen la miel que guardaron en verano. Así, calentitas, esperan la primavera y el regreso de las flores.",
+      "syllable_body": "Cuan|do lle|ga el in|vier|no, la ma|yo|rí|a de los in|sec|tos se es|con|den has|ta la pri|ma|ve|ra. Pe|ro las a|be|jas se que|dan to|do el in|vier|no en su col|me|na, y tie|nen un tru|co muy lis|to pa|ra no pa|sar frí|o.\n\nSe a|pi|ñan for|man|do u|na bo|la muy a|pre|ta|da, con la rei|na pro|te|gi|da en el cen|tro. Lue|go em|pie|zan a tem|blar. Mue|ven los fuer|tes mús|cu|los que u|san pa|ra vo|lar, pe|ro de|jan las a|las quie|tas. A|sí pro|du|cen ca|lor. En el cen|tro de la bo|la ha|ce tan|to ca|lor co|mo en un dí|a de ve|ra|no, aun|que fue|ra ha|ya nie|ve. Las a|be|jas de fue|ra tie|nen más frí|o, a|sí que se tur|nan. De vez en cuan|do se a|bren pa|so ha|cia el cen|tro pa|ra ca|len|tar|se, y o|tras pa|san al bor|de.\n\nTan|to tem|blar can|sa mu|cho, a|sí que las a|be|jas ne|ce|si|tan co|mi|da. Se co|men la miel que guar|da|ron en ve|ra|no. A|sí, ca|len|ti|tas, es|pe|ran la pri|ma|ve|ra y el re|gre|so de las flo|res.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_construccion_piramides_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "Cómo se construyeron las pirámides",
+      "body": "Hace unos cuatro mil quinientos años, los egipcios empezaron a construir enormes pirámides en el desierto, junto al río Nilo. La más grande, la Gran Pirámide, está hecha con más de dos millones de bloques de piedra. Muchos pesan tanto como un coche.\n\n¿Cómo movían piedras tan pesadas sin camiones ni grúas? Grupos de obreros ataban cuerdas alrededor de un bloque y lo arrastraban sobre un trineo de madera. Una antigua pintura egipcia muestra a un hombre que echa agua sobre la arena delante del trineo. La arena mojada es más firme, así que el trineo se desliza mucho mejor. Algunas piedras venían de muy lejos y llegaban en barco por el Nilo. Para subir los bloques cada vez más alto, los constructores seguramente usaban largas rampas, pero nadie sabe exactamente cómo.\n\nLos obreros no eran esclavos, como se creía antes. Vivían en un pueblo cerca de las pirámides y recibían pan y otros alimentos por su trabajo. Durante casi cuatro mil años, la Gran Pirámide fue el edificio más alto del mundo.",
+      "syllable_body": "Ha|ce u|nos cua|tro mil qui|nien|tos a|ños, los e|gip|cios em|pe|za|ron a cons|truir e|nor|mes pi|rá|mi|des en el de|sier|to, jun|to al rí|o Ni|lo. La más gran|de, la Gran Pi|rá|mi|de, es|tá he|cha con más de dos mi|llo|nes de blo|ques de pie|dra. Mu|chos pe|san tan|to co|mo un co|che.\n\n¿Có|mo mo|ví|an pie|dras tan pe|sa|das sin ca|mio|nes ni grú|as? Gru|pos de o|bre|ros a|ta|ban cuer|das al|re|de|dor de un blo|que y lo a|rras|tra|ban so|bre un tri|ne|o de ma|de|ra. U|na an|ti|gua pin|tu|ra e|gip|cia mues|tra a un hom|bre que e|cha a|gua so|bre la a|re|na de|lan|te del tri|ne|o. La a|re|na mo|ja|da es más fir|me, a|sí que el tri|ne|o se des|li|za mu|cho me|jor. Al|gu|nas pie|dras ve|ní|an de muy le|jos y lle|ga|ban en bar|co por el Ni|lo. Pa|ra su|bir los blo|ques ca|da vez más al|to, los cons|truc|to|res se|gu|ra|men|te u|sa|ban lar|gas ram|pas, pe|ro na|die sa|be e|xac|ta|men|te có|mo.\n\nLos o|bre|ros no e|ran es|cla|vos, co|mo se cre|í|a an|tes. Vi|ví|an en un pue|blo cer|ca de las pi|rá|mi|des y re|ci|bí|an pan y o|tros a|li|men|tos por su tra|ba|jo. Du|ran|te ca|si cua|tro mil a|ños, la Gran Pi|rá|mi|de fue el e|di|fi|cio más al|to del mun|do.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "around_the_world_vida_nubes_5",
+      "version": 1,
+      "theme": "around_the_world",
+      "level": 5,
+      "title": "La vida entre las nubes",
+      "body": "Machu Picchu lo construyeron los incas hace más de quinientos años, en lo alto de los Andes, en Perú. Las laderas de las montañas eran demasiado empinadas para cultivar, así que los incas construyeron terrazas: anchos escalones verdes sujetos por muros de piedra. En ellas cultivaban maíz y patatas. Debajo de cada terraza había capas de piedras y grava, para que el agua de lluvia se escurriera y la tierra no se deslizara montaña abajo. En Perú hay terremotos a menudo. Por eso los incas hacían los muros un poco inclinados hacia dentro. Incluso las puertas y las ventanas son más estrechas arriba que abajo. Así los edificios eran mucho más resistentes.\n\nLas llamas también ayudaban a los incas. Llevaban cargas por los caminos de montaña, y con su lana suave se hacía ropa de abrigo. Los incas no tenían una escritura como la nuestra. En su lugar, guardaban la información en cuerdas con nudos. Los colores de las cuerdas y los nudos representaban números y otros datos.",
+      "syllable_body": "Ma|chu Pic|chu lo cons|tru|ye|ron los in|cas ha|ce más de qui|nien|tos a|ños, en lo al|to de los An|des, en Pe|rú. Las la|de|ras de las mon|ta|ñas e|ran de|ma|sia|do em|pi|na|das pa|ra cul|ti|var, a|sí que los in|cas cons|tru|ye|ron te|rra|zas: an|chos es|ca|lo|nes ver|des su|je|tos por mu|ros de pie|dra. En e|llas cul|ti|va|ban ma|íz y pa|ta|tas. De|ba|jo de ca|da te|rra|za ha|bí|a ca|pas de pie|dras y gra|va, pa|ra que el a|gua de llu|via se es|cu|rrie|ra y la tie|rra no se des|li|za|ra mon|ta|ña a|ba|jo. En Pe|rú hay te|rre|mo|tos a me|nu|do. Por e|so los in|cas ha|cí|an los mu|ros un po|co in|cli|na|dos ha|cia den|tro. In|clu|so las puer|tas y las ven|ta|nas son más es|tre|chas a|rri|ba que a|ba|jo. A|sí los e|di|fi|cios e|ran mu|cho más re|sis|ten|tes.\n\nLas lla|mas tam|bién a|yu|da|ban a los in|cas. Lle|va|ban car|gas por los ca|mi|nos de mon|ta|ña, y con su la|na sua|ve se ha|cí|a ro|pa de a|bri|go. Los in|cas no te|ní|an u|na es|cri|tu|ra co|mo la nues|tra. En su lu|gar, guar|da|ban la in|for|ma|ción en cuer|das con nu|dos. Los co|lo|res de las cuer|das y los nu|dos re|pre|sen|ta|ban nú|me|ros y o|tros da|tos.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_paseo_hojas_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Un paseo entre hojas",
+      "body": "Es otoño y Lucía sale a pasear con su perro. De los árboles caen hojas rojas y amarillas. Crujen bajo sus botas. El perro salta a un gran montón de hojas. Las hojas vuelan por todas partes.",
+      "syllable_body": "Es o|to|ño y Lu|cí|a sa|le a pa|se|ar con su pe|rro. De los ár|bo|les ca|en ho|jas ro|jas y a|ma|ri|llas. Cru|jen ba|jo sus bo|tas. El pe|rro sal|ta a un gran mon|tón de ho|jas. Las ho|jas vue|lan por to|das par|tes.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_un_arbol_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "Un árbol, cuatro estaciones",
+      "body": "En primavera, el árbol se llena de flores rosas. En verano tiene muchas hojas verdes. En otoño, las hojas se vuelven naranjas y se caen. En invierno, las ramas están desnudas y cubiertas de nieve. Luego vuelve la primavera.",
+      "syllable_body": "En pri|ma|ve|ra, el ár|bol se lle|na de flo|res ro|sas. En ve|ra|no tie|ne mu|chas ho|jas ver|des. En o|to|ño, las ho|jas se vuel|ven na|ran|jas y se ca|en. En in|vier|no, las ra|mas es|tán des|nu|das y cu|bier|tas de nie|ve. Lue|go vuel|ve la pri|ma|ve|ra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_agua_viaja_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "El agua viaja",
+      "body": "El sol calienta el mar. Parte del agua sube al cielo. Allí arriba forma una nube. La nube se pone gris y pesada, y llueve sobre las montañas. Un río lleva el agua de vuelta al mar.",
+      "syllable_body": "El sol ca|lien|ta el mar. Par|te del a|gua su|be al cie|lo. A|llí a|rri|ba for|ma u|na nu|be. La nu|be se po|ne gris y pe|sa|da, y llue|ve so|bre las mon|ta|ñas. Un rí|o lle|va el a|gua de vuel|ta al mar.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_alfombra_hojas_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Una alfombra de hojas",
+      "body": "En verano, una hoja es verde. En otoño se vuelve amarilla, luego naranja y luego roja. Al final se pone marrón y cae al suelo. Pronto hay bajo el árbol una alfombra blanda que cruje al pisarla. Debajo se esconden escarabajos, gusanos y hasta erizos. Poco a poco, las hojas se pudren y se convierten en tierra nueva. El año que viene ayudará al árbol a crecer.",
+      "syllable_body": "En ve|ra|no, u|na ho|ja es ver|de. En o|to|ño se vuel|ve a|ma|ri|lla, lue|go na|ran|ja y lue|go ro|ja. Al fi|nal se po|ne ma|rrón y ca|e al sue|lo. Pron|to hay ba|jo el ár|bol u|na al|fom|bra blan|da que cru|je al pi|sar|la. De|ba|jo se es|con|den es|ca|ra|ba|jos, gu|sa|nos y has|ta e|ri|zos. Po|co a po|co, las ho|jas se pu|dren y se con|vier|ten en tie|rra nue|va. El a|ño que vie|ne a|yu|da|rá al ár|bol a cre|cer.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_ano_manzano_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "El año del manzano",
+      "body": "En primavera, el manzano se cubre de flores blancas y rosas. Las abejas vuelan de flor en flor. En verano, donde estaban las flores crecen manzanitas verdes. En otoño, las manzanas ya son grandes, rojas y dulces, y una ardilla viene a buscar comida. En invierno, el árbol descansa. Sus yemas duermen bajo la nieve hasta la primavera.",
+      "syllable_body": "En pri|ma|ve|ra, el man|za|no se cu|bre de flo|res blan|cas y ro|sas. Las a|be|jas vue|lan de flor en flor. En ve|ra|no, don|de es|ta|ban las flo|res cre|cen man|za|ni|tas ver|des. En o|to|ño, las man|za|nas ya son gran|des, ro|jas y dul|ces, y u|na ar|di|lla vie|ne a bus|car co|mi|da. En in|vier|no, el ár|bol des|can|sa. Sus ye|mas duer|men ba|jo la nie|ve has|ta la pri|ma|ve|ra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_viaje_gota_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "El largo viaje de una gota",
+      "body": "Una gotita de agua vive en el mar. Un día de sol se calienta y sube al aire. Allí arriba se enfría y vuelve a ser una gota, dentro de una nube. Luego cae en forma de lluvia sobre una montaña. Baja por una cascada y por un río hasta volver al mar. ¡Puede que un dinosaurio se bebiera el agua de tu vaso!",
+      "syllable_body": "U|na go|ti|ta de a|gua vi|ve en el mar. Un dí|a de sol se ca|lien|ta y su|be al ai|re. A|llí a|rri|ba se en|frí|a y vuel|ve a ser u|na go|ta, den|tro de u|na nu|be. Lue|go ca|e en for|ma de llu|via so|bre u|na mon|ta|ña. Ba|ja por u|na cas|ca|da y por un rí|o has|ta vol|ver al mar. ¡Pue|de que un di|no|sau|rio se be|bie|ra el a|gua de tu va|so!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rojo_o_amarillo_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "¿Rojo o amarillo?",
+      "body": "¿Por qué en otoño algunos árboles se vuelven amarillos como el oro y otros, de un rojo intenso?\n\nEl amarillo y el naranja están en la hoja todo el verano. Solo que están escondidos debajo del verde. Cuando el verde desaparece en otoño, por fin se pueden ver.\n\nCon el rojo pasa otra cosa. Algunos árboles, como muchos arces, producen un color rojo nuevo en otoño. Producen más rojo cuando los días son soleados y las noches frías, pero sin helar. Después de un otoño así, el bosque brilla como el fuego. Después de un otoño gris y lluvioso, los colores no son tan vivos. Y al final, todas las hojas se vuelven marrones.",
+      "syllable_body": "¿Por qué en o|to|ño al|gu|nos ár|bo|les se vuel|ven a|ma|ri|llos co|mo el o|ro y o|tros, de un ro|jo in|ten|so?\n\nEl a|ma|ri|llo y el na|ran|ja es|tán en la ho|ja to|do el ve|ra|no. So|lo que es|tán es|con|di|dos de|ba|jo del ver|de. Cuan|do el ver|de de|sa|pa|re|ce en o|to|ño, por fin se pue|den ver.\n\nCon el ro|jo pa|sa o|tra co|sa. Al|gu|nos ár|bo|les, co|mo mu|chos ar|ces, pro|du|cen un co|lor ro|jo nue|vo en o|to|ño. Pro|du|cen más ro|jo cuan|do los dí|as son so|le|a|dos y las no|ches frí|as, pe|ro sin he|lar. Des|pués de un o|to|ño a|sí, el bos|que bri|lla co|mo el fue|go. Des|pués de un o|to|ño gris y llu|vio|so, los co|lo|res no son tan vi|vos. Y al fi|nal, to|das las ho|jas se vuel|ven ma|rro|nes.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_rueda_ano_3",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 3,
+      "title": "La rueda del año",
+      "body": "El año gira como una rueda, y cada estación dura unos tres meses. En Europa, cada una empieza en un día especial.\n\nLa primavera empieza hacia el veinte de marzo. Ese día, el día y la noche duran más o menos lo mismo. Las golondrinas vuelven de África.\n\nEl verano empieza hacia el veintiuno de junio. Es el día más largo del año, y el sol se pone muy tarde.\n\nEl otoño empieza hacia el veintitrés de septiembre. Otra vez, el día y la noche duran lo mismo.\n\nEl invierno empieza hacia el veintiuno de diciembre. Es el día más corto del año. Pero desde entonces cada día es un poco más largo, y la rueda gira de nuevo hacia la primavera.",
+      "syllable_body": "El a|ño gi|ra co|mo u|na rue|da, y ca|da es|ta|ción du|ra u|nos tres me|ses. En Eu|ro|pa, ca|da u|na em|pie|za en un dí|a es|pe|cial.\n\nLa pri|ma|ve|ra em|pie|za ha|cia el vein|te de mar|zo. E|se dí|a, el dí|a y la no|che du|ran más o me|nos lo mis|mo. Las go|lon|dri|nas vuel|ven de Á|fri|ca.\n\nEl ve|ra|no em|pie|za ha|cia el vein|tiu|no de ju|nio. Es el dí|a más lar|go del a|ño, y el sol se po|ne muy tar|de.\n\nEl o|to|ño em|pie|za ha|cia el vein|ti|trés de sep|tiem|bre. O|tra vez, el dí|a y la no|che du|ran lo mis|mo.\n\nEl in|vier|no em|pie|za ha|cia el vein|tiu|no de di|ciem|bre. Es el dí|a más cor|to del a|ño. Pe|ro des|de en|ton|ces ca|da dí|a es un po|co más lar|go, y la rue|da gi|ra de nue|vo ha|cia la pri|ma|ve|ra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_animales_ano_4",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 4,
+      "title": "Los animales a lo largo del año",
+      "body": "En primavera, las golondrinas vuelven a casa. Han volado miles de kilómetros desde África. Construyen nidos de barro y pronto alimentan a sus polluelos hambrientos. Los conejos mordisquean la hierba fresca.\n\nEn verano, los prados están llenos de flores. Las mariposas beben néctar dulce, y las crías crecen deprisa.\n\nEn otoño, las golondrinas regresan a África, porque pronto no habrá insectos que cazar. La ardilla se prepara a su manera. Entierra nueces y bellotas en muchos sitios distintos. No se acuerda de todos, ¡y de algunas nueces olvidadas nacen árboles nuevos!\n\nEn invierno cuesta encontrar comida. Al zorro le ha crecido un pelaje de invierno muy espeso. Cuando duerme en la nieve, se hace un ovillo y se tapa el hocico con la cola peluda, como si fuera una bufanda calentita. El búho está quieto en un árbol, con sus plumas suaves ahuecadas contra el frío.",
+      "syllable_body": "En pri|ma|ve|ra, las go|lon|dri|nas vuel|ven a ca|sa. Han vo|la|do mi|les de ki|ló|me|tros des|de Á|fri|ca. Cons|tru|yen ni|dos de ba|rro y pron|to a|li|men|tan a sus po|llue|los ham|brien|tos. Los co|ne|jos mor|dis|que|an la hier|ba fres|ca.\n\nEn ve|ra|no, los pra|dos es|tán lle|nos de flo|res. Las ma|ri|po|sas be|ben néc|tar dul|ce, y las crí|as cre|cen de|pri|sa.\n\nEn o|to|ño, las go|lon|dri|nas re|gre|san a Á|fri|ca, por|que pron|to no ha|brá in|sec|tos que ca|zar. La ar|di|lla se pre|pa|ra a su ma|ne|ra. En|tie|rra nue|ces y be|llo|tas en mu|chos si|tios dis|tin|tos. No se a|cuer|da de to|dos, ¡y de al|gu|nas nue|ces ol|vi|da|das na|cen ár|bo|les nue|vos!\n\nEn in|vier|no cues|ta en|con|trar co|mi|da. Al zo|rro le ha cre|ci|do un pe|la|je de in|vier|no muy es|pe|so. Cuan|do duer|me en la nie|ve, se ha|ce un o|vi|llo y se ta|pa el ho|ci|co con la co|la pe|lu|da, co|mo si fue|ra u|na bu|fan|da ca|len|ti|ta. El bú|ho es|tá quie|to en un ár|bol, con sus plu|mas sua|ves a|hue|ca|das con|tra el frí|o.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_arboles_sueltan_5",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 5,
+      "title": "Por qué los árboles sueltan sus hojas",
+      "body": "Cada otoño, un árbol grande deja caer miles de hojas. ¿No es un desperdicio? ¿Por qué no las guarda, como el pino guarda sus agujas?\n\nUna hoja es fina y blanda, y suelta mucha agua al aire. En invierno, el suelo suele estar helado, así que las raíces no pueden beber. Un árbol lleno de hojas se secaría. Además, la nieve pesada sobre tantas hojas podría romperle las ramas.\n\nPor eso el árbol se prepara. Primero recoge de sus hojas las sustancias útiles y las guarda en las ramas y las raíces para el año siguiente. Es entonces cuando las hojas cambian de color. Después crece una pared fina justo donde el tallo de la hoja se une a la rama. La hoja queda cortada y cae con el menor soplo de viento, y la pequeña herida ya está cerrada.\n\nSi miras bien una rama desnuda, verás unas yemas pequeñas. Dentro ya están dobladas las hojas del año que viene, esperando la primavera. Las agujas del pino son estrechas y tienen una capa de cera, así que casi no pierden agua y pueden quedarse en el árbol todo el invierno.",
+      "syllable_body": "Ca|da o|to|ño, un ár|bol gran|de de|ja ca|er mi|les de ho|jas. ¿No es un des|per|di|cio? ¿Por qué no las guar|da, co|mo el pi|no guar|da sus a|gu|jas?\n\nU|na ho|ja es fi|na y blan|da, y suel|ta mu|cha a|gua al ai|re. En in|vier|no, el sue|lo sue|le es|tar he|la|do, a|sí que las ra|í|ces no pue|den be|ber. Un ár|bol lle|no de ho|jas se se|ca|rí|a. A|de|más, la nie|ve pe|sa|da so|bre tan|tas ho|jas po|drí|a rom|per|le las ra|mas.\n\nPor e|so el ár|bol se pre|pa|ra. Pri|me|ro re|co|ge de sus ho|jas las sus|tan|cias ú|ti|les y las guar|da en las ra|mas y las ra|í|ces pa|ra el a|ño si|guien|te. Es en|ton|ces cuan|do las ho|jas cam|bian de co|lor. Des|pués cre|ce u|na pa|red fi|na jus|to don|de el ta|llo de la ho|ja se u|ne a la ra|ma. La ho|ja que|da cor|ta|da y ca|e con el me|nor so|plo de vien|to, y la pe|que|ña he|ri|da ya es|tá ce|rra|da.\n\nSi mi|ras bien u|na ra|ma des|nu|da, ve|rás u|nas ye|mas pe|que|ñas. Den|tro ya es|tán do|bla|das las ho|jas del a|ño que vie|ne, es|pe|ran|do la pri|ma|ve|ra. Las a|gu|jas del pi|no son es|tre|chas y tie|nen u|na ca|pa de ce|ra, a|sí que ca|si no pier|den a|gua y pue|den que|dar|se en el ár|bol to|do el in|vier|no.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_salmon_salta_1",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 1,
+      "title": "El salmón saltarín",
+      "body": "Un salmón grande nada río arriba. El agua baja con fuerza entre las rocas. El salmón no se rinde. Da un gran salto fuera del agua y pasa por encima de la cascada. Vuelve a casa, al arroyo donde nació.",
+      "syllable_body": "Un sal|món gran|de na|da rí|o a|rri|ba. El a|gua ba|ja con fuer|za en|tre las ro|cas. El sal|món no se rin|de. Da un gran sal|to fue|ra del a|gua y pa|sa por en|ci|ma de la cas|ca|da. Vuel|ve a ca|sa, al a|rro|yo don|de na|ció.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_dia_noche_1",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 1,
+      "title": "El día y la noche",
+      "body": "La Tierra gira como una pelota. Un lado mira hacia el Sol, y allí es de día. El otro lado está oscuro, y allí es de noche. Como la Tierra gira, después de la noche vuelve el día.",
+      "syllable_body": "La Tie|rra gi|ra co|mo u|na pe|lo|ta. Un la|do mi|ra ha|cia el Sol, y a|llí es de dí|a. El o|tro la|do es|tá os|cu|ro, y a|llí es de no|che. Co|mo la Tie|rra gi|ra, des|pués de la no|che vuel|ve el dí|a.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "nature_seasons_aurora_boreal_2",
+      "version": 1,
+      "theme": "nature_seasons",
+      "level": 2,
+      "title": "Luces en el cielo",
+      "body": "Muy al norte, las noches de invierno son largas y oscuras. Pero a veces el cielo empieza a brillar. Cintas de luz verdes y moradas ondean y bailan sobre la nieve. Es la aurora boreal. Unas partículas diminutas que vienen del Sol llegan a la Tierra y hacen brillar el aire muy por encima de nosotros. Un zorro ártico, sentado en una roca, mira el cielo.",
+      "syllable_body": "Muy al nor|te, las no|ches de in|vier|no son lar|gas y os|cu|ras. Pe|ro a ve|ces el cie|lo em|pie|za a bri|llar. Cin|tas de luz ver|des y mo|ra|das on|de|an y bai|lan so|bre la nie|ve. Es la au|ro|ra bo|re|al. U|nas par|tí|cu|las di|mi|nu|tas que vie|nen del Sol lle|gan a la Tie|rra y ha|cen bri|llar el ai|re muy por en|ci|ma de no|so|tros. Un zo|rro ár|ti|co, sen|ta|do en u|na ro|ca, mi|ra el cie|lo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_puente_papel_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Un puente de papel",
+      "body": "¿Puede una hoja de papel sostener monedas? Pon dos libros un poco separados y coloca una hoja de papel lisa sobre el hueco. Ponle encima una moneda. ¡El papel se dobla y la moneda se cae! Ahora dobla el papel hacia un lado y hacia el otro, en zigzag, como un abanico. Vuelve a ponerlo sobre el hueco. Esta vez aguanta un montón de monedas. Los pliegues hacen que el papel sea rígido y fuerte.",
+      "syllable_body": "¿Pue|de u|na ho|ja de pa|pel sos|te|ner mo|ne|das? Pon dos li|bros un po|co se|pa|ra|dos y co|lo|ca u|na ho|ja de pa|pel li|sa so|bre el hue|co. Pon|le en|ci|ma u|na mo|ne|da. ¡El pa|pel se do|bla y la mo|ne|da se ca|e! A|ho|ra do|bla el pa|pel ha|cia un la|do y ha|cia el o|tro, en zig|zag, co|mo un a|ba|ni|co. Vuel|ve a po|ner|lo so|bre el hue|co. Es|ta vez a|guan|ta un mon|tón de mo|ne|das. Los plie|gues ha|cen que el pa|pel se|a rí|gi|do y fuer|te.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_nieve_rio_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "De la nieve al río",
+      "body": "En invierno, en lo alto de las montañas no llueve: nieva. En las cumbres se acumulan gruesas capas de nieve, y el agua se queda allí, congelada, durante meses.\n\nEn primavera, el sol calienta más y la nieve empieza a derretirse. Pequeños hilos de agua bajan por las laderas. Se juntan en arroyos, los arroyos en ríos, y los ríos se hacen cada vez más anchos. El agua cae por cascadas y serpentea por los valles hasta llegar al mar.\n\nPor eso muchos ríos llevan más agua en primavera y a principios de verano. La nieve de las montañas es como un depósito gigante que se vacía poco a poco cuando hace calor.",
+      "syllable_body": "En in|vier|no, en lo al|to de las mon|ta|ñas no llue|ve: nie|va. En las cum|bres se a|cu|mu|lan grue|sas ca|pas de nie|ve, y el a|gua se que|da a|llí, con|ge|la|da, du|ran|te me|ses.\n\nEn pri|ma|ve|ra, el sol ca|lien|ta más y la nie|ve em|pie|za a de|rre|tir|se. Pe|que|ños hi|los de a|gua ba|jan por las la|de|ras. Se jun|tan en a|rro|yos, los a|rro|yos en rí|os, y los rí|os se ha|cen ca|da vez más an|chos. El a|gua ca|e por cas|ca|das y ser|pen|te|a por los va|lles has|ta lle|gar al mar.\n\nPor e|so mu|chos rí|os lle|van más a|gua en pri|ma|ve|ra y a prin|ci|pios de ve|ra|no. La nie|ve de las mon|ta|ñas es co|mo un de|pó|si|to gi|gan|te que se va|cí|a po|co a po|co cuan|do ha|ce ca|lor.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_luna_cambia_3",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 3,
+      "title": "La Luna cambia",
+      "body": "Lucía y Pablo están sentados en una colina con su perro y miran la Luna. La semana pasada era una fina media luna. Esta noche está redonda y brillante.\n\nEn realidad, la Luna no cambia de forma. Ni siquiera tiene luz propia. Brilla porque el Sol la ilumina, igual que una linterna ilumina una pelota. La Luna da vueltas alrededor de la Tierra, y mientras se mueve vemos más o menos de su lado iluminado. Cuando lo vemos entero, hay luna llena. Cuando no vemos nada, hay luna nueva. La vuelta completa dura más o menos un mes.\n\nHace muchísimo tiempo, los dinosaurios ya miraban esta misma Luna.",
+      "syllable_body": "Lu|cí|a y Pa|blo es|tán sen|ta|dos en u|na co|li|na con su pe|rro y mi|ran la Lu|na. La se|ma|na pa|sa|da e|ra u|na fi|na me|dia lu|na. Es|ta no|che es|tá re|don|da y bri|llan|te.\n\nEn re|a|li|dad, la Lu|na no cam|bia de for|ma. Ni si|quie|ra tie|ne luz pro|pia. Bri|lla por|que el Sol la i|lu|mi|na, i|gual que u|na lin|ter|na i|lu|mi|na u|na pe|lo|ta. La Lu|na da vuel|tas al|re|de|dor de la Tie|rra, y mien|tras se mue|ve ve|mos más o me|nos de su la|do i|lu|mi|na|do. Cuan|do lo ve|mos en|te|ro, hay lu|na lle|na. Cuan|do no ve|mos na|da, hay lu|na nue|va. La vuel|ta com|ple|ta du|ra más o me|nos un mes.\n\nHa|ce mu|chí|si|mo tiem|po, los di|no|sau|rios ya mi|ra|ban es|ta mis|ma Lu|na.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_ciclo_casa_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "El ciclo del agua en casa",
+      "body": "No hace falta ir al mar para ver el ciclo del agua. ¡Puedes observarlo en casa!\n\nDespués de un chaparrón hay un charco en la acera. Cuando sale el sol, el charco se hace cada vez más pequeño, y por la tarde ha desaparecido. El agua no se ha esfumado. Se ha convertido en vapor invisible y ha subido al aire, igual que el agua del mar.\n\nAhora saca de la nevera un vaso de agua muy fría y déjalo en la mesa. Al cabo de unos minutos, el vaso está cubierto por fuera de gotitas. ¡No salen del vaso! En el aire siempre hay un poco de vapor de agua. Cuando toca el vaso frío, se enfría y vuelve a convertirse en gotas de agua. Allá arriba, en el cielo, pasa lo mismo cuando se forman las nubes.\n\nAsí que el agua de un charco puede que pronto forme parte de una nube, luego de la lluvia y luego de un río.",
+      "syllable_body": "No ha|ce fal|ta ir al mar pa|ra ver el ci|clo del a|gua. ¡Pue|des ob|ser|var|lo en ca|sa!\n\nDes|pués de un cha|pa|rrón hay un char|co en la a|ce|ra. Cuan|do sa|le el sol, el char|co se ha|ce ca|da vez más pe|que|ño, y por la tar|de ha de|sa|pa|re|ci|do. El a|gua no se ha es|fu|ma|do. Se ha con|ver|ti|do en va|por in|vi|si|ble y ha su|bi|do al ai|re, i|gual que el a|gua del mar.\n\nA|ho|ra sa|ca de la ne|ve|ra un va|so de a|gua muy frí|a y dé|ja|lo en la me|sa. Al ca|bo de u|nos mi|nu|tos, el va|so es|tá cu|bier|to por fue|ra de go|ti|tas. ¡No sa|len del va|so! En el ai|re siem|pre hay un po|co de va|por de a|gua. Cuan|do to|ca el va|so frí|o, se en|frí|a y vuel|ve a con|ver|tir|se en go|tas de a|gua. A|llá a|rri|ba, en el cie|lo, pa|sa lo mis|mo cuan|do se for|man las nu|bes.\n\nA|sí que el a|gua de un char|co pue|de que pron|to for|me par|te de u|na nu|be, lue|go de la llu|via y lue|go de un rí|o.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_tu_corazon_4",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 4,
+      "title": "Tu corazón trabajador",
+      "body": "Pon la mano en el lado izquierdo del pecho y quédate muy quieto. ¿Notas un suave pum, pum? Es tu corazón.\n\nTu corazón es un músculo fuerte, más o menos del tamaño de tu puño. Funciona como una bomba. Con cada latido empuja la sangre por unos tubos largos y finos que recorren todo tu cuerpo, desde la cabeza hasta la punta de los pies. La sangre lleva el oxígeno de los pulmones y el alimento de las comidas a cada parte de tu cuerpo, y tus músculos necesitan las dos cosas para trabajar.\n\nTu corazón late unas cien mil veces al día, incluso cuando estás profundamente dormido. Cuando corres o juegas, tus músculos necesitan más oxígeno, así que el corazón late más deprisa. ¡Después de una carrera lo notas golpear con fuerza! Puedes ayudar a tu corazón a estar fuerte si te mueves mucho y comes fruta y verdura.",
+      "syllable_body": "Pon la ma|no en el la|do iz|quier|do del pe|cho y qué|da|te muy quie|to. ¿No|tas un sua|ve pum, pum? Es tu co|ra|zón.\n\nTu co|ra|zón es un mús|cu|lo fuer|te, más o me|nos del ta|ma|ño de tu pu|ño. Fun|cio|na co|mo u|na bom|ba. Con ca|da la|ti|do em|pu|ja la san|gre por u|nos tu|bos lar|gos y fi|nos que re|co|rren to|do tu cuer|po, des|de la ca|be|za has|ta la pun|ta de los pies. La san|gre lle|va el o|xí|ge|no de los pul|mo|nes y el a|li|men|to de las co|mi|das a ca|da par|te de tu cuer|po, y tus mús|cu|los ne|ce|si|tan las dos co|sas pa|ra tra|ba|jar.\n\nTu co|ra|zón la|te u|nas cien mil ve|ces al dí|a, in|clu|so cuan|do es|tás pro|fun|da|men|te dor|mi|do. Cuan|do co|rres o jue|gas, tus mús|cu|los ne|ce|si|tan más o|xí|ge|no, a|sí que el co|ra|zón la|te más de|pri|sa. ¡Des|pués de u|na ca|rre|ra lo no|tas gol|pe|ar con fuer|za! Pue|des a|yu|dar a tu co|ra|zón a es|tar fuer|te si te mue|ves mu|cho y co|mes fru|ta y ver|du|ra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_cielo_azul_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "¿Por qué el cielo es azul?",
+      "body": "Un día de sol, Pablo está tumbado en la hierba y mira hacia arriba. El cielo es de un azul intenso. Por la tarde, cuando el sol se pone sobre el lago, el cielo se vuelve naranja, rosa y rojo. ¿Cómo puede el mismo cielo tener colores tan distintos?\n\nLa luz del sol parece blanca, pero en realidad es una mezcla de todos los colores del arcoíris. Para llegar hasta nosotros, tiene que atravesar el aire. El aire está formado por partículas diminutas, demasiado pequeñas para verlas. Esas partículas hacen rebotar la luz en todas direcciones, pero no a todos los colores por igual. La luz azul rebota mucho más que la roja o la naranja. Por eso la luz azul se esparce por todo el cielo y nos llega a los ojos desde todas partes. Así que todo el cielo se ve azul. Por la tarde, el sol está bajo. Su luz tiene que recorrer un camino mucho más largo a través del aire. Por el camino, casi toda la luz azul rebota hacia los lados. Solo quedan la luz naranja y la roja, que pintan el cielo de colores cálidos. En la Luna no hay nada de aire, así que allí el cielo es negro incluso de día.",
+      "syllable_body": "Un dí|a de sol, Pa|blo es|tá tum|ba|do en la hier|ba y mi|ra ha|cia a|rri|ba. El cie|lo es de un a|zul in|ten|so. Por la tar|de, cuan|do el sol se po|ne so|bre el la|go, el cie|lo se vuel|ve na|ran|ja, ro|sa y ro|jo. ¿Có|mo pue|de el mis|mo cie|lo te|ner co|lo|res tan dis|tin|tos?\n\nLa luz del sol pa|re|ce blan|ca, pe|ro en re|a|li|dad es u|na mez|cla de to|dos los co|lo|res del ar|co|í|ris. Pa|ra lle|gar has|ta no|so|tros, tie|ne que a|tra|ve|sar el ai|re. El ai|re es|tá for|ma|do por par|tí|cu|las di|mi|nu|tas, de|ma|sia|do pe|que|ñas pa|ra ver|las. E|sas par|tí|cu|las ha|cen re|bo|tar la luz en to|das di|rec|cio|nes, pe|ro no a to|dos los co|lo|res por i|gual. La luz a|zul re|bo|ta mu|cho más que la ro|ja o la na|ran|ja. Por e|so la luz a|zul se es|par|ce por to|do el cie|lo y nos lle|ga a los o|jos des|de to|das par|tes. A|sí que to|do el cie|lo se ve a|zul. Por la tar|de, el sol es|tá ba|jo. Su luz tie|ne que re|co|rrer un ca|mi|no mu|cho más lar|go a tra|vés del ai|re. Por el ca|mi|no, ca|si to|da la luz a|zul re|bo|ta ha|cia los la|dos. So|lo que|dan la luz na|ran|ja y la ro|ja, que pin|tan el cie|lo de co|lo|res cá|li|dos. En la Lu|na no hay na|da de ai|re, a|sí que a|llí el cie|lo es ne|gro in|clu|so de dí|a.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_agua_valiosa_5",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 5,
+      "title": "El agua es un tesoro",
+      "body": "Desde el espacio, la Tierra se ve azul, porque el agua cubre la mayor parte. Entonces, ¿por qué dicen que no hay que malgastar el agua?\n\nImagina que toda el agua de la Tierra cupiera en cien cubos. Noventa y siete estarían llenos de agua de mar salada. No podemos beberla, y las plantas de tierra firme no pueden usarla. Otros dos cubos estarían congelados en el hielo de los polos Norte y Sur y en los glaciares de las altas montañas. Para todas las personas, los animales y las plantas de tierra firme quedaría menos de un cubo. Es el agua dulce de los ríos, de los lagos y de las profundidades del suelo. Por suerte, el ciclo del agua fabrica agua dulce para nosotros una y otra vez. Cuando el sol calienta el mar, solo sube el agua. La sal se queda en el mar. Por eso las nubes son de agua dulce, y también la lluvia y la nieve que caen de ellas. Pero no llueve igual en todas partes, y en algunos sitios llueve muy poco. Por eso es bueno cerrar el grifo mientras te lavas los dientes.",
+      "syllable_body": "Des|de el es|pa|cio, la Tie|rra se ve a|zul, por|que el a|gua cu|bre la ma|yor par|te. En|ton|ces, ¿por qué di|cen que no hay que mal|gas|tar el a|gua?\n\nI|ma|gi|na que to|da el a|gua de la Tie|rra cu|pie|ra en cien cu|bos. No|ven|ta y sie|te es|ta|rí|an lle|nos de a|gua de mar sa|la|da. No po|de|mos be|ber|la, y las plan|tas de tie|rra fir|me no pue|den u|sar|la. O|tros dos cu|bos es|ta|rí|an con|ge|la|dos en el hie|lo de los po|los Nor|te y Sur y en los gla|cia|res de las al|tas mon|ta|ñas. Pa|ra to|das las per|so|nas, los a|ni|ma|les y las plan|tas de tie|rra fir|me que|da|rí|a me|nos de un cu|bo. Es el a|gua dul|ce de los rí|os, de los la|gos y de las pro|fun|di|da|des del sue|lo. Por suer|te, el ci|clo del a|gua fa|bri|ca a|gua dul|ce pa|ra no|so|tros u|na y o|tra vez. Cuan|do el sol ca|lien|ta el mar, so|lo su|be el a|gua. La sal se que|da en el mar. Por e|so las nu|bes son de a|gua dul|ce, y tam|bién la llu|via y la nie|ve que ca|en de e|llas. Pe|ro no llue|ve i|gual en to|das par|tes, y en al|gu|nos si|tios llue|ve muy po|co. Por e|so es bue|no ce|rrar el gri|fo mien|tras te la|vas los dien|tes.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_fuera_huevo_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "Fuera del huevo",
+      "body": "Lucía está en la granja de la abuela. En la paja hay un huevo. Toc, toc, la cáscara se rompe. Un pollito amarillo se asoma. Lucía y la abuela sonríen.",
+      "syllable_body": "Lu|cí|a es|tá en la gran|ja de la a|bue|la. En la pa|ja hay un hue|vo. Toc, toc, la cás|ca|ra se rom|pe. Un po|lli|to a|ma|ri|llo se a|so|ma. Lu|cí|a y la a|bue|la son|rí|en.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nabo_gigante_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "El nabo gigante",
+      "body": "El abuelo tiene un nabo enorme. Tira y tira, pero no sale. La abuela tira del abuelo. Lucía tira de la abuela. El perro y el gato también ayudan. ¡Plop, el nabo sale, y todos se ríen!",
+      "syllable_body": "El a|bue|lo tie|ne un na|bo e|nor|me. Ti|ra y ti|ra, pe|ro no sa|le. La a|bue|la ti|ra del a|bue|lo. Lu|cí|a ti|ra de la a|bue|la. El pe|rro y el ga|to tam|bién a|yu|dan. ¡Plop, el na|bo sa|le, y to|dos se rí|en!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_calentito_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Calentito y a salvo",
+      "body": "Fuera sigue lloviendo. Pero dentro de casa se está calentito. El gatito gris se ha bebido un cuenco entero de leche. Ahora está tumbado en una manta azul y suave con huellas de patitas. Lucía le acaricia la cabeza con mucho cuidado. El gatito cierra los ojos y ronronea. Su ratón de juguete nuevo tendrá que esperar a mañana.",
+      "syllable_body": "Fue|ra si|gue llo|vien|do. Pe|ro den|tro de ca|sa se es|tá ca|len|ti|to. El ga|ti|to gris se ha be|bi|do un cuen|co en|te|ro de le|che. A|ho|ra es|tá tum|ba|do en u|na man|ta a|zul y sua|ve con hue|llas de pa|ti|tas. Lu|cí|a le a|ca|ri|cia la ca|be|za con mu|cho cui|da|do. El ga|ti|to cie|rra los o|jos y ron|ro|ne|a. Su ra|tón de ju|gue|te nue|vo ten|drá que es|pe|rar a ma|ña|na.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_luciernaga_miedo_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "La luciérnaga que tenía miedo a la oscuridad",
+      "body": "La luciérnaga Lucecita tenía miedo a la oscuridad. Cada noche se escondía debajo de una hoja grande. Una noche oyó una vocecita. «Me he perdido», dijo un escarabajo pequeño. «No veo el camino a mi casa». Lucecita quiso ayudarle. Salió volando, y su colita empezó a brillar. ¡Ahora el camino estaba iluminado! Lucecita acompañó al escarabajo hasta su puerta redonda. Ya no tenía miedo.",
+      "syllable_body": "La lu|ciér|na|ga Lu|ce|ci|ta te|ní|a mie|do a la os|cu|ri|dad. Ca|da no|che se es|con|dí|a de|ba|jo de u|na ho|ja gran|de. U|na no|che o|yó u|na vo|ce|ci|ta. «Me he per|di|do», di|jo un es|ca|ra|ba|jo pe|que|ño. «No ve|o el ca|mi|no a mi ca|sa». Lu|ce|ci|ta qui|so a|yu|dar|le. Sa|lió vo|lan|do, y su co|li|ta em|pe|zó a bri|llar. ¡A|ho|ra el ca|mi|no es|ta|ba i|lu|mi|na|do! Lu|ce|ci|ta a|com|pa|ñó al es|ca|ra|ba|jo has|ta su puer|ta re|don|da. Ya no te|ní|a mie|do.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_bajo_banco_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "El gatito debajo del banco",
+      "body": "Lucía volvía del colegio bajo la lluvia. Justo delante de su casa oyó un maullido muy flojito. Miró a su alrededor y encontró un gatito gris debajo del banco de madera. Estaba empapado y temblaba de frío.\n\n«Pobrecito», susurró Lucía. Se quitó su jersey azul calentito y envolvió al gatito con él, de modo que solo asomaba la cabeza. El gatito la miró con sus grandes ojos verdes. No intentó escapar.\n\nLucía lo llevó con cuidado escaleras arriba hasta la puerta. «¡Mamá!», llamó. «¡Mira a quién he encontrado!»",
+      "syllable_body": "Lu|cí|a vol|ví|a del co|le|gio ba|jo la llu|via. Jus|to de|lan|te de su ca|sa o|yó un mau|lli|do muy flo|ji|to. Mi|ró a su al|re|de|dor y en|con|tró un ga|ti|to gris de|ba|jo del ban|co de ma|de|ra. Es|ta|ba em|pa|pa|do y tem|bla|ba de frí|o.\n\n«Po|bre|ci|to», su|su|rró Lu|cí|a. Se qui|tó su jer|sey a|zul ca|len|ti|to y en|vol|vió al ga|ti|to con él, de mo|do que so|lo a|so|ma|ba la ca|be|za. El ga|ti|to la mi|ró con sus gran|des o|jos ver|des. No in|ten|tó es|ca|par.\n\nLu|cí|a lo lle|vó con cui|da|do es|ca|le|ras a|rri|ba has|ta la puer|ta. «¡Ma|má!», lla|mó. «¡Mi|ra a quién he en|con|tra|do!»",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_caracola_susurra_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "La caracola que susurra",
+      "body": "Lucía encontró en la playa una caracola grande de rayas. Papá le dijo: «Acércatela a la oreja». Lucía lo hizo y oyó un murmullo suave, como olas muy lejanas. «¡La caracola se acuerda del mar!», exclamó.\n\nPapá le sonrió. «Es una idea muy bonita», dijo. «Pero en realidad, la caracola recoge los sonidos que hay a tu alrededor: el viento, las olas y la gente que habla. Los sonidos rebotan dentro de ella y forman ese murmullo. Hasta puedes oírlo en una taza».\n\nEn casa, Lucía se acercó una taza a la oreja. Papá tenía razón. Pero por la noche puso la caracola debajo de la almohada de todos modos, por si acaso quería contarle un secreto.",
+      "syllable_body": "Lu|cí|a en|con|tró en la pla|ya u|na ca|ra|co|la gran|de de ra|yas. Pa|pá le di|jo: «A|cér|ca|te|la a la o|re|ja». Lu|cí|a lo hi|zo y o|yó un mur|mu|llo sua|ve, co|mo o|las muy le|ja|nas. «¡La ca|ra|co|la se a|cuer|da del mar!», ex|cla|mó.\n\nPa|pá le son|rió. «Es u|na i|de|a muy bo|ni|ta», di|jo. «Pe|ro en re|a|li|dad, la ca|ra|co|la re|co|ge los so|ni|dos que hay a tu al|re|de|dor: el vien|to, las o|las y la gen|te que ha|bla. Los so|ni|dos re|bo|tan den|tro de e|lla y for|man e|se mur|mu|llo. Has|ta pue|des o|ír|lo en u|na ta|za».\n\nEn ca|sa, Lu|cí|a se a|cer|có u|na ta|za a la o|re|ja. Pa|pá te|ní|a ra|zón. Pe|ro por la no|che pu|so la ca|ra|co|la de|ba|jo de la al|mo|ha|da de to|dos mo|dos, por si a|ca|so que|rí|a con|tar|le un se|cre|to.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nueva_amiga_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "Una nueva amiga",
+      "body": "Era pequeño, era gris y estaba muy, muy mojado. Llevaba todo el día lloviendo, y yo me escondía debajo de un banco en la calle. Todo el mundo pasaba deprisa con su paraguas. Nadie me veía. Tenía el pelo frío, la barriga vacía y no sabía adónde ir.\n\nEntonces, dos botas negras se pararon justo delante de mí. Una niña con un chubasquero amarillo se agachó y miró debajo del banco. «Hola, pequeñín», dijo en voz baja. Yo quería salir corriendo, pero su voz era tan amable que me quedé. Despacio, alargó las manos y me levantó. Su chubasquero estaba mojado, pero dentro se estaba calentito, y yo oía latir su corazón.\n\nSe llama Lucía. Esa tarde me dio leche templada y una manta suave en una cesta. Ahora duermo allí todas las noches, y cuando Lucía vuelve del colegio, corro a recibirla a la puerta. Tengo una casa y tengo una amiga.",
+      "syllable_body": "E|ra pe|que|ño, e|ra gris y es|ta|ba muy, muy mo|ja|do. Lle|va|ba to|do el dí|a llo|vien|do, y yo me es|con|dí|a de|ba|jo de un ban|co en la ca|lle. To|do el mun|do pa|sa|ba de|pri|sa con su pa|ra|guas. Na|die me ve|í|a. Te|ní|a el pe|lo frí|o, la ba|rri|ga va|cí|a y no sa|bí|a a|dón|de ir.\n\nEn|ton|ces, dos bo|tas ne|gras se pa|ra|ron jus|to de|lan|te de mí. U|na ni|ña con un chu|bas|que|ro a|ma|ri|llo se a|ga|chó y mi|ró de|ba|jo del ban|co. «Ho|la, pe|que|ñín», di|jo en voz ba|ja. Yo que|rí|a sa|lir co|rrien|do, pe|ro su voz e|ra tan a|ma|ble que me que|dé. Des|pa|cio, a|lar|gó las ma|nos y me le|van|tó. Su chu|bas|que|ro es|ta|ba mo|ja|do, pe|ro den|tro se es|ta|ba ca|len|ti|to, y yo o|í|a la|tir su co|ra|zón.\n\nSe lla|ma Lu|cí|a. E|sa tar|de me dio le|che tem|pla|da y u|na man|ta sua|ve en u|na ces|ta. A|ho|ra duer|mo a|llí to|das las no|ches, y cuan|do Lu|cí|a vuel|ve del co|le|gio, co|rro a re|ci|bir|la a la puer|ta. Ten|go u|na ca|sa y ten|go u|na a|mi|ga.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_desfile_farolillos_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "El desfile de farolillos",
+      "body": "Una tarde fresca de otoño, todo el colegio salió a pasear con farolillos junto al río. Lucía llevaba un tarro de cristal decorado con estrellas de papel. Su hermano pequeño, Pablo, tenía un farolillo redondo con una luna azul. Dentro brillaban unas lucecitas, y las hojas secas crujían bajo los pies.\n\nA mitad de camino hacia el puente viejo, el farolillo de Pablo se apagó de repente. Lo sacudió, pero la luz no volvió a encenderse. A Pablo empezó a temblarle la barbilla. «Ahora no tengo farolillo», dijo en voz baja.\n\nLucía pensó un momento. Luego le ofreció su tarro de estrellas. «Llevemos el mío juntos», dijo. Pablo puso la mano en el palo, junto a la de ella, y siguieron caminando uno al lado del otro.\n\nAl llegar al puente, todos se pararon a cantar. Pablo miró hacia arriba y se quedó con la boca abierta. Sobre el campanario colgaba una luna grande, redonda y dorada. «¡Mira, Lucía!», susurró. «¡Es el farolillo más grande de todos!»",
+      "syllable_body": "U|na tar|de fres|ca de o|to|ño, to|do el co|le|gio sa|lió a pa|se|ar con fa|ro|li|llos jun|to al rí|o. Lu|cí|a lle|va|ba un ta|rro de cris|tal de|co|ra|do con es|tre|llas de pa|pel. Su her|ma|no pe|que|ño, Pa|blo, te|ní|a un fa|ro|li|llo re|don|do con u|na lu|na a|zul. Den|tro bri|lla|ban u|nas lu|ce|ci|tas, y las ho|jas se|cas cru|jí|an ba|jo los pies.\n\nA mi|tad de ca|mi|no ha|cia el puen|te vie|jo, el fa|ro|li|llo de Pa|blo se a|pa|gó de re|pen|te. Lo sa|cu|dió, pe|ro la luz no vol|vió a en|cen|der|se. A Pa|blo em|pe|zó a tem|blar|le la bar|bi|lla. «A|ho|ra no ten|go fa|ro|li|llo», di|jo en voz ba|ja.\n\nLu|cí|a pen|só un mo|men|to. Lue|go le o|fre|ció su ta|rro de es|tre|llas. «Lle|ve|mos el mí|o jun|tos», di|jo. Pa|blo pu|so la ma|no en el pa|lo, jun|to a la de e|lla, y si|guie|ron ca|mi|nan|do u|no al la|do del o|tro.\n\nAl lle|gar al puen|te, to|dos se pa|ra|ron a can|tar. Pa|blo mi|ró ha|cia a|rri|ba y se que|dó con la bo|ca a|bier|ta. So|bre el cam|pa|na|rio col|ga|ba u|na lu|na gran|de, re|don|da y do|ra|da. «¡Mi|ra, Lu|cí|a!», su|su|rró. «¡Es el fa|ro|li|llo más gran|de de to|dos!»",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_verano_abuela_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "Un verano con la abuela",
+      "body": "El pollito que nació en el granero pronto tuvo nombre. Lucía lo llamó Solecito, porque era tan amarillo como el sol. Desde el primer día, Solecito creyó que Lucía era su madre. Fuera donde fuera Lucía, Solecito corría detrás de ella con sus patitas, piando muy fuerte.\n\nLa seguía por el corral, por delante del gallo orgulloso subido a la valla y de los patos blancos junto al estanque. Hasta la siguió al prado, donde las vacas lo miraban desde arriba, sorprendidas. Cuando Lucía se sentaba en el escalón a comerse el pan, Solecito se subía a su zapato y se quedaba dormido.\n\nLa abuela se reía. «Los pollitos siguen al primer animal que ven», le explicó. «Para Solecito, ese animal fuiste tú».\n\nLas semanas de verano pasaron volando. Solecito creció, y su plumón amarillo se fue convirtiendo en plumas blancas. El último día, Lucía tenía los ojos llenos de lágrimas. «Solecito será feliz aquí con las demás gallinas», dijo la abuela con cariño. «Y el verano que viene te estará esperando».",
+      "syllable_body": "El po|lli|to que na|ció en el gra|ne|ro pron|to tu|vo nom|bre. Lu|cí|a lo lla|mó So|le|ci|to, por|que e|ra tan a|ma|ri|llo co|mo el sol. Des|de el pri|mer dí|a, So|le|ci|to cre|yó que Lu|cí|a e|ra su ma|dre. Fue|ra don|de fue|ra Lu|cí|a, So|le|ci|to co|rrí|a de|trás de e|lla con sus pa|ti|tas, pian|do muy fuer|te.\n\nLa se|guí|a por el co|rral, por de|lan|te del ga|llo or|gu|llo|so su|bi|do a la va|lla y de los pa|tos blan|cos jun|to al es|tan|que. Has|ta la si|guió al pra|do, don|de las va|cas lo mi|ra|ban des|de a|rri|ba, sor|pren|di|das. Cuan|do Lu|cí|a se sen|ta|ba en el es|ca|lón a co|mer|se el pan, So|le|ci|to se su|bí|a a su za|pa|to y se que|da|ba dor|mi|do.\n\nLa a|bue|la se re|í|a. «Los po|lli|tos si|guen al pri|mer a|ni|mal que ven», le ex|pli|có. «Pa|ra So|le|ci|to, e|se a|ni|mal fuis|te tú».\n\nLas se|ma|nas de ve|ra|no pa|sa|ron vo|lan|do. So|le|ci|to cre|ció, y su plu|món a|ma|ri|llo se fue con|vir|tien|do en plu|mas blan|cas. El úl|ti|mo dí|a, Lu|cí|a te|ní|a los o|jos lle|nos de lá|gri|mas. «So|le|ci|to se|rá fe|liz a|quí con las de|más ga|lli|nas», di|jo la a|bue|la con ca|ri|ño. «Y el ve|ra|no que vie|ne te es|ta|rá es|pe|ran|do».",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_contar_estrellas_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "El niño que contaba estrellas",
+      "body": "La última noche de las vacaciones, el abuelo subió con Pablo por la escalera hasta el tejado del viejo granero. El perro también subió y se hizo un ovillo a su lado sobre las tejas de madera, todavía templadas.\n\nEntonces Pablo miró hacia arriba. ¡Nunca había visto tantas estrellas! En la ciudad solo se veían unas pocas, pero aquí el cielo estaba lleno. «Voy a contarlas todas», dijo. «Una, dos, tres…». Al llegar a ciento doce, se hizo un lío.\n\nEl abuelo se rio. «En una noche despejada como esta, lejos de las luces de la ciudad, se pueden ver unos cuantos miles de estrellas», dijo. «Pero hay muchísimas más que están demasiado lejos para nuestros ojos. Esa franja pálida, como una nube, es la Vía Láctea. Tiene más estrellas de las que nadie podría contar jamás».\n\nDe pronto, una raya brillante cruzó el cielo. «¡Una estrella fugaz!», gritó Pablo. «Pide un deseo», susurró el abuelo. Pablo cerró los ojos y deseó volver el verano siguiente.",
+      "syllable_body": "La úl|ti|ma no|che de las va|ca|cio|nes, el a|bue|lo su|bió con Pa|blo por la es|ca|le|ra has|ta el te|ja|do del vie|jo gra|ne|ro. El pe|rro tam|bién su|bió y se hi|zo un o|vi|llo a su la|do so|bre las te|jas de ma|de|ra, to|da|ví|a tem|pla|das.\n\nEn|ton|ces Pa|blo mi|ró ha|cia a|rri|ba. ¡Nun|ca ha|bí|a vis|to tan|tas es|tre|llas! En la ciu|dad so|lo se ve|í|an u|nas po|cas, pe|ro a|quí el cie|lo es|ta|ba lle|no. «Voy a con|tar|las to|das», di|jo. «U|na, dos, tres…». Al lle|gar a cien|to do|ce, se hi|zo un lí|o.\n\nEl a|bue|lo se rio. «En u|na no|che des|pe|ja|da co|mo es|ta, le|jos de las lu|ces de la ciu|dad, se pue|den ver u|nos cuan|tos mi|les de es|tre|llas», di|jo. «Pe|ro hay mu|chí|si|mas más que es|tán de|ma|sia|do le|jos pa|ra nues|tros o|jos. E|sa fran|ja pá|li|da, co|mo u|na nu|be, es la Ví|a Lác|te|a. Tie|ne más es|tre|llas de las que na|die po|drí|a con|tar ja|más».\n\nDe pron|to, u|na ra|ya bri|llan|te cru|zó el cie|lo. «¡U|na es|tre|lla fu|gaz!», gri|tó Pa|blo. «Pi|de un de|se|o», su|su|rró el a|bue|lo. Pa|blo ce|rró los o|jos y de|se|ó vol|ver el ve|ra|no si|guien|te.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_nube_pequena_1",
+      "version": 1,
+      "theme": "stories",
+      "level": 1,
+      "title": "La nube pequeña",
+      "body": "Lucía tiene una nube pequeña. Es suave y blanca, y sabe sonreír. Las margaritas de la colina tienen sed. Lucía sostiene la nube encima de ellas. Plic, plic, llueve sobre las flores. Ahora las margaritas están contentas.",
+      "syllable_body": "Lu|cí|a tie|ne u|na nu|be pe|que|ña. Es sua|ve y blan|ca, y sa|be son|re|ír. Las mar|ga|ri|tas de la co|li|na tie|nen sed. Lu|cí|a sos|tie|ne la nu|be en|ci|ma de e|llas. Plic, plic, llue|ve so|bre las flo|res. A|ho|ra las mar|ga|ri|tas es|tán con|ten|tas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_horno_noche_2",
+      "version": 1,
+      "theme": "stories",
+      "level": 2,
+      "title": "Una sorpresa por la noche",
+      "body": "Mañana es el cumpleaños de mamá. Cuando ya es de noche, Lucía y la abuela preparan una sorpresa. En un cuenco grande mezclan harina, leche, mantequilla y levadura. Luego estiran la masa y forman pequeños cruasanes. La masa reposa bajo un paño mientras la luna brilla en la ventana. Por la mañana, el olor de los cruasanes calentitos despierta a mamá.",
+      "syllable_body": "Ma|ña|na es el cum|ple|a|ños de ma|má. Cuan|do ya es de no|che, Lu|cí|a y la a|bue|la pre|pa|ran u|na sor|pre|sa. En un cuen|co gran|de mez|clan ha|ri|na, le|che, man|te|qui|lla y le|va|du|ra. Lue|go es|ti|ran la ma|sa y for|man pe|que|ños crua|sa|nes. La ma|sa re|po|sa ba|jo un pa|ño mien|tras la lu|na bri|lla en la ven|ta|na. Por la ma|ña|na, el o|lor de los crua|sa|nes ca|len|ti|tos des|pier|ta a ma|má.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "amazing_science_rayo_vaso_2",
+      "version": 1,
+      "theme": "amazing_science",
+      "level": 2,
+      "title": "Un rayo de sol en un vaso",
+      "body": "Lucía pone un vaso de agua en el alféizar soleado. ¡Mira, en la pared aparece una mancha de luz redonda y brillante! ¿Cómo es posible? Cuando la luz del sol atraviesa el cristal curvo y el agua, se desvía. La luz desviada se junta en una mancha pequeña y brillante. Si Lucía mueve el vaso, la mancha de luz también se mueve. Una lupa funciona de la misma manera.",
+      "syllable_body": "Lu|cí|a po|ne un va|so de a|gua en el al|féi|zar so|le|a|do. ¡Mi|ra, en la pa|red a|pa|re|ce u|na man|cha de luz re|don|da y bri|llan|te! ¿Có|mo es po|si|ble? Cuan|do la luz del sol a|tra|vie|sa el cris|tal cur|vo y el a|gua, se des|ví|a. La luz des|via|da se jun|ta en u|na man|cha pe|que|ña y bri|llan|te. Si Lu|cí|a mue|ve el va|so, la man|cha de luz tam|bién se mue|ve. U|na lu|pa fun|cio|na de la mis|ma ma|ne|ra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_petirrojo_cuerda_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "El petirrojo de cuerda",
+      "body": "En el desván del abuelo, Pablo encontró en una caja un viejo petirrojo de metal. Tenía el pecho rojo, las alas doradas y una llavecita en la espalda. Pero cuando Pablo giró la llave, no pasó nada.\n\n«Hace cincuenta años que no canta», dijo el abuelo. «¿Intentamos arreglarlo juntos?».\n\nExtendieron una toalla sobre la mesa de la cocina. Pablo abrió una puertecita en el costado del pájaro. Dentro había docenas de ruedecitas dentadas que encajaban unas con otras. Con un destornillador fino, Pablo limpió el polvo y volvió a colocar en su sitio una ruedecita torcida.\n\nLuego giró otra vez la llave. ¡Clic, clic, rrrr! El petirrojo levantó la cabeza y empezó a cantar. Y fuera, junto a la ventana, un petirrojo de verdad le contestó.",
+      "syllable_body": "En el des|ván del a|bue|lo, Pa|blo en|con|tró en u|na ca|ja un vie|jo pe|ti|rro|jo de me|tal. Te|ní|a el pe|cho ro|jo, las a|las do|ra|das y u|na lla|ve|ci|ta en la es|pal|da. Pe|ro cuan|do Pa|blo gi|ró la lla|ve, no pa|só na|da.\n\n«Ha|ce cin|cuen|ta a|ños que no can|ta», di|jo el a|bue|lo. «¿In|ten|ta|mos a|rre|glar|lo jun|tos?».\n\nEx|ten|die|ron u|na to|a|lla so|bre la me|sa de la co|ci|na. Pa|blo a|brió u|na puer|te|ci|ta en el cos|ta|do del pá|ja|ro. Den|tro ha|bí|a do|ce|nas de rue|de|ci|tas den|ta|das que en|ca|ja|ban u|nas con o|tras. Con un des|tor|ni|lla|dor fi|no, Pa|blo lim|pió el pol|vo y vol|vió a co|lo|car en su si|tio u|na rue|de|ci|ta tor|ci|da.\n\nLue|go gi|ró o|tra vez la lla|ve. ¡Clic, clic, rrrr! El pe|ti|rro|jo le|van|tó la ca|be|za y em|pe|zó a can|tar. Y fue|ra, jun|to a la ven|ta|na, un pe|ti|rro|jo de ver|dad le con|tes|tó.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_ultimo_farolillo_3",
+      "version": 1,
+      "theme": "stories",
+      "level": 3,
+      "title": "El último farolillo",
+      "body": "Esa noche era la fiesta de los farolillos, y Lucía y Pablo habían hecho farolillos para toda la familia. Solo a uno le faltaba todavía la estrella dorada.\n\nPablo untó pegamento por detrás de la estrella y la apretó contra el farolillo. Pero en cuanto la soltó, la estrella resbaló y cayó sobre la mesa. Lo intentaron otra vez. Plof, se volvió a caer.\n\n«El papel es demasiado redondo», dijo Lucía. Recortó una tira fina de papel dorado y la pegó sobre la estrella como si fuera una tirita. Esta vez la estrella se quedó en su sitio.\n\nMetieron una lucecita dentro y dieron un paso atrás. El farolillo brillaba rojo, amarillo, verde y azul, y delante relucía la estrella dorada. Abajo, junto al río, los primeros farolillos ya se movían.",
+      "syllable_body": "E|sa no|che e|ra la fies|ta de los fa|ro|li|llos, y Lu|cí|a y Pa|blo ha|bí|an he|cho fa|ro|li|llos pa|ra to|da la fa|mi|lia. So|lo a u|no le fal|ta|ba to|da|ví|a la es|tre|lla do|ra|da.\n\nPa|blo un|tó pe|ga|men|to por de|trás de la es|tre|lla y la a|pre|tó con|tra el fa|ro|li|llo. Pe|ro en cuan|to la sol|tó, la es|tre|lla res|ba|ló y ca|yó so|bre la me|sa. Lo in|ten|ta|ron o|tra vez. Plof, se vol|vió a ca|er.\n\n«El pa|pel es de|ma|sia|do re|don|do», di|jo Lu|cí|a. Re|cor|tó u|na ti|ra fi|na de pa|pel do|ra|do y la pe|gó so|bre la es|tre|lla co|mo si fue|ra u|na ti|ri|ta. Es|ta vez la es|tre|lla se que|dó en su si|tio.\n\nMe|tie|ron u|na lu|ce|ci|ta den|tro y die|ron un pa|so a|trás. El fa|ro|li|llo bri|lla|ba ro|jo, a|ma|ri|llo, ver|de y a|zul, y de|lan|te re|lu|cí|a la es|tre|lla do|ra|da. A|ba|jo, jun|to al rí|o, los pri|me|ros fa|ro|li|llos ya se mo|ví|an.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_huerto_compartido_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "El huerto de todos",
+      "body": "Detrás de los bloques de pisos había antes un solar vacío, lleno de malas hierbas y basura vieja. La primavera pasada, los vecinos decidieron cambiarlo. Entre todos lo limpiaron, construyeron bancales de madera y los llenaron de tierra buena. Cada familia recibió su propio bancal para cuidarlo.\n\nLucía eligió tomates, y su hermano pequeño Pablo, lechugas. Todo el verano regaron sus plantas, quitaron las malas hierbas y las vieron crecer. La abuela Lena, la del bajo, les enseñó a atar las tomateras a unas cañas para que no se cayeran. Hasta Max, el perro dorado de los vecinos, venía a mirar, aunque no le dejaban cavar.\n\nHoy es el día de la cosecha. Papá lleva una caja de zanahorias, Pablo lleva un montón de lechugas en brazos, y la cesta de Lucía está llena de tomates rojos y judías verdes. La abuela Lena se ríe. «¡Mirad todo lo que crece cuando trabajamos juntos!». Por la noche, todos se sientan a una mesa larga y comparten una gran ensalada del huerto.",
+      "syllable_body": "De|trás de los blo|ques de pi|sos ha|bí|a an|tes un so|lar va|cí|o, lle|no de ma|las hier|bas y ba|su|ra vie|ja. La pri|ma|ve|ra pa|sa|da, los ve|ci|nos de|ci|die|ron cam|biar|lo. En|tre to|dos lo lim|pia|ron, cons|tru|ye|ron ban|ca|les de ma|de|ra y los lle|na|ron de tie|rra bue|na. Ca|da fa|mi|lia re|ci|bió su pro|pio ban|cal pa|ra cui|dar|lo.\n\nLu|cí|a e|li|gió to|ma|tes, y su her|ma|no pe|que|ño Pa|blo, le|chu|gas. To|do el ve|ra|no re|ga|ron sus plan|tas, qui|ta|ron las ma|las hier|bas y las vie|ron cre|cer. La a|bue|la Le|na, la del ba|jo, les en|se|ñó a a|tar las to|ma|te|ras a u|nas ca|ñas pa|ra que no se ca|ye|ran. Has|ta Max, el pe|rro do|ra|do de los ve|ci|nos, ve|ní|a a mi|rar, aun|que no le de|ja|ban ca|var.\n\nHoy es el dí|a de la co|se|cha. Pa|pá lle|va u|na ca|ja de za|na|ho|rias, Pa|blo lle|va un mon|tón de le|chu|gas en bra|zos, y la ces|ta de Lu|cí|a es|tá lle|na de to|ma|tes ro|jos y ju|dí|as ver|des. La a|bue|la Le|na se rí|e. «¡Mi|rad to|do lo que cre|ce cuan|do tra|ba|ja|mos jun|tos!». Por la no|che, to|dos se sien|tan a u|na me|sa lar|ga y com|par|ten u|na gran en|sa|la|da del huer|to.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_casa_vieja_4",
+      "version": 1,
+      "theme": "stories",
+      "level": 4,
+      "title": "La casa vieja",
+      "body": "La casa nueva no era nueva en absoluto. Tenía más de cien años, y hacía mucho tiempo que nadie vivía en ella. Todavía no había luz, así que papá encendió un farol antiguo, y Lucía le dio la mano al entrar.\n\nEl suelo de madera crujía. El polvo bailaba a la luz del farol. En el salón, todos los muebles estaban escondidos bajo sábanas blancas. «¡Fantasmas!», se rio Lucía. Papá levantó una sábana con un gesto teatral. Debajo había un sillón grande y mullido estampado de rosas.\n\nAl final del pasillo había una puerta de madera estrecha. Lucía giró el pomo de latón frío. La puerta se abrió con un chirrido largo, y detrás había una habitación pequeña con una ventana redonda. En un rincón había algo tapado con una sábana. Lucía tiró de ella. Era un viejo caballito balancín de madera, con una silla roja y una larga crin blanca.\n\n«Papá», dijo Lucía, «creo que esta es mi habitación».",
+      "syllable_body": "La ca|sa nue|va no e|ra nue|va en ab|so|lu|to. Te|ní|a más de cien a|ños, y ha|cí|a mu|cho tiem|po que na|die vi|ví|a en e|lla. To|da|ví|a no ha|bí|a luz, a|sí que pa|pá en|cen|dió un fa|rol an|ti|guo, y Lu|cí|a le dio la ma|no al en|trar.\n\nEl sue|lo de ma|de|ra cru|jí|a. El pol|vo bai|la|ba a la luz del fa|rol. En el sa|lón, to|dos los mue|bles es|ta|ban es|con|di|dos ba|jo sá|ba|nas blan|cas. «¡Fan|tas|mas!», se rio Lu|cí|a. Pa|pá le|van|tó u|na sá|ba|na con un ges|to te|a|tral. De|ba|jo ha|bí|a un si|llón gran|de y mu|lli|do es|tam|pa|do de ro|sas.\n\nAl fi|nal del pa|si|llo ha|bí|a u|na puer|ta de ma|de|ra es|tre|cha. Lu|cí|a gi|ró el po|mo de la|tón frí|o. La puer|ta se a|brió con un chi|rri|do lar|go, y de|trás ha|bí|a u|na ha|bi|ta|ción pe|que|ña con u|na ven|ta|na re|don|da. En un rin|cón ha|bí|a al|go ta|pa|do con u|na sá|ba|na. Lu|cí|a ti|ró de e|lla. E|ra un vie|jo ca|ba|lli|to ba|lan|cín de ma|de|ra, con u|na si|lla ro|ja y u|na lar|ga crin blan|ca.\n\n«Pa|pá», di|jo Lu|cí|a, «cre|o que es|ta es mi ha|bi|ta|ción».",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "stories_primera_manana_5",
+      "version": 1,
+      "theme": "stories",
+      "level": 5,
+      "title": "La primera mañana",
+      "body": "La primera mañana en la casa vieja, Lucía se despertó temprano. Hacía frío y la casa estaba muy silenciosa. Cogió su osito de peluche y fue a buscar a papá. Estaba agachado junto a la gran ventana de la cocina, mirando los árboles desnudos.\n\nLucía miró a su alrededor. El papel pintado se despegaba de las paredes, el suelo estaba gastado y la vieja mesa se tambaleaba cuando la tocaba. «Papá», susurró, «esta casa parece triste». Papá la abrazó. «Las casas se ponen tristes cuando nadie vive en ellas durante mucho tiempo», dijo. «Pero ahora vivimos aquí nosotros. Pintaremos las paredes, arreglaremos la mesa y plantaremos flores junto a la puerta. Ya verás». Justo entonces, el sol salió por encima de los árboles. Su luz atravesó el vaso de agua del alféizar, y en la pared apareció una pequeña mancha de luz dorada. «¡Mira!», dijo Lucía. «La casa nos está guiñando un ojo». Papá se rio. Y por primera vez, la vieja cocina pareció un poco más cálida.",
+      "syllable_body": "La pri|me|ra ma|ña|na en la ca|sa vie|ja, Lu|cí|a se des|per|tó tem|pra|no. Ha|cí|a frí|o y la ca|sa es|ta|ba muy si|len|cio|sa. Co|gió su o|si|to de pe|lu|che y fue a bus|car a pa|pá. Es|ta|ba a|ga|cha|do jun|to a la gran ven|ta|na de la co|ci|na, mi|ran|do los ár|bo|les des|nu|dos.\n\nLu|cí|a mi|ró a su al|re|de|dor. El pa|pel pin|ta|do se des|pe|ga|ba de las pa|re|des, el sue|lo es|ta|ba gas|ta|do y la vie|ja me|sa se tam|ba|le|a|ba cuan|do la to|ca|ba. «Pa|pá», su|su|rró, «es|ta ca|sa pa|re|ce tris|te». Pa|pá la a|bra|zó. «Las ca|sas se po|nen tris|tes cuan|do na|die vi|ve en e|llas du|ran|te mu|cho tiem|po», di|jo. «Pe|ro a|ho|ra vi|vi|mos a|quí no|so|tros. Pin|ta|re|mos las pa|re|des, a|rre|gla|re|mos la me|sa y plan|ta|re|mos flo|res jun|to a la puer|ta. Ya ve|rás». Jus|to en|ton|ces, el sol sa|lió por en|ci|ma de los ár|bo|les. Su luz a|tra|ve|só el va|so de a|gua del al|féi|zar, y en la pa|red a|pa|re|ció u|na pe|que|ña man|cha de luz do|ra|da. «¡Mi|ra!», di|jo Lu|cí|a. «La ca|sa nos es|tá gui|ñan|do un o|jo». Pa|pá se rio. Y por pri|me|ra vez, la vie|ja co|ci|na pa|re|ció un po|co más cá|li|da.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-06",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }
