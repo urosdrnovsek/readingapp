@@ -5,7 +5,8 @@ export const languages = Object.fromEntries(
 ) as Record<Language, string>;
 
 export type Language = keyof typeof languageRegistry;
-export type Theme = 'stories' | 'animal_facts' | 'around_the_world' | 'amazing_science' | 'nature_seasons';
+export const themes = ['stories', 'fairy_tales', 'animal_facts', 'around_the_world', 'amazing_science', 'nature_seasons'] as const;
+export type Theme = typeof themes[number];
 
 type Entry = {
   id: string;
@@ -38,4 +39,3 @@ export async function loadLibrary() {
     }
   }
 }
-export const themes: Theme[] = ['stories', 'animal_facts', 'around_the_world', 'amazing_science', 'nature_seasons'];

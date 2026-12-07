@@ -131,7 +131,7 @@ svg { flex: none; vertical-align: middle; }
 .filter-chevron { width: .44rem; height: .44rem; flex: none; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
 .filter-toggle[aria-expanded="true"] .filter-chevron { transform: translateY(2px) rotate(225deg); }
 .picture-shelf {
-  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .68rem;
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .68rem;
   list-style: none; padding: .35rem; margin: 0 -.35rem .85rem;
 }
 .picture-shelf li { min-width: 0; display: flex; }
@@ -150,6 +150,7 @@ svg { flex: none; vertical-align: middle; }
 .picture-card:active { transform: scale(.975); }
 .picture-card[aria-pressed="true"] { border-color: #593b7c; }
 .picture-card.stories { --picture-paper: #f9dded; }
+.picture-card.fairy_tales { --picture-paper: #e3e5ff; }
 .picture-card.animal_facts { --picture-paper: #dcf2d5; }
 .picture-card.around_the_world { --picture-paper: #d9edfb; }
 .picture-card.amazing_science { --picture-paper: #e9e0ff; }
@@ -442,10 +443,12 @@ dialog h2 { margin-bottom: 1rem; }
   .reader-nav .button { padding-inline: .5rem; gap: .35rem; }
   .reader-nav .button svg { width: 20px; height: 20px; }
   .cards { grid-template-columns: 1fr; }
+  .filters > label:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 720px) {
   .picture-shelf {
     grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: clamp(115px, 31vw, 145px);
     overflow-x: auto; scroll-snap-type: inline proximity;
   }
   .picture-shelf li { scroll-snap-align: start; }
-  .filters > label:last-child { grid-column: 1 / -1; }
 }

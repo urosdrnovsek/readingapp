@@ -32,6 +32,7 @@ export const strings = {
   noResults: ['No passages match these filters.', 'Nobeno besedilo ne ustreza izbranim filtrom.'],
   clearFilters: ['Clear filters', 'Počisti filtre'],
   stories: ['Stories', 'Zgodbe'],
+  fairy_tales: ['Fairy tales', 'Pravljice'],
   animal_facts: ['Animals', 'Živali'],
   around_the_world: ['Around the world', 'Po svetu'],
   amazing_science: ['Science', 'Znanost'],

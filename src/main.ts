@@ -323,8 +323,10 @@ function renderStoryPicks(matching: Passage[], featured?: Passage) {
   shelf.hidden = favouritesOnly || !featured;
   if (!featured || favouritesOnly) return;
   const picks = [featured];
+  const fairyTale = !theme && matching.find(passage => passage.theme === 'fairy_tales' && !isCompleted(passage));
+  const candidates = fairyTale ? [fairyTale, ...matching] : matching;
   const addPicks = (differentTheme: boolean) => {
-    for (const passage of matching) {
+    for (const passage of candidates) {
       if (picks.length === 3) break;
       if (picks.some(pick => pick.title === passage.title || passagePictures[pick.key] === passagePictures[passage.key]
         || (differentTheme && pick.theme === passage.theme))) continue;

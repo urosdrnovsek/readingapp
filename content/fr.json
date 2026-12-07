@@ -2943,6 +2943,516 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_premiere_neige_renard_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "La première neige",
+      "body": "Le petit renard se réveille. Tout est blanc ! C'est la neige. La neige est froide et douce. Sous la neige, quelque chose gratte. Il saute très haut. Pouf ! Le museau en premier ! Maintenant, on ne voit plus que sa queue.",
+      "syllable_body": "Le pe|tit re|nard se ré|veil|le. Tout est blanc ! C'est la nei|ge. La nei|ge est froi|de et dou|ce. Sous la nei|ge, quel|que cho|se grat|te. Il sau|te très haut. Pouf ! Le mu|seau en pre|mier ! Main|te|nant, on ne voit plus que sa queue.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hotel_escargot_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "L'hôtel de l'escargot",
+      "body": "Il pleut. Plic, plic, plic ! La coccinelle est mouillée. La fourmi est mouillée. Le scarabée est trempé. « Vite, entrez ! » dit l'escargot. Dans sa coquille, il fait chaud et sec. Aujourd'hui, l'escargot tient un hôtel.",
+      "syllable_body": "Il pleut. Plic, plic, plic ! La coc|ci|nel|le est mouil|lée. La four|mi est mouil|lée. Le sca|ra|bée est trem|pé. « Vi|te, en|trez ! » dit l'es|car|got. Dans sa co|quil|le, il fait chaud et sec. Au|jourd'hui, l'es|car|got tient un hô|tel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_coccinelle_points_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Où sont les points ?",
+      "body": "La coccinelle vole sous la pluie. Maintenant, elle est posée sur une feuille. Oh non, où sont ses points ? La pluie les a effacés ! Un scarabée apporte un pinceau. Un point, deux points, trois points. Voilà une vraie coccinelle !",
+      "syllable_body": "La coc|ci|nel|le vo|le sous la pluie. Main|te|nant, el|le est po|sée sur u|ne feuil|le. Oh non, où sont ses points ? La pluie les a ef|fa|cés ! Un sca|ra|bée ap|por|te un pin|ceau. Un point, deux points, trois points. Voi|là u|ne vraie coc|ci|nel|le !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_mille_pattes_chaussures_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Des chaussures neuves",
+      "body": "Un mille-pattes entre chez la souris cordonnière. « Des chaussures, s'il vous plaît ! » La souris apporte une paire. Puis une autre. Et encore une… La souris est essoufflée. Mais le mille-pattes n'a que huit pattes chaussées.",
+      "syllable_body": "Un mil|le-pat|tes en|tre chez la sou|ris cor|don|niè|re. « Des chaus|su|res, s'il vous plaît ! » La sou|ris ap|por|te u|ne pai|re. Puis u|ne au|tre. Et en|co|re u|ne… La sou|ris est es|souf|flée. Mais le mil|le-pat|tes n'a que huit pat|tes chaus|sées.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_lionceau_rugit_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Le grand rugissement",
+      "body": "Le lionceau grimpe sur un rocher, comme Papa. Il bombe le torse. Il ouvre grand la gueule. Et il rugit… « Miaou. » Les suricates se regardent. Papa lion sourit. « Très bien, mon fils. Demain, un peu plus fort. »",
+      "syllable_body": "Le lion|ceau grim|pe sur un ro|cher, com|me Pa|pa. Il bom|be le tor|se. Il ou|vre grand la gueu|le. Et il ru|git… « Miaou. » Les su|ri|ca|tes se re|gar|dent. Pa|pa lion sou|rit. « Très bien, mon fils. De|main, un peu plus fort. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fraise_geante_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "La fraise géante",
+      "body": "Chez les lutins, une fraise est grosse comme une citrouille ! Quatre lutins la mettent dans une brouette. L'un tire. Deux poussent. Le plus petit est assis dessus. « À gauche ! À droite ! » Ce soir, tarte aux fraises pour tous !",
+      "syllable_body": "Chez les lu|tins, u|ne frai|se est gros|se com|me u|ne ci|trouil|le ! Qua|tre lu|tins la met|tent dans u|ne brouet|te. L'un ti|re. Deux pous|sent. Le plus pe|tit est as|sis des|sus. « À gau|che ! À droi|te ! » Ce soir, tar|te aux frai|ses pour tous !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_grenouille_lune_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "La lune dans l'étang",
+      "body": "Sur un nénuphar, une petite grenouille regarde l'étang. La lune flotte dans l'eau. « La lune est tombée dans l'étang ! » coasse-t-elle. Avec un long roseau, elle essaie de la repêcher. L'eau bouge, et la lune se casse en cent morceaux. Puis l'eau redevient calme, et la lune est de nouveau entière. La grenouille lève les yeux. Encore une lune ! « Ce soir, on en a deux », rit-elle.",
+      "syllable_body": "Sur un né|nu|phar, u|ne pe|ti|te gre|nouil|le re|gar|de l'é|tang. La lu|ne flot|te dans l'eau. « La lu|ne est tom|bée dans l'é|tang ! » co|as|se-t-el|le. A|vec un long ro|seau, el|le es|saie de la re|pê|cher. L'eau bou|ge, et la lu|ne se cas|se en cent mor|ceaux. Puis l'eau re|de|vient cal|me, et la lu|ne est de nou|veau en|tiè|re. La gre|nouil|le lè|ve les yeux. En|co|re u|ne lu|ne ! « Ce soir, on en a deux », rit-el|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_dragon_eternue_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Le dragon éternue",
+      "body": "Le petit dragon est enrhumé. Il a le nez tout rouge. Le docteur lutin arrive. « Dis aaah ! » Le dragon ouvre la gueule… « Ah… ah… ATCHOUM ! » Sur son tabouret, le lutin vacille. Mais pas de feu : des bulles de savon ! Elles remplissent toute la grotte. Une bulle se pose sur le nez du lutin. Pop ! « Ton feu reviendra quand tu seras guéri, dit-il. Pour l'instant, une tisane. »",
+      "syllable_body": "Le pe|tit dra|gon est en|rhu|mé. Il a le nez tout rou|ge. Le doc|teur lu|tin ar|ri|ve. « Dis aaah ! » Le dra|gon ou|vre la gueu|le… « Ah… ah… AT|CHOUM ! » Sur son ta|bou|ret, le lu|tin va|cil|le. Mais pas de feu : des bul|les de sa|von ! El|les rem|plis|sent tou|te la grot|te. U|ne bul|le se po|se sur le nez du lu|tin. Pop ! « Ton feu re|vien|dra quand tu se|ras gué|ri, dit-il. Pour l'ins|tant, u|ne ti|sa|ne. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cameleon_couverture_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Où est le caméléon ?",
+      "body": "Le caméléon sait changer de couleur. Sur une feuille, il est vert. Sur une pierre, il est gris. Sur le sable, il est jaune. Un soir, il grimpe sur une couverture en patchwork et s'endort. Le matin, le gecko le cherche dans toute la chambre. « Caméléon, où es-tu ? » Puis le gecko remarque sur la couverture un petit carré qui sourit. Le caméléon est devenu tout à carreaux !",
+      "syllable_body": "Le ca|mé|lé|on sait chan|ger de cou|leur. Sur u|ne feuil|le, il est vert. Sur u|ne pier|re, il est gris. Sur le sa|ble, il est jau|ne. Un soir, il grim|pe sur u|ne cou|ver|tu|re en patch|work et s'en|dort. Le ma|tin, le gec|ko le cher|che dans tou|te la cham|bre. « Ca|mé|lé|on, où es-tu ? » Puis le gec|ko re|mar|que sur la cou|ver|tu|re un pe|tit car|ré qui sou|rit. Le ca|mé|lé|on est de|ve|nu tout à car|reaux !",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pingouin_ete_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Pip cherche l'été",
+      "body": "Le pingouin Pip ne connaît que la glace et la neige. « C'est comment, l'été ? » demande-t-il. Personne ne sait. Alors il monte sur un petit bloc de glace et part à la dérive. Le soleil chauffe de plus en plus, et la glace fond. Enfin, il arrive sur une plage de sable. Le sable est chaud comme un œuf sous Maman. « Ah ! dit Pip. Alors c'est ça, l'été. »",
+      "syllable_body": "Le pin|gouin Pip ne con|naît que la gla|ce et la nei|ge. « C'est com|ment, l'é|té ? » de|man|de-t-il. Per|son|ne ne sait. A|lors il mon|te sur un pe|tit bloc de gla|ce et part à la dé|ri|ve. Le so|leil chauf|fe de plus en plus, et la gla|ce fond. En|fin, il ar|ri|ve sur u|ne pla|ge de sa|ble. Le sa|ble est chaud com|me un œuf sous Ma|man. « Ah ! dit Pip. A|lors c'est ça, l'é|té. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_coucou_endormi_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Le coucou endormi",
+      "body": "Dans la cuisine des lutins, il y a une horloge à coucou. Toutes les heures, la petite porte s'ouvre et l'oiseau chante : « Coucou ! » Mais une nuit, l'horloge reste muette. Papa lutin allume une bougie. Maman et le petit lutin le suivent. Tout le monde lève les yeux. Rien. Puis la petite porte s'ouvre lentement. Le coucou sort la tête, en bonnet de nuit. Il bâille et marmonne : « Cou… zzz. »",
+      "syllable_body": "Dans la cui|si|ne des lu|tins, il y a u|ne hor|lo|ge à cou|cou. Tou|tes les heu|res, la pe|ti|te por|te s'ou|vre et l'oi|seau chan|te : « Cou|cou ! » Mais u|ne nuit, l'hor|lo|ge res|te muet|te. Pa|pa lu|tin al|lu|me u|ne bou|gie. Ma|man et le pe|tit lu|tin le sui|vent. Tout le mon|de lè|ve les yeux. Rien. Puis la pe|ti|te por|te s'ou|vre len|te|ment. Le cou|cou sort la tê|te, en bon|net de nuit. Il bâil|le et mar|mon|ne : « Cou… zzz. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_petit_vent_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Le petit vent",
+      "body": "Le petit vent est très coquin. Il fait s'envoler le bonnet d'un lutin. Il éparpille le linge de Madame Lapin dans tout le pré. « Va jouer ailleurs ! » grognent-ils tous. Tout triste, le petit vent s'arrête au-dessus du pré. Alors il voit les pissenlits tout ronds. Il souffle, fiouuu, et cent petits parachutes s'envolent au-dessus du champ. « Merci ! chuchote le pissenlit. Maintenant, nous pousserons aussi là-bas. »",
+      "syllable_body": "Le pe|tit vent est très co|quin. Il fait s'en|vo|ler le bon|net d'un lu|tin. Il é|par|pil|le le lin|ge de Ma|da|me La|pin dans tout le pré. « Va jouer ail|leurs ! » gro|gnent-ils tous. Tout tris|te, le pe|tit vent s'ar|rê|te au-des|sus du pré. A|lors il voit les pis|sen|lits tout ronds. Il souf|fle, fiouuu, et cent pe|tits pa|ra|chu|tes s'en|vo|lent au-des|sus du champ. « Mer|ci ! chu|cho|te le pis|sen|lit. Main|te|nant, nous pous|se|rons aus|si là-bas. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sorciere_balai_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Le balai à étoiles",
+      "body": "La sorcière Zélie avait un vieux balai qui n'aimait plus voler. Il voulait seulement balayer. Une nuit, Zélie et son chat noir sont montés dessus. « Tout droit, balai ! » a ordonné Zélie. Mais le balai a fait un grand looping, et Zélie s'est retrouvée la tête en bas. Le chat a rattrapé son chapeau de justesse, avec les dents. Puis le balai a vu un nuage plein de poussière d'étoiles. Frrt, frrt ! Il l'a balayé, et les étoiles ont brillé comme neuves. Zélie a éclaté de rire : « Tu n'es pas un balai volant. Tu es un balai à étoiles ! » Depuis, les étoiles brillent si fort.",
+      "syllable_body": "La sor|ciè|re Zé|lie a|vait un vieux ba|lai qui n'ai|mait plus vo|ler. Il vou|lait seu|le|ment ba|la|yer. U|ne nuit, Zé|lie et son chat noir sont mon|tés des|sus. « Tout droit, ba|lai ! » a or|don|né Zé|lie. Mais le ba|lai a fait un grand loo|ping, et Zé|lie s'est re|trou|vée la tê|te en bas. Le chat a rat|tra|pé son cha|peau de jus|tes|se, a|vec les dents. Puis le ba|lai a vu un nu|a|ge plein de pous|siè|re d'é|toi|les. Frrt, frrt ! Il l'a ba|la|yé, et les é|toi|les ont bril|lé com|me neu|ves. Zé|lie a é|cla|té de ri|re : « Tu n'es pas un ba|lai vo|lant. Tu es un ba|lai à é|toi|les ! » De|puis, les é|toi|les bril|lent si fort.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_etourneau_bouilloire_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "L'étourneau et la bouilloire",
+      "body": "Le jeune étourneau n'avait pas encore de chanson à lui. Alors, il imitait tous les bruits qu'il entendait. Quand le pic frappait un arbre, l'étourneau faisait toc, toc, toc. Quand la grenouille coassait, il coassait aussi. Mais il préférait la clôture du vieux lutin Barnabé. Là, il entendait le plus beau des bruits : la bouilloire qui siffle. « Fiiiii ! » a sifflé l'étourneau. Le lutin est sorti en courant, sa bouilloire à la main. Elle était froide. « Fiiiii ! » Le lutin est ressorti en courant. La troisième fois, il s'est assis sur le banc en souriant. « Vas-y, chante encore, a-t-il dit. Tu siffles mieux que ma bouilloire. »",
+      "syllable_body": "Le jeu|ne é|tour|neau n'a|vait pas en|co|re de chan|son à lui. A|lors, il i|mi|tait tous les bruits qu'il en|ten|dait. Quand le pic frap|pait un ar|bre, l'é|tour|neau fai|sait toc, toc, toc. Quand la gre|nouil|le co|as|sait, il co|as|sait aus|si. Mais il pré|fé|rait la clô|tu|re du vieux lu|tin Bar|na|bé. Là, il en|ten|dait le plus beau des bruits : la bouil|loi|re qui sif|fle. « Fiiiii ! » a sif|flé l'é|tour|neau. Le lu|tin est sor|ti en cou|rant, sa bouil|loi|re à la main. El|le é|tait froi|de. « Fiiiii ! » Le lu|tin est res|sor|ti en cou|rant. La troi|siè|me fois, il s'est as|sis sur le banc en sou|riant. « Vas-y, chan|te en|co|re, a-t-il dit. Tu sif|fles mieux que ma bouil|loi|re. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_girafe_vertige_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "La girafe qui avait le vertige",
+      "body": "La petite girafe Lina n'avait qu'une semaine, mais elle était déjà très, très grande. Et c'était bien le problème : Lina avait le vertige. Quand elle regardait en bas, ses longues pattes tremblaient comme des roseaux. Alors, elle gardait les yeux fermés toute la journée. Maman girafe a penché son long cou jusqu'à toucher son nez. « Ne regarde pas en bas, a-t-elle chuchoté. Regarde devant toi. » Lentement, Lina a ouvert un œil. Puis l'autre. Devant elle s'étendait toute la savane : la rivière, les éléphants et l'herbe dorée jusqu'au bout du monde. Le petit oiseau sur sa tête s'est mis à chanter. « Oh ! a dit Lina. D'ici, on voit tout ! »",
+      "syllable_body": "La pe|ti|te gi|ra|fe Li|na n'a|vait qu'u|ne se|mai|ne, mais el|le é|tait dé|jà très, très gran|de. Et c'é|tait bien le pro|blè|me : Li|na a|vait le ver|ti|ge. Quand el|le re|gar|dait en bas, ses lon|gues pat|tes trem|blaient com|me des ro|seaux. A|lors, el|le gar|dait les yeux fer|més tou|te la jour|née. Ma|man gi|ra|fe a pen|ché son long cou jus|qu'à tou|cher son nez. « Ne re|gar|de pas en bas, a-t-el|le chu|cho|té. Re|gar|de de|vant toi. » Len|te|ment, Li|na a ou|vert un œil. Puis l'au|tre. De|vant el|le s'é|ten|dait tou|te la sa|va|ne : la ri|viè|re, les é|lé|phants et l'her|be do|rée jus|qu'au bout du mon|de. Le pe|tit oi|seau sur sa tê|te s'est mis à chan|ter. « Oh ! a dit Li|na. D'i|ci, on voit tout ! »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_crocodile_dentiste_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Le crocodile chez le dentiste",
+      "body": "Le crocodile avait si mal aux dents qu'il s'était noué une écharpe autour de la mâchoire. Mais dès qu'il ouvrait la gueule, tout le monde s'enfuyait. L'hippopotame a plongé, le phacochère s'est caché derrière un buisson. Seul un tout petit oiseau, Kiki, est resté. Il a pris une brosse à dents, a sauté dans la gueule et a frotté. Entre deux dents, il a trouvé… une brindille. « Aaah, a soupiré le crocodile. Ça va mieux ! » Puis il a refermé la gueule tout doucement, pour ne pas croquer son dentiste. Maintenant, chaque matin, on fait la queue chez Kiki. Même l'hippopotame et le phacochère.",
+      "syllable_body": "Le cro|co|di|le a|vait si mal aux dents qu'il s'é|tait nou|é u|ne é|char|pe au|tour de la mâ|choi|re. Mais dès qu'il ou|vrait la gueu|le, tout le mon|de s'en|fu|yait. L'hip|po|po|ta|me a plon|gé, le pha|co|chè|re s'est ca|ché der|riè|re un buis|son. Seul un tout pe|tit oi|seau, Ki|ki, est res|té. Il a pris u|ne bros|se à dents, a sau|té dans la gueu|le et a frot|té. En|tre deux dents, il a trou|vé… u|ne brin|dil|le. « Aaah, a sou|pi|ré le cro|co|di|le. Ça va mieux ! » Puis il a re|fer|mé la gueu|le tout dou|ce|ment, pour ne pas cro|quer son den|tis|te. Main|te|nant, cha|que ma|tin, on fait la queue chez Ki|ki. Mê|me l'hip|po|po|ta|me et le pha|co|chè|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ours_coiffeur_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "L'ours chez le coiffeur",
+      "body": "Au printemps, l'ours s'est réveillé tout ébouriffé. Ses poils partaient dans tous les sens, comme du foin dans le vent. Alors, trois oiseaux sont arrivés : une mésange, un moineau et un rouge-gorge. « Un coup de peigne ? » a gazouillé la mésange. L'ours s'est assis sur une souche comme chez le coiffeur et a fermé les yeux. La mésange l'a peigné, et le moineau et le rouge-gorge ont ramassé les touffes de poils. Mais ils ne les ont pas jetées. Ils les ont portées dans leurs nids. Le soir, l'ours était tout lisse. Et dans les nids, de petits œufs reposaient sur des poils d'ours, doux et chauds.",
+      "syllable_body": "Au prin|temps, l'ours s'est ré|veil|lé tout é|bou|rif|fé. Ses poils par|taient dans tous les sens, com|me du foin dans le vent. A|lors, trois oi|seaux sont ar|ri|vés : u|ne mé|san|ge, un moi|neau et un rou|ge-gor|ge. « Un coup de pei|gne ? » a ga|zouil|lé la mé|san|ge. L'ours s'est as|sis sur u|ne sou|che com|me chez le coif|feur et a fer|mé les yeux. La mé|san|ge l'a pei|gné, et le moi|neau et le rou|ge-gor|ge ont ra|mas|sé les touf|fes de poils. Mais ils ne les ont pas je|tées. Ils les ont por|tées dans leurs nids. Le soir, l'ours é|tait tout lis|se. Et dans les nids, de pe|tits œufs re|po|saient sur des poils d'ours, doux et chauds.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_poste_fee_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "La poste des fées",
+      "body": "Chaque matin, la fée Lila distribuait le courrier sur le dos d'une libellule. Les lettres étaient des feuilles fermées par des baies rouges. Elle apportait au hérisson une lettre de sa tante, à l'écureuil une carte postale de la mer. Seule la souris du vieux hêtre ne recevait jamais rien. Chaque matin, elle attendait sur le pas de sa porte. Mais un matin, Lila s'est posée devant sa porte. « Du courrier pour toi ! » La souris en est tombée assise. Dans la lettre, il y avait une violette séchée et une invitation pour le thé. Rien ne disait qui l'avait envoyée. Mais la violette sentait exactement comme les ailes de Lila.",
+      "syllable_body": "Cha|que ma|tin, la fée Li|la dis|tri|buait le cour|rier sur le dos d'u|ne li|bel|lu|le. Les let|tres é|taient des feuil|les fer|mées par des baies rou|ges. El|le ap|por|tait au hé|ris|son u|ne let|tre de sa tan|te, à l'é|cu|reuil u|ne car|te pos|ta|le de la mer. Seu|le la sou|ris du vieux hê|tre ne re|ce|vait ja|mais rien. Cha|que ma|tin, el|le at|ten|dait sur le pas de sa por|te. Mais un ma|tin, Li|la s'est po|sée de|vant sa por|te. « Du cour|rier pour toi ! » La sou|ris en est tom|bée as|si|se. Dans la let|tre, il y a|vait u|ne vio|let|te sé|chée et u|ne in|vi|ta|tion pour le thé. Rien ne di|sait qui l'a|vait en|vo|yée. Mais la vio|let|te sen|tait e|xac|te|ment com|me les ai|les de Li|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_lutin_givre_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Le lutin du givre",
+      "body": "Les nuits les plus froides, quand la neige crisse sous les pas, le lutin du givre arrive. Il est grand comme une pomme de pin, il a de petits glaçons dans la barbe et un pinceau en glace. Sur les fenêtres, il peint des fleurs de givre : des fougères, des plumes et des étoiles. Personne ne l'a jamais vu. Personne, sauf Pacha le chat. Chaque nuit, Pacha s'assoit sur le rebord chaud de la fenêtre et regarde à travers la vitre. Il regarde si fort qu'il colle son nez contre le verre. Et son nez chaud fait fondre un petit trou rond au milieu du dessin du lutin. Le lutin pourrait se fâcher. Mais non. Il trempe son pinceau dans la neige et peint autour du trou ses plus belles fleurs. Le matin, les gens trouvent toute une forêt de givre sur la fenêtre. Et au milieu, une petite fenêtre toute claire, juste à la taille d'un nez de chat.",
+      "syllable_body": "Les nuits les plus froi|des, quand la nei|ge cris|se sous les pas, le lu|tin du gi|vre ar|ri|ve. Il est grand com|me u|ne pom|me de pin, il a de pe|tits gla|çons dans la bar|be et un pin|ceau en gla|ce. Sur les fe|nê|tres, il peint des fleurs de gi|vre : des fou|gè|res, des plu|mes et des é|toi|les. Per|son|ne ne l'a ja|mais vu. Per|son|ne, sauf Pa|cha le chat. Cha|que nuit, Pa|cha s'as|soit sur le re|bord chaud de la fe|nê|tre et re|gar|de à tra|vers la vi|tre. Il re|gar|de si fort qu'il col|le son nez con|tre le ver|re. Et son nez chaud fait fon|dre un pe|tit trou rond au mi|lieu du des|sin du lu|tin. Le lu|tin pour|rait se fâ|cher. Mais non. Il trem|pe son pin|ceau dans la nei|ge et peint au|tour du trou ses plus bel|les fleurs. Le ma|tin, les gens trou|vent tou|te u|ne fo|rêt de gi|vre sur la fe|nê|tre. Et au mi|lieu, u|ne pe|ti|te fe|nê|tre tou|te clai|re, jus|te à la tail|le d'un nez de chat.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ourson_eveille_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "L'ourson qui ne pouvait pas dormir",
+      "body": "C'était le premier après-midi de neige, et tous les ours allaient dormir jusqu'au printemps. Maman ourse a bâillé, s'est roulée en boule dans la tanière, et elle ronflait déjà. Mais l'ourson avait les yeux grands ouverts. « Comment dormir quand il neige dehors ? » Il s'est assis à l'entrée de la tanière et a tendu la patte. Un flocon s'y est posé, petit comme une étoile. Puis un autre. « Un, deux, trois… » comptait l'ourson. « Quarante… cent… » Mais les flocons ne s'arrêtaient pas. À mille, il avait froid aux oreilles. Il est retourné auprès de sa maman et s'est blotti dans sa fourrure chaude. Son cœur battait lentement, boum… boum…, comme un tambour qu'on joue en rêve. « Mille un », a murmuré l'ourson. « Mille deux… » Il n'est jamais arrivé à mille trois.",
+      "syllable_body": "C'é|tait le pre|mier a|près-mi|di de nei|ge, et tous les ours al|laient dor|mir jus|qu'au prin|temps. Ma|man our|se a bâil|lé, s'est rou|lée en bou|le dans la ta|niè|re, et el|le ron|flait dé|jà. Mais l'our|son a|vait les yeux grands ou|verts. « Com|ment dor|mir quand il nei|ge de|hors ? » Il s'est as|sis à l'en|trée de la ta|niè|re et a ten|du la pat|te. Un flo|con s'y est po|sé, pe|tit com|me u|ne é|toi|le. Puis un au|tre. « Un, deux, trois… » comp|tait l'our|son. « Qua|ran|te… cent… » Mais les flo|cons ne s'ar|rê|taient pas. À mil|le, il a|vait froid aux o|reil|les. Il est re|tour|né au|près de sa ma|man et s'est blot|ti dans sa four|ru|re chau|de. Son cœur bat|tait len|te|ment, boum… boum…, com|me un tam|bour qu'on joue en rê|ve. « Mil|le un », a mur|mu|ré l'our|son. « Mil|le deux… » Il n'est ja|mais ar|ri|vé à mil|le trois.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_dragon_boulanger_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Le dragon boulanger",
+      "body": "Le dragon avait un grand rêve : il voulait être boulanger. Mais la première fois qu'il a soufflé dans le four à pain, la miche est devenue noire comme du charbon. La deuxième fois, la pelle à pain a brûlé. « Un dragon ne peut pas être boulanger ! » riait tout le village. Alors, tout l'hiver, le dragon s'est entraîné. Il a soufflé sur des bougies si doucement qu'elles tremblaient à peine. Il a soufflé sur des flocons dans sa patte sans qu'ils fondent. Il soufflait aussi doucement qu'on souffle sur une soupe chaude. Au printemps, il a rallumé le four. Fff… tout doucement. Et du four sont sortis des pains dorés, à la croûte qui craquait sous les doigts. Maintenant, chaque matin, le lièvre, le blaireau et le hérisson attendent devant sa boulangerie avec leurs paniers. Et l'hiver, tout le monde vient se réchauffer les mains à sa porte.",
+      "syllable_body": "Le dra|gon a|vait un grand rê|ve : il vou|lait ê|tre bou|lan|ger. Mais la pre|miè|re fois qu'il a souf|flé dans le four à pain, la mi|che est de|ve|nue noi|re com|me du char|bon. La deu|xiè|me fois, la pel|le à pain a brû|lé. « Un dra|gon ne peut pas ê|tre bou|lan|ger ! » riait tout le vil|la|ge. A|lors, tout l'hi|ver, le dra|gon s'est en|traî|né. Il a souf|flé sur des bou|gies si dou|ce|ment qu'el|les trem|blaient à pei|ne. Il a souf|flé sur des flo|cons dans sa pat|te sans qu'ils fon|dent. Il souf|flait aus|si dou|ce|ment qu'on souf|fle sur u|ne sou|pe chau|de. Au prin|temps, il a ral|lu|mé le four. Fff… tout dou|ce|ment. Et du four sont sor|tis des pains do|rés, à la croû|te qui cra|quait sous les doigts. Main|te|nant, cha|que ma|tin, le liè|vre, le blai|reau et le hé|ris|son at|ten|dent de|vant sa bou|lan|ge|rie a|vec leurs pa|niers. Et l'hi|ver, tout le mon|de vient se ré|chauf|fer les mains à sa por|te.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_blaireau_ordonne_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Le blaireau bien rangé",
+      "body": "Le blaireau était l'animal le plus ordonné de toute la forêt. Devant son terrier, ses bottes étaient bien alignées, et dedans, il n'y avait pas une miette. Chaque jour de soleil, il sortait son lit d'herbe sèche et de feuilles et le suspendait à une corde entre deux arbres pour l'aérer. Les vrais blaireaux le font vraiment ! « Toi et ta literie ! » riaient les autres animaux. Mais ce printemps-là, il a plu pendant une semaine entière. Tout était mouillé dans la forêt. Le renard dormait sur des feuilles trempées, le lièvre éternuait, l'écureuil grelottait dans son nid humide. Seul le terrier du blaireau était sec, et son lit sentait le soleil. Le blaireau a ouvert sa porte. « Entrez, a-t-il dit. Mais laissez vos bottes dehors. » Cette nuit-là, on était serrés comme dans une boîte d'allumettes. Mais tout le monde a dormi au sec.",
+      "syllable_body": "Le blai|reau é|tait l'a|ni|mal le plus or|don|né de tou|te la fo|rêt. De|vant son ter|rier, ses bot|tes é|taient bien a|li|gnées, et de|dans, il n'y a|vait pas u|ne miet|te. Cha|que jour de so|leil, il sor|tait son lit d'her|be sè|che et de feuil|les et le sus|pen|dait à u|ne cor|de en|tre deux ar|bres pour l'a|é|rer. Les vrais blai|reaux le font vrai|ment ! « Toi et ta li|te|rie ! » ri|aient les au|tres a|ni|maux. Mais ce prin|temps-là, il a plu pen|dant u|ne se|mai|ne en|tiè|re. Tout é|tait mouil|lé dans la fo|rêt. Le re|nard dor|mait sur des feuil|les trem|pées, le liè|vre é|ter|nuait, l'é|cu|reuil gre|lot|tait dans son nid hu|mi|de. Seul le ter|rier du blai|reau é|tait sec, et son lit sen|tait le so|leil. Le blai|reau a ou|vert sa por|te. « En|trez, a-t-il dit. Mais lais|sez vos bot|tes de|hors. » Cet|te nuit-là, on é|tait ser|rés com|me dans u|ne boî|te d'al|lu|met|tes. Mais tout le mon|de a dor|mi au sec.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_mouton_tondu_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Une écharpe pour la brebis",
+      "body": "La brebis Neige était aussi duveteuse qu'un nuage. Puis le printemps est arrivé, et avec lui la tonte. Après, Neige était toute rose, toute nue et toute maigre, comme une poire épluchée. Le vent soufflait, et ses genoux s'entrechoquaient. « Ne me regardez pas », a-t-elle murmuré en se cachant derrière la clôture. La chèvre a regardé un moment le tas de laine près de la clôture. Puis elle est allée chercher la poule. La poule savait tricoter. La vache enroulait la laine autour de ses cornes pour qu'elle ne s'emmêle pas, la poule tricotait, et la chèvre comptait les rangs en se trompant à chaque fois. Le soir, l'écharpe était finie. Elle était un peu de travers, et un bout était plus long que l'autre. Mais quand ils l'ont enroulée autour du cou de Neige, elle a eu chaud tout de suite. Pas étonnant. L'écharpe était faite de la meilleure laine du monde. La sienne.",
+      "syllable_body": "La bre|bis Nei|ge é|tait aus|si du|ve|teu|se qu'un nu|a|ge. Puis le prin|temps est ar|ri|vé, et a|vec lui la ton|te. A|près, Nei|ge é|tait tou|te ro|se, tou|te nue et tou|te mai|gre, com|me u|ne poi|re é|plu|chée. Le vent souf|flait, et ses ge|noux s'en|tre|cho|quaient. « Ne me re|gar|dez pas », a-t-el|le mur|mu|ré en se ca|chant der|riè|re la clô|tu|re. La chè|vre a re|gar|dé un mo|ment le tas de lai|ne près de la clô|tu|re. Puis el|le est al|lée cher|cher la pou|le. La pou|le sa|vait tri|co|ter. La va|che en|rou|lait la lai|ne au|tour de ses cor|nes pour qu'el|le ne s'em|mê|le pas, la pou|le tri|co|tait, et la chè|vre comp|tait les rangs en se trom|pant à cha|que fois. Le soir, l'é|char|pe é|tait fi|nie. El|le é|tait un peu de tra|vers, et un bout é|tait plus long que l'au|tre. Mais quand ils l'ont en|rou|lée au|tour du cou de Nei|ge, el|le a eu chaud tout de sui|te. Pas é|ton|nant. L'é|char|pe é|tait fai|te de la meil|leu|re lai|ne du mon|de. La sien|ne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_papa_hippocampe_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Papa hippocampe",
+      "body": "Parmi les herbes qui ondulaient vivait un hippocampe au ventre tout rond. « Qu'est-ce que tu as mangé ? » s'étonnait un poisson. « Rien, souriait l'hippocampe. Je porte des bébés dans ma poche. » C'est vrai. Chez les hippocampes, la maman dépose ses œufs dans la poche du papa, et il les porte jusqu'à ce que les petits éclosent. Le crabe riait aux éclats. « Un papa avec des bébés dans le ventre ! N'importe quoi ! » Mais un matin, l'hippocampe a agité sa nageoire, s'est courbé et… pouf ! De la poche est sorti un nuage de minuscules hippocampes, petits comme des cils. Ils dansaient dans l'eau comme des confettis. Chacun s'est tout de suite accroché à une herbe avec sa queue. Le crabe en a ouvert les pinces. Le poisson a oublié de fermer la bouche. Papa hippocampe a compté ses petits toute la matinée. Arrivé à deux cent trente-sept, il a abandonné et s'est contenté de sourire.",
+      "syllable_body": "Par|mi les her|bes qui on|du|laient vi|vait un hip|po|cam|pe au ven|tre tout rond. « Qu'est-ce que tu as man|gé ? » s'é|ton|nait un pois|son. « Rien, sou|riait l'hip|po|cam|pe. Je por|te des bé|bés dans ma po|che. » C'est vrai. Chez les hip|po|cam|pes, la ma|man dé|po|se ses œufs dans la po|che du pa|pa, et il les por|te jus|qu'à ce que les pe|tits é|clo|sent. Le cra|be riait aux é|clats. « Un pa|pa a|vec des bé|bés dans le ven|tre ! N'im|por|te quoi ! » Mais un ma|tin, l'hip|po|cam|pe a a|gi|té sa na|geoi|re, s'est cour|bé et… pouf ! De la po|che est sor|ti un nu|a|ge de mi|nus|cu|les hip|po|cam|pes, pe|tits com|me des cils. Ils dan|saient dans l'eau com|me des con|fet|tis. Cha|cun s'est tout de sui|te ac|cro|ché à u|ne her|be a|vec sa queue. Le cra|be en a ou|vert les pin|ces. Le pois|son a ou|blié de fer|mer la bou|che. Pa|pa hip|po|cam|pe a comp|té ses pe|tits tou|te la ma|ti|née. Ar|ri|vé à deux cent tren|te-sept, il a a|ban|don|né et s'est con|ten|té de sou|ri|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_etoile_tombee_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "La petite étoile tombée du ciel",
+      "body": "Par une nuit claire, une petite étoile s'est décrochée du ciel. Elle est tombée, tombée, et s'est posée doucement dans la mousse d'une clairière. Les animaux de la nuit l'ont trouvée les premiers : le blaireau avec sa lanterne, le lièvre, l'écureuil et le hérisson. « Je dois remonter, a chuchoté l'étoile. Sans moi, il y a un trou dans le ciel. » C'était vrai : tout là-haut, il y avait une petite tache sombre. Alors, ils ont appelé l'ours. Le renard est monté sur l'ours, l'écureuil sur le renard, et tous se balançaient comme une tour de cubes. Ce n'était pas assez haut. La lumière de l'étoile faiblissait. « Elle est triste, a dit le hérisson. Et si on la faisait rire ? » Le lièvre a remué les oreilles. Le blaireau a dansé avec sa lanterne. L'ours s'est roulé sur le dos en pédalant dans l'air. L'étoile a gloussé. À chaque rire, elle devenait plus brillante et plus légère, jusqu'à s'envoler comme une bulle de savon. Cette nuit-là, le trou dans le ciel a disparu. Et chaque nuit, une étoile cligne de l'œil au-dessus de la clairière.",
+      "syllable_body": "Par u|ne nuit clai|re, u|ne pe|ti|te é|toi|le s'est dé|cro|chée du ciel. El|le est tom|bée, tom|bée, et s'est po|sée dou|ce|ment dans la mous|se d'u|ne clai|riè|re. Les a|ni|maux de la nuit l'ont trou|vée les pre|miers : le blai|reau a|vec sa lan|ter|ne, le liè|vre, l'é|cu|reuil et le hé|ris|son. « Je dois re|mon|ter, a chu|cho|té l'é|toi|le. Sans moi, il y a un trou dans le ciel. » C'é|tait vrai : tout là-haut, il y a|vait u|ne pe|ti|te ta|che som|bre. A|lors, ils ont ap|pe|lé l'ours. Le re|nard est mon|té sur l'ours, l'é|cu|reuil sur le re|nard, et tous se ba|lan|çaient com|me u|ne tour de cu|bes. Ce n'é|tait pas as|sez haut. La lu|miè|re de l'é|toi|le fai|blis|sait. « El|le est tris|te, a dit le hé|ris|son. Et si on la fai|sait ri|re ? » Le liè|vre a re|mué les o|reil|les. Le blai|reau a dan|sé a|vec sa lan|ter|ne. L'ours s'est rou|lé sur le dos en pé|da|lant dans l'air. L'é|toi|le a glous|sé. À cha|que ri|re, el|le de|ve|nait plus bril|lan|te et plus lé|gè|re, jus|qu'à s'en|vo|ler com|me u|ne bul|le de sa|von. Cet|te nuit-là, le trou dans le ciel a dis|pa|ru. Et cha|que nuit, u|ne é|toi|le cli|gne de l'œil au-des|sus de la clai|riè|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_toile_rosee_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Un collier de rosée",
+      "body": "Dans une maisonnette sous un gros champignon vivait Rosette, une petite lutine qui balayait mieux que personne. Chaque matin, elle balayait le seuil, les marches et l'allée jusqu'au portail. Et chaque matin, une toile d'araignée pendait au portail. « Beurk ! Les toiles d'araignée, c'est pour les vieilles maisons sales », disait Rosette en la balayant. La petite araignée se cachait sous une feuille. La nuit, elle tissait une nouvelle toile. Toile, balai, toile, balai, toute la semaine. Puis est arrivé un matin de brouillard. Rosette a pris son balai et s'est approchée du portail. Et elle s'est arrêtée. Sur chaque fil de la toile brillaient de minuscules gouttes de rosée, comme des perles sur un collier. Quand le soleil a percé le brouillard, toute la toile s'est mise à briller. Rosette l'a regardée longtemps. Puis elle a posé son balai contre la clôture. « Non, a-t-elle dit. Même une reine n'a pas un si beau collier. » Aujourd'hui encore, Rosette balaie chaque matin le seuil, les marches et l'allée. Mais devant le portail, elle balaie tout doucement autour.",
+      "syllable_body": "Dans u|ne mai|son|net|te sous un gros cham|pi|gnon vi|vait Ro|set|te, u|ne pe|ti|te lu|ti|ne qui ba|la|yait mieux que per|son|ne. Cha|que ma|tin, el|le ba|la|yait le seuil, les mar|ches et l'al|lée jus|qu'au por|tail. Et cha|que ma|tin, u|ne toi|le d'a|rai|gnée pen|dait au por|tail. « Beurk ! Les toi|les d'a|rai|gnée, c'est pour les vieil|les mai|sons sa|les », di|sait Ro|set|te en la ba|la|yant. La pe|ti|te a|rai|gnée se ca|chait sous u|ne feuil|le. La nuit, el|le tis|sait u|ne nou|vel|le toi|le. Toi|le, ba|lai, toi|le, ba|lai, tou|te la se|mai|ne. Puis est ar|ri|vé un ma|tin de brouil|lard. Ro|set|te a pris son ba|lai et s'est ap|pro|chée du por|tail. Et el|le s'est ar|rê|tée. Sur cha|que fil de la toi|le bril|laient de mi|nus|cu|les gout|tes de ro|sée, com|me des per|les sur un col|lier. Quand le so|leil a per|cé le brouil|lard, tou|te la toi|le s'est mi|se à bril|ler. Ro|set|te l'a re|gar|dée long|temps. Puis el|le a po|sé son ba|lai con|tre la clô|tu|re. « Non, a-t-el|le dit. Mê|me u|ne rei|ne n'a pas un si beau col|lier. » Au|jourd'hui en|co|re, Ro|set|te ba|laie cha|que ma|tin le seuil, les mar|ches et l'al|lée. Mais de|vant le por|tail, el|le ba|laie tout dou|ce|ment au|tour.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_geant_jardinier_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Le géant jardinier",
+      "body": "Derrière les sept collines vivait un géant qui aimait les arbres plus que tout. Il les plantait comme nous plantons des salades : avec deux doigts, il creusait un trou, y mettait un tilleul entier et l'arrosait avec un arrosoir grand comme une maison. Mais le géant avait aussi de grands pieds. Partout où il marchait, il laissait un trou. « Il a encore piétiné notre pré ! » grondaient les villageois. Il marchait sur la pointe des pieds, mais les trous restaient profonds comme des caves. Puis il a plu pendant une semaine. Quand le ciel s'est éclairci, les villageois sont restés bouche bée. Dans chaque empreinte du géant brillait un petit étang. Bientôt, des grenouilles et des libellules s'y sont installées. L'été, les enfants se baignaient dans la cinquième empreinte de gauche, et l'hiver, ils patinaient sur la troisième de droite. Maintenant, chaque printemps, les villageois demandent au géant de revenir. « Mais cette fois, marche un peu plus à gauche, lui disent-ils. Là-bas, on n'a pas encore d'étang. »",
+      "syllable_body": "Der|riè|re les sept col|li|nes vi|vait un gé|ant qui ai|mait les ar|bres plus que tout. Il les plan|tait com|me nous plan|tons des sa|la|des : a|vec deux doigts, il creu|sait un trou, y met|tait un til|leul en|tier et l'ar|ro|sait a|vec un ar|ro|soir grand com|me u|ne mai|son. Mais le gé|ant a|vait aus|si de grands pieds. Par|tout où il mar|chait, il lais|sait un trou. « Il a en|co|re pié|ti|né no|tre pré ! » gron|daient les vil|la|geois. Il mar|chait sur la poin|te des pieds, mais les trous res|taient pro|fonds com|me des ca|ves. Puis il a plu pen|dant u|ne se|mai|ne. Quand le ciel s'est é|clair|ci, les vil|la|geois sont res|tés bou|che bée. Dans cha|que em|prein|te du gé|ant bril|lait un pe|tit é|tang. Bien|tôt, des gre|nouil|les et des li|bel|lu|les s'y sont ins|tal|lées. L'é|té, les en|fants se bai|gnaient dans la cin|quiè|me em|prein|te de gau|che, et l'hi|ver, ils pa|ti|naient sur la troi|siè|me de droi|te. Main|te|nant, cha|que prin|temps, les vil|la|geois de|man|dent au gé|ant de re|ve|nir. « Mais cet|te fois, mar|che un peu plus à gau|che, lui di|sent-ils. Là-bas, on n'a pas en|co|re d'é|tang. »",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_epouvantail_oiseaux_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "L'épouvantail qui aimait les oiseaux",
+      "body": "Au milieu d'un champ de blé se dressait un épouvantail. Le fermier Jules lui avait donné un vieux pantalon, une veste rapiécée et un chapeau de paille, et lui avait cousu une bouche de fil rouge. « Prends l'air méchant, lui avait-il dit, pour que les oiseaux aient peur. » Mais le fil s'est courbé vers le haut, et l'épouvantail souriait. Les oiseaux l'ont tout de suite remarqué. Les moineaux se posaient sur ses bras, un merle sur son épaule. Au printemps, une maman grive a fait son nid dans son chapeau. L'épouvantail ne bougeait pas quand le vent soufflait, ni quand il pleuvait à verse. Il veillait seulement à ce que son chapeau ne penche pas. Un jour, Jules est venu le réparer. Il a tendu la main vers le chapeau, et trois petits becs ouverts sont sortis du nid. Doucement, Jules a baissé la main. « Garde-le », a-t-il marmonné, et il est rentré sans chapeau. Cet été-là, les oiseaux ont mangé toutes les chenilles du champ. Jules a eu la plus belle récolte de blé du pays. Et l'épouvantail souriait encore plus qu'avant.",
+      "syllable_body": "Au mi|lieu d'un champ de blé se dres|sait un é|pou|van|tail. Le fer|mier Ju|les lui a|vait don|né un vieux pan|ta|lon, u|ne ves|te ra|pié|cée et un cha|peau de pail|le, et lui a|vait cou|su u|ne bou|che de fil rou|ge. « Prends l'air mé|chant, lui a|vait-il dit, pour que les oi|seaux aient peur. » Mais le fil s'est cour|bé vers le haut, et l'é|pou|van|tail sou|riait. Les oi|seaux l'ont tout de sui|te re|mar|qué. Les moi|neaux se po|saient sur ses bras, un mer|le sur son é|pau|le. Au prin|temps, u|ne ma|man gri|ve a fait son nid dans son cha|peau. L'é|pou|van|tail ne bou|geait pas quand le vent souf|flait, ni quand il pleu|vait à ver|se. Il veil|lait seu|le|ment à ce que son cha|peau ne pen|che pas. Un jour, Ju|les est ve|nu le ré|pa|rer. Il a ten|du la main vers le cha|peau, et trois pe|tits becs ou|verts sont sor|tis du nid. Dou|ce|ment, Ju|les a bais|sé la main. « Gar|de-le », a-t-il mar|mon|né, et il est ren|tré sans cha|peau. Cet é|té-là, les oi|seaux ont man|gé tou|tes les che|nil|les du champ. Ju|les a eu la plus bel|le ré|col|te de blé du pays. Et l'é|pou|van|tail sou|riait en|co|re plus qu'a|vant.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_lutin_lune_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Le lutin de la lune",
+      "body": "Tout là-haut, plus haut que les cheminées, vit le lutin de la lune. Il a une barbe blanche, un bonnet bleu nuit avec une étoile au bout et la plus longue échelle du monde. Chaque soir, quand le village s'endort, il grimpe dessus jusqu'à la lune. Il emporte un seau de lumière d'étoiles et un chiffon tout doux. Car pendant la journée, la lune se couvre de poussière. D'abord, le lutin nettoie un tout petit morceau, fin comme un ongle. Le soir suivant, un peu plus. Puis encore un peu plus. Pendant deux semaines, il frotte, jusqu'à ce que la lune soit toute ronde et brille comme une assiette d'argent. C'est la pleine lune. Le lutin est très fier, mais très fatigué. Chaque soir, il frotte un peu moins, et la poussière recouvre lentement la lune. Puis le lutin va dormir quelques nuits. Alors, on ne voit plus du tout la lune. Ensuite, il se réveille, prend son chiffon, et un fin croissant d'argent brille de nouveau dans le ciel. Si un soir tu ne vois pas la lune, ne t'inquiète pas. Le lutin de la lune dort, c'est tout.",
+      "syllable_body": "Tout là-haut, plus haut que les che|mi|nées, vit le lu|tin de la lu|ne. Il a u|ne bar|be blan|che, un bon|net bleu nuit a|vec u|ne é|toi|le au bout et la plus lon|gue é|chel|le du mon|de. Cha|que soir, quand le vil|la|ge s'en|dort, il grim|pe des|sus jus|qu'à la lu|ne. Il em|por|te un seau de lu|miè|re d'é|toi|les et un chif|fon tout doux. Car pen|dant la jour|née, la lu|ne se cou|vre de pous|siè|re. D'a|bord, le lu|tin net|toie un tout pe|tit mor|ceau, fin com|me un on|gle. Le soir sui|vant, un peu plus. Puis en|co|re un peu plus. Pen|dant deux se|mai|nes, il frot|te, jus|qu'à ce que la lu|ne soit tou|te ron|de et bril|le com|me u|ne as|siet|te d'ar|gent. C'est la plei|ne lu|ne. Le lu|tin est très fier, mais très fa|ti|gué. Cha|que soir, il frot|te un peu moins, et la pous|siè|re re|cou|vre len|te|ment la lu|ne. Puis le lu|tin va dor|mir quel|ques nuits. A|lors, on ne voit plus du tout la lu|ne. En|sui|te, il se ré|veil|le, prend son chif|fon, et un fin crois|sant d'ar|gent bril|le de nou|veau dans le ciel. Si un soir tu ne vois pas la lu|ne, ne t'in|quiè|te pas. Le lu|tin de la lu|ne dort, c'est tout.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_troll_endormi_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Le troll endormi",
+      "body": "Dans les montagnes, il y avait une colline couverte d'herbe et de fleurs. Un arbre y poussait, des chèvres y broutaient, et des oiseaux nichaient dans l'herbe. Personne ne savait que ce n'était pas une vraie colline. C'était un troll. Il s'était endormi il y a si longtemps que lui-même ne s'en souvenait plus. Il dormait quand la neige tombait, et il dormait quand la neige fondait. Mais ce printemps-là, quelque chose a commencé à le chatouiller. D'abord sur le dos, puis sur l'épaule, et enfin derrière l'oreille. C'étaient les chèvres, qui broutaient l'herbe nouvelle. Le troll a ouvert un œil. Il était grand comme un étang et endormi comme un dimanche matin. Puis il a bâillé. Il a bâillé si fort que la vallée a grondé, et tout un vol d'oiseaux s'est envolé. Le troll a pensé à se lever pour aller voir la mer. Mais une petite chèvre l'a de nouveau chatouillé dans le dos, juste là où ça le grattait le plus. « Mmm », a murmuré le troll en refermant l'œil. « La mer peut attendre. » Et la colline a continué de dormir.",
+      "syllable_body": "Dans les mon|ta|gnes, il y a|vait u|ne col|li|ne cou|ver|te d'her|be et de fleurs. Un ar|bre y pous|sait, des chè|vres y brou|taient, et des oi|seaux ni|chaient dans l'her|be. Per|son|ne ne sa|vait que ce n'é|tait pas u|ne vraie col|li|ne. C'é|tait un troll. Il s'é|tait en|dor|mi il y a si long|temps que lui-mê|me ne s'en sou|ve|nait plus. Il dor|mait quand la nei|ge tom|bait, et il dor|mait quand la nei|ge fon|dait. Mais ce prin|temps-là, quel|que cho|se a com|men|cé à le cha|touil|ler. D'a|bord sur le dos, puis sur l'é|pau|le, et en|fin der|riè|re l'o|reil|le. C'é|taient les chè|vres, qui brou|taient l'her|be nou|vel|le. Le troll a ou|vert un œil. Il é|tait grand com|me un é|tang et en|dor|mi com|me un di|man|che ma|tin. Puis il a bâil|lé. Il a bâil|lé si fort que la val|lée a gron|dé, et tout un vol d'oi|seaux s'est en|vo|lé. Le troll a pen|sé à se le|ver pour al|ler voir la mer. Mais u|ne pe|ti|te chè|vre l'a de nou|veau cha|touil|lé dans le dos, jus|te là où ça le grat|tait le plus. « Mmm », a mur|mu|ré le troll en re|fer|mant l'œil. « La mer peut at|ten|dre. » Et la col|li|ne a con|ti|nué de dor|mir.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original French text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

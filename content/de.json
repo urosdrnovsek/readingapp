@@ -2943,6 +2943,516 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_erster_schnee_fuchs_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Der erste Schnee",
+      "body": "Der kleine Fuchs wacht auf. Alles ist weiß! Das ist Schnee. Der Schnee ist kalt und weich. Unter dem Schnee kratzt etwas. Der Fuchs springt hoch. Plumps! Mit der Nase zuerst! Jetzt schaut nur noch sein Schwanz heraus.",
+      "syllable_body": "Der klei|ne Fuchs wacht auf. Al|les ist weiß! Das ist Schnee. Der Schnee ist kalt und weich. Un|ter dem Schnee kratzt et|was. Der Fuchs springt hoch. Plumps! Mit der Na|se zu|erst! Jetzt schaut nur noch sein Schwanz her|aus.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_schneckenhotel_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Das Schneckenhotel",
+      "body": "Es regnet. Tropf, tropf, tropf! Der Marienkäfer ist nass. Die Ameise ist nass. Der kleine Käfer ist klatschnass. „Schnell, kommt herein!“, ruft die Schnecke. In ihrem Haus ist es warm und trocken. Heute ist das Schneckenhaus ein Hotel.",
+      "syllable_body": "Es reg|net. Tropf, tropf, tropf! Der Ma|ri|en|kä|fer ist nass. Die A|mei|se ist nass. Der klei|ne Kä|fer ist klatsch|nass. „Schnell, kommt he|rein!“, ruft die Schne|cke. In ih|rem Haus ist es warm und tro|cken. Heu|te ist das Schne|cken|haus ein Ho|tel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_marienkaefer_punkte_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Wo sind die Punkte?",
+      "body": "Der Marienkäfer fliegt durch den Regen. Jetzt sitzt er auf einem Blatt. Oje, wo sind seine Punkte? Der Regen hat sie abgewaschen! Ein Käfer bringt einen Pinsel. Tupf, tupf, tupf. Jetzt ist er wieder ein richtiger Marienkäfer.",
+      "syllable_body": "Der Ma|ri|en|kä|fer fliegt durch den Re|gen. Jetzt sitzt er auf ei|nem Blatt. O|je, wo sind sei|ne Punk|te? Der Re|gen hat sie ab|ge|wa|schen! Ein Kä|fer bringt ei|nen Pin|sel. Tupf, tupf, tupf. Jetzt ist er wie|der ein rich|ti|ger Ma|ri|en|kä|fer.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_tausendfuesser_schuhe_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Neue Schuhe",
+      "body": "Ein Tausendfüßer kommt zur Maus in den Schuhladen. „Neue Schuhe, bitte!“ Die Maus bringt ein Paar. Dann noch eins. Und noch eins. Und noch eins … Die Maus schnauft. Doch der Tausendfüßer hat erst acht Füße in Schuhen.",
+      "syllable_body": "Ein Tau|send|fü|ßer kommt zur Maus in den Schuh|la|den. „Neu|e Schu|he, bit|te!“ Die Maus bringt ein Paar. Dann noch eins. Und noch eins. Und noch eins … Die Maus schnauft. Doch der Tau|send|fü|ßer hat erst acht Fü|ße in Schu|hen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_kleiner_loewe_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Das große Brüllen",
+      "body": "Der kleine Löwe klettert auf einen Felsen, genau wie Papa. Er macht sich ganz breit. Er reißt das Maul auf. Und er brüllt … „Miau.“ Die Erdmännchen schauen sich an. Papa lächelt. „Sehr gut, mein Sohn. Morgen ein bisschen lauter.“",
+      "syllable_body": "Der klei|ne Lö|we klet|tert auf ei|nen Fel|sen, ge|nau wie Pa|pa. Er macht sich ganz breit. Er reißt das Maul auf. Und er brüllt … „Mi|au.“ Die Erd|männ|chen schau|en sich an. Pa|pa lä|chelt. „Sehr gut, mein Sohn. Mor|gen ein bis|schen lau|ter.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_riesenerdbeere_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Die Riesenerdbeere",
+      "body": "Im Garten der Zwerge wächst eine Erdbeere, so groß wie ein Kürbis! Vier Zwerge laden sie auf eine Schubkarre. Einer zieht. Zwei schieben. Der Kleinste sitzt obendrauf. „Links! Rechts! Geradeaus!“ Heute Abend gibt es Erdbeerkuchen für alle.",
+      "syllable_body": "Im Gar|ten der Zwer|ge wächst ei|ne Erd|bee|re, so groß wie ein Kür|bis! Vier Zwer|ge la|den sie auf ei|ne Schub|kar|re. Ei|ner zieht. Zwei schie|ben. Der Kleins|te sitzt o|ben|drauf. „Links! Rechts! Ge|ra|de|aus!“ Heu|te A|bend gibt es Erd|beer|ku|chen für al|le.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_frosch_mond_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Der Mond im Teich",
+      "body": "Ein kleiner Frosch sitzt auf einem Seerosenblatt und schaut in den Teich. Im Wasser schwimmt der Mond. „Der Mond ist in den Teich gefallen!“, quakt er. Mit einem langen Schilfhalm will er ihn herausfischen. Das Wasser wackelt, und der Mond zerfällt in hundert Stücke. Dann wird das Wasser still, und der Mond ist wieder ganz. Der Frosch schaut nach oben. Noch ein Mond! „Heute haben wir zwei“, lacht er.",
+      "syllable_body": "Ein klei|ner Frosch sitzt auf ei|nem See|ro|sen|blatt und schaut in den Teich. Im Was|ser schwimmt der Mond. „Der Mond ist in den Teich ge|fal|len!“, quakt er. Mit ei|nem lan|gen Schilf|halm will er ihn he|raus|fi|schen. Das Was|ser wa|ckelt, und der Mond zer|fällt in hun|dert Stü|cke. Dann wird das Was|ser still, und der Mond ist wie|der ganz. Der Frosch schaut nach o|ben. Noch ein Mond! „Heu|te ha|ben wir zwei“, lacht er.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_drache_niest_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Der Drache niest",
+      "body": "Der kleine Drache ist erkältet. Seine Nase ist rot, seine Augen tränen. Der Zwergendoktor kommt. „Sag mal Aaa!“ Der Drache macht das Maul auf und … „Ha… ha… HATSCHI!“ Der Zwerg auf dem Hocker wackelt. Doch es kommt kein Feuer, sondern Seifenblasen! Sie füllen die ganze Höhle. Eine landet auf der Nase des Zwergs. Plopp! „Dein Feuer kommt wieder, wenn du gesund bist“, sagt er. „Jetzt erst mal Tee.“",
+      "syllable_body": "Der klei|ne Dra|che ist er|käl|tet. Sei|ne Na|se ist rot, sei|ne Au|gen trä|nen. Der Zwer|gen|dok|tor kommt. „Sag mal Aaa!“ Der Dra|che macht das Maul auf und … „Ha… ha… HAT|SCHI!“ Der Zwerg auf dem Ho|cker wa|ckelt. Doch es kommt kein Feu|er, son|dern Sei|fen|bla|sen! Sie fül|len die gan|ze Höh|le. Ei|ne lan|det auf der Na|se des Zwergs. Plopp! „Dein Feu|er kommt wie|der, wenn du ge|sund bist“, sagt er. „Jetzt erst mal Tee.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_chamaeleon_decke_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Wo ist das Chamäleon?",
+      "body": "Das Chamäleon kann seine Farbe wechseln. Auf einem Blatt ist es grün. Auf einem Stein ist es grau. Im Sand ist es gelb. Eines Abends klettert es auf eine bunte Flickendecke und schläft ein. Am Morgen sucht der Gecko das ganze Zimmer ab. „Chamäleon, wo bist du?“ Nirgends ist es zu sehen. Da entdeckt der Gecko auf der Decke ein Viereck, das lächelt. Das Chamäleon ist ganz kariert!",
+      "syllable_body": "Das Cha|mä|le|on kann sei|ne Far|be wech|seln. Auf ei|nem Blatt ist es grün. Auf ei|nem Stein ist es grau. Im Sand ist es gelb. Ei|nes A|bends klet|tert es auf ei|ne bun|te Fli|cken|de|cke und schläft ein. Am Mor|gen sucht der Ge|cko das gan|ze Zim|mer ab. „Cha|mä|le|on, wo bist du?“ Nir|gends ist es zu se|hen. Da ent|deckt der Ge|cko auf der De|cke ein Vie|reck, das lä|chelt. Das Cha|mä|le|on ist ganz ka|riert!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pinguin_sommer_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Pip sucht den Sommer",
+      "body": "Pinguin Pip kennt nur Eis und Schnee. „Wie ist der Sommer?“, fragt er. Keiner weiß es. Also setzt er sich auf eine kleine Eisscholle und treibt davon. Immer weiter. Die Sonne wird wärmer, und die Scholle wird kleiner. Endlich landet er an einem Sandstrand. Der Sand ist so warm wie ein Ei unter Mama. „Aha“, sagt Pip. „Das ist also der Sommer.“",
+      "syllable_body": "Pin|gu|in Pip kennt nur Eis und Schnee. „Wie ist der Som|mer?“, fragt er. Kei|ner weiß es. Al|so setzt er sich auf ei|ne klei|ne Eis|schol|le und treibt da|von. Im|mer wei|ter. Die Son|ne wird wär|mer, und die Schol|le wird klei|ner. End|lich lan|det er an ei|nem Sand|strand. Der Sand ist so warm wie ein Ei un|ter Ma|ma. „A|ha“, sagt Pip. „Das ist al|so der Som|mer.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_schlaefriger_kuckuck_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Der verschlafene Kuckuck",
+      "body": "In der Küche der Zwerge hängt eine Kuckucksuhr. Jede Stunde geht das Türchen auf, und der Kuckuck ruft: „Kuckuck!“ Doch eines Nachts bleibt die Uhr still. Vater Zwerg zündet eine Kerze an. Mutter und der kleine Zwerg kommen hinterher. Alle schauen nach oben. Nichts. Dann geht das Türchen langsam auf. Der Kuckuck schaut heraus, mit Schlafmütze. Er gähnt und murmelt: „Kuck… chrrr.“",
+      "syllable_body": "In der Kü|che der Zwer|ge hängt ei|ne Ku|ckucks|uhr. Je|de Stun|de geht das Tür|chen auf, und der Ku|ckuck ruft: „Ku|ckuck!“ Doch ei|nes Nachts bleibt die Uhr still. Va|ter Zwerg zün|det ei|ne Ker|ze an. Mut|ter und der klei|ne Zwerg kom|men hin|ter|her. Al|le schau|en nach o|ben. Nichts. Dann geht das Tür|chen lang|sam auf. Der Ku|ckuck schaut her|aus, mit Schlaf|müt|ze. Er gähnt und mur|melt: „Kuck… chrrr.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_kleiner_wind_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Der kleine Wind",
+      "body": "Der kleine Wind ist ganz schön frech. Er pustet einem Zwerg die Mütze weg. Er wirbelt Frau Hases Wäsche über die ganze Wiese. „Geh woanders spielen!“, schimpfen alle. Traurig bleibt der kleine Wind über der Wiese stehen. Da sieht er die Pusteblumen. Er pustet hinein, fuuu, und hundert winzige Schirmchen fliegen über das Feld. „Danke!“, flüstert der Löwenzahn. „Jetzt wachsen wir auch dort drüben.“",
+      "syllable_body": "Der klei|ne Wind ist ganz schön frech. Er pus|tet ei|nem Zwerg die Müt|ze weg. Er wir|belt Frau Ha|ses Wä|sche ü|ber die gan|ze Wie|se. „Geh wo|an|ders spie|len!“, schimp|fen al|le. Trau|rig bleibt der klei|ne Wind ü|ber der Wie|se ste|hen. Da sieht er die Pus|te|blu|men. Er pus|tet hin|ein, fuuu, und hun|dert win|zi|ge Schirm|chen flie|gen ü|ber das Feld. „Dan|ke!“, flüs|tert der Lö|wen|zahn. „Jetzt wach|sen wir auch dort drü|ben.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hexe_besen_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Der Sternenbesen",
+      "body": "Die Hexe Hilde hatte einen alten Besen, der keine Lust mehr zum Fliegen hatte. Am liebsten wollte er nur fegen. Eines Nachts setzten sich Hilde und ihr schwarzer Kater darauf. „Geradeaus, Besen!“, befahl Hilde. Doch der Besen flog einen großen Looping, und Hilde hing kopfüber in der Luft. Der Kater fing ihren Hut gerade noch mit den Zähnen. Dann entdeckte der Besen eine Wolke voller Sternenstaub. Wusch, wusch! Er fegte sie sauber, und die Sterne funkelten wie neu. Hilde lachte: „Du bist kein Flugbesen. Du bist ein Sternenbesen!“ Seitdem funkeln die Sterne so hell.",
+      "syllable_body": "Die He|xe Hil|de hat|te ei|nen al|ten Be|sen, der kei|ne Lust mehr zum Flie|gen hat|te. Am lieb|sten woll|te er nur fe|gen. Ei|nes Nachts setz|ten sich Hil|de und ihr schwar|zer Ka|ter dar|auf. „Ge|ra|de|aus, Be|sen!“, be|fahl Hil|de. Doch der Be|sen flog ei|nen gro|ßen Loo|ping, und Hil|de hing kopf|über in der Luft. Der Ka|ter fing ih|ren Hut ge|ra|de noch mit den Zäh|nen. Dann ent|deck|te der Be|sen ei|ne Wol|ke vol|ler Ster|nen|staub. Wusch, wusch! Er feg|te sie sau|ber, und die Ster|ne fun|kel|ten wie neu. Hil|de lach|te: „Du bist kein Flug|be|sen. Du bist ein Ster|nen|be|sen!“ Seit|dem fun|keln die Ster|ne so hell.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_star_kessel_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Der Star und der Kessel",
+      "body": "Der junge Star hatte noch kein eigenes Lied. Darum machte er jedes Geräusch nach, das er hörte. Wenn der Specht an den Baum klopfte, klopfte der Star: tock, tock, tock. Wenn der Frosch quakte, quakte er mit. Am liebsten saß er aber auf dem Zaun vor dem Häuschen des alten Zwergs Anton. Dort hörte er das schönste Geräusch: den pfeifenden Wasserkessel. „Fiiiii!“, pfiff der Star. Der Zwerg kam mit dem Kessel in der Hand herausgerannt. Der Kessel war eiskalt. „Fiiiii!“ Wieder rannte der Zwerg heraus. Beim dritten Mal setzte er sich nur auf die Bank und lächelte. „Sing ruhig noch mal“, sagte er. „Du pfeifst schöner als mein Kessel.“",
+      "syllable_body": "Der jun|ge Star hat|te noch kein ei|ge|nes Lied. Dar|um mach|te er je|des Ge|räusch nach, das er hör|te. Wenn der Specht an den Baum klopf|te, klopf|te der Star: tock, tock, tock. Wenn der Frosch quak|te, quak|te er mit. Am lieb|sten saß er a|ber auf dem Zaun vor dem Häu|schen des al|ten Zwergs An|ton. Dort hör|te er das schöns|te Ge|räusch: den pfei|fen|den Was|ser|kes|sel. „Fiiiii!“, pfiff der Star. Der Zwerg kam mit dem Kes|sel in der Hand he|raus|ge|rannt. Der Kes|sel war eis|kalt. „Fiiiii!“ Wie|der rann|te der Zwerg her|aus. Beim drit|ten Mal setz|te er sich nur auf die Bank und lä|chel|te. „Sing ru|hig noch mal“, sag|te er. „Du pfeifst schö|ner als mein Kes|sel.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_giraffe_hoehenangst_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Die Giraffe mit Höhenangst",
+      "body": "Die kleine Giraffe Lina war erst eine Woche alt, aber schon sehr, sehr groß. Doch Lina hatte Höhenangst. Wenn sie nach unten schaute, wackelten ihre langen Beine wie Schilf im Wind. Darum hielt sie den ganzen Tag die Augen zu. Mama Giraffe beugte ihren langen Hals hinunter, bis sich ihre Nasen berührten. „Schau nicht nach unten“, flüsterte sie. „Schau nach vorn.“ Langsam öffnete Lina ein Auge. Dann das andere. Vor ihr lag die ganze Savanne: der Fluss, die Elefanten und goldenes Gras bis ans Ende der Welt. Der kleine Vogel auf ihrem Kopf fing an zu singen. „Oh“, sagte Lina. „Von hier oben sieht man ja alles!“",
+      "syllable_body": "Die klei|ne Gi|raf|fe Li|na war erst ei|ne Wo|che alt, a|ber schon sehr, sehr groß. Doch Li|na hat|te Hö|hen|angst. Wenn sie nach un|ten schau|te, wa|ckel|ten ih|re lan|gen Bei|ne wie Schilf im Wind. Dar|um hielt sie den gan|zen Tag die Au|gen zu. Ma|ma Gi|raf|fe beug|te ih|ren lan|gen Hals hin|un|ter, bis sich ih|re Na|sen be|rühr|ten. „Schau nicht nach un|ten“, flüs|ter|te sie. „Schau nach vorn.“ Lang|sam öff|ne|te Li|na ein Au|ge. Dann das an|de|re. Vor ihr lag die gan|ze Sa|van|ne: der Fluss, die E|le|fan|ten und gol|de|nes Gras bis ans En|de der Welt. Der klei|ne Vo|gel auf ih|rem Kopf fing an zu sin|gen. „Oh“, sag|te Li|na. „Von hier o|ben sieht man ja al|les!“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_krokodil_zahnarzt_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Das Krokodil beim Zahnarzt",
+      "body": "Das Krokodil hatte Zahnweh, so schlimm, dass es sich einen Schal um das Maul band. „Ich muss zum Zahnarzt“, stöhnte es. Doch sobald es das Maul aufmachte, rannten alle weg. Das Nilpferd tauchte unter, das Warzenschwein versteckte sich hinter einem Busch. Nur ein winziger Vogel namens Kiki blieb. Sie nahm eine Zahnbürste, hüpfte dem Krokodil mitten ins Maul und begann zu schrubben. Schrubb, schrubb, schrubb! Zwischen zwei Zähnen zog sie … einen Zweig heraus. „Aaah“, seufzte das Krokodil. „Viel besser!“ Dann klappte es das Maul ganz, ganz vorsichtig zu, um seine Zahnärztin nicht zu fangen. Jetzt steht jeden Morgen eine Schlange vor Kikis Tür. Auch das Nilpferd und das Warzenschwein.",
+      "syllable_body": "Das Kro|ko|dil hat|te Zahn|weh, so schlimm, dass es sich ei|nen Schal um das Maul band. „Ich muss zum Zahn|arzt“, stöhn|te es. Doch so|bald es das Maul auf|mach|te, rann|ten al|le weg. Das Nil|pferd tauch|te un|ter, das War|zen|schwein ver|steck|te sich hin|ter ei|nem Busch. Nur ein win|zi|ger Vo|gel na|mens Ki|ki blieb. Sie nahm ei|ne Zahn|bürs|te, hüpf|te dem Kro|ko|dil mit|ten ins Maul und be|gann zu schrub|ben. Schrubb, schrubb, schrubb! Zwi|schen zwei Zäh|nen zog sie … ei|nen Zweig her|aus. „Aaah“, seufz|te das Kro|ko|dil. „Viel bes|ser!“ Dann klapp|te es das Maul ganz, ganz vor|sich|tig zu, um sei|ne Zahn|ärz|tin nicht zu fan|gen. Jetzt steht je|den Mor|gen ei|ne Schlan|ge vor Ki|kis Tür. Auch das Nil|pferd und das War|zen|schwein.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_baer_friseur_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Der Bär beim Friseur",
+      "body": "Im Frühling wachte der Bär aus seinem Winterschlaf auf und war ganz zerzaust. Sein Fell stand ab wie zerwühltes Heu. Da kamen drei Vögel angeflogen: eine Meise, ein Spatz und ein Rotkehlchen. „Einmal Kämmen, bitte!“, zwitscherte die Meise. Der Bär setzte sich auf einen Baumstumpf wie auf einen Friseurstuhl und schloss die Augen. Die Meise kämmte ihn mit einem winzigen Kamm, und der Spatz und das Rotkehlchen sammelten die losen Haarbüschel ein. Aber sie warfen sie nicht weg. Sie trugen sie in ihre Nester, hoch oben in den Zweigen. Am Abend war der Bär glatt und schön. Und in den Nestern lagen kleine Eier, auf weichem, warmem, braunem Bärenfell.",
+      "syllable_body": "Im Früh|ling wach|te der Bär aus sei|nem Win|ter|schlaf auf und war ganz zer|zaust. Sein Fell stand ab wie zer|wühl|tes Heu. Da ka|men drei Vö|gel an|ge|flo|gen: ei|ne Mei|se, ein Spatz und ein Rot|kehl|chen. „Ein|mal Käm|men, bit|te!“, zwit|scher|te die Mei|se. Der Bär setz|te sich auf ei|nen Baum|stumpf wie auf ei|nen Fri|seur|stuhl und schloss die Au|gen. Die Mei|se kämm|te ihn mit ei|nem win|zi|gen Kamm, und der Spatz und das Rot|kehl|chen sam|mel|ten die lo|sen Haar|bü|schel ein. A|ber sie war|fen sie nicht weg. Sie tru|gen sie in ih|re Nes|ter, hoch o|ben in den Zwei|gen. Am A|bend war der Bär glatt und schön. Und in den Nes|tern la|gen klei|ne Ei|er, auf wei|chem, war|mem, brau|nem Bä|ren|fell.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_feenpost_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Die Feenpost",
+      "body": "Jeden Morgen brachte die Fee Lila die Post, auf einer Libelle reitend. Die Briefe waren aus Blättern und mit roten Beeren versiegelt. Dem Igel brachte sie einen Brief von seiner Tante, dem Eichhörnchen eine Postkarte vom Meer. Nur die Maus unter der alten Buche bekam nie etwas. Jeden Morgen stand sie an ihrer Tür und wartete. Doch eines Morgens landete Lila genau vor ihrem Türchen. „Post für dich!“ Die Maus musste sich vor Überraschung hinsetzen. Im Brief lagen ein getrocknetes Veilchen und eine Einladung zum Tee. Von wem er war, stand nirgends. Aber das Veilchen duftete genau wie Lilas Flügel.",
+      "syllable_body": "Je|den Mor|gen brach|te die Fee Li|la die Post, auf ei|ner Li|bel|le rei|tend. Die Brie|fe wa|ren aus Blät|tern und mit ro|ten Bee|ren ver|sie|gelt. Dem I|gel brach|te sie ei|nen Brief von sei|ner Tan|te, dem Eich|hörn|chen ei|ne Post|kar|te vom Meer. Nur die Maus un|ter der al|ten Bu|che be|kam nie et|was. Je|den Mor|gen stand sie an ih|rer Tür und war|te|te. Doch ei|nes Mor|gens lan|de|te Li|la ge|nau vor ih|rem Tür|chen. „Post für dich!“ Die Maus muss|te sich vor Ü|ber|ra|schung hin|set|zen. Im Brief la|gen ein ge|trock|ne|tes Veil|chen und ei|ne Ein|la|dung zum Tee. Von wem er war, stand nir|gends. A|ber das Veil|chen duf|te|te ge|nau wie Li|las Flü|gel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_frostzwerg_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Der Frostzwerg",
+      "body": "In den kältesten Nächten, wenn der Schnee unter den Füßen knirscht, kommt der Frostzwerg. Er ist so groß wie ein Tannenzapfen, hat winzige Eiszapfen im Bart und einen Pinsel aus Eis. An die Fenster malt er Eisblumen: Farne, Federn und Sterne. Noch nie hat ihn jemand gesehen. Niemand außer Kater Moritz. Jede Nacht sitzt Moritz auf dem warmen Fensterbrett und starrt durch die Scheibe. Er starrt so sehr, dass er die Nase an das Glas drückt. Und seine warme Nase taut mitten im Bild des Zwergs ein kleines rundes Loch. Der Zwerg könnte sich ärgern. Aber er tut es nicht. Er taucht den Pinsel in den glitzernden Schnee und malt seine schönsten Eisblumen rund um das Loch. Am Morgen finden die Menschen einen ganzen Eiswald auf dem Fenster. Und mitten darin ein kleines, klares Guckloch, genau richtig für eine Katzennase.",
+      "syllable_body": "In den käl|tes|ten Näch|ten, wenn der Schnee un|ter den Fü|ßen knirscht, kommt der Frost|zwerg. Er ist so groß wie ein Tan|nen|zap|fen, hat win|zi|ge Eis|zap|fen im Bart und ei|nen Pin|sel aus Eis. An die Fens|ter malt er Eis|blu|men: Far|ne, Fe|dern und Ster|ne. Noch nie hat ihn je|mand ge|se|hen. Nie|mand au|ßer Ka|ter Mo|ritz. Je|de Nacht sitzt Mo|ritz auf dem war|men Fens|ter|brett und starrt durch die Schei|be. Er starrt so sehr, dass er die Na|se an das Glas drückt. Und sei|ne war|me Na|se taut mit|ten im Bild des Zwergs ein klei|nes run|des Loch. Der Zwerg könn|te sich är|gern. A|ber er tut es nicht. Er taucht den Pin|sel in den glit|zern|den Schnee und malt sei|ne schöns|ten Eis|blu|men rund um das Loch. Am Mor|gen fin|den die Men|schen ei|nen gan|zen Eis|wald auf dem Fens|ter. Und mit|ten dar|in ein klei|nes, kla|res Guck|loch, ge|nau rich|tig für ei|ne Kat|zen|na|se.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_baerchen_wach_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Das Bärchen, das nicht einschlafen konnte",
+      "body": "Es war der erste verschneite Nachmittag, und alle Bären gingen schlafen bis zum Frühling. Mama Bär gähnte, rollte sich in der Höhle zusammen und schnarchte schon. Doch das kleine Bärchen hatte die Augen weit offen. „Wie soll ich schlafen, wenn es draußen schneit?“ Es setzte sich an den Eingang der Höhle und streckte die Tatze aus. Eine Schneeflocke fiel darauf, winzig wie ein Stern. Und noch eine. „Eins, zwei, drei …“, zählte das Bärchen. „Vierzig … hundert …“ Doch die Schneeflocken hörten nicht auf. Als es bei tausend war, froren ihm die Ohren. Es kroch zurück zu Mama und kuschelte sich in ihr warmes Fell. Mamas Herz schlug langsam, bumm … bumm …, wie eine Trommel, die jemand im Traum spielt. „Tausendeins“, murmelte das Bärchen. „Tausendzwei …“ Bis tausenddrei kam es nie.",
+      "syllable_body": "Es war der er|ste ver|schnei|te Nach|mit|tag, und al|le Bä|ren gin|gen schla|fen bis zum Früh|ling. Ma|ma Bär gähn|te, roll|te sich in der Höh|le zu|sam|men und schnarch|te schon. Doch das klei|ne Bär|chen hat|te die Au|gen weit of|fen. „Wie soll ich schla|fen, wenn es drau|ßen schneit?“ Es setz|te sich an den Ein|gang der Höh|le und streck|te die Tat|ze aus. Ei|ne Schnee|flo|cke fiel dar|auf, win|zig wie ein Stern. Und noch ei|ne. „Eins, zwei, drei …“, zähl|te das Bär|chen. „Vier|zig … hun|dert …“ Doch die Schnee|flo|cken hör|ten nicht auf. Als es bei tau|send war, fro|ren ihm die Oh|ren. Es kroch zu|rück zu Ma|ma und ku|schel|te sich in ihr war|mes Fell. Ma|mas Herz schlug lang|sam, bumm … bumm …, wie ei|ne Trom|mel, die je|mand im Traum spielt. „Tau|send|eins“, mur|mel|te das Bär|chen. „Tau|send|zwei …“ Bis tau|send|drei kam es nie.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_drache_baecker_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Der Drache als Bäcker",
+      "body": "Der Drache hatte einen großen Traum: Er wollte Bäcker werden. Doch als er zum ersten Mal in den Backofen pustete, wurde das Brot sofort schwarz wie Kohle. Beim zweiten Mal verbrannte sogar der Brotschieber. „Ein Drache kann doch kein Bäcker sein!“, lachte das ganze Dorf. Den ganzen Winter übte der Drache. Er pustete Kerzen an, bis sie nur noch flackerten. Er pustete Schneeflocken auf seiner Pfote an, so sanft, dass sie nicht schmolzen. Er pustete so sanft, wie man auf heiße Suppe pustet. Im Frühling heizte er den Ofen wieder an. Fff … ganz, ganz leicht. Und aus dem Ofen kamen Brote, golden und knusprig, mit einer Kruste, die unter den Fingern knackte. Jetzt warten jeden Morgen der Hase, der Dachs und der Igel mit ihren Körben vor seiner Bäckerei. Und im Winter wärmen sich alle an seiner Tür die Hände.",
+      "syllable_body": "Der Dra|che hat|te ei|nen gro|ßen Traum: Er woll|te Bä|cker wer|den. Doch als er zum ers|ten Mal in den Ba|cko|fen pus|te|te, wur|de das Brot so|fort schwarz wie Koh|le. Beim zwei|ten Mal ver|brann|te so|gar der Brot|schie|ber. „Ein Dra|che kann doch kein Bä|cker sein!“, lach|te das gan|ze Dorf. Den gan|zen Win|ter üb|te der Dra|che. Er pus|te|te Ker|zen an, bis sie nur noch fla|cker|ten. Er pus|te|te Schnee|flo|cken auf sei|ner Pfo|te an, so sanft, dass sie nicht schmol|zen. Er pus|te|te so sanft, wie man auf hei|ße Sup|pe pus|tet. Im Früh|ling heiz|te er den O|fen wie|der an. Fff … ganz, ganz leicht. Und aus dem O|fen ka|men Bro|te, gol|den und knus|prig, mit ei|ner Krus|te, die un|ter den Fin|gern knack|te. Jetzt war|ten je|den Mor|gen der Ha|se, der Dachs und der I|gel mit ih|ren Kör|ben vor sei|ner Bä|cke|rei. Und im Win|ter wär|men sich al|le an sei|ner Tür die Hän|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ordentlicher_dachs_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Der ordentliche Dachs",
+      "body": "Der Dachs war das ordentlichste Tier im ganzen Wald. Vor seinem Bau standen die Stiefel in einer geraden Reihe, und drinnen lag kein einziger Krümel. An jedem sonnigen Tag trug er sein Bett aus trockenem Gras und Laub hinaus und hängte es zum Lüften an eine Leine zwischen zwei Bäumen. Echte Dachse machen das wirklich! „Du und dein Bettzeug!“, lachten die anderen Tiere. Doch in diesem Frühling regnete es eine ganze Woche lang. Alles im Wald war nass. Der Fuchs schlief auf nassem Laub, der Hase nieste, und das Eichhörnchen zitterte in seinem feuchten Kobel. Nur im Dachsbau war es trocken, und das Bett duftete nach Sonne. Der Dachs öffnete die Tür. „Kommt rein“, sagte er. „Aber die Stiefel bleiben draußen.“ In dieser Nacht war es im Bau eng wie in einer vollen Streichholzschachtel. Aber alle schliefen im Trockenen.",
+      "syllable_body": "Der Dachs war das or|dent|lichs|te Tier im gan|zen Wald. Vor sei|nem Bau stan|den die Stie|fel in ei|ner ge|ra|den Rei|he, und drin|nen lag kein ein|zi|ger Krü|mel. An je|dem son|ni|gen Tag trug er sein Bett aus tro|cke|nem Gras und Laub hin|aus und häng|te es zum Lüf|ten an ei|ne Lei|ne zwi|schen zwei Bäu|men. Ech|te Dach|se ma|chen das wirk|lich! „Du und dein Bett|zeug!“, lach|ten die an|de|ren Tie|re. Doch in die|sem Früh|ling reg|ne|te es ei|ne gan|ze Wo|che lang. Al|les im Wald war nass. Der Fuchs schlief auf nas|sem Laub, der Ha|se nies|te, und das Eich|hörn|chen zit|ter|te in sei|nem feuch|ten Ko|bel. Nur im Dachs|bau war es tro|cken, und das Bett duf|te|te nach Son|ne. Der Dachs öff|ne|te die Tür. „Kommt rein“, sag|te er. „A|ber die Stie|fel blei|ben drau|ßen.“ In die|ser Nacht war es im Bau eng wie in ei|ner vol|len Streich|holz|schach|tel. A|ber al|le schlie|fen im Tro|cke|nen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_geschorenes_schaf_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Ein Schal für das Schaf",
+      "body": "Das Schaf Flocke war flauschig wie eine Wolke. Dann kam der Frühling und mit ihm die Schur. Danach stand Flocke rosa, nackt und dünn auf der Wiese, wie eine geschälte Birne. Der Wind wehte, und ihre Knie schlotterten. „Schaut mich nicht an“, murmelte sie und versteckte sich hinter dem Zaun. Die Ziege betrachtete eine Weile den Haufen Wolle, der am Zaun lag. Dann holte sie das Huhn. Das Huhn konnte stricken. Die Kuh wickelte die Wolle um ihre Hörner, damit sie sich nicht verhedderte, das Huhn strickte, und die Ziege zählte die Reihen und verzählte sich jedes Mal. Gegen Abend war der Schal fertig. Er war ein bisschen schief, und ein Ende war länger als das andere. Aber als sie ihn Flocke um den Hals legten, wurde ihr sofort warm. Kein Wunder. Der Schal war aus der besten Wolle der Welt. Aus ihrer eigenen.",
+      "syllable_body": "Das Schaf Flo|cke war flau|schig wie ei|ne Wol|ke. Dann kam der Früh|ling und mit ihm die Schur. Da|nach stand Flo|cke ro|sa, nackt und dünn auf der Wie|se, wie ei|ne ge|schäl|te Bir|ne. Der Wind weh|te, und ih|re Knie schlot|ter|ten. „Schaut mich nicht an“, mur|mel|te sie und ver|steck|te sich hin|ter dem Zaun. Die Zie|ge be|trach|te|te ei|ne Wei|le den Hau|fen Wol|le, der am Zaun lag. Dann hol|te sie das Huhn. Das Huhn konn|te stri|cken. Die Kuh wi|ckel|te die Wol|le um ih|re Hör|ner, da|mit sie sich nicht ver|hed|der|te, das Huhn strick|te, und die Zie|ge zähl|te die Rei|hen und ver|zähl|te sich je|des Mal. Ge|gen A|bend war der Schal fer|tig. Er war ein bis|schen schief, und ein En|de war län|ger als das an|de|re. A|ber als sie ihn Flo|cke um den Hals leg|ten, wur|de ihr so|fort warm. Kein Wun|der. Der Schal war aus der bes|ten Wol|le der Welt. Aus ih|rer ei|ge|nen.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_seepferdchen_papa_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Papa Seepferdchen",
+      "body": "Zwischen den wiegenden Seegräsern lebte ein Seepferdchen mit einem runden Bauch. „Was hast du denn gegessen?“, wunderte sich ein Fisch. „Nichts“, lächelte das Seepferdchen. „Ich trage Babys in meiner Bauchtasche.“ Das stimmt wirklich. Bei den Seepferdchen legt die Mama die Eier in die Tasche des Papas, und er trägt sie, bis die Jungen schlüpfen. Die Krabbe lachte laut. „Ein Papa mit Babys im Bauch! So was gibt’s doch nicht!“ Doch eines Morgens flatterte das Seepferdchen mit der Flosse, krümmte sich und … wusch! Aus der Tasche quoll eine Wolke winziger Seepferdchen, klein wie Wimpern. Sie tanzten im Wasser wie Konfetti. Jedes hielt sich sofort mit dem Schwänzchen an einem Halm fest. Die Krabbe sperrte vor Staunen die Scheren auf. Der Fisch vergaß, den Mund zu schließen. Papa Seepferdchen zählte den ganzen Vormittag. Er kam bis zweihundertsiebenunddreißig, dann gab er auf und lächelte nur noch.",
+      "syllable_body": "Zwi|schen den wie|gen|den See|grä|sern leb|te ein See|pferd|chen mit ei|nem run|den Bauch. „Was hast du denn ge|ges|sen?“, wun|der|te sich ein Fisch. „Nichts“, lä|chel|te das See|pferd|chen. „Ich tra|ge Ba|bys in mei|ner Bauch|ta|sche.“ Das stimmt wirk|lich. Bei den See|pferd|chen legt die Ma|ma die Ei|er in die Ta|sche des Pa|pas, und er trägt sie, bis die Jun|gen schlüp|fen. Die Krab|be lach|te laut. „Ein Pa|pa mit Ba|bys im Bauch! So was gibt’s doch nicht!“ Doch ei|nes Mor|gens flat|ter|te das See|pferd|chen mit der Flos|se, krümm|te sich und … wusch! Aus der Ta|sche quoll ei|ne Wol|ke win|zi|ger See|pferd|chen, klein wie Wim|pern. Sie tanz|ten im Was|ser wie Kon|fet|ti. Je|des hielt sich so|fort mit dem Schwänz|chen an ei|nem Halm fest. Die Krab|be sperr|te vor Stau|nen die Sche|ren auf. Der Fisch ver|gaß, den Mund zu schlie|ßen. Pa|pa See|pferd|chen zähl|te den gan|zen Vor|mit|tag. Er kam bis zwei|hun|dert|sie|ben|und|drei|ßig, dann gab er auf und lä|chel|te nur noch.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sternchen_gefallen_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Das Sternchen, das vom Himmel fiel",
+      "body": "In einer klaren Nacht löste sich ein kleines Sternchen vom Himmel. Es fiel und fiel und landete weich im Moos einer Waldlichtung. Zuerst fanden es die Tiere, die nachts wach sind: der Dachs mit seiner Laterne, der Hase, das Eichhörnchen und der Igel. „Ich muss zurück“, flüsterte das Sternchen. „Ohne mich hat der Himmel ein Loch.“ Und wirklich: Hoch oben war ein kleiner dunkler Fleck. Sie riefen den Bären. Auf den Bären kletterte der Fuchs, auf den Fuchs das Eichhörnchen, und alle zusammen schwankten wie ein Turm aus Bauklötzen. Doch es reichte nicht. Das Sternchen leuchtete immer schwächer. „Es ist traurig“, sagte der Igel. „Und wenn wir es zum Lachen bringen?“ Der Hase wackelte mit den Ohren. Der Dachs tanzte mit seiner Laterne. Der Bär kugelte sich auf den Rücken und strampelte mit den Beinen. Das Sternchen kicherte. Mit jedem Kichern wurde es heller und leichter, bis es wie eine Seifenblase nach oben schwebte. In dieser Nacht verschwand das Loch im Himmel. Und noch heute zwinkert jede Nacht ein Stern über der Lichtung.",
+      "syllable_body": "In ei|ner kla|ren Nacht lös|te sich ein klei|nes Stern|chen vom Him|mel. Es fiel und fiel und lan|de|te weich im Moos ei|ner Wald|lich|tung. Zu|erst fan|den es die Tie|re, die nachts wach sind: der Dachs mit sei|ner La|ter|ne, der Ha|se, das Eich|hörn|chen und der I|gel. „Ich muss zu|rück“, flüs|ter|te das Stern|chen. „Oh|ne mich hat der Him|mel ein Loch.“ Und wirk|lich: Hoch o|ben war ein klei|ner dunk|ler Fleck. Sie rie|fen den Bä|ren. Auf den Bä|ren klet|ter|te der Fuchs, auf den Fuchs das Eich|hörn|chen, und al|le zu|sam|men schwank|ten wie ein Turm aus Bau|klöt|zen. Doch es reich|te nicht. Das Stern|chen leuch|te|te im|mer schwä|cher. „Es ist trau|rig“, sag|te der I|gel. „Und wenn wir es zum La|chen brin|gen?“ Der Ha|se wa|ckel|te mit den Oh|ren. Der Dachs tanz|te mit sei|ner La|ter|ne. Der Bär ku|gel|te sich auf den Rü|cken und stram|pel|te mit den Bei|nen. Das Stern|chen ki|cher|te. Mit je|dem Ki|chern wur|de es hel|ler und leich|ter, bis es wie ei|ne Sei|fen|bla|se nach o|ben schweb|te. In die|ser Nacht ver|schwand das Loch im Him|mel. Und noch heu|te zwin|kert je|de Nacht ein Stern ü|ber der Lich|tung.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_tautropfen_netz_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Eine Kette aus Tau",
+      "body": "In einem Häuschen unter einem großen Pilz wohnte die Zwergin Rosi, die fleißigste Fegerin weit und breit. Jeden Morgen fegte sie die Schwelle, die Stufen und den Weg bis zum Gartentor. Und jeden Morgen hing am Tor ein Spinnennetz. „Igitt! Spinnweben gehören in alte, schmutzige Häuser“, sagte Rosi und fegte es mit dem Besen weg. Die kleine Spinne versteckte sich unter einem Blatt. Nachts spann sie ein neues. Netz, Besen, Netz, Besen, eine ganze Woche lang. Dann kam ein nebliger Morgen. Wie immer nahm Rosi ihren Besen und ging zum Tor. Und blieb stehen. Da hing ein Netz, aber ganz anders. An jedem Faden glitzerten winzige Tautropfen wie Perlen an einer Kette. Als die Sonne durch den Nebel brach, leuchtete das ganze Netz. Rosi schaute lange. Dann lehnte sie den Besen langsam an den Zaun. „Nein“, sagte sie. „So eine schöne Kette hat nicht einmal eine Königin.“ Noch heute fegt Rosi jeden Morgen die Schwelle, die Stufen und den Weg. Aber am Gartentor fegt sie ganz vorsichtig drum herum.",
+      "syllable_body": "In ei|nem Häu|schen un|ter ei|nem gro|ßen Pilz wohn|te die Zwer|gin Ro|si, die flei|ßigs|te Fe|ge|rin weit und breit. Je|den Mor|gen feg|te sie die Schwel|le, die Stu|fen und den Weg bis zum Gar|ten|tor. Und je|den Mor|gen hing am Tor ein Spin|nen|netz. „I|gitt! Spinn|we|ben ge|hö|ren in al|te, schmut|zi|ge Häu|ser“, sag|te Ro|si und feg|te es mit dem Be|sen weg. Die klei|ne Spin|ne ver|steck|te sich un|ter ei|nem Blatt. Nachts spann sie ein neu|es. Netz, Be|sen, Netz, Be|sen, ei|ne gan|ze Wo|che lang. Dann kam ein neb|li|ger Mor|gen. Wie im|mer nahm Ro|si ih|ren Be|sen und ging zum Tor. Und blieb ste|hen. Da hing ein Netz, a|ber ganz an|ders. An je|dem Fa|den glit|zer|ten win|zi|ge Tau|trop|fen wie Per|len an ei|ner Ket|te. Als die Son|ne durch den Ne|bel brach, leuch|te|te das gan|ze Netz. Ro|si schau|te lan|ge. Dann lehn|te sie den Be|sen lang|sam an den Zaun. „Nein“, sag|te sie. „So ei|ne schö|ne Ket|te hat nicht ein|mal ei|ne Kö|ni|gin.“ Noch heu|te fegt Ro|si je|den Mor|gen die Schwel|le, die Stu|fen und den Weg. A|ber am Gar|ten|tor fegt sie ganz vor|sich|tig drum her|um.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_riese_gaertner_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Der Riese als Gärtner",
+      "body": "Hinter den sieben Hügeln lebte ein Riese, der Bäume über alles liebte. Er pflanzte sie so, wie wir Salat pflanzen: Mit zwei Fingern grub er ein Loch, setzte eine ganze Linde hinein und goss sie aus einer Gießkanne, so groß wie ein Haus. Aber der Riese hatte auch große Füße. Wo er hintrat, blieb ein Loch zurück. „Schon wieder hat er unsere Wiese zertrampelt!“, schimpfte das Dorf. Das war dem Riesen sehr peinlich. Er ging auf Zehenspitzen, aber die Löcher waren immer noch so tief wie Keller. Dann regnete es eine ganze Woche lang. Als der Himmel aufklarte, staunten die Leute. In jedem Fußabdruck des Riesen glitzerte ein kleiner Teich. Schon im ersten Frühling zogen Frösche und Libellen ein. Im Sommer badeten die Kinder im fünften linken Fußabdruck, im Winter liefen sie im dritten rechten Schlittschuh. Jetzt bitten die Leute den Riesen jeden Frühling, wiederzukommen. „Aber tritt diesmal ein bisschen weiter links“, sagen sie. „Dort haben wir noch keinen Teich.“",
+      "syllable_body": "Hin|ter den sie|ben Hü|geln leb|te ein Rie|se, der Bäu|me ü|ber al|les lieb|te. Er pflanz|te sie so, wie wir Sa|lat pflan|zen: Mit zwei Fin|gern grub er ein Loch, setz|te ei|ne gan|ze Lin|de hin|ein und goss sie aus ei|ner Gieß|kan|ne, so groß wie ein Haus. A|ber der Rie|se hat|te auch gro|ße Fü|ße. Wo er hin|trat, blieb ein Loch zu|rück. „Schon wie|der hat er un|se|re Wie|se zer|tram|pelt!“, schimpf|te das Dorf. Das war dem Rie|sen sehr pein|lich. Er ging auf Ze|hen|spit|zen, a|ber die Lö|cher wa|ren im|mer noch so tief wie Kel|ler. Dann reg|ne|te es ei|ne gan|ze Wo|che lang. Als der Him|mel auf|klar|te, staun|ten die Leu|te. In je|dem Fuß|ab|druck des Rie|sen glit|zer|te ein klei|ner Teich. Schon im ers|ten Früh|ling zo|gen Frö|sche und Li|bel|len ein. Im Som|mer ba|de|ten die Kin|der im fünf|ten lin|ken Fuß|ab|druck, im Win|ter lie|fen sie im drit|ten rech|ten Schlitt|schuh. Jetzt bit|ten die Leu|te den Rie|sen je|den Früh|ling, wie|der|zu|kom|men. „A|ber tritt dies|mal ein bis|schen wei|ter links“, sa|gen sie. „Dort ha|ben wir noch kei|nen Teich.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_vogelscheuche_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Die Vogelscheuche, die Vögel liebte",
+      "body": "Mitten im Weizenfeld stand eine Vogelscheuche. Bauer Franz hatte ihr eine alte Hose, eine geflickte Jacke und einen Strohhut gegeben und ihr mit rotem Faden einen Mund ins Gesicht genäht. „Schau grimmig“, sagte er, „damit die Vögel Angst vor dir haben.“ Doch der Faden bog sich nach oben, und die Vogelscheuche lächelte. Die Vögel merkten es sofort. Spatzen setzten sich auf ihre Arme, eine Amsel sonnte sich auf ihrer Schulter. Im Frühling baute eine Drosselmama in ihrem Strohhut ein Nest. Die Vogelscheuche rührte sich nicht, wenn der Wind wehte, und nicht, wenn es in Strömen regnete. Sie passte nur auf, dass der Hut nicht kippte. Eines Tages kam Bauer Franz, um die Vogelscheuche zu reparieren. Er streckte die Hand nach dem Hut aus, und aus dem Nest schauten drei offene Schnäbel. Langsam ließ Franz die Hand sinken. „Behalt ihn“, brummte er und ging ohne Hut nach Hause. In diesem Sommer pickten die Vögel alle Raupen und Käfer vom Feld. Franz hatte die beste Weizenernte weit und breit. Und die Vogelscheuche lächelte noch mehr als vorher.",
+      "syllable_body": "Mit|ten im Wei|zen|feld stand ei|ne Vo|gel|scheu|che. Bau|er Franz hat|te ihr ei|ne al|te Ho|se, ei|ne ge|flick|te Ja|cke und ei|nen Stroh|hut ge|ge|ben und ihr mit ro|tem Fa|den ei|nen Mund ins Ge|sicht ge|näht. „Schau grim|mig“, sag|te er, „da|mit die Vö|gel Angst vor dir ha|ben.“ Doch der Fa|den bog sich nach o|ben, und die Vo|gel|scheu|che lä|chel|te. Die Vö|gel merk|ten es so|fort. Spat|zen setz|ten sich auf ih|re Ar|me, ei|ne Am|sel sonn|te sich auf ih|rer Schul|ter. Im Früh|ling bau|te ei|ne Dros|sel|ma|ma in ih|rem Stroh|hut ein Nest. Die Vo|gel|scheu|che rühr|te sich nicht, wenn der Wind weh|te, und nicht, wenn es in Strö|men reg|ne|te. Sie pass|te nur auf, dass der Hut nicht kipp|te. Ei|nes Ta|ges kam Bau|er Franz, um die Vo|gel|scheu|che zu re|pa|rie|ren. Er streck|te die Hand nach dem Hut aus, und aus dem Nest schau|ten drei of|fe|ne Schnä|bel. Lang|sam ließ Franz die Hand sin|ken. „Be|halt ihn“, brumm|te er und ging oh|ne Hut nach Hau|se. In die|sem Som|mer pick|ten die Vö|gel al|le Rau|pen und Kä|fer vom Feld. Franz hat|te die bes|te Wei|zen|ern|te weit und breit. Und die Vo|gel|scheu|che lä|chel|te noch mehr als vor|her.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_mondzwerg_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Der Mondzwerg",
+      "body": "Hoch über den Dächern, höher als jeder Schornstein, wohnt der Mondzwerg. Er hat einen weißen Bart, eine blaue Mütze mit Stern und die längste Leiter der Welt. Jeden Abend, wenn das Dorf einschläft, klettert er auf ihr bis zum Mond hinauf. Er trägt einen Eimer voll Sternenlicht und ein weiches Tuch. Denn tagsüber wird der Mond staubig. Zuerst putzt der Zwerg nur ein winziges Stück, so schmal wie ein Fingernagel. Am nächsten Abend ein bisschen mehr. Und dann noch ein bisschen mehr. Zwei Wochen lang reibt und poliert er, bis der Mond ganz rund ist und glänzt wie ein neuer Silberteller. Das ist der Vollmond. Dann ist der Zwerg stolz, aber sehr müde. Jeden Abend poliert er weniger, und langsam legt sich wieder Staub auf den Mond. Dann kriecht der Zwerg für ein paar Nächte ins Bett. Dann sehen wir den Mond gar nicht. Doch dann wacht er auf, nimmt sein Tuch, und am Himmel leuchtet wieder eine schmale Sichel. Siehst du also nachts keinen Mond, keine Sorge. Der Mondzwerg schläft nur.",
+      "syllable_body": "Hoch ü|ber den Dä|chern, hö|her als je|der Schorn|stein, wohnt der Mond|zwerg. Er hat ei|nen wei|ßen Bart, ei|ne blau|e Müt|ze mit Stern und die längs|te Lei|ter der Welt. Je|den A|bend, wenn das Dorf ein|schläft, klet|tert er auf ihr bis zum Mond hin|auf. Er trägt ei|nen Ei|mer voll Ster|nen|licht und ein wei|ches Tuch. Denn tags|über wird der Mond stau|big. Zu|erst putzt der Zwerg nur ein win|zi|ges Stück, so schmal wie ein Fin|ger|na|gel. Am nächs|ten A|bend ein bis|schen mehr. Und dann noch ein bis|schen mehr. Zwei Wo|chen lang reibt und po|liert er, bis der Mond ganz rund ist und glänzt wie ein neu|er Sil|ber|tel|ler. Das ist der Voll|mond. Dann ist der Zwerg stolz, a|ber sehr mü|de. Je|den A|bend po|liert er we|ni|ger, und lang|sam legt sich wie|der Staub auf den Mond. Dann kriecht der Zwerg für ein paar Näch|te ins Bett. Dann se|hen wir den Mond gar nicht. Doch dann wacht er auf, nimmt sein Tuch, und am Him|mel leuch|tet wie|der ei|ne schma|le Si|chel. Siehst du al|so nachts kei|nen Mond, kei|ne Sor|ge. Der Mond|zwerg schläft nur.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_schlaefriger_troll_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Der verschlafene Troll",
+      "body": "Hoch in den Bergen lag ein Hügel, bewachsen mit Gras und Blumen. Auf ihm wuchs ein Baum, Ziegen weideten darauf, und im Gras nisteten Vögel. Niemand wusste, dass das kein echter Hügel war. Es war ein Troll. Er war vor so langer Zeit eingeschlafen, dass er selbst nicht mehr wusste, wann. Er schlief, als der Schnee fiel, und er schlief, als der Schnee schmolz. Doch in diesem Frühling fing etwas an, ihn zu kitzeln. Zuerst am Rücken, dann an der Schulter und zuletzt hinter dem Ohr. Es waren die Ziegen, die das junge Gras zupften. Der Troll öffnete ein Auge. Es war groß wie ein Teich und verschlafen wie ein Sonntagmorgen. Dann gähnte er. Er gähnte so laut, dass es durch das Tal donnerte und ein Schwarm Vögel aufflog. Der Troll überlegte, ob er aufstehen sollte, um das Meer zu sehen. Doch dann kitzelte ihn eine kleine Ziege wieder am Rücken, genau da, wo es am meisten juckte. „Mmm“, murmelte der Troll und schloss langsam das Auge. „Das Meer kann warten.“ Und der Hügel schlief weiter.",
+      "syllable_body": "Hoch in den Ber|gen lag ein Hü|gel, be|wach|sen mit Gras und Blu|men. Auf ihm wuchs ein Baum, Zie|gen wei|de|ten dar|auf, und im Gras nis|te|ten Vö|gel. Nie|mand wus|ste, dass das kein ech|ter Hü|gel war. Es war ein Troll. Er war vor so lan|ger Zeit ein|ge|schla|fen, dass er selbst nicht mehr wus|ste, wann. Er schlief, als der Schnee fiel, und er schlief, als der Schnee schmolz. Doch in die|sem Früh|ling fing et|was an, ihn zu kit|zeln. Zu|erst am Rü|cken, dann an der Schul|ter und zu|letzt hin|ter dem Ohr. Es wa|ren die Zie|gen, die das jun|ge Gras zupf|ten. Der Troll öff|ne|te ein Au|ge. Es war groß wie ein Teich und ver|schla|fen wie ein Sonn|tag|mor|gen. Dann gähn|te er. Er gähn|te so laut, dass es durch das Tal don|ner|te und ein Schwarm Vö|gel auf|flog. Der Troll ü|ber|leg|te, ob er auf|ste|hen soll|te, um das Meer zu se|hen. Doch dann kit|zel|te ihn ei|ne klei|ne Zie|ge wie|der am Rü|cken, ge|nau da, wo es am meis|ten juck|te. „Mmm“, mur|mel|te der Troll und schloss lang|sam das Au|ge. „Das Meer kann war|ten.“ Und der Hü|gel schlief wei|ter.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original German text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

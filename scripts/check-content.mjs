@@ -7,9 +7,11 @@ const readJson = async path => JSON.parse(await readFile(new URL(path, root), 'u
 const languages = Object.keys(await readJson('src/languages.json'));
 const pictures = await readJson('src/passage-pictures.json');
 const thumbnailFiles = new Set(await readdir(new URL('public/thumbnails/', root)));
-const themes = ['stories', 'animal_facts', 'around_the_world', 'amazing_science', 'nature_seasons'];
+const themes = ['stories', 'fairy_tales', 'animal_facts', 'around_the_world', 'amazing_science', 'nature_seasons'];
+const categoryFiles = new Set(await readdir(new URL('public/pictures/', root)));
+for (const theme of themes) assert.ok(categoryFiles.has(`${theme}.webp`), `Missing category picture for ${theme}`);
 const source = process.argv[2];
-const revision = process.argv[3] ?? '3e0f36e17374fb6cef29afa9cc8c412a44915e72';
+const revision = process.argv[3] ?? '2c51f2424b5130868054484fae045a619cdf91d0';
 const readSource = path => execFileSync('git', ['show', `${revision}:${path}`], {
   cwd: source, encoding: 'utf8',
 });

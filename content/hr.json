@@ -2943,6 +2943,516 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_prvi_snijeg_lisica_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Prvi snijeg",
+      "body": "Mala lisica se probudi. Sve je bijelo! To je snijeg. Snijeg je hladan i mekan. Ispod snijega nešto tiho grebe. Lisica skoči visoko. Bum! Glavom naprijed u snijeg. Sada iz snijega viri samo njezin rep.",
+      "syllable_body": "Ma|la li|si|ca se pro|bu|di. Sve je bi|je|lo! To je sni|jeg. Sni|jeg je hla|dan i me|kan. I|spod sni|je|ga ne|što ti|ho gre|be. Li|si|ca sko|či vi|so|ko. Bum! Gla|vom na|pri|jed u sni|jeg. Sa|da iz sni|je|ga vi|ri sa|mo nje|zin rep.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_puzev_hotel_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Pužev hotel",
+      "body": "Pada kiša. Kap, kap, kap! Bubamara je mokra. Mrav je mokar. Mali kornjaš skroz je mokar. „Brzo, uđite!“ kaže puž. U njegovoj kućici toplo je i suho. Danas je puževa kućica hotel.",
+      "syllable_body": "Pa|da ki|ša. Kap, kap, kap! Bu|ba|ma|ra je mo|kra. Mrav je mo|kar. Ma|li kor|njaš skroz je mo|kar. „Br|zo, u|đi|te!“ ka|že puž. U nje|go|voj ku|ći|ci to|plo je i su|ho. Da|nas je pu|že|va ku|ći|ca ho|tel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_bubamara_tockice_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Gdje su točkice?",
+      "body": "Bubamara leti kroz kišu. Sada sjedi na listu. Joj, gdje su njezine točkice? Kiša ih je isprala! Kornjaš donese kist. Točka, točka, točka. Sada je opet prava bubamara.",
+      "syllable_body": "Bu|ba|ma|ra le|ti kroz ki|šu. Sa|da sje|di na li|stu. Joj, gdje su nje|zi|ne toč|ki|ce? Ki|ša ih je i|spra|la! Kor|njaš do|ne|se kist. Toč|ka, toč|ka, toč|ka. Sa|da je o|pet pra|va bu|ba|ma|ra.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_stonoga_cipele_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Nove cipele",
+      "body": "Stonoga dođe mišu postolaru. „Nove cipele, molim!“ Miš donese jedan par. Pa još jedan. Pa još jedan. Pa još jedan… Miš se zadihao. Polica je prazna. A stonoga ima obuveno tek osam nogu.",
+      "syllable_body": "Sto|no|ga do|đe mi|šu po|sto|la|ru. „No|ve ci|pe|le, mo|lim!“ Miš do|ne|se je|dan par. Pa još je|dan. Pa još je|dan. Pa još je|dan… Miš se za|di|ha|o. Po|li|ca je pra|zna. A sto|no|ga i|ma o|bu|ve|no tek o|sam no|gu.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_lavic_rice_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Veliki rik",
+      "body": "Lavić se popne na stijenu, baš kao tata. Napuhne prsa. Širom otvori usta. I zarikne… „Mijau.“ Surikate se pogledaju. Tata lav se nasmiješi. „Odlično, sine. Sutra malo glasnije.“",
+      "syllable_body": "La|vić se pop|ne na sti|je|nu, baš ka|o ta|ta. Na|pu|hne pr|sa. Ši|rom o|tvo|ri u|sta. I za|ri|kne… „Mi|ja|u.“ Su|ri|ka|te se po|gle|da|ju. Ta|ta lav se na|smi|je|ši. „O|dlič|no, si|ne. Su|tra ma|lo gla|sni|je.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_divovska_jagoda_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Divovska jagoda",
+      "body": "U vrtu patuljaka narasla je jagoda velika kao bundeva! Četiri patuljka stave je u tačke. Jedan vuče. Dvojica guraju. Najmanji sjedi na vrhu. „Lijevo! Desno! Ravno!“ Večeras je torta od jagoda za sve.",
+      "syllable_body": "U vr|tu pa|tu|lja|ka na|ra|sla je ja|go|da ve|li|ka ka|o bun|de|va! Če|ti|ri pa|tulj|ka sta|ve je u tač|ke. Je|dan vu|če. Dvo|ji|ca gu|ra|ju. Naj|ma|nji sje|di na vr|hu. „Li|je|vo! De|sno! Rav|no!“ Ve|če|ras je tor|ta od ja|go|da za sve.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zabica_mjesec_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Mjesec u jezercu",
+      "body": "Žabica sjedi na lopoču i gleda u jezerce. Joj! U vodi pliva mjesec. „Mjesec je pao u jezerce!“ zakrekeće. Uzme dugu trsku i pokuša ga izvući. Voda se zaljulja i mjesec se raspadne na sto komadića. Onda se voda smiri i mjesec je opet čitav. Žabica pogleda gore. Još jedan mjesec! „Večeras imamo čak dva“, nasmije se.",
+      "syllable_body": "Ža|bi|ca sje|di na lo|po|ču i gle|da u je|zer|ce. Joj! U vo|di pli|va mje|sec. „Mje|sec je pa|o u je|zer|ce!“ za|kre|ke|će. U|zme du|gu tr|sku i po|ku|ša ga i|zvu|ći. Vo|da se za|lju|lja i mje|sec se ra|spa|dne na sto ko|ma|di|ća. On|da se vo|da smi|ri i mje|sec je o|pet či|tav. Ža|bi|ca po|gle|da go|re. Još je|dan mje|sec! „Ve|če|ras i|ma|mo čak dva“, na|smi|je se.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zmajic_kihne_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Zmajić kiše",
+      "body": "Zmajić je prehlađen. Nos mu je crven, a oči suzne. Dolazi patuljak liječnik sa slušalicama. „Reci a!“ Zmajić otvori usta i… „Ha… ha… APĆIHA!“ Patuljak se zaljulja na stolčiću. Ali ne izlazi vatra. Izlaze mjehurići od sapuna! Napune cijelu špilju. Jedan sleti patuljku na nos. Pop! „Vatra će se vratiti kad ozdraviš“, kaže on. „Sad čaj.“",
+      "syllable_body": "Zma|jić je pre|hla|đen. Nos mu je cr|ven, a o|či su|zne. Do|la|zi pa|tu|ljak li|ječ|nik sa slu|ša|li|ca|ma. „Re|ci a!“ Zma|jić o|tvo|ri u|sta i… „Ha… ha… AP|ĆI|HA!“ Pa|tu|ljak se za|lju|lja na stol|či|ću. A|li ne i|zla|zi va|tra. I|zla|ze mje|hu|ri|ći od sa|pu|na! Na|pu|ne ci|je|lu špi|lju. Je|dan sle|ti pa|tulj|ku na nos. Pop! „Va|tra će se vra|ti|ti kad o|zdra|viš“, ka|že on. „Sad čaj.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_kameleon_pokrivac_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Gdje je kameleon?",
+      "body": "Kameleon zna mijenjati boju. Na listu je zelen. Na kamenu je siv. Na pijesku je žut. Jedne večeri popne se na šareni pokrivač od krpica i zaspi. Ujutro ga gekon traži po cijeloj sobi. „Kameleone, gdje si?“ Nigdje ga nema. Onda gekon na pokrivaču ugleda kvadratić koji se smiješi. Kameleon je sav na kockice!",
+      "syllable_body": "Ka|me|le|on zna mi|je|nja|ti bo|ju. Na li|stu je ze|len. Na ka|me|nu je siv. Na pi|je|sku je žut. Je|dne ve|če|ri pop|ne se na ša|re|ni po|kri|vač od kr|pi|ca i za|spi. U|ju|tro ga ge|kon tra|ži po ci|je|loj so|bi. „Ka|me|le|o|ne, gdje si?“ Nig|dje ga ne|ma. On|da ge|kon na po|kri|va|ču u|gle|da kva|dra|tić ko|ji se smi|je|ši. Ka|me|le|on je sav na koc|ki|ce!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pingvin_ljeto_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Pip traži ljeto",
+      "body": "Pingvin Pip poznaje samo led i snijeg. „Kakvo je ljeto?“ pita. Nitko ne zna. Zato sjedne na malu santu leda i otplovi. Plovi i plovi. Sunce grije sve jače, a santa je sve manja. Napokon stigne na pješčanu plažu. Pijesak je topao kao jaje ispod mame. „Aha“, kaže Pip. „Znači, to je ljeto.“",
+      "syllable_body": "Ping|vin Pip po|zna|je sa|mo led i sni|jeg. „Ka|kvo je lje|to?“ pi|ta. Ni|tko ne zna. Za|to sje|dne na ma|lu san|tu le|da i ot|plo|vi. Plo|vi i plo|vi. Sun|ce gri|je sve ja|če, a san|ta je sve ma|nja. Na|po|kon sti|gne na pješ|ča|nu pla|žu. Pi|je|sak je to|pa|o ka|o ja|je i|spod ma|me. „A|ha“, ka|že Pip. „Zna|či, to je lje|to.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pospana_kukavica_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Pospana kukavica",
+      "body": "U kuhinji patuljaka visi sat s kukavicom. Svaki sat otvore se vratašca i kukavica zapjeva: „Ku-ku!“ Ali jedne noći sat šuti. Tata patuljak upali svijeću. Mama i mali patuljak idu za njim. Svi gledaju gore. Ništa. Onda se vratašca polako otvore. Kukavica proviri u noćnoj kapici. Zijevne i promrmlja: „Ku… zzz.“",
+      "syllable_body": "U ku|hi|nji pa|tu|lja|ka vi|si sat s ku|ka|vi|com. Sva|ki sat o|tvo|re se vra|taš|ca i ku|ka|vi|ca za|pje|va: „Ku-ku!“ A|li je|dne no|ći sat šu|ti. Ta|ta pa|tu|ljak u|pa|li svi|je|ću. Ma|ma i ma|li pa|tu|ljak i|du za njim. Svi gle|da|ju go|re. Ni|šta. On|da se vra|taš|ca po|la|ko o|tvo|re. Ku|ka|vi|ca pro|vi|ri u noć|noj ka|pi|ci. Zi|jev|ne i pro|mr|mlja: „Ku… zzz.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_vjetric_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Vjetrić",
+      "body": "Vjetrić je baš nestašan. Patuljku otpuše kapu. Bubamaru otpuše s lista. Gospođi Zečici raznese rublje po cijeloj livadi. „Idi se igrati negdje drugdje!“ gunđaju svi. Vjetrić tužno stane iznad livade. Tada ugleda maslačke puhalice. Puhne u njih, fuuu, i sto sićušnih padobrančića poleti preko polja. „Hvala!“ šapne maslačak. „Sad ćemo rasti i ondje.“",
+      "syllable_body": "Vje|trić je baš ne|sta|šan. Pa|tulj|ku ot|pu|še ka|pu. Bu|ba|ma|ru ot|pu|še s li|sta. Go|spo|đi Ze|či|ci ra|zne|se rub|lje po ci|je|loj li|va|di. „I|di se i|gra|ti neg|dje drug|dje!“ gun|đa|ju svi. Vje|trić tu|žno sta|ne i|znad li|va|de. Ta|da u|gle|da ma|slač|ke pu|ha|li|ce. Pu|hne u njih, fuuu, i sto si|ću|šnih pa|do|bran|či|ća po|le|ti pre|ko po|lja. „Hva|la!“ šap|ne ma|sla|čak. „Sad će|mo ra|sti i on|dje.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_vjestica_metla_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Metla za zvijezde",
+      "body": "Vještica Bara imala je staru metlu koja više nije voljela letjeti. Najradije bi samo mela. Jedne noći Bara i njezin crni mačak sjeli su na nju. „Ravno, metlo!“ naredila je Bara. Ali metla je napravila veliki krug i Bara je ostala visjeti naglavačke. Mačak joj je šešir u zadnji čas uhvatio zubima. Tada je metla ugledala oblak pun zvjezdane prašine. Šuš, šuš! Pomela ga je, a zvijezde su zasjale kao nove. Bara se nasmijala: „Ti nisi metla za letenje. Ti si metla za zvijezde!“ Otada zvijezde tako lijepo sjaje.",
+      "syllable_body": "Vje|šti|ca Ba|ra i|ma|la je sta|ru me|tlu ko|ja vi|še ni|je vo|lje|la le|tje|ti. Naj|ra|di|je bi sa|mo me|la. Je|dne no|ći Ba|ra i nje|zin cr|ni ma|čak sje|li su na nju. „Rav|no, me|tlo!“ na|re|di|la je Ba|ra. A|li me|tla je na|pra|vi|la ve|li|ki krug i Ba|ra je o|sta|la vi|sje|ti na|gla|vač|ke. Ma|čak joj je še|šir u zad|nji čas u|hva|ti|o zu|bi|ma. Ta|da je me|tla u|gle|da|la o|blak pun zvje|zda|ne pra|ši|ne. Šuš, šuš! Po|me|la ga je, a zvi|je|zde su za|sja|le ka|o no|ve. Ba|ra se na|smi|ja|la: „Ti ni|si me|tla za le|te|nje. Ti si me|tla za zvi|je|zde!“ O|ta|da zvi|je|zde ta|ko li|je|po sja|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cvorak_cajnik_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Čvorak i čajnik",
+      "body": "Mladi čvorak još nije imao svoju pjesmu pa je oponašao svaki zvuk koji je čuo. Kad je djetlić kucao po deblu, čvorak je radio: tok, tok, tok. Kad je žaba kreketala, kreketao je i on. Ali najradije je sjedio na ogradi ispred kućice starog patuljka Jure jer je ondje čuo najljepši zvuk: čajnik koji zviždi. „Fiiiii!“ zazviždao je čvorak. Patuljak je istrčao iz kuće s čajnikom u ruci. Čajnik je bio sasvim hladan. „Fiiiii!“ Patuljak je opet istrčao. Treći put samo je sjeo na klupu ispred kuće i nasmiješio se. „Samo ti zapjevaj još jednom“, rekao je. „Zviždiš ljepše od mog čajnika.“",
+      "syllable_body": "Mla|di čvo|rak još ni|je i|ma|o svo|ju pje|smu pa je o|po|na|ša|o sva|ki zvuk ko|ji je ču|o. Kad je dje|tlić ku|ca|o po de|blu, čvo|rak je ra|di|o: tok, tok, tok. Kad je ža|ba kre|ke|ta|la, kre|ke|ta|o je i on. A|li naj|ra|di|je je sje|di|o na o|gra|di i|spred ku|ći|ce sta|rog pa|tulj|ka Ju|re jer je on|dje ču|o naj|lje|pši zvuk: čaj|nik ko|ji zvi|ždi. „Fiiiii!“ za|zvi|žda|o je čvo|rak. Pa|tu|ljak je i|str|ča|o iz ku|će s čaj|ni|kom u ru|ci. Čaj|nik je bi|o sa|svim hla|dan. „Fiiiii!“ Pa|tu|ljak je o|pet i|str|ča|o. Tre|ći put sa|mo je sje|o na klu|pu i|spred ku|će i na|smi|je|ši|o se. „Sa|mo ti za|pje|vaj još je|dnom“, re|ka|o je. „Zvi|ždiš lje|pše od mog čaj|ni|ka.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zirafica_visina_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Žirafica koja se bojala visine",
+      "body": "Žirafica Lina imala je tek tjedan dana, ali već je bila jako, jako visoka. I baš to je bio problem: Lina se bojala visine. Kad bi pogledala dolje, duge noge tresle su joj se kao trska na vjetru. Zato je cijeli dan držala oči zatvorene. Mama žirafa sagnula je dugi vrat dok im se nosovi nisu dodirnuli. „Ne gledaj dolje“, šapnula je. „Gledaj naprijed.“ Lina je polako otvorila jedno oko. Zatim i drugo. Pred njom se prostirala cijela savana: rijeka, slonovi i zlatna trava sve do kraja svijeta. Ptičica na njezinoj glavi zapjevala je. „O“, rekla je Lina. „Odavde se vidi sve!“",
+      "syllable_body": "Ži|ra|fi|ca Li|na i|ma|la je tek tje|dan da|na, a|li već je bi|la ja|ko, ja|ko vi|so|ka. I baš to je bi|o pro|blem: Li|na se bo|ja|la vi|si|ne. Kad bi po|gle|da|la do|lje, du|ge no|ge tre|sle su joj se ka|o tr|ska na vje|tru. Za|to je ci|je|li dan dr|ža|la o|či za|tvo|re|ne. Ma|ma ži|ra|fa sa|gnu|la je du|gi vrat dok im se no|so|vi ni|su do|dir|nu|li. „Ne gle|daj do|lje“, šap|nu|la je. „Gle|daj na|pri|jed.“ Li|na je po|la|ko o|tvo|ri|la je|dno o|ko. Za|tim i dru|go. Pred njom se pro|sti|ra|la ci|je|la sa|va|na: ri|je|ka, slo|no|vi i zlat|na tra|va sve do kra|ja svi|je|ta. Pti|či|ca na nje|zi|noj gla|vi za|pje|va|la je. „O“, re|kla je Li|na. „O|dav|de se vi|di sve!“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_krokodil_zubar_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Krokodil kod zubara",
+      "body": "Krokodila je bolio zub. Toliko da je oko čeljusti svezao šal. „Moram zubaru“, zastenjao je. Ali kad god bi otvorio usta, svi bi pobjegli. Vodenkonj se sakrio pod vodu, a bradavičasta svinja iza grma. Ostala je samo sićušna ptičica Kiki. Uzela je četkicu za zube, skočila krokodilu ravno u usta i počela trljati. Šrc, šrc, šrc! Između dva zuba izvukla je… grančicu. „Aaah“, uzdahnuo je krokodil. „Kakvo olakšanje!“ Zatim je zatvorio usta jako, jako oprezno da ne uhvati svoju zubaricu. Sada svako jutro pred Kikinim vratima čeka red. U njemu su i vodenkonj i bradavičasta svinja.",
+      "syllable_body": "Kro|ko|di|la je bo|li|o zub. To|li|ko da je o|ko če|lju|sti sve|za|o šal. „Mo|ram zu|ba|ru“, za|ste|nja|o je. A|li kad god bi o|tvo|ri|o u|sta, svi bi po|bje|gli. Vo|den|konj se sa|kri|o pod vo|du, a bra|da|vi|ča|sta svi|nja i|za gr|ma. O|sta|la je sa|mo si|ću|šna pti|či|ca Ki|ki. U|ze|la je če|tki|cu za zu|be, sko|či|la kro|ko|di|lu rav|no u u|sta i po|če|la tr|lja|ti. Šrc, šrc, šrc! I|zme|đu dva zu|ba i|zvu|kla je… gran|či|cu. „Aaah“, u|zda|hnu|o je kro|ko|dil. „Ka|kvo o|lak|ša|nje!“ Za|tim je za|tvo|ri|o u|sta ja|ko, ja|ko o|pre|zno da ne u|hva|ti svo|ju zu|ba|ri|cu. Sa|da sva|ko ju|tro pred Ki|ki|nim vra|ti|ma če|ka red. U nje|mu su i vo|den|konj i bra|da|vi|ča|sta svi|nja.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_medvjed_frizer_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Medvjed kod frizera",
+      "body": "U proljeće medvjed se probudio iz zimskog sna sav raščupan. Krzno mu je stršalo na sve strane kao sijeno koje je raznio vjetar. Tada su doletjele tri ptice: sjenica, vrabac i crvendać. „Češljanje, molim?“ zacvrkutala je sjenica. Medvjed je sjeo na panj kao na frizersku stolicu i zatvorio oči. Sjenica ga je češljala sićušnim češljićem, a vrabac i crvendać skupljali su čuperke dlake. Ali nisu ih bacili. Odnijeli su ih u svoja gnijezda, visoko među granama. Navečer je medvjed bio gladak i lijep. A u gnijezdima su ležala jaja, na mekoj, toploj, smeđoj medvjeđoj dlaci.",
+      "syllable_body": "U pro|lje|će med|vjed se pro|bu|di|o iz zim|skog sna sav raš|ču|pan. Kr|zno mu je str|ša|lo na sve stra|ne ka|o si|je|no ko|je je ra|zni|o vje|tar. Ta|da su do|le|tje|le tri pti|ce: sje|ni|ca, vra|bac i cr|ven|dać. „Če|šlja|nje, mo|lim?“ za|cvr|ku|ta|la je sje|ni|ca. Med|vjed je sje|o na panj ka|o na fri|zer|sku sto|li|cu i za|tvo|ri|o o|či. Sje|ni|ca ga je če|šlja|la si|ću|šnim če|šlji|ćem, a vra|bac i cr|ven|dać sku|plja|li su ču|per|ke dla|ke. A|li ni|su ih ba|ci|li. O|dni|je|li su ih u svo|ja gni|je|zda, vi|so|ko me|đu gra|na|ma. Na|ve|čer je med|vjed bi|o gla|dak i li|jep. A u gni|je|zdi|ma su le|ža|la ja|ja, na me|koj, to|ploj, sme|đoj med|vje|đoj dla|ci.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_vilinska_posta_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Vilinska pošta",
+      "body": "Svako jutro vila Lila raznosila je poštu jašući na vilinu konjicu. Pisma su bila od lišća i zapečaćena crvenim bobicama. Ježu je donijela pismo od tete, a vjeverici razglednicu s mora. Samo miška ispod stare bukve nikad nije ništa dobila. Svako jutro stajala je na pragu i čekala. Ali jednog jutra Lila je sletjela baš ispred njezinih vratašca. „Pošta za tebe!“ Miška je od iznenađenja morala sjesti. U pismu je bio osušeni cvijet ljubičice i poziv na čaj. Nigdje nije pisalo tko ga je poslao. Ali ljubičica je mirisala točno kao Lilina krila.",
+      "syllable_body": "Sva|ko ju|tro vi|la Li|la ra|zno|si|la je po|štu ja|šu|ći na vi|li|nu ko|nji|cu. Pi|sma su bi|la od li|šća i za|pe|ča|će|na cr|ve|nim bo|bi|ca|ma. Je|žu je do|ni|je|la pi|smo od te|te, a vje|ve|ri|ci raz|gle|dni|cu s mo|ra. Sa|mo mi|ška i|spod sta|re bu|kve ni|kad ni|je ni|šta do|bi|la. Sva|ko ju|tro sta|ja|la je na pra|gu i če|ka|la. A|li je|dnog ju|tra Li|la je sle|tje|la baš i|spred nje|zi|nih vra|taš|ca. „Po|šta za te|be!“ Mi|ška je od i|zne|na|đe|nja mo|ra|la sje|sti. U pi|smu je bi|o o|su|še|ni cvi|jet lju|bi|či|ce i po|ziv na čaj. Nig|dje ni|je pi|sa|lo tko ga je po|sla|o. A|li lju|bi|či|ca je mi|ri|sa|la toč|no ka|o Li|li|na kri|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_patuljak_mraza_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Patuljak mraza",
+      "body": "U najhladnijim noćima, kad snijeg škripi pod nogama, dolazi patuljak mraza. Malen je kao češer, u bradi ima sićušne ledenice, a u ruci kist od leda. Po prozorima slika ledeno cvijeće: paprati, perca i zvjezdice. Nitko ga još nije vidio. Nitko osim mačka Mure. Mura svake noći sjedi na toploj prozorskoj dasci i bulji kroz staklo. Bulji toliko da pritisne nos na okno. A njegov topli nos usred patuljkove slike otopi malu okruglu rupicu. Patuljak bi se mogao ljutiti. Ali ne ljuti se. Umoči kist u blistavi snijeg i oko rupice naslika vijenac svojih najljepših ledenih cvjetova. Ujutro ljudi na prozoru nađu pravu ledenu šumu. A usred nje mali, čisti prozorčić, baš za mačji nos.",
+      "syllable_body": "U naj|hla|dni|jim no|ći|ma, kad sni|jeg škri|pi pod no|ga|ma, do|la|zi pa|tu|ljak mra|za. Ma|len je ka|o če|šer, u bra|di i|ma si|ću|šne le|de|ni|ce, a u ru|ci kist od le|da. Po pro|zo|ri|ma sli|ka le|de|no cvi|je|će: pa|pra|ti, per|ca i zvje|zdi|ce. Ni|tko ga još ni|je vi|di|o. Ni|tko o|sim mač|ka Mu|re. Mu|ra sva|ke no|ći sje|di na to|ploj pro|zor|skoj da|sci i bu|lji kroz sta|klo. Bu|lji to|li|ko da pri|ti|sne nos na o|kno. A nje|gov to|pli nos u|sred pa|tulj|ko|ve sli|ke o|to|pi ma|lu o|kru|glu ru|pi|cu. Pa|tu|ljak bi se mo|ga|o lju|ti|ti. A|li ne lju|ti se. U|mo|či kist u bli|sta|vi sni|jeg i o|ko ru|pi|ce na|sli|ka vi|je|nac svo|jih naj|lje|pših le|de|nih cvje|to|va. U|ju|tro lju|di na pro|zo|ru na|đu pra|vu le|de|nu šu|mu. A u|sred nje ma|li, či|sti pro|zor|čić, baš za mač|ji nos.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_medvjedic_ne_zaspi_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Medvjedić koji nije mogao zaspati",
+      "body": "Bilo je prvo snježno poslijepodne i svi medvjedi išli su spavati do proljeća. Mama medvjedica zijevnula je, sklupčala se u brlogu i već je hrkala. Ali medvjedić je imao širom otvorene oči. „Kako da spavam kad vani pada snijeg?“ Sjeo je na ulaz u brlog i ispružio šapu. Na nju je pala pahulja, sitna kao zvjezdica. Pa još jedna. „Jedan, dva, tri…“ brojio je medvjedić. „Četrdeset… sto…“ Ali pahulja nije nestajalo. Kad je stigao do tisuću, smrznule su mu se uši. Uvukao se natrag k mami i privio se uz njezino toplo krzno. Mamino srce kucalo je polako, bum… bum…, kao bubanj na kojem netko svira u snu. „Tisuću i jedan“, promrmljao je medvjedić. „Tisuću i dva…“ Do tisuću i tri nikad nije stigao.",
+      "syllable_body": "Bi|lo je pr|vo snje|žno po|sli|je|po|dne i svi med|vje|di i|šli su spa|va|ti do pro|lje|ća. Ma|ma med|vje|di|ca zi|jev|nu|la je, sklup|ča|la se u br|lo|gu i već je hr|ka|la. A|li med|vje|dić je i|ma|o ši|rom o|tvo|re|ne o|či. „Ka|ko da spa|vam kad va|ni pa|da sni|jeg?“ Sje|o je na u|laz u br|log i i|spru|ži|o ša|pu. Na nju je pa|la pa|hu|lja, sit|na ka|o zvje|zdi|ca. Pa još je|dna. „Je|dan, dva, tri…“ bro|ji|o je med|vje|dić. „Če|tr|de|set… sto…“ A|li pa|hu|lja ni|je ne|sta|ja|lo. Kad je sti|ga|o do ti|su|ću, smr|znu|le su mu se u|ši. U|vu|ka|o se na|trag k ma|mi i pri|vi|o se uz nje|zi|no to|plo kr|zno. Ma|mi|no sr|ce ku|ca|lo je po|la|ko, bum… bum…, ka|o bu|banj na ko|jem ne|tko svi|ra u snu. „Ti|su|ću i je|dan“, pro|mr|mlja|o je med|vje|dić. „Ti|su|ću i dva…“ Do ti|su|ću i tri ni|kad ni|je sti|ga|o.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zmaj_pekar_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Zmaj pekar",
+      "body": "Zmaj je imao veliki san: htio je biti pekar. Ali kad je prvi put puhnuo u krušnu peć, kruh je u tren oka postao crn kao ugljen. Drugi put izgorjela je čak i lopata za kruh. „Zmaj ne može biti pekar!“ smijalo se cijelo selo. Zato je zmaj cijelu zimu vježbao. Puhao je u svijeće tako nježno da su jedva zatreperile. Puhao je u pahulje na šapi tako da se nisu otopile. Puhao je nježno kao kad pušeš u vruću juhu. U proljeće je opet naložio peć. Fff… sasvim lagano. I iz peći su izašli kruhovi, zlatni i hrskavi, s koricom koja je pucketala pod prstima. Sada pred njegovom pekarnicom svako jutro čekaju zec, jazavac i jež s košaricama. A zimi se svi kraj njegovih vrata griju.",
+      "syllable_body": "Zmaj je i|ma|o ve|li|ki san: hti|o je bi|ti pe|kar. A|li kad je pr|vi put pu|hnu|o u kru|šnu peć, kruh je u tren o|ka po|sta|o crn ka|o u|gljen. Dru|gi put i|zgor|je|la je čak i lo|pa|ta za kruh. „Zmaj ne mo|že bi|ti pe|kar!“ smi|ja|lo se ci|je|lo se|lo. Za|to je zmaj ci|je|lu zi|mu vjež|ba|o. Pu|ha|o je u svi|je|će ta|ko nje|žno da su je|dva za|tre|pe|ri|le. Pu|ha|o je u pa|hu|lje na ša|pi ta|ko da se ni|su o|to|pi|le. Pu|ha|o je nje|žno ka|o kad pu|šeš u vru|ću ju|hu. U pro|lje|će je o|pet na|lo|ži|o peć. Fff… sa|svim la|ga|no. I iz pe|ći su i|za|šli kru|ho|vi, zlat|ni i hr|ska|vi, s ko|ri|com ko|ja je puc|ke|ta|la pod pr|sti|ma. Sa|da pred nje|go|vom pe|kar|ni|com sva|ko ju|tro če|ka|ju zec, ja|za|vac i jež s ko|ša|ri|ca|ma. A zi|mi se svi kraj nje|go|vih vra|ta gri|ju.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_uredni_jazavac_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Uredni jazavac",
+      "body": "Jazavac je bio najurednija životinja u cijeloj šumi. Ispred njegove jazbine čizme su stajale u ravnom redu, a unutra nije bilo ni mrvice. Svakog sunčanog dana iznio bi van svoj krevet od suhe trave i lišća i objesio ga na uže između dva stabla da se prozrači. Pravi jazavci to zaista rade! „Ti i tvoja posteljina!“ smijale su se ostale životinje. Ali tog proljeća kiša je padala cijeli tjedan. Sve je u šumi bilo mokro. Lisica je spavala na mokrom lišću, zec je kihao, a vjeverica je drhtala u vlažnom gnijezdu. Samo je u jazavčevoj jazbini bilo suho, a krevet je mirisao na sunce. Jazavac je otvorio vrata. „Izvolite“, rekao je. „Ali čizme ostavite vani.“ Te noći u jazbini je bilo tijesno kao u punoj kutiji šibica. Ali svi su spavali na suhom.",
+      "syllable_body": "Ja|za|vac je bi|o na|ju|re|dni|ja ži|vo|ti|nja u ci|je|loj šu|mi. I|spred nje|go|ve ja|zbi|ne či|zme su sta|ja|le u rav|nom re|du, a u|nu|tra ni|je bi|lo ni mr|vi|ce. Sva|kog sun|ča|nog da|na i|zni|o bi van svoj kre|vet od su|he tra|ve i li|šća i o|bje|si|o ga na u|že i|zme|đu dva sta|bla da se pro|zra|či. Pra|vi ja|zav|ci to za|i|sta ra|de! „Ti i tvo|ja po|ste|lji|na!“ smi|ja|le su se o|sta|le ži|vo|ti|nje. A|li tog pro|lje|ća ki|ša je pa|da|la ci|je|li tje|dan. Sve je u šu|mi bi|lo mo|kro. Li|si|ca je spa|va|la na mo|krom li|šću, zec je ki|ha|o, a vje|ve|ri|ca je drh|ta|la u vla|žnom gni|je|zdu. Sa|mo je u ja|zav|če|voj ja|zbi|ni bi|lo su|ho, a kre|vet je mi|ri|sa|o na sun|ce. Ja|za|vac je o|tvo|ri|o vra|ta. „I|zvo|li|te“, re|ka|o je. „A|li či|zme o|sta|vi|te va|ni.“ Te no|ći u ja|zbi|ni je bi|lo ti|je|sno ka|o u pu|noj ku|ti|ji ši|bi|ca. A|li svi su spa|va|li na su|hom.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ostrizena_ovca_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Šal za ovčicu",
+      "body": "Ovčica Bijelka bila je pahuljasta kao oblak. Onda je došlo proljeće, a s njim i šišanje. Kad je bilo gotovo, Bijelka je stajala na livadi sva gola, ružičasta i mršava kao oguljena kruška. Puhao je vjetar i koljena su joj klecala. „Ne gledajte me“, promrmljala je i sakrila se iza ograde. Koza je neko vrijeme gledala hrpu vune koja je ležala kraj ograde. Onda je otišla po kokoš. Kokoš je znala plesti. Krava je namotala vunu na rogove da se ne zapetlja, kokoš je plela, a koza je brojila redove i svaki put pogriješila. Predvečer je šal bio gotov. Bio je malo kriv, a jedan kraj bio je duži od drugoga. Ali kad su ga omotali Bijelki oko vrata, odmah joj je bilo toplo. I nije čudo. Šal je bio od najbolje vune na svijetu. Od njezine.",
+      "syllable_body": "Ov|či|ca Bi|jel|ka bi|la je pa|hu|lja|sta ka|o o|blak. On|da je do|šlo pro|lje|će, a s njim i ši|ša|nje. Kad je bi|lo go|to|vo, Bi|jel|ka je sta|ja|la na li|va|di sva go|la, ru|ži|ča|sta i mr|ša|va ka|o o|gu|lje|na kru|ška. Pu|ha|o je vje|tar i ko|lje|na su joj kle|ca|la. „Ne gle|daj|te me“, pro|mr|mlja|la je i sa|kri|la se i|za o|gra|de. Ko|za je ne|ko vri|je|me gle|da|la hr|pu vu|ne ko|ja je le|ža|la kraj o|gra|de. On|da je o|ti|šla po ko|koš. Ko|koš je zna|la ple|sti. Kra|va je na|mo|ta|la vu|nu na ro|go|ve da se ne za|pet|lja, ko|koš je ple|la, a ko|za je bro|ji|la re|do|ve i sva|ki put po|gri|je|ši|la. Pre|dve|čer je šal bi|o go|tov. Bi|o je ma|lo kriv, a je|dan kraj bi|o je du|ži od dru|go|ga. A|li kad su ga o|mo|ta|li Bi|jel|ki o|ko vra|ta, od|mah joj je bi|lo to|plo. I ni|je ču|do. Šal je bi|o od naj|bo|lje vu|ne na svi|je|tu. Od nje|zi|ne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_tata_morski_konjic_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Tata morski konjic",
+      "body": "Među morskim travama koje su se njihale živio je morski konjic s okruglim trbuščićem. „Što si pojeo?“ čudila se riba. „Ništa“, smiješio se konjic. „U trbušnoj vrećici nosim bebe.“ Tako je. Kod morskih konjica mama polaže jajašca u tatinu vrećicu, a tata ih nosi dok se mladi ne izlegu. Rak se glasno smijao. „Tata s bebama u trbuhu! Ma nemoj!“ Ali jednog jutra konjic je zamahnuo perajom, savio se i… puf! Iz vrećice izašao je oblak sićušnih konjića, malenih kao trepavice. Plesali su u vodi kao konfeti. Svaki se odmah repićem uhvatio za vlat trave. Rak je od čuda raširio kliješta. Riba je zaboravila zatvoriti usta. Tata konjic brojio ih je cijelo jutro. Stigao je do dvjesto trideset i sedam, a onda je odustao i samo se smiješio.",
+      "syllable_body": "Me|đu mor|skim tra|va|ma ko|je su se nji|ha|le ži|vi|o je mor|ski ko|njic s o|kru|glim tr|buš|či|ćem. „Što si po|je|o?“ ču|di|la se ri|ba. „Ni|šta“, smi|je|ši|o se ko|njic. „U tr|bu|šnoj vre|ći|ci no|sim be|be.“ Ta|ko je. Kod mor|skih ko|nji|ca ma|ma po|la|že ja|jaš|ca u ta|ti|nu vre|ći|cu, a ta|ta ih no|si dok se mla|di ne i|zle|gu. Rak se gla|sno smi|ja|o. „Ta|ta s be|ba|ma u tr|bu|hu! Ma ne|moj!“ A|li je|dnog ju|tra ko|njic je za|ma|hnu|o pe|ra|jom, sa|vi|o se i… puf! Iz vre|ći|ce i|za|ša|o je o|blak si|ću|šnih ko|nji|ća, ma|le|nih ka|o tre|pa|vi|ce. Ple|sa|li su u vo|di ka|o kon|fe|ti. Sva|ki se od|mah re|pi|ćem u|hva|ti|o za vlat tra|ve. Rak je od ču|da ra|ši|ri|o kli|je|šta. Ri|ba je za|bo|ra|vi|la za|tvo|ri|ti u|sta. Ta|ta ko|njic bro|ji|o ih je ci|je|lo ju|tro. Sti|ga|o je do dvje|sto tri|de|set i se|dam, a on|da je o|du|sta|o i sa|mo se smi|je|ši|o.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pala_zvjezdica_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Zvjezdica koja je pala s neba",
+      "body": "Jedne vedre noći s neba se otkinula mala zvjezdica. Padala je i padala dok nije meko sletjela u mahovinu usred šumske čistine. Prve su je pronašle životinje koje noću bdiju: jazavac sa svjetiljkom, zec, vjeverica i jež. „Moram se vratiti“, šapnula je zvjezdica. „Bez mene nebo ima rupu.“ I zaista, visoko gore među zvijezdama zjapila je mala tamna mrlja. Vjeverica se popela na najvišu smreku, ali smreka je bila preniska. Onda su pozvali medvjeda. Na medvjeda se popela lisica, na lisicu vjeverica, i svi zajedno ljuljali su se kao toranj od kocaka. Ni to nije bilo dovoljno. Zvjezdica je svijetlila sve slabije. „Tužna je“, rekao je jež. „A da je nasmijemo?“ Zec je zamahao ušima. Jazavac je zaplesao sa svjetiljkom. Medvjed se prevrnuo na leđa i mlatarao nogama po zraku. Zvjezdica se zahihotala. Sa svakim hihotom bila je sjajnija i lakša, dok se nije podigla iz mahovine i otplovila uvis kao mjehurić od sapuna. Te noći rupa na nebu je nestala. I još danas jedna zvijezda iznad čistine svake noći namigne.",
+      "syllable_body": "Je|dne ve|dre no|ći s ne|ba se o|tki|nu|la ma|la zvje|zdi|ca. Pa|da|la je i pa|da|la dok ni|je me|ko sle|tje|la u ma|ho|vi|nu u|sred šum|ske či|sti|ne. Pr|ve su je pro|na|šle ži|vo|ti|nje ko|je no|ću bdi|ju: ja|za|vac sa svje|tilj|kom, zec, vje|ve|ri|ca i jež. „Mo|ram se vra|ti|ti“, šap|nu|la je zvje|zdi|ca. „Bez me|ne ne|bo i|ma ru|pu.“ I za|i|sta, vi|so|ko go|re me|đu zvi|je|zda|ma zja|pi|la je ma|la ta|mna mr|lja. Vje|ve|ri|ca se po|pe|la na naj|vi|šu smre|ku, a|li smre|ka je bi|la pre|ni|ska. On|da su po|zva|li med|vje|da. Na med|vje|da se po|pe|la li|si|ca, na li|si|cu vje|ve|ri|ca, i svi za|je|dno lju|lja|li su se ka|o to|ranj od ko|ca|ka. Ni to ni|je bi|lo do|volj|no. Zvje|zdi|ca je svi|je|tli|la sve sla|bi|je. „Tu|žna je“, re|ka|o je jež. „A da je na|smi|je|mo?“ Zec je za|ma|ha|o u|ši|ma. Ja|za|vac je za|ple|sa|o sa svje|tilj|kom. Med|vjed se pre|vr|nu|o na le|đa i mla|ta|ra|o no|ga|ma po zra|ku. Zvje|zdi|ca se za|hi|ho|ta|la. Sa sva|kim hi|ho|tom bi|la je sjaj|ni|ja i lak|ša, dok se ni|je po|di|gla iz ma|ho|vi|ne i ot|plo|vi|la u|vis ka|o mje|hu|rić od sa|pu|na. Te no|ći ru|pa na ne|bu je ne|sta|la. I još da|nas je|dna zvi|je|zda i|znad či|sti|ne sva|ke no|ći na|mi|gne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_paucina_rosa_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Ogrlica od rose",
+      "body": "U kućici ispod velike gljive živjela je patuljica Ružica, najvrjednija metačica nadaleko. Svako jutro pomela je prag, stube i stazu do vrtnih vrata. A svako jutro na vratima je visjela paučina. „Fuj! Paučina je za stare, zapuštene kuće“, rekla je Ružica i pomela je metlom. Mali pauk sakrio se ispod lista i čekao. Noću je ispleo novu. Paučina, metla, paučina, metla, i tako cijeli tjedan. Onda je došlo maglovito jutro. Ružica je kao i uvijek uzela metlu i krenula prema vratima. I stala. Na vratima je visjela paučina, ali sasvim drukčija. Na svakoj niti blistale su sitne kapljice rose, kao biseri na ogrlici. Pauk je sjedio u sredini i čekao što će biti. Kad je sunce probilo maglu, cijela paučina zasjala je. Ružica je dugo gledala. Onda je polako naslonila metlu na ogradu. „Ne“, rekla je. „Ovako lijepu ogrlicu nema ni kraljica.“ Ružica i danas svako jutro mete prag, stube i stazu. Ali kad dođe do vrtnih vrata, podigne metlu i oprezno pomete oko njih.",
+      "syllable_body": "U ku|ći|ci i|spod ve|li|ke glji|ve ži|vje|la je pa|tu|lji|ca Ru|ži|ca, naj|vr|je|dni|ja me|ta|či|ca na|da|le|ko. Sva|ko ju|tro po|me|la je prag, stu|be i sta|zu do vrt|nih vra|ta. A sva|ko ju|tro na vra|ti|ma je vi|sje|la pa|u|či|na. „Fuj! Pa|u|či|na je za sta|re, za|pu|šte|ne ku|će“, re|kla je Ru|ži|ca i po|me|la je me|tlom. Ma|li pa|uk sa|kri|o se i|spod li|sta i če|ka|o. No|ću je is|ple|o no|vu. Pa|u|či|na, me|tla, pa|u|či|na, me|tla, i ta|ko ci|je|li tje|dan. On|da je do|šlo ma|glo|vi|to ju|tro. Ru|ži|ca je ka|o i u|vi|jek u|ze|la me|tlu i kre|nu|la pre|ma vra|ti|ma. I sta|la. Na vra|ti|ma je vi|sje|la pa|u|či|na, a|li sa|svim druk|či|ja. Na sva|koj ni|ti bli|sta|le su sit|ne ka|plji|ce ro|se, ka|o bi|se|ri na o|gr|li|ci. Pa|uk je sje|di|o u sre|di|ni i če|ka|o što će bi|ti. Kad je sun|ce pro|bi|lo ma|glu, ci|je|la pa|u|či|na za|sja|la je. Ru|ži|ca je du|go gle|da|la. On|da je po|la|ko na|slo|ni|la me|tlu na o|gra|du. „Ne“, re|kla je. „O|va|ko li|je|pu o|gr|li|cu ne|ma ni kra|lji|ca.“ Ru|ži|ca i da|nas sva|ko ju|tro me|te prag, stu|be i sta|zu. A|li kad do|đe do vrt|nih vra|ta, po|di|gne me|tlu i o|pre|zno po|me|te o|ko njih.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_div_vrtlar_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Div vrtlar",
+      "body": "Iza sedam brežuljaka živio je div koji je najviše na svijetu volio drveće. Sadio ga je kao što mi sadimo salatu: s dva prsta iskopao bi rupicu, u nju stavio cijelu lipu i zalio je iz kante za zalijevanje velike kao kuća. Ali div je imao i velika stopala. Kamo god bi stao, ostala bi rupa. „Opet nam je izgazio livadu!“ ljutili su se u selu. Divu je bilo neugodno. Hodao je na prstima, ali rupe su i dalje bile duboke kao podrumi. Onda je cijeli tjedan padala kiša. Kad se razvedrilo, seljani su zastali otvorenih usta. U svakom divovom otisku blistalo je malo jezerce. Već prvog proljeća u njih su se uselile žabe i vretenca. Ljeti su se djeca kupala u petom lijevom otisku, a zimi klizala na trećem desnom. U najvećem jezercu plivale su ribe i rasli lopoči. Sada seljani diva svakog proljeća mole da opet dođe. „Ali ovaj put stani malo više ulijevo“, kažu mu. „Ondje još nemamo jezerce.“",
+      "syllable_body": "I|za se|dam bre|žu|lja|ka ži|vi|o je div ko|ji je naj|vi|še na svi|je|tu vo|li|o dr|ve|će. Sa|di|o ga je ka|o što mi sa|di|mo sa|la|tu: s dva pr|sta i|sko|pa|o bi ru|pi|cu, u nju sta|vi|o ci|je|lu li|pu i za|li|o je iz kan|te za za|li|je|va|nje ve|li|ke ka|o ku|ća. A|li div je i|ma|o i ve|li|ka sto|pa|la. Ka|mo god bi sta|o, o|sta|la bi ru|pa. „O|pet nam je i|zga|zi|o li|va|du!“ lju|ti|li su se u se|lu. Di|vu je bi|lo ne|u|go|dno. Ho|da|o je na pr|sti|ma, a|li ru|pe su i da|lje bi|le du|bo|ke ka|o po|dru|mi. On|da je ci|je|li tje|dan pa|da|la ki|ša. Kad se ra|zve|dri|lo, se|lja|ni su za|sta|li o|tvo|re|nih u|sta. U sva|kom di|vo|vom o|ti|sku bli|sta|lo je ma|lo je|zer|ce. Već pr|vog pro|lje|ća u njih su se u|se|li|le ža|be i vre|ten|ca. Lje|ti su se dje|ca ku|pa|la u pe|tom li|je|vom o|ti|sku, a zi|mi kli|za|la na tre|ćem de|snom. U naj|ve|ćem je|zer|cu pli|va|le su ri|be i ra|sli lo|po|či. Sa|da se|lja|ni di|va sva|kog pro|lje|ća mo|le da o|pet do|đe. „A|li o|vaj put sta|ni ma|lo vi|še u|li|je|vo“, ka|žu mu. „On|dje još ne|ma|mo je|zer|ce.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_strasilo_ptice_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Strašilo koje je voljelo ptice",
+      "body": "Usred pšeničnog polja stajalo je strašilo. Seljak Stipe dao mu je stare hlače, zakrpani kaput i slamnati šešir, a crvenim koncem prišio mu je usta. „Gledaj strašno“, rekao mu je, „da te se ptice boje.“ Ali konac se savio prema gore i strašilo se smiješilo. Ptice su to odmah primijetile. Vrapci su mu sjedali na ruke, a kos se sunčao na njegovu ramenu, dok su se sjenice ljuljale na rukavima. U proljeće mama drozd savila je gnijezdo u njegovu šeširu. Strašilo se nije pomaknulo kad je puhao vjetar ni kad je lijevalo kao iz kabla. Pazilo je samo da se šešir ne nagne. Jednog dana došao je Stipe popraviti strašilo. Ispružio je ruku prema šeširu, a iz gnijezda su provirila tri otvorena kljunića. Stipe je polako spustio ruku. „Samo ga zadrži“, promrmljao je i otišao kući bez šešira. Tog ljeta ptice su s polja pokupile sve gusjenice i kukce. Stipe je imao najbolju žetvu pšenice nadaleko. A strašilo se smiješilo još više nego prije.",
+      "syllable_body": "U|sred pše|nič|nog po|lja sta|ja|lo je stra|ši|lo. Se|ljak Sti|pe da|o mu je sta|re hla|če, za|kr|pa|ni ka|put i sla|mna|ti še|šir, a cr|ve|nim kon|cem pri|ši|o mu je u|sta. „Gle|daj stra|šno“, re|ka|o mu je, „da te se pti|ce bo|je.“ A|li ko|nac se sa|vi|o pre|ma go|re i stra|ši|lo se smi|je|ši|lo. Pti|ce su to od|mah pri|mi|je|ti|le. Vrap|ci su mu sje|da|li na ru|ke, a kos se sun|ča|o na nje|go|vu ra|me|nu, dok su se sje|ni|ce lju|lja|le na ru|ka|vi|ma. U pro|lje|će ma|ma drozd sa|vi|la je gni|je|zdo u nje|go|vu še|ši|ru. Stra|ši|lo se ni|je po|ma|knu|lo kad je pu|ha|o vje|tar ni kad je li|je|va|lo ka|o iz ka|bla. Pa|zi|lo je sa|mo da se še|šir ne na|gne. Je|dnog da|na do|ša|o je Sti|pe po|pra|vi|ti stra|ši|lo. I|spru|ži|o je ru|ku pre|ma še|ši|ru, a iz gni|je|zda su pro|vi|ri|la tri o|tvo|re|na klju|ni|ća. Sti|pe je po|la|ko spu|sti|o ru|ku. „Sa|mo ga za|dr|ži“, pro|mr|mlja|o je i o|ti|ša|o ku|ći bez še|ši|ra. Tog lje|ta pti|ce su s po|lja po|ku|pi|le sve gu|sje|ni|ce i kuk|ce. Sti|pe je i|ma|o naj|bo|lju že|tvu pše|ni|ce na|da|le|ko. A stra|ši|lo se smi|je|ši|lo još vi|še ne|go pri|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_mjesecev_patuljak_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Mjesečev patuljak",
+      "body": "Visoko iznad krovova, više od svakog dimnjaka, živi mjesečev patuljak. Ima bijelu bradu, tamnoplavu kapu sa zvjezdicom na vrhu i najduže ljestve na svijetu. Svake večeri, kad selo zaspi, popne se po njima sve do mjeseca. Sa sobom nosi kantu zvjezdane svjetlosti i meku krpicu. Mjesec se, naime, preko dana zapraši. Patuljak najprije očisti samo maleni komadić, tanak kao nokat. Sljedeće večeri malo više. A onda još malo više. Dva tjedna trlja i glača dok mjesec nije sasvim okrugao i ne sja kao novi srebrni tanjur. To je pun mjesec. Tada je patuljak jako ponosan. Ali sad je već i jako umoran. Svake večeri izglača malo manji komadić, a prašina polako opet prekriva mjesec. Kad je sav prašnjav, patuljak se na nekoliko noći zavuče u krevet i spava. Tada mjesec uopće ne vidimo. Ali onda se probudi, protegne, uzme krpicu i na nebu opet zasja tanki srebrni srp. Ako ijedne noći ne vidiš mjesec, ne brini. Mjesečev patuljak samo spava.",
+      "syllable_body": "Vi|so|ko i|znad kro|vo|va, vi|še od sva|kog dim|nja|ka, ži|vi mje|se|čev pa|tu|ljak. I|ma bi|je|lu bra|du, ta|mno|pla|vu ka|pu sa zvje|zdi|com na vr|hu i naj|du|že lje|stve na svi|je|tu. Sva|ke ve|če|ri, kad se|lo za|spi, pop|ne se po nji|ma sve do mje|se|ca. Sa so|bom no|si kan|tu zvje|zda|ne svje|tlo|sti i me|ku kr|pi|cu. Mje|sec se, na|i|me, pre|ko da|na za|pra|ši. Pa|tu|ljak naj|pri|je o|či|sti sa|mo ma|le|ni ko|ma|dić, ta|nak ka|o no|kat. Slje|de|će ve|če|ri ma|lo vi|še. A on|da još ma|lo vi|še. Dva tje|dna tr|lja i gla|ča dok mje|sec ni|je sa|svim o|kru|ga|o i ne sja ka|o no|vi sre|br|ni ta|njur. To je pun mje|sec. Ta|da je pa|tu|ljak ja|ko po|no|san. A|li sad je već i ja|ko u|mo|ran. Sva|ke ve|če|ri iz|gla|ča ma|lo ma|nji ko|ma|dić, a pra|ši|na po|la|ko o|pet pre|kri|va mje|sec. Kad je sav praš|njav, pa|tu|ljak se na ne|ko|li|ko no|ći za|vu|če u kre|vet i spa|va. Ta|da mje|sec u|op|će ne vi|di|mo. A|li on|da se pro|bu|di, pro|te|gne, u|zme kr|pi|cu i na ne|bu o|pet za|sja tan|ki sre|br|ni srp. A|ko i|je|dne no|ći ne vi|diš mje|sec, ne bri|ni. Mje|se|čev pa|tu|ljak sa|mo spa|va.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pospani_trol_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Pospani trol",
+      "body": "Visoko u planinama bio je brežuljak obrastao travom i cvijećem. Na njemu je raslo drvo, po njemu su pasle koze, a u travi su se gnijezdile ptice. Nitko nije znao da to nije pravi brežuljak. Bio je to trol. Zaspao je tako davno da se ni sam više nije sjećao kada. Spavao je kad je padao snijeg i spavao je kad se snijeg topio. Ali tog proljeća nešto ga je počelo škakljati. Najprije po leđima, onda po ramenu i napokon iza uha. Bile su to koze koje su pasle mladu travu. Trol je otvorio jedno oko. Bilo je veliko kao jezerce i pospano kao nedjeljno jutro. Onda je zijevnuo. Zijevnuo je tako široko da je dolinom odjeknulo kao grom, a s njegova ramena poletjelo je cijelo jato ptica. Koze su se ukočile. Trol je pomislio da ustane. Mogao bi se protegnuti, otići daleko u svijet i vidjeti more. Ali onda ga je mala koza opet poškakljala po leđima, baš ondje gdje ga je najviše svrbjelo. „Mmm“, promrmljao je trol i polako zatvorio oko. „More može čekati.“ I brežuljak je spavao dalje.",
+      "syllable_body": "Vi|so|ko u pla|ni|na|ma bi|o je bre|žu|ljak o|bra|sta|o tra|vom i cvi|je|ćem. Na nje|mu je ra|slo dr|vo, po nje|mu su pa|sle ko|ze, a u tra|vi su se gni|je|zdi|le pti|ce. Ni|tko ni|je zna|o da to ni|je pra|vi bre|žu|ljak. Bi|o je to trol. Za|spa|o je ta|ko dav|no da se ni sam vi|še ni|je sje|ća|o ka|da. Spa|va|o je kad je pa|da|o sni|jeg i spa|va|o je kad se sni|jeg to|pi|o. A|li tog pro|lje|ća ne|što ga je po|če|lo ška|klja|ti. Naj|pri|je po le|đi|ma, on|da po ra|me|nu i na|po|kon i|za u|ha. Bi|le su to ko|ze ko|je su pa|sle mla|du tra|vu. Trol je o|tvo|ri|o je|dno o|ko. Bi|lo je ve|li|ko ka|o je|zer|ce i po|spa|no ka|o ne|djelj|no ju|tro. On|da je zi|jev|nu|o. Zi|jev|nu|o je ta|ko ši|ro|ko da je do|li|nom o|dje|knu|lo ka|o grom, a s nje|go|va ra|me|na po|le|tje|lo je ci|je|lo ja|to pti|ca. Ko|ze su se u|ko|či|le. Trol je po|mi|sli|o da u|sta|ne. Mo|ga|o bi se pro|te|gnu|ti, o|ti|ći da|le|ko u svi|jet i vi|dje|ti mo|re. A|li on|da ga je ma|la ko|za o|pet po|ška|klja|la po le|đi|ma, baš on|dje gdje ga je naj|vi|še svr|bje|lo. „Mmm“, pro|mr|mlja|o je trol i po|la|ko za|tvo|ri|o o|ko. „Mo|re mo|že če|ka|ti.“ I bre|žu|ljak je spa|va|o da|lje.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-07",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 Publish the app at `https://urosedu.com/bralna-soba/`. Use the exact title **Reading Room (bralna soba)** on the page and in the browser tab. Add it to the site navigation.
 
-Match the colours, typography, spacing, and navigation of urosedu.com. Keep the passage text prominent and the drawing toolbar compact. Preserve the illustrated library, the 1,402 reviewed passages across eight languages, and the reading and accessibility tools.
+Match the colours, typography, spacing, and navigation of urosedu.com. Keep the passage text prominent and the drawing toolbar compact. Preserve the illustrated library, the 1,642 reviewed passages across eight languages, and the reading and accessibility tools.
 
 ## Build
 
