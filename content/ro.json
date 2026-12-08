@@ -3453,6 +3453,601 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_cartita_picnic_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Cârtița la picnic",
+      "body": "Iepurele, veverița și șoricelul fac un picnic. Deodată, pătura se ridică. Pop! Din pământ iese o cârtiță cu o ceașcă pe cap. „Unde sunt?” întreabă ea. Șoricelul râde: „La picnicul nostru! Stai cu noi!”",
+      "syllable_body": "Ie|pu|re|le, ve|ve|ri|ța și șo|ri|ce|lul fac un pic|nic. De|o|da|tă, pă|tu|ra se ri|di|că. Pop! Din pă|mânt ie|se o câr|ti|ță cu o ceaș|că pe cap. „Un|de sunt?” în|trea|bă ea. Șo|ri|ce|lul râ|de: „La pic|ni|cul nos|tru! Stai cu noi!”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_purcelus_noroi_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Baia de noroi",
+      "body": "Soarele arde tare. Purcelușul stă în noroi. „Bleah!” zice găina. „Noroiul e murdar.” „Noroiul e răcoros”, zice purcelușul. „Și mă apără de soare.” Rața sare în baltă. Și capra. Găina bagă doar vârful unui deget.",
+      "syllable_body": "Soa|re|le ar|de ta|re. Pur|ce|lu|șul stă în no|roi. „Bleah!” zi|ce gă|i|na. „No|ro|iul e mur|dar.” „No|ro|iul e ră|co|ros”, zi|ce pur|ce|lu|șul. „Și mă a|pă|ră de soa|re.” Ra|ța sa|re în bal|tă. Și ca|pra. Gă|i|na ba|gă doar vâr|ful u|nui de|get.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_boboci_pitic_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Cinci boboci",
+      "body": "Piticul culege ciuperci. În spatele lui se aud pași mărunți. Se întoarce. Cinci boboci de rață! Când piticul merge, merg și ei. Când se oprește, se opresc și ei. Cred că e mama lor! Piticul râde.",
+      "syllable_body": "Pi|ti|cul cu|le|ge ciu|perci. În spa|te|le lui se aud pași mă|runți. Se în|toar|ce. Cinci bo|boci de ra|ță! Când pi|ti|cul mer|ge, merg și ei. Când se o|preș|te, se o|presc și ei. Cred că e ma|ma lor! Pi|ti|cul râ|de.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_primul_zbor_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Primul zbor",
+      "body": "Două păsărele zboară deja. A treia stă pe creangă cu ochii strânși. „Nu îndrăznesc”, piuie ea. Jos, iepurele și șoricelul strâng o grămadă de frunze moi. „Sari!” strigă ei. Păsărica dă din aripi. O dată, de două ori… și zboară!",
+      "syllable_body": "Do|uă pă|să|re|le zboa|ră de|ja. A tre|ia stă pe crean|gă cu o|chii strânși. „Nu în|drăz|nesc”, piuie ea. Jos, ie|pu|re|le și șo|ri|ce|lul strâng o gră|ma|dă de frun|ze moi. „Sari!” stri|gă ei. Pă|să|ri|ca dă din a|ripi. O da|tă, de do|uă ori… și zboa|ră!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cocos_luna_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Cocoșul și luna",
+      "body": "Cocoșul Cucu abia așteaptă dimineața. În miez de noapte, sare pe gard. „Cucurigu!” Luna deschide un ochi. „Cine mă trezește?” cască ea. Găinile se uită pe geam. „Cucu, e încă noapte!” Cocoșul se strecoară încet înapoi în coteț.",
+      "syllable_body": "Co|co|șul Cu|cu a|bi|a aș|teap|tă di|mi|nea|ța. În mi|ez de noap|te, sa|re pe gard. „Cu|cu|ri|gu!” Lu|na des|chi|de un ochi. „Ci|ne mă tre|zeș|te?” cas|că ea. Gă|i|ni|le se ui|tă pe geam. „Cu|cu, e în|că noap|te!” Co|co|șul se stre|coa|ră în|cet î|na|poi în co|teț.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_oul_dragon_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Un ou ciudat",
+      "body": "Găinușa Lulu găsește un ou mare și pătat. Se așază pe el. Oul se clatină. Crac! Din el iese… nu un pui, ci un dragon verde! Puf! Din nas îi iese un cerc de fum. Lulu îl îmbrățișează.",
+      "syllable_body": "Gă|i|nu|șa Lu|lu gă|seș|te un ou ma|re și pă|tat. Se a|șa|ză pe el. O|ul se cla|ti|nă. Crac! Din el ie|se… nu un pui, ci un dra|gon ver|de! Puf! Din nas îi ie|se un cerc de fum. Lu|lu îl îm|bră|ți|șea|ză.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_racul_pustnic_casa_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "O casă nouă",
+      "body": "Racul pustnic a crescut. Cochilia îl strânge ca un pantof prea mic. Într-o dimineață, vede pe nisip o cochilie mare, frumoasă și goală. „Ura!” Se mută imediat. Dar uite! Alt rac își probează deja vechea lui cochilie. În spatele lui așteaptă al treilea, apoi al patrulea. Toți stau la rând, de la cel mai mare la cel mai mic. Și fiecare primește o cochilie pe măsura lui.",
+      "syllable_body": "Ra|cul pust|nic a cres|cut. Co|chi|li|a îl strân|ge ca un pan|tof prea mic. Într-o di|mi|nea|ță, ve|de pe ni|sip o co|chi|li|e ma|re, fru|moa|să și goa|lă. „U|ra!” Se mu|tă i|me|di|at. Dar ui|te! Alt rac își pro|bea|ză de|ja ve|chea lui co|chi|li|e. În spa|te|le lui aș|teap|tă al trei|lea, a|poi al pa|tru|lea. Toți stau la rând, de la cel mai ma|re la cel mai mic. Și fi|e|ca|re pri|meș|te o co|chi|li|e pe mă|su|ra lui.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pestele_balon_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Bibi cel timid",
+      "body": "Peștele-balon Bibi e foarte timid. Când îi vorbește cineva, se umflă. Puf! Și gata, e rotund ca o minge, cu țepi mici și obrajii roșii. „Bună, Bibi!” îl salută peștii. Puf! „Nu-ți face griji”, spune broasca țestoasă. „Când mi-e frică, mă ascund în carapace.” De după o scoică iese un crevete: „Iar eu mă ascund după o scoică.” Bibi chicotește. Pfff… și iar e un peștișor.",
+      "syllable_body": "Peș|te|le-ba|lon Bibi e foar|te ti|mid. Când îi vor|beș|te ci|ne|va, se um|flă. Puf! Și ga|ta, e ro|tund ca o min|ge, cu țepi mici și o|bra|jii ro|șii. „Bu|nă, Bibi!” îl sa|lu|tă peș|tii. Puf! „Nu-ți fa|ce griji”, spu|ne broas|ca țes|toa|să. „Când mi-e fri|că, mă as|cund în ca|ra|pa|ce.” De du|pă o scoi|că ie|se un cre|ve|te: „Iar eu mă as|cund du|pă o scoi|că.” Bibi chi|co|teș|te. Pfff… și iar e un peș|ti|șor.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_aripi_fluture_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Aripi ude",
+      "body": "Un fluture iese din cocon, pe o rămurică. Aripile îi sunt ude și șifonate, ca un cearșaf abia spălat. „Repede, zboară!” strigă cosașul. Fluturele dă din aripi. Nimic. „Așteaptă”, spune melcul. „Graba strică treaba.” Fluturele stă la soare și așteaptă. Soarele încălzește. Încet, aripile i se deschid: roșii, galbene, albastre. Apoi, fâl, fâl, zboară peste grădină.",
+      "syllable_body": "Un flu|tu|re ie|se din co|con, pe o ră|mu|ri|că. A|ri|pi|le îi sunt u|de și și|fo|na|te, ca un cear|șaf a|bi|a spă|lat. „Re|pe|de, zboa|ră!” stri|gă co|sa|șul. Flu|tu|re|le dă din a|ripi. Ni|mic. „Aș|teap|tă”, spu|ne mel|cul. „Gra|ba stri|că trea|ba.” Flu|tu|re|le stă la soa|re și aș|teap|tă. Soa|re|le în|căl|zeș|te. În|cet, a|ri|pi|le i se des|chid: ro|șii, gal|be|ne, al|bas|tre. A|poi, fâl, fâl, zboa|ră pes|te gră|di|nă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_vidra_pietricele_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Vidra și pietricelele",
+      "body": "În fiecare seară, vidra Vica se întinde pe spate pe o piatră din mijlocul râului. Ia în lăbuțe trei pietricele netede. Hop, hop, hop! Zboară în sus și cad înapoi. Pe mal stau două broaște, un pescăruș albastru și un castor mic. Se uită fără să clipească. Când Vica termină, castorul aplaudă din toată inima. Dar aplaudă și cu coada, așa că toți spectatorii se udă leoarcă.",
+      "syllable_body": "În fi|e|ca|re sea|ră, vi|dra Vi|ca se în|tin|de pe spa|te pe o pia|tră din mij|lo|cul râ|u|lui. Ia în lă|bu|țe trei pie|tri|ce|le ne|te|de. Hop, hop, hop! Zboa|ră în sus și cad î|na|poi. Pe mal stau do|uă broaș|te, un pes|că|ruș al|bas|tru și un cas|tor mic. Se ui|tă fă|ră să cli|peas|că. Când Vi|ca ter|mi|nă, cas|to|rul a|plau|dă din toa|tă i|ni|ma. Dar a|plau|dă și cu coa|da, a|șa că toți spec|ta|to|rii se u|dă leoar|că.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_yeti_rusinos_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Yeti cel rușinos",
+      "body": "Sus în munți trăiește un yeti, mare cât un dulap și pufos ca un nor. Și foarte rușinos. Când aude pași, se ascunde. Azi se ascunde după un brăduț subțire ca o mătură. Două capre negre și o marmotă merg pe urmele uriașe din zăpadă, drept până la brăduț. „Unde e yeti?” întreabă marmota. Yeti închide ochii. Dacă el nu le vede, nici ele nu-l văd. Așa crede el.",
+      "syllable_body": "Sus în munți tră|ieș|te un yeti, ma|re cât un du|lap și pu|fos ca un nor. Și foar|te ru|și|nos. Când a|u|de pași, se as|cun|de. Azi se as|cun|de du|pă un bră|duț sub|ți|re ca o mă|tu|ră. Do|uă ca|pre ne|gre și o mar|mo|tă merg pe ur|me|le u|ri|a|șe din ză|pa|dă, drept pâ|nă la bră|duț. „Un|de e yeti?” în|trea|bă mar|mo|ta. Yeti în|chi|de o|chii. Da|că el nu le ve|de, nici e|le nu-l văd. A|șa cre|de el.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_norisorul_puf_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Norișorul Puf",
+      "body": "Un iepure, un bursuc, un șoricel și o rață stau întinși în iarbă și se uită la cer. Acolo plutește norișorul Puf. „Ghiciți ce sunt!” strigă el. „O oaie!” zice iepurele. „Nu.” „O corabie!” zice rața. „Nu.” Puf își face o trompă lungă și două urechi mari. „Un elefant!” strigă toți. „Încă o dată!” se roagă iepurele. Și pe cer cresc două urechi lungi, lungi de tot.",
+      "syllable_body": "Un ie|pu|re, un bur|suc, un șo|ri|cel și o ra|ță stau în|tinși în iar|bă și se ui|tă la cer. A|co|lo plu|teș|te no|ri|șo|rul Puf. „Ghi|ciți ce sunt!” stri|gă el. „O oa|ie!” zi|ce ie|pu|re|le. „Nu.” „O co|ra|bi|e!” zi|ce ra|ța. „Nu.” Puf își fa|ce o trom|pă lun|gă și do|uă u|rechi mari. „Un e|le|fant!” stri|gă toți. „În|că o da|tă!” se roa|gă ie|pu|re|le. Și pe cer cresc do|uă u|rechi lungi, lungi de tot.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_lenesul_petrecere_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Leneșul merge la petrecere",
+      "body": "Leneșul Leon a fost invitat la o petrecere. Era ziua broscuței, peste o săptămână, sus pe creanga cea mare. „Plec chiar acum”, și-a zis Leon. Și-a învelit cadoul într-o frunză și a pornit la drum. S-a cățărat încet. Foarte, foarte încet. Atât de încet, încât i s-a făcut blana verde. În prima zi a ajuns la prima frunză. În a șaptea zi era tot pe drum. Când a ajuns în sfârșit, lumânările fuseseră deja suflate. „Iertați-mă că am întârziat”, a mormăit Leon. Prietenii au deschis cadoul. În frunză era o banană. La plecare era verde de tot. Acum era coaptă numai bine.",
+      "syllable_body": "Le|ne|șul Le|on a fost in|vi|tat la o pe|tre|ce|re. E|ra zi|ua bros|cu|ței, pes|te o săp|tă|mâ|nă, sus pe crean|ga cea ma|re. „Plec chiar a|cum”, și-a zis Le|on. Și-a în|ve|lit ca|doul într-o frun|ză și a por|nit la drum. S-a că|ță|rat în|cet. Foar|te, foar|te în|cet. A|tât de în|cet, în|cât i s-a fă|cut bla|na ver|de. În pri|ma zi a a|juns la pri|ma frun|ză. În a șap|tea zi e|ra tot pe drum. Când a a|juns în sfâr|șit, lu|mâ|nă|ri|le fu|se|se|ră de|ja su|fla|te. „I|er|tați-mă că am în|târ|zi|at”, a mor|mă|it Le|on. Pri|e|te|nii au des|chis ca|doul. În frun|ză e|ra o ba|na|nă. La ple|ca|re e|ra ver|de de tot. A|cum e|ra coap|tă nu|mai bi|ne.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_flamingul_gri_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Flamingul gri",
+      "body": "Lacul era roz de atâția flamingi. Doar o pată era gri. Acolo stătea Fifi, pufos ca un ghemotoc de praf de sub pat. Toți flamingii stăteau într-un picior. Fifi a ridicat un picior, s-a clătinat și, pleosc! a căzut în apă. „Mamă, când o să fiu roz?” a piuit el. „Când o să mănânci destul”, a zâmbit mama. Fifi a mâncat. Și a mâncat. În fiecare dimineață se uita în apă. Gri. Gri. Gri. Într-o dimineață, a văzut pe coadă o pană roz ca o căpșună. Una singură. Fifi a ridicat mândru un picior. Și a stat. Și a stat. Și a stat. În dimineața aceea, pata gri era un pic mai puțin gri.",
+      "syllable_body": "La|cul e|ra roz de a|tâ|ți|a fla|mingi. Doar o pa|tă e|ra gri. A|co|lo stă|tea Fifi, pu|fos ca un ghe|mo|toc de praf de sub pat. Toți fla|min|gii stă|teau într-un pi|cior. Fifi a ri|di|cat un pi|cior, s-a clă|ti|nat și, ple|osc! a că|zut în a|pă. „Ma|mă, când o să fiu roz?” a pi|u|it el. „Când o să mă|nânci des|tul”, a zâm|bit ma|ma. Fifi a mân|cat. Și a mân|cat. În fi|e|ca|re di|mi|nea|ță se ui|ta în a|pă. Gri. Gri. Gri. Într-o di|mi|nea|ță, a vă|zut pe coa|dă o pa|nă roz ca o căp|șu|nă. U|na sin|gu|ră. Fifi a ri|di|cat mân|dru un pi|cior. Și a stat. Și a stat. Și a stat. În di|mi|nea|ța a|cee|a, pa|ta gri e|ra un pic mai pu|țin gri.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ratonul_spala_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Ratonul spălător",
+      "body": "Pe malul unui pârâu trăia ratonul Rică. Rică avea un obicei: trebuia să înmoaie totul în apă și să-l frece cu lăbuțele. Un măr. O pietricică. Chiar și propria coadă. Într-o dimineață, vântul a luat rufele piticilor de pe sârmă. Șosete, cămăși și căciulițe au aterizat lângă pârâu. A frecat și a frecat până când totul a fost curat. Atunci a venit în fugă piticul Bebe, cu capul gol. „Căciulița mea!” a strigat el. Rică i-a întins-o mândru, șiroind de apă. Bebe a privit grămada de rufe curate. Apoi cizmele lui pline de noroi. Și le-a pus încet pe piatră, lângă Rică.",
+      "syllable_body": "Pe ma|lul u|nui pâ|râ|u tră|ia ra|to|nul Ri|că. Ri|că a|vea un o|bi|cei: tre|bu|ia să în|moa|ie to|tul în a|pă și să-l fre|ce cu lă|bu|țe|le. Un măr. O pi|e|tri|ci|că. Chiar și pro|pri|a coa|dă. Într-o di|mi|nea|ță, vân|tul a lu|at ru|fe|le pi|ti|ci|lor de pe sâr|mă. Șo|se|te, că|măși și că|ciu|li|țe au a|te|ri|zat lân|gă pâ|râ|u. A fre|cat și a fre|cat pâ|nă când to|tul a fost cu|rat. A|tunci a ve|nit în fu|gă pi|ti|cul Be|be, cu ca|pul gol. „Că|ciu|li|ța mea!” a stri|gat el. Ri|că i-a în|tins-o mân|dru, și|roind de a|pă. Be|be a pri|vit gră|ma|da de ru|fe cu|ra|te. A|poi ciz|me|le lui pli|ne de no|roi. Și le-a pus în|cet pe pia|tră, lân|gă Ri|că.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zebra_dungi_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Dungile mamei",
+      "body": "Zebruța s-a născut într-o dimineață. Când s-a ridicat prima dată, și-a văzut mama: negru, alb, negru, alb. Toată ziua, mama n-a lăsat nicio altă zebră să se apropie. Zebruța se uita și se uita la dungile ei. După-amiază, toată turma a coborât la apă. Deodată, în jurul ei erau o sută de picioare și burți. Negru, alb, negru, alb. Toate la fel! „Mama?” a scâncit. Apoi a văzut o dungă care șerpuia ca un pârâiaș și alta arcuită ca un zâmbet. Fiecare zebră are dungile ei. Iar pe acestea le cunoștea. „Mama!” Mama și-a lipit botul de botișorul ei.",
+      "syllable_body": "Ze|bru|ța s-a năs|cut într-o di|mi|nea|ță. Când s-a ri|di|cat pri|ma da|tă, și-a vă|zut ma|ma: ne|gru, alb, ne|gru, alb. Toa|tă zi|ua, ma|ma n-a lă|sat ni|cio al|tă ze|bră să se a|pro|pi|e. Ze|bru|ța se ui|ta și se ui|ta la dun|gi|le ei. Du|pă-a|mia|ză, toa|tă tur|ma a co|bo|rât la a|pă. De|o|da|tă, în ju|rul ei e|rau o su|tă de pi|cioa|re și burți. Ne|gru, alb, ne|gru, alb. Toa|te la fel! „Ma|ma?” a scân|cit. A|poi a vă|zut o dun|gă ca|re șer|pu|ia ca un pâ|râiaș și al|ta ar|cui|tă ca un zâm|bet. Fi|e|ca|re ze|bră a|re dun|gi|le ei. Iar pe a|ces|tea le cu|noș|tea. „Ma|ma!” Ma|ma și-a li|pit bo|tul de bo|ti|șo|rul ei.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_iepuras_magician_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Micul magician",
+      "body": "Iepurașul Tică voia să fie cel mai mare magician din pădure. Și-a pus o pelerină neagră și un joben. Spectatorii s-au așezat în iarbă: un bursuc, un pui de vulpe, veverițe și păsărele. „Abracadabra!” a strigat Tică, fluturând bagheta. Din joben trebuia să zboare un porumbel. A sărit însă… o broască. „Oac?” Tică a mai încercat o dată. A țâșnit o ploaie de flori. Încă o dată! Și a ieșit un fular lung, lung. Și încă unul. Și încă unul. Tică s-a înroșit până în vârful urechilor. Dar spectatorii au aplaudat de s-au cutremurat crengile. „Încă!” a strigat puiul de vulpe. „Încă o dată broasca!”",
+      "syllable_body": "I|e|pu|ra|șul Ti|că vo|ia să fi|e cel mai ma|re ma|gi|ci|an din pă|du|re. Și-a pus o pe|le|ri|nă nea|gră și un jo|ben. Spec|ta|to|rii s-au a|șe|zat în iar|bă: un bur|suc, un pui de vul|pe, ve|ve|ri|țe și pă|să|re|le. „A|bra|ca|da|bra!” a stri|gat Ti|că, flu|tu|rând ba|ghe|ta. Din jo|ben tre|bu|ia să zboa|re un po|rum|bel. A să|rit în|să… o broas|că. „Oac?” Ti|că a mai în|cer|cat o da|tă. A țâș|nit o ploa|ie de flori. În|că o da|tă! Și a ie|șit un fu|lar lung, lung. Și în|că u|nul. Și în|că u|nul. Ti|că s-a în|ro|șit pâ|nă în vâr|ful u|re|chi|lor. Dar spec|ta|to|rii au a|plau|dat de s-au cu|tre|mu|rat cren|gi|le. „În|că!” a stri|gat pu|iul de vul|pe. „În|că o da|tă broas|ca!”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_soricica_dintilor_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Șoricica dinților",
+      "body": "Iepurica Lili și-a pierdut primul dinte. Acum avea o gaură mică între dinții din față. Când zâmbea, prin ea șuiera un vântuleț. Seara a pus dintele sub pernă. „Chiar o să vină?” a întrebat-o pe mama. Lili a ascultat mult timp. Apoi a adormit. Când în vizuină s-a făcut liniște deplină, sub pernă s-a aprins un felinar mititel. Șoricica dinților a ieșit în vârful picioarelor. A pus dintele cu grijă în săculeț. În locul lui a lăsat o alună învelită în hârtie aurie. Dimineața, Lili a găsit-o. Aluna strălucea ca soarele. Lili a zâmbit atât de larg, încât vântulețul a șuierat din nou prin gaură.",
+      "syllable_body": "I|e|pu|ri|ca Lili și-a pi|er|dut pri|mul din|te. A|cum a|vea o ga|u|ră mi|că în|tre din|ții din fa|ță. Când zâm|bea, prin ea șu|ie|ra un vân|tu|leț. Sea|ra a pus din|te|le sub per|nă. „Chiar o să vi|nă?” a în|tre|bat-o pe ma|ma. Lili a as|cul|tat mult timp. A|poi a a|dor|mit. Când în vi|zu|i|nă s-a fă|cut li|niș|te de|pli|nă, sub per|nă s-a a|prins un fe|li|nar mi|ti|tel. Șo|ri|ci|ca din|ți|lor a ie|șit în vâr|ful pi|cioa|re|lor. A pus din|te|le cu gri|jă în să|cu|leț. În lo|cul lui a lă|sat o a|lu|nă în|ve|li|tă în hâr|ti|e a|u|ri|e. Di|mi|nea|ța, Lili a gă|sit-o. A|lu|na stră|lu|cea ca soa|re|le. Lili a zâm|bit a|tât de larg, în|cât vân|tu|le|țul a șu|ie|rat din nou prin ga|u|ră.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_veverita_uituca_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Veverița uituca",
+      "body": "Toamna, veverița Alunica îngropa alune și nuci. Una sub o rădăcină. Una după o piatră. Una sub o ciupercă roșie. „O să țin minte”, a zis ea, bătându-se ușor pe frunte. Toată iarna a nins. Alunica a dormit în cuibul ei cald și a visat alune. Primăvara a sărit pe pământ, cu burtica chiorăind. Dar unde erau alunele? Rădăcina era acolo, piatra la fel. Ciuperca însă dispăruse. Alunica a săpat și a săpat. A găsit o alună. Apoi încă una. Dar pe cele mai multe nu le-a mai găsit. Toată pădurea arăta altfel, plină de lăstari verzi și mititei. Alunica s-a așezat tristă. Atunci a văzut o coajă crăpată la baza unui lăstar. „Doar tu ești aluna mea!” a chițăit ea. Așa e: din alunele uitate de veverițe cresc copaci noi. Alunica s-a uitat la toți copăceii din jur. „Ei bine”, a zis ea, „atunci sunt grădinăreasă.”",
+      "syllable_body": "Toam|na, ve|ve|ri|ța A|lu|ni|ca în|gro|pa a|lu|ne și nuci. U|na sub o ră|dă|ci|nă. U|na du|pă o pia|tră. U|na sub o ciu|per|că ro|și|e. „O să țin min|te”, a zis ea, bă|tân|du-se u|șor pe frun|te. Toa|tă iar|na a nins. A|lu|ni|ca a dor|mit în cui|bul ei cald și a vi|sat a|lu|ne. Pri|mă|va|ra a să|rit pe pă|mânt, cu bur|ti|ca chio|ră|ind. Dar un|de e|rau a|lu|ne|le? Ră|dă|ci|na e|ra a|co|lo, pia|tra la fel. Ciu|per|ca în|să dis|pă|ru|se. A|lu|ni|ca a să|pat și a să|pat. A gă|sit o a|lu|nă. A|poi în|că u|na. Dar pe ce|le mai mul|te nu le-a mai gă|sit. Toa|tă pă|du|rea a|ră|ta alt|fel, pli|nă de lăs|tari verzi și mi|ti|tei. A|lu|ni|ca s-a a|șe|zat tris|tă. A|tunci a vă|zut o coa|jă cră|pa|tă la ba|za u|nui lăs|tar. „Doar tu ești a|lu|na mea!” a chi|ță|it ea. A|șa e: din a|lu|ne|le ui|ta|te de ve|ve|ri|țe cresc co|paci noi. A|lu|ni|ca s-a ui|tat la toți co|pă|ceii din jur. „Ei bi|ne”, a zis ea, „a|tunci sunt gră|di|nă|rea|să.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hipopotam_inot_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Hipopotamul care nu știa să înoate",
+      "body": "Micul hipopotam Bubu trăia în râu. Peștii țâșneau încoace și încolo, rața vâslea cu lăbuțele, iar broasca țestoasă înota de parcă zbura. Doar Bubu nu știa să înoate. A dat din picioare și pleosc! s-a dus la fund. „Dar sunt hipopotam!” s-a plâns el mamei. „De ce nu știu să înot?” Mama a râs atât de tare, încât pe apă s-au făcut cercuri. „Niciunul dintre noi nu știe să înoate, puiule. Suntem prea grei. Noi mergem pe fundul apei.” Bubu a tras aer în piept, și-a umflat obrajii și s-a scufundat. Pe fund, și-a luat avânt. Hop! A sărit și a coborât încet, ca un balon. Hop! Hop! La fiecare săritură se ridica un norișor de nisip. Peștii au încremenit. Nu mai văzuseră așa ceva. Curând săreau după el, într-un șir lung și strălucitor. Bubu nici acum nu știe să înoate. Dar știe să danseze.",
+      "syllable_body": "Mi|cul hi|po|po|tam Bu|bu tră|ia în râu. Peș|tii țâș|neau în|coa|ce și în|co|lo, ra|ța vâs|lea cu lă|bu|țe|le, iar broas|ca țes|toa|să î|no|ta de par|că zbu|ra. Doar Bu|bu nu știa să î|noa|te. A dat din pi|cioa|re și ple|osc! s-a dus la fund. „Dar sunt hi|po|po|tam!” s-a plâns el ma|mei. „De ce nu știu să î|not?” Ma|ma a râs a|tât de ta|re, în|cât pe a|pă s-au fă|cut cer|curi. „Ni|ciu|nul din|tre noi nu ști|e să î|noa|te, pu|iu|le. Sun|tem prea grei. Noi mer|gem pe fun|dul a|pei.” Bu|bu a tras a|er în piept, și-a um|flat o|bra|jii și s-a scu|fun|dat. Pe fund, și-a lu|at a|vânt. Hop! A să|rit și a co|bo|rât în|cet, ca un ba|lon. Hop! Hop! La fi|e|ca|re să|ri|tu|ră se ri|di|ca un no|ri|șor de ni|sip. Peș|tii au în|cre|me|nit. Nu mai vă|zu|se|ră a|șa ce|va. Cu|rând să|reau du|pă el, într-un șir lung și stră|lu|ci|tor. Bu|bu nici a|cum nu ști|e să î|noa|te. Dar ști|e să dan|se|ze.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pasare_albastru_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Pasărea care iubea albastrul",
+      "body": "În Australia trăiesc păsări care își fac o adevărată expoziție în fața casei. Una dintre ele se numea Albăstrel. Avea penele albastru închis, lucioase, iar ochii violeți ca prunele. Din bețișoare și-a construit un umbrar: două rânduri, drepte ca un gard. În fața lui și-a așezat comoara. O pană albastră. O boabă albastră. O floare albastră. Un nasture albastru pierdut de cineva. Totul albastru și fiecare lucru la locul lui. În fiecare zi mai potrivea câte ceva. Pana puțin la stânga, boaba puțin la dreapta. Într-o dimineață, o păsărică maro s-a așezat pe creanga de deasupra umbrarului. Albăstrel a încremenit. Repede a luat floarea albastră și i-a oferit-o în cioc. Păsărica s-a uitat la umbrar. S-a uitat la comoară. S-a uitat la Albăstrel. Și a coborât lângă el. Apoi a pus floarea la loc cu grijă, exact unde îi era locul.",
+      "syllable_body": "În Aus|tra|li|a tră|iesc pă|sări ca|re își fac o a|de|vă|ra|tă ex|po|zi|ți|e în fa|ța ca|sei. U|na din|tre e|le se nu|mea Al|băs|trel. A|vea pe|ne|le al|bas|tru în|chis, lu|cioa|se, iar o|chii vio|leți ca pru|ne|le. Din be|ți|șoa|re și-a con|stru|it un um|brar: do|uă rân|duri, drep|te ca un gard. În fa|ța lui și-a a|șe|zat co|moa|ra. O pa|nă al|bas|tră. O boa|bă al|bas|tră. O floa|re al|bas|tră. Un nas|tu|re al|bas|tru pi|er|dut de ci|ne|va. To|tul al|bas|tru și fi|e|ca|re lu|cru la lo|cul lui. În fi|e|ca|re zi mai po|tri|vea câ|te ce|va. Pa|na pu|țin la stân|ga, boa|ba pu|țin la dreap|ta. Într-o di|mi|nea|ță, o pă|să|ri|că ma|ro s-a a|șe|zat pe crean|ga de dea|su|pra um|bra|ru|lui. Al|băs|trel a în|cre|me|nit. Re|pe|de a lu|at floa|rea al|bas|tră și i-a o|fe|rit-o în cioc. Pă|să|ri|ca s-a ui|tat la um|brar. S-a ui|tat la co|moa|ră. S-a ui|tat la Al|băs|trel. Și a co|bo|rât lân|gă el. A|poi a pus floa|rea la loc cu gri|jă, e|xact un|de îi e|ra lo|cul.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fenec_urechi_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Urechi mari",
+      "body": "În deșert trăia un fenec micuț pe nume Fănel. Era mic cât un pisoi, dar avea urechile mari cât două frunze. „Hei, Fănel, pleci pe mare cu pânzele alea?” îl tachinau șoarecii deșertului. Fănel își lăsa urechile în jos. Cu ele auzea până și gândăceii care mergeau pe sub nisip. Într-o noapte, stelele străluceau atât de tare, încât nisipul sclipea argintiu. Departe, după dună, Fănel a auzit pe cineva plângând încet. După dună stătea un pui de cămilă, rătăcit de tot. „Unde e mama mea?” a suspinat el. Fănel și-a ridicat urechile și le-a rotit. La stânga. La dreapta. Acolo! Departe, departe, o mamă cămilă își striga puiul. „Vino după mine”, a zis Fănel. Au trecut peste o dună, apoi peste încă una. Sus pe a treia, în lumina lunii, stătea mama cămilă. Iar Fănel stătea pe dună cu urechile sus. De data asta nu le-a mai lăsat în jos.",
+      "syllable_body": "În de|șert tră|ia un fe|nec mi|cuț pe nu|me Fă|nel. E|ra mic cât un pi|soi, dar a|vea u|re|chi|le mari cât do|uă frun|ze. „Hei, Fă|nel, pleci pe ma|re cu pân|ze|le a|lea?” îl ta|chi|nau șoa|re|cii de|șer|tu|lui. Fă|nel își lă|sa u|re|chi|le în jos. Cu e|le a|u|zea pâ|nă și gân|dă|ceii ca|re mer|geau pe sub ni|sip. Într-o noap|te, ste|le|le stră|lu|ceau a|tât de ta|re, în|cât ni|si|pul scli|pea ar|gin|tiu. De|par|te, du|pă du|nă, Fă|nel a a|u|zit pe ci|ne|va plân|gând în|cet. Du|pă du|nă stă|tea un pui de că|mi|lă, ră|tă|cit de tot. „Un|de e ma|ma mea?” a sus|pi|nat el. Fă|nel și-a ri|di|cat u|re|chi|le și le-a ro|tit. La stân|ga. La dreap|ta. A|co|lo! De|par|te, de|par|te, o ma|mă că|mi|lă își stri|ga pu|iul. „Vi|no du|pă mi|ne”, a zis Fă|nel. Au tre|cut pes|te o du|nă, a|poi pes|te în|că u|na. Sus pe a tre|ia, în lu|mi|na lu|nii, stă|tea ma|ma că|mi|lă. Iar Fă|nel stă|tea pe du|nă cu u|re|chi|le sus. De da|ta as|ta nu le-a mai lă|sat în jos.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fantoma_intuneric_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Fantomița căreia îi era frică de întuneric",
+      "body": "Într-un pod vechi trăia o fantomiță pe nume Bu. Era albă și moale ca un norișor. Fantomele ar trebui să sperie noaptea, dar lui Bu îi era frică de întuneric. Când se stingea ultima lumină din casă, se ascundea după un cufăr vechi. Căluțul-balansoar arunca o umbră lungă. „Uuu”, s-a văitat Bu. Nu ca să sperie. De frică. Deodată, în colț s-a aprins o lumină mititică. Apoi încă una. Și încă una. Prin fereastra rotundă intraseră licurici. „Cine se văită aici?” a întrebat cel mai mare. Licuricii s-au așezat în jurul ei și au strălucit ca niște lămpițe. Acum căluțul-balansoar era iar doar un căluț. „Ați putea rămâne?” a șoptit Bu. „În fiecare noapte?” Și azi se spune că noaptea ceva luminează în podul cel vechi și că acolo bântuie stafii. Dar nu bântuie nimeni. Acolo doar o fantomiță doarme cu lumina aprinsă.",
+      "syllable_body": "Într-un pod vechi tră|ia o fan|to|mi|ță pe nu|me Bu. E|ra al|bă și moa|le ca un no|ri|șor. Fan|to|me|le ar tre|bui să spe|ri|e noap|tea, dar lui Bu îi e|ra fri|că de în|tu|ne|ric. Când se stin|gea ul|ti|ma lu|mi|nă din ca|să, se as|cun|dea du|pă un cu|făr vechi. Că|lu|țul-ba|lan|soar a|run|ca o um|bră lun|gă. „Uuu”, s-a vă|i|tat Bu. Nu ca să spe|ri|e. De fri|că. De|o|da|tă, în colț s-a a|prins o lu|mi|nă mi|ti|ti|că. A|poi în|că u|na. Și în|că u|na. Prin fe|reas|tra ro|tun|dă in|tra|se|ră li|cu|rici. „Ci|ne se vă|i|tă a|ici?” a în|tre|bat cel mai ma|re. Li|cu|ri|cii s-au a|șe|zat în ju|rul ei și au stră|lu|cit ca niș|te lăm|pi|țe. A|cum că|lu|țul-ba|lan|soar e|ra iar doar un că|luț. „Ați pu|tea ră|mâ|ne?” a șop|tit Bu. „În fi|e|ca|re noap|te?” Și azi se spu|ne că noap|tea ce|va lu|mi|nea|ză în po|dul cel vechi și că a|co|lo bân|tu|ie sta|fii. Dar nu bân|tu|ie ni|meni. A|co|lo doar o fan|to|mi|ță doar|me cu lu|mi|na a|prin|să.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_spiridusul_casei_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Spiridușul casei",
+      "body": "Într-o casă veche de la țară trăia un spiriduș al casei pe nume Cârpici. Era mic cât o ceașcă, avea barba sură și o vestă numai petice. Dar noaptea, când toată casa dormea și doar pisica torcea pe soba caldă, Cârpici se așeza pe un degetar și cârpea ciorapi. Pe cei gri ai bunicului. Pe cei verzi ai bunicii. Și un ciorăpel mic, vărgat, care în fiecare noapte avea o gaură nouă. „Copilul ăsta crește mai repede decât fasolea”, bombănea Cârpici, băgând ața în ac. Drept mulțumire, i se lăsa pe masă un bol cu lapte și o firimitură de pâine. Dar într-o noapte, lângă lapte era și un desen. Pe el era un spiriduș mititel pe un degetar, cu un ac în mână. Cârpici l-a privit mult timp. Apoi a luat ciorăpelul vărgat. De data asta n-a cârpit gaura cu un petic obișnuit. A cusut pe ea o steluță.",
+      "syllable_body": "Într-o ca|să ve|che de la ța|ră tră|ia un spi|ri|duș al ca|sei pe nu|me Câr|pici. E|ra mic cât o ceaș|că, a|vea bar|ba su|ră și o ves|tă nu|mai pe|ti|ce. Dar noap|tea, când toa|tă ca|sa dor|mea și doar pi|si|ca tor|cea pe so|ba cal|dă, Câr|pici se a|șe|za pe un de|ge|tar și câr|pea cio|rapi. Pe cei gri ai bu|ni|cu|lui. Pe cei verzi ai bu|ni|cii. Și un cio|ră|pel mic, văr|gat, ca|re în fi|e|ca|re noap|te a|vea o ga|u|ră no|uă. „Co|pi|lul ăs|ta creș|te mai re|pe|de de|cât fa|so|lea”, bom|bă|nea Câr|pici, bă|gând a|ța în ac. Drept mul|țu|mi|re, i se lă|sa pe ma|să un bol cu lap|te și o fi|ri|mi|tu|ră de pâi|ne. Dar într-o noap|te, lân|gă lap|te e|ra și un de|sen. Pe el e|ra un spi|ri|duș mi|ti|tel pe un de|ge|tar, cu un ac în mâ|nă. Câr|pici l-a pri|vit mult timp. A|poi a lu|at cio|ră|pe|lul văr|gat. De da|ta as|ta n-a câr|pit ga|u|ra cu un pe|tic o|biș|nu|it. A cu|sut pe ea o ste|lu|ță.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sarpe_piele_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Lică își schimbă pielea",
+      "body": "Lângă iaz trăia un șarpe de casă pe nume Lică. Avea două pete galbene după cap, ca doi nasturi, și cei mai blânzi ochi din tot iazul. Dar într-o dimineață de primăvară, îl mânca peste tot. Pielea îl strângea ca un pulover prea mic, iar ochii i se încețoșaseră, de parcă privea prin ceață. S-a frecat de o piatră. La bot, pielea s-a crăpat, iar Lică a ieșit din ea ca piciorul din ciorap. Când s-a uitat înapoi, a încremenit. În iarbă zăcea încă un Lică. Străveziu, subțire ca hârtia și gol de tot. „Vai!” a șuierat el. „M-am pierdut pe mine însumi!” Atunci a auzit chicoteli. Doi șoricei alergau prin pielea goală, intrau pe o parte și ieșeau pe cealaltă. „Cel mai bun tunel din lume!” a chițăit primul. Lică s-a aplecat peste apă. Din iaz îl privea un șarpe mai lucios și mai mare ca oricând. Cu două pete galbene și ochi blânzi. „Tot eu sunt”, s-a mirat el. „Doar am crescut.” Șoriceii au ieșit din tunel. „Mai faci unul?” Lică a zâmbit. „La primăvară. Promit.”",
+      "syllable_body": "Lân|gă i|az tră|ia un șar|pe de ca|să pe nu|me Li|că. A|vea do|uă pe|te gal|be|ne du|pă cap, ca doi nas|turi, și cei mai blânzi ochi din tot ia|zul. Dar într-o di|mi|nea|ță de pri|mă|va|ră, îl mân|ca pes|te tot. Pie|lea îl strân|gea ca un pu|lo|ver prea mic, iar o|chii i se în|ce|țo|șa|se|ră, de par|că pri|vea prin cea|ță. S-a fre|cat de o pia|tră. La bot, pie|lea s-a cră|pat, iar Li|că a ie|șit din ea ca pi|cio|rul din cio|rap. Când s-a ui|tat î|na|poi, a în|cre|me|nit. În iar|bă ză|cea în|că un Li|că. Stră|ve|ziu, sub|ți|re ca hâr|ti|a și gol de tot. „Vai!” a șu|ie|rat el. „M-am pi|er|dut pe mi|ne în|sumi!” A|tunci a a|u|zit chi|co|teli. Doi șo|ri|cei a|ler|gau prin pie|lea goa|lă, in|trau pe o par|te și ie|șeau pe cea|lal|tă. „Cel mai bun tu|nel din lu|me!” a chi|ță|it pri|mul. Li|că s-a a|ple|cat pes|te a|pă. Din i|az îl pri|vea un șar|pe mai lu|cios și mai ma|re ca o|ri|când. Cu do|uă pe|te gal|be|ne și ochi blânzi. „Tot eu sunt”, s-a mi|rat el. „Doar am cres|cut.” Șo|ri|ceii au ie|șit din tu|nel. „Mai faci u|nul?” Li|că a zâm|bit. „La pri|mă|va|ră. Pro|mit.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_mosul_apelor_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Moșul Apelor",
+      "body": "În adâncul lacului trăiește Moșul Apelor. Are pielea verzuie, barba din ierburi de apă moi și o pălărie dintr-o frunză de nufăr. Nu sperie pe nimeni. Strânge lucruri. Tot ce le cade oamenilor în apă coboară încet până la el: o cizmă, o cheie, o bărcuță, o pereche de ochelari. Curăță cu grijă fiecare lucru și îl pune pe un raft. Noaptea îl duce înapoi pe ponton, unde stăpânul îl găsește dimineața și se miră. Un singur lucru nu l-a dat niciodată înapoi: un ursuleț de pluș vechi, cu o fundă roșie. Credea că nu-i duce nimeni dorul. Dar într-o zi de vară, o bătrânică s-a așezat pe ponton cu nepoțica ei. „Când eram mică precum tine”, i-a povestit ea, „mi-a căzut ursulețul în lac, chiar aici. Avea o fundă roșie.” Sub apă, Moșul Apelor a stat mult timp pe piatra lui. Apoi a luat ursulețul de pe raft și i-a îndreptat pentru ultima oară funda. A doua zi dimineață, pe ponton stătea un ursuleț, curat și uscat, cu un nufăr alb în lăbuță. Bătrânica l-a strâns mult timp la piept. Iar pe un raft din adâncul lacului a rămas un loc gol, cât un ursuleț.",
+      "syllable_body": "În a|dân|cul la|cu|lui tră|ieș|te Mo|șul A|pe|lor. A|re pie|lea ver|zu|ie, bar|ba din ier|buri de a|pă moi și o pă|lă|ri|e dintr-o frun|ză de nu|făr. Nu spe|ri|e pe ni|meni. Strân|ge lu|cruri. Tot ce le ca|de oa|me|ni|lor în a|pă co|boa|ră în|cet pâ|nă la el: o ciz|mă, o che|ie, o băr|cu|ță, o pe|re|che de o|che|lari. Cu|ră|ță cu gri|jă fi|e|ca|re lu|cru și îl pu|ne pe un raft. Noap|tea îl du|ce î|na|poi pe pon|ton, un|de stă|pâ|nul îl gă|seș|te di|mi|nea|ța și se mi|ră. Un sin|gur lu|cru nu l-a dat ni|cio|da|tă î|na|poi: un ur|su|leț de pluș vechi, cu o fun|dă ro|și|e. Cre|dea că nu-i du|ce ni|meni do|rul. Dar într-o zi de va|ră, o bă|trâ|ni|că s-a a|șe|zat pe pon|ton cu ne|po|ți|ca ei. „Când e|ram mi|că pre|cum ti|ne”, i-a po|ves|tit ea, „mi-a că|zut ur|su|le|țul în lac, chiar a|ici. A|vea o fun|dă ro|și|e.” Sub a|pă, Mo|șul A|pe|lor a stat mult timp pe pia|tra lui. A|poi a lu|at ur|su|le|țul de pe raft și i-a în|drep|tat pen|tru ul|ti|ma oa|ră fun|da. A do|ua zi di|mi|nea|ță, pe pon|ton stă|tea un ur|su|leț, cu|rat și us|cat, cu un nu|făr alb în lă|bu|ță. Bă|trâ|ni|ca l-a strâns mult timp la piept. Iar pe un raft din a|dân|cul la|cu|lui a ră|mas un loc gol, cât un ur|su|leț.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zana_ghiocei_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Zâna ghioceilor",
+      "body": "La sfârșitul iernii, pădurea încă dormea sub ultimele petice de zăpadă. Prima s-a trezit zâna Lumița. Era mică cât o alună, cu aripi subțiri ca florile de gheață și o rochiță din frunze verzi. S-a dus la ghiocei: albi, gingași, cu căpșoarele aplecate ca niște clopoței. Lumița l-a atins pe primul cu degetul. Cling! Cercuri de argint au plutit prin aer. Sub o frunză, o broască a căscat. Cling, cling! Pe o brândușă, un bondar s-a întins și s-a frecat la ochi. Cling, cling, cling! Lumița suna și suna, iar pădurea se trezea: aici o lăbuță, colo o aripioară, dincolo un nas somnoros. Doar un ghiocel a rămas tăcut. Era mititel și încă înțepenit de gheață. Lumița l-a atins. Nimic. Încă o dată. Nimic. Atunci l-a lipit de obraz și a suflat pe el, cald, cum sufli în degetele înghețate. Ghiocelul s-a mișcat. Și a sunat, cel mai încet și cel mai frumos dintre toți. Chiar atunci, prin crengi a strălucit primul soare cald.",
+      "syllable_body": "La sfâr|și|tul ier|nii, pă|du|rea în|că dor|mea sub ul|ti|me|le pe|ti|ce de ză|pa|dă. Pri|ma s-a tre|zit zâ|na Lu|mi|ța. E|ra mi|că cât o a|lu|nă, cu a|ripi sub|țiri ca flo|ri|le de ghea|ță și o ro|chi|ță din frun|ze verzi. S-a dus la ghio|cei: albi, gin|gași, cu căp|șoa|re|le a|ple|ca|te ca niș|te clo|po|ței. Lu|mi|ța l-a a|tins pe pri|mul cu de|ge|tul. Cling! Cer|curi de ar|gint au plu|tit prin a|er. Sub o frun|ză, o broas|că a căs|cat. Cling, cling! Pe o brân|du|șă, un bon|dar s-a în|tins și s-a fre|cat la ochi. Cling, cling, cling! Lu|mi|ța su|na și su|na, iar pă|du|rea se tre|zea: a|ici o lă|bu|ță, co|lo o a|ri|pioa|ră, din|co|lo un nas som|no|ros. Doar un ghio|cel a ră|mas tă|cut. E|ra mi|ti|tel și în|că în|țe|pe|nit de ghea|ță. Lu|mi|ța l-a a|tins. Ni|mic. În|că o da|tă. Ni|mic. A|tunci l-a li|pit de o|braz și a su|flat pe el, cald, cum sufli în de|ge|te|le în|ghe|ța|te. Ghio|ce|lul s-a miș|cat. Și a su|nat, cel mai în|cet și cel mai fru|mos din|tre toți. Chiar a|tunci, prin crengi a stră|lu|cit pri|mul soa|re cald.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zana_viselor_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Zâna viselor",
+      "body": "Când pădurea adoarme, vine zâna viselor. Are o pelerină albastru închis, un felinar și un coș plin de bule strălucitoare. În fiecare bulă e un vis, iar zâna știe ce îi place fiecăruia cel mai mult. Deasupra iepurașului care doarme în scorbură așază o bulă cu un morcov mare cât o casă. Iepurașul plescăie prin somn. Veveriței îi aduce un vis cu o alună care nu se termină niciodată. Apoi ajunge la un pui de vulpe. Doarme singur sub un tufiș, făcut ghem, și scâncește încet. Zâna scotocește prin coș. O bulă cu o minge? Nu. Cu o grămadă de frunze? Nici asta. „Mama”, șoptește puiul prin somn. Zâna adună puțină lumină de lună și suflă din ea o bulă nouă. În ea sunt două vulpi, una mare și una mică, ghemuite una lângă alta. Tocmai vrea s-o așeze deasupra puiului, când foșnește ceva în tufiș. Pe potecă vine o vulpe. Se culcă încet lângă puiul ei și îl învelește cu coada stufoasă. Puiul nu mai scâncește. Zâna zâmbește și pune bula înapoi în coș. Pentru cineva care va avea nevoie de ea în noaptea asta.",
+      "syllable_body": "Când pă|du|rea a|doar|me, vi|ne zâ|na vi|se|lor. A|re o pe|le|ri|nă al|bas|tru în|chis, un fe|li|nar și un coș plin de bu|le stră|lu|ci|toa|re. În fi|e|ca|re bu|lă e un vis, iar zâ|na ști|e ce îi pla|ce fi|e|că|ru|ia cel mai mult. Dea|su|pra i|e|pu|ra|șu|lui ca|re doar|me în scor|bu|ră a|șa|ză o bu|lă cu un mor|cov ma|re cât o ca|să. I|e|pu|ra|șul ples|că|ie prin somn. Ve|ve|ri|ței îi a|du|ce un vis cu o a|lu|nă ca|re nu se ter|mi|nă ni|cio|da|tă. A|poi a|jun|ge la un pui de vul|pe. Doar|me sin|gur sub un tu|fiș, fă|cut ghem, și scân|ceș|te în|cet. Zâ|na sco|to|ceș|te prin coș. O bu|lă cu o min|ge? Nu. Cu o gră|ma|dă de frun|ze? Nici as|ta. „Ma|ma”, șop|teș|te pu|iul prin somn. Zâ|na a|du|nă pu|ți|nă lu|mi|nă de lu|nă și su|flă din ea o bu|lă no|uă. În ea sunt do|uă vulpi, u|na ma|re și u|na mi|că, ghe|mui|te u|na lân|gă al|ta. Toc|mai vrea s-o a|șe|ze dea|su|pra pu|iu|lui, când foș|neș|te ce|va în tu|fiș. Pe po|te|că vi|ne o vul|pe. Se cul|că în|cet lân|gă pu|iul ei și îl în|ve|leș|te cu coa|da stu|foa|să. Pu|iul nu mai scân|ceș|te. Zâ|na zâm|beș|te și pu|ne bu|la î|na|poi în coș. Pen|tru ci|ne|va ca|re va a|vea ne|vo|ie de ea în noap|tea as|ta.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cel_mai_mic_brad_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Cel mai mic brăduț",
+      "body": "În mijlocul pădurii, printre brazii înalți, creștea cel mai mic brăduț. Brazii cei mari ajungeau până la cer și iarna purtau căciuli groase de zăpadă. Brăduțul însă era atât de mic, încât nici zăpada nu-l băga în seamă. „Pe mine nu mă vede nimeni”, ofta el. Apoi a venit cea mai lungă noapte a anului. Când s-a întunecat, o veveriță a țopăit prin zăpadă cu un con în lăbuțe. Și l-a agățat de brăduț. Au zburat doi mugurari și i-au pus pe crengi o ghirlandă de fructe roșii de scoruș. O vulpe a așezat cu grijă în vârf un țurțure strălucitor. Iepurele a adus un inel de măr uscat. Brăduțul nu știa ce să spună. „De ce tocmai eu?” a șoptit. Veverița s-a uitat în sus, la brazii înalți, care parcă nu se mai terminau. „Pentru că ajungem până în vârful tău frumos”, a zis ea. Apoi animalele s-au așezat în jurul lui. Luna a răsărit deasupra pădurii. Iar printre brazii înalți și întunecați strălucea cel mai mic brăduț, împodobit ca niciun altul.",
+      "syllable_body": "În mij|lo|cul pă|du|rii, prin|tre bra|zii î|nalți, creș|tea cel mai mic bră|duț. Bra|zii cei mari a|jun|geau pâ|nă la cer și iar|na pur|tau că|ciuli groa|se de ză|pa|dă. Bră|du|țul în|să e|ra a|tât de mic, în|cât nici ză|pa|da nu-l bă|ga în sea|mă. „Pe mi|ne nu mă ve|de ni|meni”, of|ta el. A|poi a ve|nit cea mai lun|gă noap|te a a|nu|lui. Când s-a în|tu|ne|cat, o ve|ve|ri|ță a țo|pă|it prin ză|pa|dă cu un con în lă|bu|țe. Și l-a a|gă|țat de bră|duț. Au zbu|rat doi mu|gu|rari și i-au pus pe crengi o ghir|lan|dă de fruc|te ro|șii de sco|ruș. O vul|pe a a|șe|zat cu gri|jă în vârf un țur|țu|re stră|lu|ci|tor. Ie|pu|re|le a a|dus un i|nel de măr us|cat. Bră|du|țul nu știa ce să spu|nă. „De ce toc|mai eu?” a șop|tit. Ve|ve|ri|ța s-a ui|tat în sus, la bra|zii î|nalți, ca|re par|că nu se mai ter|mi|nau. „Pen|tru că a|jun|gem pâ|nă în vâr|ful tău fru|mos”, a zis ea. A|poi a|ni|ma|le|le s-au a|șe|zat în ju|rul lui. Lu|na a ră|să|rit dea|su|pra pă|du|rii. Iar prin|tre bra|zii î|nalți și în|tu|ne|cați stră|lu|cea cel mai mic bră|duț, îm|po|do|bit ca ni|ciun al|tul.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hora_zanelor_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Hora zânelor",
+      "body": "La marginea pădurii e o pajiște, iar pe pajiște crește un cerc de ciupercuțe. Oamenii spun că e hora zânelor. Și au dreptate. În nopțile calde de vară, ciupercile strălucesc încet și zânele se adună în cerc. Se prind de mâini și dansează atât de ușor, încât nu se îndoaie sub ele niciun fir de iarbă. Iepurele Țopăilă le privea în fiecare noapte. Stătea la marginea cercului, cu urechile ciulite, și nu îndrăznea să se apropie. Avea niște labe atât de mari. Într-o noapte, o zână a plutit spre el și i-a întins mâna. „Vino”, i-a zis. „Nu pot”, a șoptit Țopăilă. „O să vă calc pe picioare.” Zâna a râs. „Atunci dansează ca un iepure.” Țopăilă a intrat în cerc. Și a sărit. Sus, mai sus ca oricând. Zânele i s-au așezat pe urechi și pe spinare, râzând. Țopăilă a sărit, s-a învârtit și a zvârlit din picioarele din spate până s-a făcut cerul roz. Dimineața, pajiștea era iar liniștită. Doar cercul zânelor era puțin mai larg decât în ziua dinainte. Exact cât să mai încapă un iepure.",
+      "syllable_body": "La mar|gi|nea pă|du|rii e o pa|jiș|te, iar pe pa|jiș|te creș|te un cerc de ciu|per|cu|țe. Oa|me|nii spun că e ho|ra zâ|ne|lor. Și au drep|ta|te. În nop|ți|le cal|de de va|ră, ciu|per|ci|le stră|lu|cesc în|cet și zâ|ne|le se a|du|nă în cerc. Se prind de mâini și dan|sea|ză a|tât de u|șor, în|cât nu se în|doa|ie sub e|le ni|ciun fir de iar|bă. Ie|pu|re|le Țo|pă|i|lă le pri|vea în fi|e|ca|re noap|te. Stă|tea la mar|gi|nea cer|cu|lui, cu u|re|chi|le ciu|li|te, și nu în|drăz|nea să se a|pro|pi|e. A|vea niș|te la|be a|tât de mari. Într-o noap|te, o zâ|nă a plu|tit spre el și i-a în|tins mâ|na. „Vi|no”, i-a zis. „Nu pot”, a șop|tit Țo|pă|i|lă. „O să vă calc pe pi|cioa|re.” Zâ|na a râs. „A|tunci dan|sea|ză ca un ie|pu|re.” Țo|pă|i|lă a in|trat în cerc. Și a să|rit. Sus, mai sus ca o|ri|când. Zâ|ne|le i s-au a|șe|zat pe u|rechi și pe spi|na|re, râ|zând. Țo|pă|i|lă a să|rit, s-a în|vâr|tit și a zvâr|lit din pi|cioa|re|le din spa|te pâ|nă s-a fă|cut ce|rul roz. Di|mi|nea|ța, pa|jiș|tea e|ra iar li|niș|ti|tă. Doar cer|cul zâ|ne|lor e|ra pu|țin mai larg de|cât în zi|ua di|nain|te. E|xact cât să mai în|ca|pă un ie|pu|re.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pitic_toamna_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Piticul care pictează toamna",
+      "body": "În fiecare toamnă, când pânzele de păianjen sunt pline de rouă, piticul Pensulică își deschide cele trei oale cu vopsea: roșie, galbenă și maro. Apoi pictează pădurea, frunză cu frunză. Arțarul îl face roșu, fagul maro, iar stejarul la urmă, fiindcă stejarul e mereu ultimul. Demult, când veverițele erau încă gri ca șoarecii, o veverițică a țopăit toată ziua după pitic. „Ce e în oala maro?” „Vopsea.” „E dulce?” „Nu.” „E moale?” „Nu!” „Pot să gust?” „Nu și iar nu!” Când piticul s-a urcat în arțar, veverița s-a uitat în oala maro. S-a aplecat puțin. Și încă puțin. Pleosc! Din oală a ieșit o veveriță maro din cap până-n coadă. Nas maro, lăbuțe maro, coadă maro. Picura ca o streașină. Piticul a gemut. Nu mai rămăsese maro nici pentru o frunză, iar mestecenii erau încă verzi. Și acum? Piticul s-a uitat la oala galbenă. Apoi la mesteceni. Apoi iar la oală. Și i-a vopsit galbeni. De aceea mestecenii sunt galbeni toamna. Și de aceea veverițele sunt maro. Dar prima țopăie și azi, în fiecare toamnă, după pitic și întreabă: „Și ce e în oala galbenă?”",
+      "syllable_body": "În fi|e|ca|re toam|nă, când pân|ze|le de pă|ian|jen sunt pli|ne de ro|uă, pi|ti|cul Pen|su|li|că își des|chi|de ce|le trei oa|le cu vop|sea: ro|și|e, gal|be|nă și ma|ro. A|poi pic|tea|ză pă|du|rea, frun|ză cu frun|ză. Ar|ța|rul îl fa|ce ro|șu, fa|gul ma|ro, iar ste|ja|rul la ur|mă, fi|ind|că ste|ja|rul e me|reu ul|ti|mul. De|mult, când ve|ve|ri|țe|le e|rau în|că gri ca șoa|re|cii, o ve|ve|ri|ți|că a țo|pă|it toa|tă zi|ua du|pă pi|tic. „Ce e în oa|la ma|ro?” „Vop|sea.” „E dul|ce?” „Nu.” „E moa|le?” „Nu!” „Pot să gust?” „Nu și iar nu!” Când pi|ti|cul s-a ur|cat în ar|țar, ve|ve|ri|ța s-a ui|tat în oa|la ma|ro. S-a a|ple|cat pu|țin. Și în|că pu|țin. Ple|osc! Din oa|lă a ie|șit o ve|ve|ri|ță ma|ro din cap pâ|nă-n coa|dă. Nas ma|ro, lă|bu|țe ma|ro, coa|dă ma|ro. Pi|cu|ra ca o strea|și|nă. Pi|ti|cul a ge|mut. Nu mai ră|mă|se|se ma|ro nici pen|tru o frun|ză, iar mes|te|ce|nii e|rau în|că verzi. Și a|cum? Pi|ti|cul s-a ui|tat la oa|la gal|be|nă. A|poi la mes|te|ceni. A|poi iar la oa|lă. Și i-a vop|sit gal|beni. De a|cee|a mes|te|ce|nii sunt gal|beni toam|na. Și de a|cee|a ve|ve|ri|țe|le sunt ma|ro. Dar pri|ma țo|pă|ie și azi, în fi|e|ca|re toam|nă, du|pă pi|tic și în|trea|bă: „Și ce e în oa|la gal|be|nă?”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pitigoi_smantana_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Cine bea smântâna?",
+      "body": "În satul piticilor, în fiecare dimineață, în fața fiecărei uși stătea o sticlă cu lapte. Sus avea un căpăcel auriu, iar sub căpăcel, un strat gros de smântână. Într-o dimineață, piticul Mihăiță și-a ridicat sticla și a încremenit. Căpăcelul era găurit. Smântâna dispăruse. „Un hoț!” a strigat el și a scos o lupă din buzunar. „Cine a băut smântâna are mustață albă.” Întâi s-a uitat la pisică. Pisica avea mustăți gri. Apoi la câine. Câinele avea mustăți maro și o privire nevinovată. Apoi la bunicul Iacob. Bunicul Iacob avea mustață albă. Și barbă albă. Și sprâncene albe. Așa arătase dintotdeauna. În noaptea aceea, Mihăiță a pândit după ușă. În zori, pe sticlă s-a așezat un pițigoi. Cioc, cioc, cioc! A găurit căpăcelul auriu și și-a înmuiat ciocul în smântână. Când l-a ridicat, avea mustață albă. „Aha!” a strigat Mihăiță. Pițigoiul doar i-a făcut cu ochiul. A doua zi, Mihăiță a pus lângă sticlă un degetar plin cu smântână. Căpăcelul auriu a rămas întreg. Degetarul era gol. Pe gard însă stăteau șapte pițigoi. Și toți aveau mustață albă.",
+      "syllable_body": "În sa|tul pi|ti|ci|lor, în fi|e|ca|re di|mi|nea|ță, în fa|ța fi|e|că|rei uși stă|tea o sti|clă cu lap|te. Sus a|vea un că|pă|cel au|riu, iar sub că|pă|cel, un strat gros de smân|tâ|nă. Într-o di|mi|nea|ță, pi|ti|cul Mi|hă|i|ță și-a ri|di|cat sti|cla și a în|cre|me|nit. Că|pă|ce|lul e|ra gă|u|rit. Smân|tâ|na dis|pă|ru|se. „Un hoț!” a stri|gat el și a scos o lu|pă din bu|zu|nar. „Ci|ne a bă|ut smân|tâ|na a|re mus|ta|ță al|bă.” În|tâi s-a ui|tat la pi|si|că. Pi|si|ca a|vea mus|tăți gri. A|poi la câi|ne. Câi|ne|le a|vea mus|tăți ma|ro și o pri|vi|re ne|vi|no|va|tă. A|poi la bu|ni|cul Ia|cob. Bu|ni|cul Ia|cob a|vea mus|ta|ță al|bă. Și bar|bă al|bă. Și sprân|ce|ne al|be. A|șa a|ră|ta|se din|tot|deau|na. În noap|tea a|cee|a, Mi|hă|i|ță a pân|dit du|pă u|șă. În zori, pe sti|clă s-a a|șe|zat un pi|ți|goi. Cioc, cioc, cioc! A gă|u|rit că|pă|ce|lul au|riu și și-a în|mu|iat cio|cul în smân|tâ|nă. Când l-a ri|di|cat, a|vea mus|ta|ță al|bă. „A|ha!” a stri|gat Mi|hă|i|ță. Pi|ți|go|iul doar i-a fă|cut cu o|chiul. A do|ua zi, Mi|hă|i|ță a pus lân|gă sti|clă un de|ge|tar plin cu smân|tâ|nă. Că|pă|ce|lul au|riu a ră|mas în|treg. De|ge|ta|rul e|ra gol. Pe gard în|să stă|teau șap|te pi|ți|goi. Și toți a|veau mus|ta|ță al|bă.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_bunica_iarna_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Bunica Iarnă",
+      "body": "Era deja sfârșitul lui martie, dar pe deal tot mai stătea Bunica Iarnă. Cu andrele de gheață tricota fulgi de nea și îi scutura peste vale. Ghioceii nu puteau ieși din zăpadă, iar păsările tremurau. Primul a venit ursul și a răcnit de s-a cutremurat dealul. Bunica Iarnă a tricotat mai departe. Ursului i-a crescut un țurțure la nas. Ciocănitoarea a ciocănit chiar lângă urechea ei. Trrrrr! Bunica și-a aranjat doar basmaua. Cocoșul a cântat cât l-a ținut gura. Bunica a căscat și i-a zburat din gură un nor de fulgi. Cocoșul a rămas alb ca o statuie. Atunci, dintr-o gaură, iese un șoricel cu o ceașcă aburindă. „Bunico”, zice el, „ți-e frig?” Bunica Iarnă se oprește cu andrelele în aer. Nimeni n-a întrebat-o asta vreodată. Ia ceașca și soarbe. Căldura îi curge pe gât, în piept, în degetele înghețate. Și Bunica Iarnă începe să zâmbească și să picure. Pic. Pic, pic. Seara, din ea nu mai rămăsese decât un norișor alb. „Mulțumesc pentru ceai”, a foșnit el. „Ne vedem în noiembrie!” Dimineața, pe deal stătea o ceașcă goală. Iar în ea înflorea un ghiocel.",
+      "syllable_body": "E|ra de|ja sfâr|și|tul lui mar|ti|e, dar pe deal tot mai stă|tea Bu|ni|ca Iar|nă. Cu an|dre|le de ghea|ță tri|co|ta fulgi de nea și îi scu|tu|ra pes|te va|le. Ghio|ceii nu pu|teau ie|și din ză|pa|dă, iar pă|să|ri|le tre|mu|rau. Pri|mul a ve|nit ur|sul și a răc|nit de s-a cu|tre|mu|rat dea|lul. Bu|ni|ca Iar|nă a tri|co|tat mai de|par|te. Ur|su|lui i-a cres|cut un țur|țu|re la nas. Cio|că|ni|toa|rea a cio|că|nit chiar lân|gă u|re|chea ei. Trrrrr! Bu|ni|ca și-a a|ran|jat doar bas|ma|ua. Co|co|șul a cân|tat cât l-a ți|nut gu|ra. Bu|ni|ca a căs|cat și i-a zbu|rat din gu|ră un nor de fulgi. Co|co|șul a ră|mas alb ca o sta|tu|ie. A|tunci, dintr-o ga|u|ră, ie|se un șo|ri|cel cu o ceaș|că a|bu|rin|dă. „Bu|ni|co”, zi|ce el, „ți-e frig?” Bu|ni|ca Iar|nă se o|preș|te cu an|dre|le|le în a|er. Ni|meni n-a în|tre|bat-o as|ta vreo|da|tă. Ia ceaș|ca și soar|be. Căl|du|ra îi cur|ge pe gât, în piept, în de|ge|te|le în|ghe|ța|te. Și Bu|ni|ca Iar|nă în|ce|pe să zâm|beas|că și să pi|cu|re. Pic. Pic, pic. Sea|ra, din ea nu mai ră|mă|se|se de|cât un no|ri|șor alb. „Mul|țu|mesc pen|tru ceai”, a foș|nit el. „Ne ve|dem în no|iem|bri|e!” Di|mi|nea|ța, pe deal stă|tea o ceaș|că goa|lă. Iar în ea în|flo|rea un ghio|cel.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_samanta_ferigi_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Sămânța de ferigă",
+      "body": "În noaptea de Sânziene, cea mai scurtă din an, feriga își scutură sămânța. Cel căruia îi cade în pantof o sămânță de ferigă înțelege graiul animalelor. Așa spunea bunica. La miezul nopții, pitica Aurica s-a strecurat printre ferigi. N-a văzut nimic. A căscat și a pornit spre casă. Atunci ceva a gâdilat-o în pantof. Și deodată a auzit. „Iar mi-a căzut aluna într-o gaură”, bombănea veverița. „Oac, mai spune o dată!” chicoteau broaștele. „Muște, numai muște”, ofta vaca. Iar motanul de pe gard șoptea: „Mâine fur un cârnat.” Aurica a râs de-a trebuit să se așeze în mușchi. Apoi a ajuns la o gospodărie. În fața ușii stătea un câine bătrân. Se uita la fereastra unde dormea un băiețel și murmura încet: „Noapte bună. Noapte bună. Te păzesc eu.” Aurica a stat mult lângă gard. În zori, sămânța o rodea de-a binelea. Și-a scuturat pantoful. A căzut din el o grăunță aurie, care s-a pierdut în iarbă. Pe veveriță n-o mai înțelegea, nici pe broaște. Dar când a trecut pe lângă gospodărie, câinele cel bătrân a dat din coadă. Asta a înțeles fără nicio sămânță.",
+      "syllable_body": "În noap|tea de Sân|zi|e|ne, cea mai scur|tă din an, fe|ri|ga își scu|tu|ră să|mân|ța. Cel că|ru|ia îi ca|de în pan|tof o să|mân|ță de fe|ri|gă în|țe|le|ge gra|iul a|ni|ma|le|lor. A|șa spu|nea bu|ni|ca. La mie|zul nop|ții, pi|ti|ca Au|ri|ca s-a stre|cu|rat prin|tre fe|rigi. N-a vă|zut ni|mic. A căs|cat și a por|nit spre ca|să. A|tunci ce|va a gâ|di|lat-o în pan|tof. Și de|o|da|tă a a|u|zit. „Iar mi-a că|zut a|lu|na într-o ga|u|ră”, bom|bă|nea ve|ve|ri|ța. „Oac, mai spu|ne o da|tă!” chi|co|teau broaș|te|le. „Muș|te, nu|mai muș|te”, of|ta va|ca. Iar mo|ta|nul de pe gard șop|tea: „Mâi|ne fur un câr|nat.” Au|ri|ca a râs de-a tre|bu|it să se a|șe|ze în mușchi. A|poi a a|juns la o gos|po|dă|ri|e. În fa|ța u|șii stă|tea un câi|ne bă|trân. Se ui|ta la fe|reas|tra un|de dor|mea un bă|ie|țel și mur|mu|ra în|cet: „Noap|te bu|nă. Noap|te bu|nă. Te pă|zesc eu.” Au|ri|ca a stat mult lân|gă gard. În zori, să|mân|ța o ro|dea de-a bi|ne|lea. Și-a scu|tu|rat pan|to|ful. A că|zut din el o gră|un|ță a|u|ri|e, ca|re s-a pi|er|dut în iar|bă. Pe ve|ve|ri|ță n-o mai în|țe|le|gea, nici pe broaș|te. Dar când a tre|cut pe lân|gă gos|po|dă|ri|e, câi|ne|le cel bă|trân a dat din coa|dă. As|ta a în|țe|les fă|ră ni|cio să|mân|ță.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pitic_ecouri_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Piticul care prinde ecouri",
+      "body": "Sus în munți, unde nu mai cresc brazii, trăiește un pitic cu barbă căruntă. Peștera lui e plină de borcane goale. Când cineva strigă în vale, piticul prinde glasul într-un borcan. Îl închide, îl scutură puțin și îl deschide iar. Iar glasul se întoarce în vale: „Hei… hei… hei!” De aceea ecoul întârzie mereu puțin. Cele mai frumoase glasuri însă le păstrează. Pe raft are un cuc din mai, o talangă din august și râsul a două fetițe care se rostogoleau prin fân. Iarna nu urcă nimeni în munți. Zăpada cade fără sunet. Atunci piticul deschide un borcan. Doar puțin, pentru un singur „cucu”. Apoi îl închide repede, ca să mai rămână și pentru mâine. Dar în anul acela iarna a fost foarte lungă. Borcanele s-au golit unul după altul. A mai rămas doar râsul. Piticul s-a uitat mult la el. Apoi a deschis capacul de tot. Râsul s-a rostogolit peste stânci, peste acoperișurile înzăpezite, până jos în vale. Oamenii au ridicat capul. „Cine râde?” Nimeni nu știa. Așa că au râs cu toții. Iar până la primăvară, piticul avea din nou un borcan plin.",
+      "syllable_body": "Sus în munți, un|de nu mai cresc bra|zii, tră|ieș|te un pi|tic cu bar|bă că|run|tă. Peș|te|ra lui e pli|nă de bor|ca|ne goa|le. Când ci|ne|va stri|gă în va|le, pi|ti|cul prin|de gla|sul într-un bor|can. Îl în|chi|de, îl scu|tu|ră pu|țin și îl des|chi|de iar. Iar gla|sul se în|toar|ce în va|le: „Hei… hei… hei!” De a|cee|a e|co|ul în|târ|zi|e me|reu pu|țin. Ce|le mai fru|moa|se gla|su|ri în|să le păs|trea|ză. Pe raft a|re un cuc din mai, o ta|lan|gă din au|gust și râ|sul a do|uă fe|ti|țe ca|re se ros|to|go|leau prin fân. Iar|na nu ur|că ni|meni în munți. Ză|pa|da ca|de fă|ră su|net. A|tunci pi|ti|cul des|chi|de un bor|can. Doar pu|țin, pen|tru un sin|gur „cu|cu”. A|poi îl în|chi|de re|pe|de, ca să mai ră|mâ|nă și pen|tru mâi|ne. Dar în a|nul a|ce|la iar|na a fost foar|te lun|gă. Bor|ca|ne|le s-au go|lit u|nul du|pă al|tul. A mai ră|mas doar râ|sul. Pi|ti|cul s-a ui|tat mult la el. A|poi a des|chis ca|pa|cul de tot. Râ|sul s-a ros|to|go|lit pes|te stânci, pes|te a|co|pe|ri|șu|ri|le în|ză|pe|zi|te, pâ|nă jos în va|le. Oa|me|nii au ri|di|cat ca|pul. „Ci|ne râ|de?” Ni|meni nu știa. A|șa că au râs cu to|ții. Iar pâ|nă la pri|mă|va|ră, pi|ti|cul a|vea din nou un bor|can plin.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Romanian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

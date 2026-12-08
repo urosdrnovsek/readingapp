@@ -11,7 +11,7 @@ const themes = ['stories', 'fairy_tales', 'animal_facts', 'around_the_world', 'a
 const categoryFiles = new Set(await readdir(new URL('public/pictures/', root)));
 for (const theme of themes) assert.ok(categoryFiles.has(`${theme}.webp`), `Missing category picture for ${theme}`);
 const source = process.argv[2];
-const revision = process.argv[3] ?? '2c51f2424b5130868054484fae045a619cdf91d0';
+const revision = process.argv[3] ?? '72651b75ee26254502a20b5b34dc037d1180f933';
 const readSource = path => execFileSync('git', ['show', `${revision}:${path}`], {
   cwd: source, encoding: 'utf8',
 });

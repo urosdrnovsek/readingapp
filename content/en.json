@@ -4184,6 +4184,601 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_mole_picnic_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "The Mole at the Picnic",
+      "body": "A hare, a squirrel and a mouse are having a picnic. Suddenly the blanket goes up. Pop! Out comes a mole, with a teacup on his head. “Where am I?” he asks. The mouse laughs. “At our picnic! Sit down!”",
+      "syllable_body": "A hare, a squir|rel and a mouse are hav|ing a pic|nic. Sud|den|ly the blan|ket goes up. Pop! Out comes a mole, with a tea|cup on his head. “Where am I?” he asks. The mouse laughs. “At our pic|nic! Sit down!”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_piglet_mud_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "The Mud Bath",
+      "body": "The piglet lies in the mud. “Yuck!” says the hen. “Mud is dirty.” “Mud is cool,” says the piglet. “And it keeps off the sun.” The duck jumps in. So does the goat. The hen dips in one toe.",
+      "syllable_body": "The pi|glet lies in the mud. “Yuck!” says the hen. “Mud is dir|ty.” “Mud is cool,” says the pi|glet. “And it keeps off the sun.” The duck jumps in. So does the goat. The hen dips in one toe.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ducklings_gnome_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Five Little Ducklings",
+      "body": "The gnome is picking mushrooms. Something patters behind him. He turns round. Five little ducklings! When the gnome walks, they walk. When the gnome stops, they stop. They think he is their mum! The gnome laughs.",
+      "syllable_body": "The gnome is pick|ing mush|rooms. Some|thing pat|ters be|hind him. He turns round. Five lit|tle duck|lings! When the gnome walks, they walk. When the gnome stops, they stop. They think he is their mum! The gnome laughs.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_first_flight_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "The First Flight",
+      "body": "Two little birds are flying. The third sits on the branch, eyes shut. “I don’t dare,” he cheeps. Below, a rabbit and a mouse pile up soft leaves. “Jump!” they call. He flaps his wings. Once, twice… he flies!",
+      "syllable_body": "Two lit|tle birds are fly|ing. The third sits on the branch, eyes shut. “I don’t dare,” he cheeps. Be|low, a rab|bit and a mouse pile up soft leaves. “Jump!” they call. He flaps his wings. Once, twice… he flies!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_rooster_moon_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "The Rooster and the Moon",
+      "body": "Ricky the rooster can’t wait for morning. At midnight, he jumps onto the fence. “Cock-a-doodle-doo!” The moon opens one eye. “Who’s waking me?” she yawns. The hens peek out. “Ricky, it’s still night!” Ricky creeps back inside.",
+      "syllable_body": "Rick|y the roost|er can’t wait for morn|ing. At mid|night, he jumps on|to the fence. “Cock-a-dood|le-doo!” The moon o|pens one eye. “Who’s wak|ing me?” she yawns. The hens peek out. “Rick|y, it’s still night!” Rick|y creeps back in|side.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_dragon_egg_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "The Strange Egg",
+      "body": "Henny the hen finds a big speckled egg. She sits on it. The egg wobbles. Crack! Out comes… not a chick, but a little green dragon! Puff! A smoke ring floats from his nose. Henny hugs him with her wings.",
+      "syllable_body": "Hen|ny the hen finds a big speck|led egg. She sits on it. The egg wob|bles. Crack! Out comes… not a chick, but a lit|tle green drag|on! Puff! A smoke ring floats from his nose. Hen|ny hugs him with her wings.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hermit_crab_house_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "A New Home",
+      "body": "The hermit crab has grown. His shell squeezes him like a shoe that’s too small. One morning, he spots a big, beautiful empty shell on the sand. “Hooray!” He moves in at once. But look! Another crab is already trying on his old shell. Behind him wait a third and a fourth. They stand in a line, from biggest to smallest. And each gets a shell that is just right.",
+      "syllable_body": "The herm|it crab has grown. His shell squeez|es him like a shoe that’s too small. One morn|ing, he spots a big, beau|ti|ful emp|ty shell on the sand. “Hoor|ay!” He moves in at once. But look! An|oth|er crab is al|read|y try|ing on his old shell. Be|hind him wait a third and a fourth. They stand in a line, from big|gest to small|est. And each gets a shell that is just right.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_shy_pufferfish_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Shy Bibi",
+      "body": "Bibi the pufferfish is very shy. When someone talks to her, she puffs up. Puff! She’s as round as a ball, with little spikes and pink cheeks. “Hi, Bibi!” say the fish. Puff! “Don’t worry,” says the turtle. “When I’m scared, I hide in my shell.” A shrimp peeks out from behind a seashell. “And I hide back here.” Bibi giggles. Pfff… she’s a little fish again.",
+      "syllable_body": "Bi|bi the puf|fer|fish is ver|y shy. When some|one talks to her, she puffs up. Puff! She’s as round as a ball, with lit|tle spikes and pink cheeks. “Hi, Bi|bi!” say the fish. Puff! “Don’t wor|ry,” says the tur|tle. “When I’m scared, I hide in my shell.” A shrimp peeks out from be|hind a seash|ell. “And I hide back here.” Bi|bi gig|gles. Pfff… she’s a lit|tle fish a|gain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_butterfly_wings_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Wet Wings",
+      "body": "A butterfly crawls out of her cocoon on a twig. Her wings are wet and crumpled, like a sheet after washing. “Quick, fly!” calls the grasshopper. She flaps. Nothing. “Wait,” says the snail. “Slow and steady.” The butterfly hangs in the sun and waits. The sun is warm. Slowly her wings open: red, yellow, blue. Then, flutter, flutter, she flies over the garden.",
+      "syllable_body": "A but|ter|fly crawls out of her co|coon on a twig. Her wings are wet and crum|pled, like a sheet af|ter wash|ing. “Quick, fly!” calls the gras|shop|per. She flaps. Noth|ing. “Wait,” says the snail. “Slow and stead|y.” The but|ter|fly hangs in the sun and waits. The sun is warm. Slow|ly her wings o|pen: red, yel|low, blue. Then, flut|ter, flut|ter, she flies o|ver the gar|den.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_juggling_otter_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "The Juggling Otter",
+      "body": "Every evening, Olive the otter lies on her back on a rock in the river. She takes three smooth pebbles in her paws. Hop, hop, hop! Up they fly and back again. On the bank sit two frogs, a kingfisher and a little beaver. They watch without blinking. When Olive finishes, the beaver claps and claps. But he claps with his tail too, so the whole audience gets wet.",
+      "syllable_body": "Ev|ery eve|ning, O|live the ot|ter lies on her back on a rock in the riv|er. She takes three smooth peb|bles in her paws. Hop, hop, hop! Up they fly and back a|gain. On the bank sit two frogs, a king|fish|er and a lit|tle beav|er. They watch with|out blink|ing. When O|live fin|ish|es, the beav|er claps and claps. But he claps with his tail too, so the whole aud|ience gets wet.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_shy_yeti_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "The Shy Yeti",
+      "body": "High in the mountains lives a shy yeti, as big as a wardrobe. Today he is hiding behind a little pine tree, as thin as a broom. Two mountain goats and a marmot follow his huge footprints, right up to the tree. “Where is the yeti?” asks the marmot. The yeti shuts his eyes. If he can’t see them, they can’t see him. He thinks.",
+      "syllable_body": "High in the moun|tains lives a shy ye|ti, as big as a war|drobe. To|day he is hid|ing be|hind a lit|tle pine tree, as thin as a broom. Two moun|tain goats and a marm|ot fol|low his huge foot|prints, right up to the tree. “Where is the ye|ti?” asks the marm|ot. The ye|ti shuts his eyes. If he can’t see them, they can’t see him. He thinks.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cloud_fluff_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Fluff the Cloud",
+      "body": "A hare, a badger, a mouse and a duck lie in the grass, looking at the sky. Up there floats Fluff, the little cloud. “Guess what I am!” he calls. “A sheep!” says the hare. “No.” “A boat!” says the duck. “No.” Fluff makes a long trunk and two big ears. “An elephant!” they all shout. “Again!” begs the hare. And in the sky grow two long, long ears.",
+      "syllable_body": "A hare, a badg|er, a mouse and a duck lie in the grass, look|ing at the sky. Up there floats Fluff, the lit|tle cloud. “Guess what I am!” he calls. “A sheep!” says the hare. “No.” “A boat!” says the duck. “No.” Fluff makes a long trunk and two big ears. “An el|e|phant!” they all shout. “A|gain!” begs the hare. And in the sky grow two long, long ears.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sloth_party_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "The Sloth Goes to a Party",
+      "body": "Leo the sloth was invited to a party. Frog’s birthday was in a week, up on the big branch. “I’d better leave right now,” said Leo. He wrapped his present in a leaf and set off. He climbed slowly. Very, very slowly. So slowly that his fur turned green. On the first day, he reached the first leaf. On the seventh day, he was still on his way. When he finally arrived, the candles had already been blown out. “Sorry I’m late,” Leo mumbled. His friends opened the present. Inside the leaf was a banana. When Leo wrapped it, it was still green. Now it was perfectly ripe.",
+      "syllable_body": "Le|o the sloth was in|vi|ted to a par|ty. Frog’s birth|day was in a week, up on the big branch. “I’d bet|ter leave right now,” said Le|o. He wrapped his pres|ent in a leaf and set off. He climbed slow|ly. Ver|y, ver|y slow|ly. So slow|ly that his fur turned green. On the first day, he reached the first leaf. On the sev|enth day, he was still on his way. When he fi|nal|ly ar|riv|ed, the can|dles had al|read|y been blown out. “Sor|ry I’m late,” Le|o mum|bled. His friends o|pened the pres|ent. In|side the leaf was a ban|an|a. When Le|o wrapped it, it was still green. Now it was per|fect|ly ripe.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_grey_flamingo_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "The Grey Flamingo",
+      "body": "So many flamingos stood in the lake that the water looked pink. One patch was grey. There stood Fin, as fluffy as dust under a bed. All the flamingos stood on one leg. Fin lifted a leg, wobbled and, splash! He sat in the water. “Mum, when will I be pink?” he squeaked. “When you’ve eaten enough,” Mum smiled. So Fin ate. And ate. Every morning he looked into the water. Grey. Grey. Grey. One morning he saw a feather on his tail, pink as a strawberry. Just one. Fin proudly lifted a leg. And stood. And stood. And stood. That morning the grey patch was a little less grey.",
+      "syllable_body": "So man|y fla|min|gos stood in the lake that the wa|ter looked pink. One patch was grey. There stood Fin, as fluff|y as dust un|der a bed. All the fla|min|gos stood on one leg. Fin lift|ed a leg, wob|bled and, splash! He sat in the wa|ter. “Mum, when will I be pink?” he squeaked. “When you’ve ea|ten e|nough,” Mum smiled. So Fin ate. And ate. Ev|ery morn|ing he looked in|to the wa|ter. Grey. Grey. Grey. One morn|ing he saw a feath|er on his tail, pink as a straw|ber|ry. Just one. Fin proud|ly lift|ed a leg. And stood. And stood. And stood. That morn|ing the grey patch was a lit|tle less grey.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_raccoon_washing_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Rocky Does the Washing",
+      "body": "Rocky the raccoon lived by a stream. Rocky had a habit: he had to dip everything in the water and rub it with his little hands. An apple. A pebble. Even his own tail. One morning, the wind blew the gnomes’ washing off the line. Socks, shirts and hats landed right by the stream. He scrubbed and scrubbed until everything was clean. Then Ben the gnome came running up, bare-headed. “My hat!” he cried. Rocky proudly handed it back, dripping wet. Ben looked at the pile of clean washing. Then he looked at his muddy boots. And quietly, he set them on the stone next to Rocky.",
+      "syllable_body": "Rock|y the rac|coon lived by a stream. Rock|y had a ha|bit: he had to dip ev|ery|thing in the wa|ter and rub it with his lit|tle hands. An ap|ple. A peb|ble. E|ven his own tail. One morn|ing, the wind blew the gnomes’ wash|ing off the line. Socks, shirts and hats land|ed right by the stream. He scrubbed and scrubbed un|til ev|ery|thing was clean. Then Ben the gnome came run|ning up, bare-head|ed. “My hat!” he cried. Rock|y proud|ly hand|ed it back, drip|ping wet. Ben looked at the pile of clean wash|ing. Then he looked at his mud|dy boots. And qui|et|ly, he set them on the stone next to Rock|y.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zebra_stripes_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Mum’s Stripes",
+      "body": "The little zebra was born one morning on the savanna. When she first stood up, she saw her mother: black, white, black, white. All day, her mother stayed by her side and kept the other zebras away. The foal looked and looked at her stripes. Later, the herd went to drink. Suddenly there were a hundred legs and tummies all around. Black, white, black, white. All the same! “Mum?” she squeaked. Then she saw a stripe that wiggled like a stream, and another that curved like a smile. Every zebra has its own stripes. And she knew these ones. “Mum!” Her mother bent down and touched her nose.",
+      "syllable_body": "The lit|tle ze|bra was born one morn|ing on the sa|van|na. When she first stood up, she saw her moth|er: black, white, black, white. All day, her moth|er stayed by her side and kept the oth|er ze|bras a|way. The foal looked and looked at her stri|pes. La|ter, the herd went to drink. Sud|den|ly there were a hun|dred legs and tum|mies all a|round. Black, white, black, white. All the same! “Mum?” she squeaked. Then she saw a stripe that wig|gled like a stream, and an|oth|er that curved like a smile. Ev|ery ze|bra has its own stri|pes. And she knew these ones. “Mum!” Her moth|er bent down and touched her nose.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_rabbit_magician_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "The Little Magician",
+      "body": "Ronny the rabbit wanted to be the greatest magician in the forest. He put on a black cape and a top hat. The audience sat in the grass: a badger, a fox cub, squirrels and birds. “Abracadabra!” called Ronny, waving his wand. A dove was supposed to fly out of the hat. Out hopped… a frog. “Ribbit?” Ronny tried again. A shower of flowers burst out. Once more! And out came a long, long striped scarf. And another. And another. Ronny turned red to the tips of his ears. But the audience clapped until the branches shook. “More!” cried the fox cub. “Do the frog again!”",
+      "syllable_body": "Ron|ny the rab|bit want|ed to be the grea|test ma|gi|cian in the for|est. He put on a black cape and a top hat. The aud|ience sat in the grass: a badg|er, a fox cub, squir|rels and birds. “A|bra|cad|a|bra!” called Ron|ny, wav|ing his wand. A dove was sup|pos|ed to fly out of the hat. Out hopped… a frog. “Rib|bit?” Ron|ny tried a|gain. A show|er of flow|ers burst out. Once more! And out came a long, long striped scarf. And an|oth|er. And an|oth|er. Ron|ny turned red to the tips of his ears. But the aud|ience clap|ped un|til the branch|es shook. “More!” cried the fox cub. “Do the frog a|gain!”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_tooth_mouse_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "The Tooth Mouse",
+      "body": "Lily the bunny had lost her first tooth. Now she had a little gap in her teeth. When she smiled, a breeze whistled through it. In the evening, she put the tooth under her pillow. “Will she really come?” she asked her mum. Lily listened and listened, and fell asleep. When all was quiet, a tiny lantern glowed under the pillow. The tooth mouse tiptoed out. She tucked the tooth carefully into her sack. In its place she left a hazelnut wrapped in gold paper. In the morning, Lily found it. The hazelnut shone like the sun. She smiled so wide that the breeze whistled through the gap again.",
+      "syllable_body": "Li|ly the bun|ny had lost her first tooth. Now she had a lit|tle gap in her teeth. When she smiled, a breeze whis|tled through it. In the eve|ning, she put the tooth un|der her pil|low. “Will she real|ly come?” she asked her mum. Li|ly lis|tened and lis|tened, and fell a|sleep. When all was qui|et, a ti|ny lan|tern glowed un|der the pil|low. The tooth mouse tip|toed out. She tuck|ed the tooth care|ful|ly in|to her sack. In its place she left a haz|el|nut wrapped in gold pa|per. In the morn|ing, Li|ly found it. The haz|el|nut shone like the sun. She smiled so wide that the breeze whis|tled through the gap a|gain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_forgetful_squirrel_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "The Forgetful Squirrel",
+      "body": "In autumn, Hazel the squirrel buried nuts. One under a root. One behind a stone. One under a red mushroom. “I’ll remember,” she said, tapping her head. All winter it snowed. Hazel slept in her cosy nest and dreamed of nuts. In spring, she jumped down to the ground with a rumbling tummy. But where were the nuts? The root was there, and so was the stone. But the mushroom was gone. Hazel dug and dug. She found one nut. Then another. But most of them, she couldn’t find. The whole forest looked different, full of tiny green shoots. Hazel sat down sadly. Then she noticed a cracked nutshell at the bottom of one shoot. “You’re my nut!” she squeaked. It’s true: the nuts that squirrels forget grow into new trees. Hazel looked around at all the little trees. “Well,” she said, “I suppose that makes me a gardener.”",
+      "syllable_body": "In au|tumn, Haz|el the squir|rel bur|ied nuts. One un|der a root. One be|hind a stone. One un|der a red mush|room. “I’ll re|mem|ber,” she said, tap|ping her head. All win|ter it snowed. Haz|el slept in her co|sy nest and drea|med of nuts. In spring, she jum|ped down to the ground with a rum|bling tum|my. But where were the nuts? The root was there, and so was the stone. But the mush|room was gone. Haz|el dug and dug. She found one nut. Then an|oth|er. But most of them, she couldn’t find. The whole for|est looked dif|fer|ent, full of ti|ny green shoots. Haz|el sat down sad|ly. Then she no|ticed a cracked nut|shell at the bot|tom of one shoot. “You’re my nut!” she squeaked. It’s true: the nuts that squir|rels for|get grow in|to new trees. Haz|el looked a|round at all the lit|tle trees. “Well,” she said, “I sup|pose that makes me a gar|den|er.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hippo_swim_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "The Hippo Who Couldn’t Swim",
+      "body": "Little Hugo the hippo lived in the river. The fish darted here and there, the duck paddled with her feet, and the turtle swam as if she were flying. But Hugo couldn’t swim. He kicked his legs and plop! He sank to the bottom. “But I’m a hippo,” he complained to his mother. “Why can’t I swim?” His mother laughed so hard that rings spread across the water. “None of us can swim, sweetheart. We’re too heavy. We walk along the bottom.” Hugo took a deep breath, puffed out his cheeks and sank under the water. On the bottom, he pushed off. Hop! He bounced up and floated slowly down again, like a balloon. Hop! Hop! With every bounce, a soft cloud of sand rose up. The fish stopped. They had never seen anything like it. Soon they were bouncing along behind him in a long, shiny line. Hugo still can’t swim. But he can dance.",
+      "syllable_body": "Lit|tle Hu|go the hip|po lived in the riv|er. The fish dar|ted here and there, the duck pad|dled with her feet, and the tur|tle swam as if she were fly|ing. But Hu|go couldn’t swim. He kicked his legs and plop! He sank to the bot|tom. “But I’m a hip|po,” he com|plain|ed to his moth|er. “Why can’t I swim?” His moth|er laughed so hard that rings spread a|cross the wa|ter. “None of us can swim, sweeth|eart. We’re too heav|y. We walk a|long the bot|tom.” Hu|go took a deep breath, puf|fed out his cheeks and sank un|der the wa|ter. On the bot|tom, he pushed off. Hop! He bounced up and float|ed slow|ly down a|gain, like a bal|loon. Hop! Hop! With ev|ery bounce, a soft cloud of sand rose up. The fish stopped. They had nev|er seen an|y|thing like it. Soon they were bounc|ing a|long be|hind him in a long, shi|ny line. Hu|go still can’t swim. But he can dance.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_bowerbird_blue_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "The Bird Who Loved Blue",
+      "body": "In Australia lived a bird called Blue, who decorated his home. His feathers were dark blue and glossy, and his eyes were as violet as plums. He built a bower out of sticks: two rows, straight as a fence. In front of it, he laid out his treasure. A blue feather. A blue berry. A blue flower. A blue button that someone had lost. All blue, and all in its place. Every day he tidied something. The feather a little to the left, the berry a little to the right. One morning, a brown bird landed on the branch above the bower. Blue froze. Quickly, he picked up the blue flower and offered it to her in his beak. She looked at the bower. She looked at the treasure. She looked at Blue. And she flew down to him. Then he carefully put the flower back, exactly in its place.",
+      "syllable_body": "In Aus|tra|lia lived a bird called Blue, who de|cor|a|ted his home. His feath|ers were dark blue and gloss|y, and his eyes were as vi|o|let as plums. He built a bow|er out of sticks: two rows, straight as a fence. In front of it, he laid out his trea|sure. A blue feath|er. A blue ber|ry. A blue flow|er. A blue but|ton that some|one had lost. All blue, and all in its place. Ev|ery day he tid|ied some|thing. The feath|er a lit|tle to the left, the ber|ry a lit|tle to the right. One morn|ing, a brown bird land|ed on the branch a|bove the bow|er. Blue froze. Quick|ly, he picked up the blue flow|er and of|fer|ed it to her in his beak. She looked at the bow|er. She looked at the trea|sure. She looked at Blue. And she flew down to him. Then he care|ful|ly put the flow|er back, ex|act|ly in its place.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fennec_ears_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Big Ears",
+      "body": "In the desert lived a little fennec fox called Fen. He was as small as a kitten, but his ears were as big as two leaves. “Hey, Fen, are you going sailing with those sails?” the desert mice teased. Fen let his ears droop. With those ears, he could even hear beetles crawling under the sand. One night, the stars shone so brightly that the sand glowed silver. Far beyond the dune, Fen heard someone quietly crying. Behind the dune sat a baby camel, completely lost. “Where’s my mum?” he sobbed. Fen lifted his ears high and turned them. Left. Right. There! Far, far away, a mother camel was calling for her baby. “Follow me,” said Fen. They walked over one dune, and over another. At the top of the third stood the mother camel, in the moonlight. And Fen stood on the dune with his ears high in the air. This time, he didn’t let them droop.",
+      "syllable_body": "In the des|ert lived a lit|tle fen|nec fox called Fen. He was as small as a kit|ten, but his ears were as big as two leaves. “Hey, Fen, are you go|ing sai|ling with those sails?” the des|ert mice teas|ed. Fen let his ears droop. With those ears, he could e|ven hear bee|tles craw|ling un|der the sand. One night, the stars shone so bright|ly that the sand glowed sil|ver. Far be|yond the dune, Fen heard some|one qui|et|ly cry|ing. Be|hind the dune sat a ba|by cam|el, com|plete|ly lost. “Where’s my mum?” he sob|bed. Fen lift|ed his ears high and turned them. Left. Right. There! Far, far a|way, a moth|er cam|el was cal|ling for her ba|by. “Fol|low me,” said Fen. They walked o|ver one dune, and o|ver an|oth|er. At the top of the third stood the moth|er cam|el, in the moon|light. And Fen stood on the dune with his ears high in the air. This time, he didn’t let them droop.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ghost_dark_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "The Ghost Who Was Afraid of the Dark",
+      "body": "In an old attic lived a little ghost called Boo. He was white and soft, like a small cloud. Ghosts are supposed to be scary at night, but Boo was afraid of the dark. When the last light in the house went out, he hid behind an old trunk. The rocking horse threw a long shadow. “Oooh,” wailed Boo. Not a scary wail. A scared one. Just then, a tiny light came on in the corner. Then another. And another. Fireflies had flown in through the round window. “Who’s crying in here?” asked the biggest one. The fireflies settled around him, glowing like little lamps. Now the rocking horse was just a rocking horse again. “Could you stay?” whispered Boo. “Every night?” People still say that something glows in the old attic at night, and that it’s haunted. But it isn’t. It’s just a little ghost who sleeps with the light on.",
+      "syllable_body": "In an old at|tic lived a lit|tle ghost called Boo. He was white and soft, like a small cloud. Ghosts are sup|pos|ed to be scar|y at night, but Boo was a|fraid of the dark. When the last light in the house went out, he hid be|hind an old trunk. The rock|ing horse threw a long shad|ow. “Oooh,” wai|led Boo. Not a scar|y wail. A scared one. Just then, a ti|ny light came on in the cor|ner. Then an|oth|er. And an|oth|er. Fire|flies had flown in through the round win|dow. “Who’s cry|ing in here?” asked the big|gest one. The fire|flies set|tled a|round him, glow|ing like lit|tle lamps. Now the rock|ing horse was just a rock|ing horse a|gain. “Could you stay?” whis|pered Boo. “Ev|ery night?” Peo|ple still say that some|thing glows in the old at|tic at night, and that it’s haun|ted. But it isn’t. It’s just a lit|tle ghost who sleeps with the light on.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_house_gnome_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "The House Gnome",
+      "body": "In an old farmhouse lived a house gnome called Stitch. He was as small as a cup, with a grey beard and a waistcoat full of patches. But at night, when the whole house was asleep and only the cat purred on the warm stove, Stitch sat on a thimble and darned socks. Grandpa’s grey ones. Grandma’s green ones. And one little striped sock that had a new hole every single night. “That child grows faster than a beanstalk,” Stitch grumbled, threading his needle. Every night they left him a bowl of milk and a crumb of bread. But one night, next to the milk, there was also a drawing. It showed a tiny gnome on a thimble, with a needle in his hand. Stitch looked at it for a long time. Then he picked up the striped sock. This time, he didn’t use an ordinary patch. He sewed it up with a little star.",
+      "syllable_body": "In an old farm|house lived a house gnome called Stitch. He was as small as a cup, with a grey beard and a waist|coat full of patch|es. But at night, when the whole house was a|sleep and on|ly the cat pur|red on the warm stove, Stitch sat on a thim|ble and dar|ned socks. Grand|pa’s grey ones. Grand|ma’s green ones. And one lit|tle striped sock that had a new hole ev|ery sin|gle night. “That child grows fast|er than a bean|stalk,” Stitch grum|bled, thread|ing his need|le. Ev|ery night they left him a bowl of milk and a crumb of bread. But one night, next to the milk, there was al|so a draw|ing. It showed a ti|ny gnome on a thim|ble, with a need|le in his hand. Stitch looked at it for a long time. Then he picked up the striped sock. This time, he didn’t use an or|din|ar|y patch. He sew|ed it up with a lit|tle star.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_snake_skin_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Bella’s Old Skin",
+      "body": "By the pond lived a grass snake called Bella. She had two yellow spots behind her head, like two buttons, and the kindest eyes in the whole pond. But one spring morning, she itched all over. Her skin felt as tight as a jumper that’s too small, and her eyes went cloudy, as if she were looking through fog. She rubbed against a stone. At her nose, the skin split, and Bella slid out of it like a foot out of a sock. When she looked back, she froze. In the grass lay another Bella. See-through, thin as paper and completely empty. “Oh no!” she hissed. “I’ve lost myself!” Just then, she heard giggling in the grass. Two mice were running through the empty skin, in at one end and out at the other. “The best tunnel in the world!” squeaked the first. Bella leaned over the water. A snake looked back at her, shinier and bigger than ever. With two yellow spots and kind eyes. “It’s still me,” she said in surprise. “I’ve just grown.” The mice crawled out of the tunnel. “Will you make another one?” Bella smiled. “Next spring. I promise.”",
+      "syllable_body": "By the pond lived a grass snake called Bel|la. She had two yel|low spots be|hind her head, like two but|tons, and the kin|dest eyes in the whole pond. But one spring morn|ing, she itched all o|ver. Her skin felt as tight as a jump|er that’s too small, and her eyes went cloud|y, as if she were look|ing through fog. She rub|bed a|gainst a stone. At her nose, the skin split, and Bel|la slid out of it like a foot out of a sock. When she looked back, she froze. In the grass lay an|oth|er Bel|la. See-through, thin as pa|per and com|plete|ly emp|ty. “Oh no!” she hiss|ed. “I’ve lost mys|elf!” Just then, she heard gig|gling in the grass. Two mice were run|ning through the emp|ty skin, in at one end and out at the oth|er. “The best tun|nel in the world!” squeaked the first. Bel|la leaned o|ver the wa|ter. A snake looked back at her, shin|ier and big|ger than ev|er. With two yel|low spots and kind eyes. “It’s still me,” she said in sur|prise. “I’ve just grown.” The mice crawled out of the tun|nel. “Will you make an|oth|er one?” Bel|la smiled. “Next spring. I prom|ise.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_water_man_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Water Man",
+      "body": "Deep in the lake lives a water man. He has greenish skin, a beard of soft waterweed and a hat made from a lily pad. He doesn’t scare anyone. He collects. Everything people drop in the water slowly sinks down to him: a boot, a key, a toy boat, a pair of glasses. He cleans each thing and puts it on a shelf. At night, he brings it back to the jetty, where its owner finds it in the morning and wonders. Only one thing he never gave back: an old teddy bear with a red bow. He thought nobody missed it. But one summer day, an old lady sat down on the jetty with her granddaughter. “When I was as small as you,” she said, “my teddy fell into the lake right here. He had a red bow.” Under the water, the water man sat on his stone for a long time. Then he took the teddy from the shelf and straightened its bow one last time. The next morning, a teddy bear sat on the jetty, clean and dry, with a white water lily in its paw. The old lady held it close for a long time. And on a shelf deep in the lake, there was an empty space, just the right size for one teddy bear.",
+      "syllable_body": "Deep in the lake lives a wa|ter man. He has green|ish skin, a beard of soft wa|ter|weed and a hat made from a li|ly pad. He doesn’t scare an|y|one. He col|lects. Ev|ery|thing peo|ple drop in the wa|ter slow|ly sinks down to him: a boot, a key, a toy boat, a pair of glass|es. He cleans each thing and puts it on a shelf. At night, he brings it back to the jet|ty, where its owner finds it in the morn|ing and won|ders. On|ly one thing he nev|er gave back: an old ted|dy bear with a red bow. He thought no|bod|y miss|ed it. But one sum|mer day, an old lad|y sat down on the jet|ty with her grand|daught|er. “When I was as small as you,” she said, “my ted|dy fell in|to the lake right here. He had a red bow.” Un|der the wa|ter, the wa|ter man sat on his stone for a long time. Then he took the ted|dy from the shelf and straight|en|ed its bow one last time. The next morn|ing, a ted|dy bear sat on the jet|ty, clean and dry, with a white wa|ter li|ly in its paw. The old lad|y held it close for a long time. And on a shelf deep in the lake, there was an emp|ty space, just the right size for one ted|dy bear.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_snowdrop_fairy_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Snowdrop Bells",
+      "body": "At the end of winter, the forest was still asleep under the last patches of snow. The fairy Dawn woke up first. She was as small as a hazelnut, with wings as thin as frost flowers and a dress of green leaves. She went over to the snowdrops, white and delicate, their heads bowed like little bells. Dawn flicked the first one with her finger. Ting! Silver rings floated through the air. Under a leaf, a frog yawned. Ting, ting! On a crocus, a bumblebee stretched and rubbed her eyes with one leg. Ting, ting, ting! Dawn rang and rang, and the forest began to wake: a paw here, a wing there, a sleepy nose over there. Only one snowdrop stayed silent. It was very small and still stiff with ice. Dawn flicked it. Nothing. Again. Nothing. Then she held it to her cheek and breathed on it, warmly, the way you breathe on frozen fingers. The snowdrop stirred. And it rang, the quietest and most beautiful of all. Just then, the first warm sunshine shone through the branches.",
+      "syllable_body": "At the end of win|ter, the for|est was still a|sleep un|der the last patch|es of snow. The fair|y Dawn woke up first. She was as small as a haz|el|nut, with wings as thin as frost flow|ers and a dress of green leaves. She went o|ver to the snow|drops, white and de|li|cate, their heads bow|ed like lit|tle bells. Dawn flick|ed the first one with her fin|ger. Ting! Sil|ver rings float|ed through the air. Un|der a leaf, a frog yawned. Ting, ting! On a cro|cus, a bum|ble|bee stretched and rub|bed her eyes with one leg. Ting, ting, ting! Dawn rang and rang, and the for|est be|gan to wake: a paw here, a wing there, a sleep|y nose o|ver there. On|ly one snow|drop stayed si|lent. It was ver|y small and still stiff with ice. Dawn flick|ed it. Noth|ing. A|gain. Noth|ing. Then she held it to her cheek and breathed on it, warm|ly, the way you breathe on fro|zen fin|gers. The snow|drop stir|red. And it rang, the qui|et|est and most beau|ti|ful of all. Just then, the first warm sun|shine shone through the branch|es.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_dream_fairy_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Dream Fairy",
+      "body": "When the forest falls asleep, the dream fairy comes. She has a dark blue cloak, a lantern and a basket of glowing bubbles. In each bubble is a dream, and the dream fairy knows what everyone likes best. Over the rabbit asleep in his hollow, she places a bubble with a carrot as big as a house. The rabbit smacks his lips in his sleep. To the squirrel she brings a dream of a hazelnut that never runs out. Then she comes to a fox cub. He is asleep all alone under a bush, curled up in a ball, whimpering softly. The dream fairy searches her basket. A bubble with a ball? No. A pile of leaves? No. “Mummy,” whispers the cub in his sleep. The fairy scoops up a little moonlight and blows a new bubble. In it are two foxes, a big one and a small one, curled up together. She is just about to place it over the cub when the bushes rustle. A fox comes down the path. Quietly she lies down beside her cub and wraps her bushy tail around him. The cub stops whimpering. The dream fairy smiles and puts the bubble back in her basket. For someone who will need it tonight.",
+      "syllable_body": "When the for|est falls a|sleep, the dream fair|y comes. She has a dark blue cloak, a lan|tern and a bas|ket of glow|ing bub|bles. In each bub|ble is a dream, and the dream fair|y knows what ev|ery|one likes best. O|ver the rab|bit a|sleep in his hol|low, she plac|es a bub|ble with a car|rot as big as a house. The rab|bit smacks his lips in his sleep. To the squir|rel she brings a dream of a haz|el|nut that nev|er runs out. Then she comes to a fox cub. He is a|sleep all a|lone un|der a bush, curled up in a ball, whim|per|ing soft|ly. The dream fair|y search|es her bas|ket. A bub|ble with a ball? No. A pile of leaves? No. “Mum|my,” whis|pers the cub in his sleep. The fair|y scoops up a lit|tle moon|light and blows a new bub|ble. In it are two fox|es, a big one and a small one, curled up to|geth|er. She is just a|bout to place it o|ver the cub when the bush|es rus|tle. A fox comes down the path. Qui|et|ly she lies down be|side her cub and wraps her bush|y tail a|round him. The cub stops whim|per|ing. The dream fair|y smiles and puts the bub|ble back in her bas|ket. For some|one who will need it to|night.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_smallest_fir_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Smallest Fir Tree",
+      "body": "In the middle of the forest, among the tall firs, grew the smallest fir tree. The big firs reached up to the sky and wore thick caps of snow in winter. But the little fir was so small that even the snow didn’t notice her. “Nobody ever sees me,” she sighed. Then came the longest night of the year. As it grew dark, a squirrel hopped across the snow with a pine cone in her paws. And hung it on the little fir. Two bullfinches flew in and draped a garland of red rowan berries over her branches. A fox came and carefully placed a glittering icicle on her top. The hare brought a ring of dried apple. The little fir didn’t know what to say. “Why me?” she whispered. The squirrel looked up at the tall firs, which seemed to go on for ever. “Because we can reach right up to your lovely top,” she said. Then the animals sat down around her. The moon rose over the forest. And among the dark, tall firs, the smallest fir tree glowed, decorated like no other.",
+      "syllable_body": "In the mid|dle of the for|est, a|mong the tall firs, grew the small|est fir tree. The big firs reached up to the sky and wore thick caps of snow in win|ter. But the lit|tle fir was so small that e|ven the snow didn’t no|tice her. “No|bod|y ev|er sees me,” she sighed. Then came the long|est night of the year. As it grew dark, a squir|rel hopped a|cross the snow with a pine cone in her paws. And hung it on the lit|tle fir. Two bull|finch|es flew in and dra|ped a gar|land of red row|an ber|ries o|ver her branch|es. A fox came and care|ful|ly placed a glit|ter|ing i|ci|cle on her top. The hare brought a ring of dried ap|ple. The lit|tle fir didn’t know what to say. “Why me?” she whis|pered. The squir|rel looked up at the tall firs, which see|med to go on for ev|er. “Be|cause we can reach right up to your love|ly top,” she said. Then the an|i|mals sat down a|round her. The moon rose o|ver the for|est. And a|mong the dark, tall firs, the small|est fir tree glowed, de|cor|a|ted like no oth|er.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fairy_ring_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Fairy Ring",
+      "body": "At the edge of the forest there is a meadow, and in the meadow grows a ring of tiny mushrooms. People say it is a fairy ring. And they are right. On warm summer nights, the mushrooms glow softly and the fairies gather inside the ring. They hold hands and dance, so lightly that not a single blade of grass bends. Every night, Hopper the hare watched them. He sat at the edge of the ring with his ears up and didn’t dare come closer. His paws were so big. One night, a fairy floated over and held out her hand. “Come,” she said. “I can’t,” whispered Hopper. “I’ll tread on you.” The fairy laughed. “Then dance like a hare.” Hopper stepped into the ring. And he jumped. High, higher than ever. The fairies sat on his ears and his back, laughing. Hopper leapt and spun and kicked his back legs until the sky turned pink. In the morning, the meadow was quiet again. Only the fairy ring was a little wider than the day before. Just wide enough for one more hare.",
+      "syllable_body": "At the edge of the for|est there is a mead|ow, and in the mead|ow grows a ring of ti|ny mush|rooms. Peo|ple say it is a fair|y ring. And they are right. On warm sum|mer nights, the mush|rooms glow soft|ly and the fair|ies gath|er in|side the ring. They hold hands and dance, so light|ly that not a sin|gle blade of grass bends. Ev|ery night, Hop|per the hare watched them. He sat at the edge of the ring with his ears up and didn’t dare come clos|er. His paws were so big. One night, a fair|y float|ed o|ver and held out her hand. “Come,” she said. “I can’t,” whis|pered Hop|per. “I’ll tread on you.” The fair|y laughed. “Then dance like a hare.” Hop|per stepped in|to the ring. And he jum|ped. High, high|er than ev|er. The fair|ies sat on his ears and his back, laugh|ing. Hop|per leapt and spun and kicked his back legs un|til the sky turned pink. In the morn|ing, the mead|ow was qui|et a|gain. On|ly the fair|y ring was a lit|tle wid|er than the day be|fore. Just wide e|nough for one more hare.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_autumn_gnome_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Gnome Who Paints Autumn",
+      "body": "Every autumn, when dew hangs on the spider webs, Bristle the gnome opens his three pots of paint: red, yellow and brown. Then he paints the forest, leaf by leaf. The maple red, the beech brown, and the oak last, because the oak is always last. Long ago, when squirrels were as grey as mice, a little squirrel followed the gnome all day. “What’s in the brown pot?” “Paint.” “Is it sweet?” “No.” “Is it soft?” “No!” “Can I taste it?” “No and no!” When the gnome climbed the maple, the squirrel peeked into the pot. She leaned in a little. And a little more. Splosh! Out popped a completely brown squirrel. Brown nose, brown paws, brown tail. She dripped like a leaky roof. The gnome groaned. There wasn’t a drop of brown left, and the birches were still green. What now? The gnome looked at the yellow pot. Then at the birches. Then at the pot. And he painted them yellow. That’s why birches turn yellow in autumn. And that’s why squirrels are brown. But every autumn, that first one still follows him and asks, “What’s in the yellow pot?”",
+      "syllable_body": "Ev|ery au|tumn, when dew hangs on the spi|der webs, Bris|tle the gnome o|pens his three pots of paint: red, yel|low and brown. Then he paints the for|est, leaf by leaf. The ma|ple red, the beech brown, and the oak last, be|cause the oak is al|ways last. Long a|go, when squir|rels were as grey as mice, a lit|tle squir|rel fol|lowed the gnome all day. “What’s in the brown pot?” “Paint.” “Is it sweet?” “No.” “Is it soft?” “No!” “Can I taste it?” “No and no!” When the gnome climbed the ma|ple, the squir|rel peeked in|to the pot. She leaned in a lit|tle. And a lit|tle more. Splosh! Out popped a com|plete|ly brown squir|rel. Brown nose, brown paws, brown tail. She dripped like a leak|y roof. The gnome groaned. There wasn’t a drop of brown left, and the birch|es were still green. What now? The gnome looked at the yel|low pot. Then at the birch|es. Then at the pot. And he paint|ed them yel|low. That’s why birch|es turn yel|low in au|tumn. And that’s why squir|rels are brown. But ev|ery au|tumn, that first one still fol|lows him and asks, “What’s in the yel|low pot?”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cream_thief_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Who Drinks the Cream?",
+      "body": "Every morning in the gnome village, a bottle of milk stood outside each door. Under its gold cap was a thick layer of cream. One morning Pip the gnome picked up his bottle and froze. There was a hole in the cap. The cream was gone. “A thief!” he shouted, and pulled out a magnifying glass. “Whoever drank the cream has a white moustache.” First he looked at the cat. The cat had grey whiskers. Then the dog. The dog had brown whiskers and an innocent look. Then Grandpa Bert. Grandpa Bert had a white moustache. And a white beard. And white eyebrows. He had always looked like that. That night Pip waited behind the door. At dawn a blue tit landed on the bottle. Peck, peck, peck! She pecked through the gold cap and dipped her beak into the cream. When she lifted it, she had a white moustache. “Aha!” shouted Pip. The blue tit just winked. The next morning Pip put a thimble of cream next to the bottle. The gold cap was untouched. The thimble was empty. But on the fence sat seven blue tits. And they all had white moustaches.",
+      "syllable_body": "Ev|ery morn|ing in the gnome vil|lage, a bot|tle of milk stood out|side each door. Un|der its gold cap was a thick lay|er of cream. One morn|ing Pip the gnome picked up his bot|tle and froze. There was a hole in the cap. The cream was gone. “A thief!” he shout|ed, and pulled out a mag|ni|fy|ing glass. “Who|ev|er drank the cream has a white mous|tache.” First he looked at the cat. The cat had grey whis|kers. Then the dog. The dog had brown whis|kers and an in|no|cent look. Then Grand|pa Bert. Grand|pa Bert had a white mous|tache. And a white beard. And white eye|brows. He had al|ways looked like that. That night Pip wait|ed be|hind the door. At dawn a blue tit land|ed on the bot|tle. Peck, peck, peck! She pecked through the gold cap and dipped her beak in|to the cream. When she lift|ed it, she had a white mous|tache. “A|ha!” shout|ed Pip. The blue tit just winked. The next morn|ing Pip put a thim|ble of cream next to the bot|tle. The gold cap was un|touched. The thim|ble was emp|ty. But on the fence sat sev|en blue tits. And they all had white mous|tach|es.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_grandma_winter_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Grandma Winter",
+      "body": "It was the end of March, but Grandma Winter still sat on the hill, knitting snowflakes with icicle needles and shaking them over the valley. The snowdrops were stuck under the snow, and the birds shivered. The bear roared so loudly the hill shook. Winter went on knitting. An icicle grew on the bear’s nose. The woodpecker drummed right by her ear. Rat-a-tat-tat! Winter just straightened her headscarf. The rooster crowed his loudest. Winter yawned, and out flew a cloud of snowflakes. The rooster froze, white as a statue. Then a mouse peeps out of a hole with a steaming cup. “Grandma,” she says, “are you cold?” Winter stops, her needles in the air. Nobody has ever asked her that. She takes the cup and sips. Warmth runs down her throat, into her chest, into her icy fingers. And Grandma Winter begins to smile and to drip. Drip. Drip, drip. By evening, she was only a little white cloud. “Thanks for the tea,” it whispered. “See you in November.” In the morning, an empty cup stood on the hill. And in it, a snowdrop was blooming.",
+      "syllable_body": "It was the end of March, but Grand|ma Win|ter still sat on the hill, knit|ting snow|flakes with i|ci|cle need|les and shak|ing them o|ver the val|ley. The snow|drops were stuck un|der the snow, and the birds shiv|ered. The bear roared so loud|ly the hill shook. Win|ter went on knit|ting. An i|ci|cle grew on the bear’s nose. The wood|peck|er drummed right by her ear. Rat-a-tat-tat! Win|ter just straight|en|ed her head|scarf. The roost|er crowed his loud|est. Win|ter yawned, and out flew a cloud of snow|flakes. The roost|er froze, white as a stat|ue. Then a mouse peeps out of a hole with a steam|ing cup. “Grand|ma,” she says, “are you cold?” Win|ter stops, her need|les in the air. No|bod|y has ev|er asked her that. She takes the cup and sips. Warmth runs down her throat, in|to her chest, in|to her i|cy fin|gers. And Grand|ma Win|ter be|gins to smile and to drip. Drip. Drip, drip. By eve|ning, she was on|ly a lit|tle white cloud. “Thanks for the tea,” it whis|pered. “See you in No|vem|ber.” In the morn|ing, an emp|ty cup stood on the hill. And in it, a snow|drop was bloom|ing.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fern_seed_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Fern Seed",
+      "body": "On Midsummer Night the fern drops its seed, and whoever gets one in their shoe understands the animals. So Grandma said. At midnight, Goldie the gnome girl crept among the ferns. She saw nothing, yawned and turned for home. Then something tickled inside her shoe. And all at once she could hear. “My nut’s fallen down a hole again,” grumbled the squirrel. “Ribbit, tell it again!” giggled the frogs. “Flies, nothing but flies,” sighed the cow. The cat on the fence whispered, “Tomorrow I’ll steal a sausage.” Goldie laughed so hard she sat down in the moss. Then she came to a farm. An old dog lay by the door. He was watching the window of a sleeping boy and murmuring softly, “Good night. Good night. I’ll look after you.” Goldie stood by the fence for a long time. By dawn the seed was rubbing her foot sore. She shook out her shoe, and a tiny golden grain vanished in the grass. Now she couldn’t understand the squirrel or the frogs. But when she passed the farm, the old dog wagged his tail at her. That she understood without any seed at all.",
+      "syllable_body": "On Mid|sum|mer Night the fern drops its seed, and who|ev|er gets one in their shoe un|der|stands the an|i|mals. So Grand|ma said. At mid|night, Gold|ie the gnome girl crept a|mong the ferns. She saw noth|ing, yawned and turned for home. Then some|thing tick|led in|side her shoe. And all at once she could hear. “My nut’s fall|en down a hole a|gain,” grum|bled the squir|rel. “Rib|bit, tell it a|gain!” gig|gled the frogs. “Flies, noth|ing but flies,” sighed the cow. The cat on the fence whis|pered, “To|mor|row I’ll steal a sau|sage.” Gold|ie laughed so hard she sat down in the moss. Then she came to a farm. An old dog lay by the door. He was watch|ing the win|dow of a sleep|ing boy and mur|mur|ing soft|ly, “Good night. Good night. I’ll look af|ter you.” Gold|ie stood by the fence for a long time. By dawn the seed was rub|bing her foot sore. She shook out her shoe, and a ti|ny gold|en grain van|ished in the grass. Now she couldn’t un|der|stand the squir|rel or the frogs. But when she passed the farm, the old dog wagged his tail at her. That she un|der|stood with|out an|y seed at all.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_echo_gnome_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Gnome Who Catches Echoes",
+      "body": "High in the mountains, where the spruce trees stop, lives a grey-bearded gnome. His cave is full of empty jars. When someone in the valley shouts, the gnome catches the voice in a jar. He shuts it, gives it a little shake and opens it again. And the voice goes back down: “Hey… hey… hey!” That’s why an echo is always a little late. But the loveliest voices he keeps. On his shelf he has a cuckoo from May, a cowbell from August and the laughter of two girls rolling in the hay. In winter, nobody comes up here. The snow falls without a sound. Then the gnome opens a jar. Just a little, for one single “cuckoo”. Then he quickly shuts it, to save some for tomorrow. But that year the winter was very long. The jars emptied, one after another. Only the laughter was left. The gnome looked at it for a long time. Then he opened the lid wide. The laughter rolled over the rocks, over the snowy roofs, down into the valley. People looked up. “Who’s laughing?” Nobody knew. So everybody laughed. And by spring the gnome had a full jar again.",
+      "syllable_body": "High in the moun|tains, where the spruce trees stop, lives a grey-bear|ded gnome. His cave is full of emp|ty jars. When some|one in the val|ley shouts, the gnome catch|es the voice in a jar. He shuts it, gives it a lit|tle shake and o|pens it a|gain. And the voice goes back down: “Hey… hey… hey!” That’s why an ech|o is al|ways a lit|tle late. But the love|li|est voic|es he keeps. On his shelf he has a cuck|oo from May, a cow|bell from Au|gust and the laugh|ter of two girls rol|ling in the hay. In win|ter, no|bod|y comes up here. The snow falls with|out a sound. Then the gnome o|pens a jar. Just a lit|tle, for one sin|gle “cuck|oo”. Then he quick|ly shuts it, to save some for to|mor|row. But that year the win|ter was ver|y long. The jars emp|tied, one af|ter an|oth|er. On|ly the laugh|ter was left. The gnome looked at it for a long time. Then he o|pened the lid wide. The laugh|ter rolled o|ver the rocks, o|ver the snow|y roofs, down in|to the val|ley. Peo|ple looked up. “Who’s laugh|ing?” No|bod|y knew. So ev|er|y|bod|y laughed. And by spring the gnome had a full jar a|gain.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

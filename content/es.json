@@ -3453,6 +3453,601 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_topo_picnic_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "El topo en el pícnic",
+      "body": "La liebre, la ardilla y el ratón hacen un pícnic. De pronto, el mantel se levanta. ¡Pop! Un topo sale de la tierra con una taza en la cabeza. «¿Dónde estoy?», pregunta. El ratón se ríe: «¡En nuestro pícnic! ¡Siéntate!».",
+      "syllable_body": "La lie|bre, la ar|di|lla y el ra|tón ha|cen un píc|nic. De pron|to, el man|tel se le|van|ta. ¡Pop! Un to|po sa|le de la tie|rra con u|na ta|za en la ca|be|za. «¿Dón|de es|toy?», pre|gun|ta. El ra|tón se rí|e: «¡En nues|tro píc|nic! ¡Sién|ta|te!».",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cerdito_barro_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "El baño de barro",
+      "body": "El sol quema. El cerdito está en el barro. «¡Puaj!», dice la gallina. «El barro está sucio». «Está fresquito», dice el cerdito. «Y protege del sol». El pato salta dentro. La cabra también. La gallina solo moja una pata.",
+      "syllable_body": "El sol que|ma. El cer|di|to es|tá en el ba|rro. «¡Puaj!», di|ce la ga|lli|na. «El ba|rro es|tá su|cio». «Es|tá fres|qui|to», di|ce el cer|di|to. «Y pro|te|ge del sol». El pa|to sal|ta den|tro. La ca|bra tam|bién. La ga|lli|na so|lo mo|ja u|na pa|ta.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_patitos_duende_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Cinco patitos",
+      "body": "El duende recoge setas. Detrás de él se oyen pasitos. Se da la vuelta. ¡Cinco patitos! Cuando el duende anda, ellos andan. Cuando se para, ellos se paran. ¡Creen que es su mamá! El duende se ríe.",
+      "syllable_body": "El duen|de re|co|ge se|tas. De|trás de él se o|yen pa|si|tos. Se da la vuel|ta. ¡Cin|co pa|ti|tos! Cuan|do el duen|de an|da, e|llos an|dan. Cuan|do se pa|ra, e|llos se pa|ran. ¡Cre|en que es su ma|má! El duen|de se rí|e.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_primer_vuelo_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "El primer vuelo",
+      "body": "Dos pajaritos ya vuelan. El tercero sigue en la rama con los ojos cerrados. «No me atrevo», pía. Abajo, el conejo y el ratón amontonan hojas blanditas. «¡Salta!», le gritan. Él bate las alas. Una vez, dos veces… ¡y vuela!",
+      "syllable_body": "Dos pa|ja|ri|tos ya vue|lan. El ter|ce|ro si|gue en la ra|ma con los o|jos ce|rra|dos. «No me a|tre|vo», pí|a. A|ba|jo, el co|ne|jo y el ra|tón a|mon|to|nan ho|jas blan|di|tas. «¡Sal|ta!», le gri|tan. Él ba|te las a|las. U|na vez, dos ve|ces… ¡y vue|la!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_gallo_luna_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "El gallo y la luna",
+      "body": "El gallo Kiko no puede esperar al día. A medianoche salta a la valla. «¡Quiquiriquí!». La luna abre un ojo. «¿Quién me despierta?», bosteza. Las gallinas se asoman. «¡Kiko, todavía es de noche!». El gallo vuelve despacito al gallinero.",
+      "syllable_body": "El ga|llo Ki|ko no pue|de es|pe|rar al dí|a. A me|dia|no|che sal|ta a la va|lla. «¡Qui|qui|ri|quí!». La lu|na a|bre un o|jo. «¿Quién me des|pier|ta?», bos|te|za. Las ga|lli|nas se a|so|man. «¡Ki|ko, to|da|ví|a es de no|che!». El ga|llo vuel|ve des|pa|ci|to al ga|lli|ne|ro.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_huevo_dragon_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Un huevo muy raro",
+      "body": "La gallina Pepa encuentra un huevo grande y moteado. Se sienta encima. El huevo se mueve. ¡Crac! Sale… ¡no un pollito, sino un dragoncito verde! ¡Puf! De su nariz sale un anillo de humo. Pepa lo abraza con sus alas.",
+      "syllable_body": "La ga|lli|na Pe|pa en|cuen|tra un hue|vo gran|de y mo|te|a|do. Se sien|ta en|ci|ma. El hue|vo se mue|ve. ¡Crac! Sa|le… ¡no un po|lli|to, si|no un dra|gon|ci|to ver|de! ¡Puf! De su na|riz sa|le un a|ni|llo de hu|mo. Pe|pa lo a|bra|za con sus a|las.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cangrejo_ermitano_casa_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Una casa nueva",
+      "body": "El cangrejo ermitaño ha crecido. Su concha le aprieta como un zapato pequeño. Una mañana, ve en la arena una concha grande, bonita y vacía. «¡Bien!». Se muda enseguida. ¡Pero mira! Otro cangrejo ya se está probando su concha vieja. Detrás espera un tercero, y luego un cuarto. Todos hacen fila, del más grande al más pequeño. Y cada uno encuentra una concha a su medida.",
+      "syllable_body": "El can|gre|jo er|mi|ta|ño ha cre|ci|do. Su con|cha le a|prie|ta co|mo un za|pa|to pe|que|ño. U|na ma|ña|na, ve en la a|re|na u|na con|cha gran|de, bo|ni|ta y va|cí|a. «¡Bien!». Se mu|da en|se|gui|da. ¡Pe|ro mi|ra! O|tro can|gre|jo ya se es|tá pro|ban|do su con|cha vie|ja. De|trás es|pe|ra un ter|ce|ro, y lue|go un cuar|to. To|dos ha|cen fi|la, del más gran|de al más pe|que|ño. Y ca|da u|no en|cuen|tra u|na con|cha a su me|di|da.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pez_globo_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Bibi, el tímido",
+      "body": "Bibi, el pez globo, es muy tímido. Si alguien le habla, se hincha. ¡Puf! Ya está redondo como una pelota, con pinchitos y las mejillas rojas. «¡Hola, Bibi!», saludan los peces. ¡Puf! «No te preocupes», dice la tortuga. «Cuando tengo miedo, me escondo en mi caparazón». Una gambita asoma detrás de una concha: «Y yo me escondo aquí». Bibi se ríe. Pfff… y vuelve a ser un pececito.",
+      "syllable_body": "Bi|bi, el pez glo|bo, es muy tí|mi|do. Si al|guien le ha|bla, se hin|cha. ¡Puf! Ya es|tá re|don|do co|mo u|na pe|lo|ta, con pin|chi|tos y las me|ji|llas ro|jas. «¡Ho|la, Bi|bi!», sa|lu|dan los pe|ces. ¡Puf! «No te pre|o|cu|pes», di|ce la tor|tu|ga. «Cuan|do ten|go mie|do, me es|con|do en mi ca|pa|ra|zón». U|na gam|bi|ta a|so|ma de|trás de u|na con|cha: «Y yo me es|con|do a|quí». Bi|bi se rí|e. Pfff… y vuel|ve a ser un pe|ce|ci|to.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_alas_mariposa_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Alas mojadas",
+      "body": "Una mariposa sale de su capullo en una ramita. Tiene las alas mojadas y arrugadas, como una sábana recién lavada. «¡Rápido, vuela!», grita el saltamontes. Ella aletea. Nada. «Espera», dice el caracol. «Despacito y buena letra». La mariposa se queda al sol y espera. El sol calienta. Poco a poco, sus alas se abren: rojas, amarillas, azules. Y luego, flap, flap, vuela sobre el jardín.",
+      "syllable_body": "U|na ma|ri|po|sa sa|le de su ca|pu|llo en u|na ra|mi|ta. Tie|ne las a|las mo|ja|das y a|rru|ga|das, co|mo u|na sá|ba|na re|cién la|va|da. «¡Rá|pi|do, vue|la!», gri|ta el sal|ta|mon|tes. E|lla a|le|te|a. Na|da. «Es|pe|ra», di|ce el ca|ra|col. «Des|pa|ci|to y bue|na le|tra». La ma|ri|po|sa se que|da al sol y es|pe|ra. El sol ca|lien|ta. Po|co a po|co, sus a|las se a|bren: ro|jas, a|ma|ri|llas, a|zu|les. Y lue|go, flap, flap, vue|la so|bre el jar|dín.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_nutria_malabarista_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "La nutria malabarista",
+      "body": "Cada tarde, la nutria Nuria se tumba boca arriba en una piedra en medio del río. Coge tres piedrecitas lisas con las patas. ¡Hop, hop, hop! Suben por el aire y vuelven a bajar. En la orilla miran dos ranas, un martín pescador y un castor pequeño. No pestañean. Cuando Nuria termina, el castor aplaude con ganas. Pero también aplaude con la cola, y todo el público acaba empapado.",
+      "syllable_body": "Ca|da tar|de, la nu|tria Nu|ria se tum|ba bo|ca a|rri|ba en u|na pie|dra en me|dio del rí|o. Co|ge tres pie|dre|ci|tas li|sas con las pa|tas. ¡Hop, hop, hop! Su|ben por el ai|re y vuel|ven a ba|jar. En la o|ri|lla mi|ran dos ra|nas, un mar|tín pes|ca|dor y un cas|tor pe|que|ño. No pes|ta|ñe|an. Cuan|do Nu|ria ter|mi|na, el cas|tor a|plau|de con ga|nas. Pe|ro tam|bién a|plau|de con la co|la, y to|do el pú|bli|co a|ca|ba em|pa|pa|do.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_yeti_timido_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "El yeti tímido",
+      "body": "En las montañas vive un yeti tímido, grande como un armario. Hoy se esconde detrás de un pinito delgado como una escoba. Dos cabras montesas y una marmota siguen sus enormes huellas en la nieve hasta el pinito. «¿Dónde está el yeti?», pregunta la marmota. El yeti cierra los ojos. Si él no los ve, ellos no lo ven a él. Eso cree.",
+      "syllable_body": "En las mon|ta|ñas vi|ve un ye|ti tí|mi|do, gran|de co|mo un ar|ma|rio. Hoy se es|con|de de|trás de un pi|ni|to del|ga|do co|mo u|na es|co|ba. Dos ca|bras mon|te|sas y u|na mar|mo|ta si|guen sus e|nor|mes hue|llas en la nie|ve has|ta el pi|ni|to. «¿Dón|de es|tá el ye|ti?», pre|gun|ta la mar|mo|ta. El ye|ti cie|rra los o|jos. Si él no los ve, e|llos no lo ven a él. E|so cre|e.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_nubecita_pompon_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "La nubecita Pompón",
+      "body": "Una liebre, un tejón, un ratón y un pato están tumbados en la hierba mirando el cielo. Allí arriba flota Pompón, la nubecita. «¡Adivinad qué soy!», grita. «¡Una oveja!», dice la liebre. «No». «¡Un barco!», dice el pato. «No». Pompón se hace una trompa larga y dos orejas grandes. «¡Un elefante!», gritan todos. «¡Otra vez!», pide la liebre. Y en el cielo crecen dos orejas largas, larguísimas.",
+      "syllable_body": "U|na lie|bre, un te|jón, un ra|tón y un pa|to es|tán tum|ba|dos en la hier|ba mi|ran|do el cie|lo. A|llí a|rri|ba flo|ta Pom|pón, la nu|be|ci|ta. «¡A|di|vi|nad qué soy!», gri|ta. «¡U|na o|ve|ja!», di|ce la lie|bre. «No». «¡Un bar|co!», di|ce el pa|to. «No». Pom|pón se ha|ce u|na trom|pa lar|ga y dos o|re|jas gran|des. «¡Un e|le|fan|te!», gri|tan to|dos. «¡O|tra vez!», pi|de la lie|bre. Y en el cie|lo cre|cen dos o|re|jas lar|gas, lar|guí|si|mas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_perezoso_fiesta_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "El perezoso va a la fiesta",
+      "body": "El perezoso León estaba invitado a una fiesta. Era el cumpleaños de la rana, dentro de una semana, en la rama grande. «Mejor salgo ya», dijo León. Envolvió su regalo en una hoja y se puso en camino. Trepó despacio. Muy, muy despacio. Tan despacio que se le puso el pelo verde. El primer día llegó a la primera hoja. El séptimo día todavía estaba de camino. Cuando por fin llegó, ya habían soplado las velas. «Perdón por llegar tarde», murmuró León. Sus amigos abrieron el regalo. Dentro de la hoja había un plátano. Cuando León lo envolvió, estaba completamente verde. Ahora estaba en su punto.",
+      "syllable_body": "El pe|re|zo|so Le|ón es|ta|ba in|vi|ta|do a u|na fies|ta. E|ra el cum|ple|a|ños de la ra|na, den|tro de u|na se|ma|na, en la ra|ma gran|de. «Me|jor sal|go ya», di|jo Le|ón. En|vol|vió su re|ga|lo en u|na ho|ja y se pu|so en ca|mi|no. Tre|pó des|pa|cio. Muy, muy des|pa|cio. Tan des|pa|cio que se le pu|so el pe|lo ver|de. El pri|mer dí|a lle|gó a la pri|me|ra ho|ja. El sép|ti|mo dí|a to|da|ví|a es|ta|ba de ca|mi|no. Cuan|do por fin lle|gó, ya ha|bí|an so|pla|do las ve|las. «Per|dón por lle|gar tar|de», mur|mu|ró Le|ón. Sus a|mi|gos a|brie|ron el re|ga|lo. Den|tro de la ho|ja ha|bí|a un plá|ta|no. Cuan|do Le|ón lo en|vol|vió, es|ta|ba com|ple|ta|men|te ver|de. A|ho|ra es|ta|ba en su pun|to.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_flamenco_gris_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "El flamenco gris",
+      "body": "En el lago había tantos flamencos que el agua parecía rosa. Solo una manchita era gris. Allí estaba Fito, esponjoso como una pelusa bajo la cama. Todos los flamencos se sostenían sobre una pata. Fito levantó una pata, se tambaleó y, ¡chof!, se sentó en el agua. «Mamá, ¿cuándo seré rosa?», pió. «Cuando hayas comido bastante», sonrió mamá. Fito comió. Y comió. Y cada mañana se miraba en el agua. Gris. Gris. Gris. Una mañana vio en su cola una pluma rosa como una fresa. Solo una. Fito levantó una pata con orgullo. Y aguantó. Y aguantó. Y aguantó. Aquella mañana, la manchita gris era un poco menos gris.",
+      "syllable_body": "En el la|go ha|bí|a tan|tos fla|men|cos que el a|gua pa|re|cí|a ro|sa. So|lo u|na man|chi|ta e|ra gris. A|llí es|ta|ba Fi|to, es|pon|jo|so co|mo u|na pe|lu|sa ba|jo la ca|ma. To|dos los fla|men|cos se sos|te|ní|an so|bre u|na pa|ta. Fi|to le|van|tó u|na pa|ta, se tam|ba|le|ó y, ¡chof!, se sen|tó en el a|gua. «Ma|má, ¿cuán|do se|ré ro|sa?», pió. «Cuan|do ha|yas co|mi|do bas|tan|te», son|rió ma|má. Fi|to co|mió. Y co|mió. Y ca|da ma|ña|na se mi|ra|ba en el a|gua. Gris. Gris. Gris. U|na ma|ña|na vio en su co|la u|na plu|ma ro|sa co|mo u|na fre|sa. So|lo u|na. Fi|to le|van|tó u|na pa|ta con or|gu|llo. Y a|guan|tó. Y a|guan|tó. Y a|guan|tó. A|que|lla ma|ña|na, la man|chi|ta gris e|ra un po|co me|nos gris.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_mapache_colada_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Rufo hace la colada",
+      "body": "Junto a un arroyo vivía Rufo, el mapache. Rufo tenía una costumbre: tenía que mojarlo todo en el agua y frotarlo con sus manitas. Una manzana. Una piedrecita. Hasta su propia cola. Una mañana, el viento se llevó la ropa tendida de los duendes. Calcetines, camisas y gorros cayeron justo al lado del arroyo. Frotó y frotó hasta que todo quedó limpio. Entonces llegó corriendo el duende Bruno, con la cabeza al aire. «¡Mi gorro!», gritó. Rufo se lo dio muy orgulloso, chorreando. Bruno miró el montón de ropa limpia. Luego miró sus botas llenas de barro. Y, sin decir nada, las dejó en la piedra junto a Rufo.",
+      "syllable_body": "Jun|to a un a|rro|yo vi|ví|a Ru|fo, el ma|pa|che. Ru|fo te|ní|a u|na cos|tum|bre: te|ní|a que mo|jar|lo to|do en el a|gua y fro|tar|lo con sus ma|ni|tas. U|na man|za|na. U|na pie|dre|ci|ta. Has|ta su pro|pia co|la. U|na ma|ña|na, el vien|to se lle|vó la ro|pa ten|di|da de los duen|des. Cal|ce|ti|nes, ca|mi|sas y go|rros ca|ye|ron jus|to al la|do del a|rro|yo. Fro|tó y fro|tó has|ta que to|do que|dó lim|pio. En|ton|ces lle|gó co|rrien|do el duen|de Bru|no, con la ca|be|za al ai|re. «¡Mi go|rro!», gri|tó. Ru|fo se lo dio muy or|gu|llo|so, cho|rre|an|do. Bru|no mi|ró el mon|tón de ro|pa lim|pia. Lue|go mi|ró sus bo|tas lle|nas de ba|rro. Y, sin de|cir na|da, las de|jó en la pie|dra jun|to a Ru|fo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_cebra_rayas_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Las rayas de mamá",
+      "body": "La cebrita nació una mañana. Cuando se puso de pie por primera vez, vio a su mamá: negro, blanco, negro, blanco. Su mamá se quedó todo el día a su lado, sin dejar acercarse a otras cebras. La cebrita miraba y miraba sus rayas. Por la tarde, toda la manada bajó al agua. De pronto, a su alrededor había cien patas y cien barrigas. Negro, blanco, negro, blanco. ¡Todas iguales! «¿Mamá?», chilló. Entonces vio una raya que se retorcía como un arroyo y otra curvada como una sonrisa. Cada cebra tiene sus propias rayas. Y esas las conocía. «¡Mamá!». Su mamá le tocó el hocico con el suyo.",
+      "syllable_body": "La ce|bri|ta na|ció u|na ma|ña|na. Cuan|do se pu|so de pie por pri|me|ra vez, vio a su ma|má: ne|gro, blan|co, ne|gro, blan|co. Su ma|má se que|dó to|do el dí|a a su la|do, sin de|jar a|cer|car|se a o|tras ce|bras. La ce|bri|ta mi|ra|ba y mi|ra|ba sus ra|yas. Por la tar|de, to|da la ma|na|da ba|jó al a|gua. De pron|to, a su al|re|de|dor ha|bí|a cien pa|tas y cien ba|rri|gas. Ne|gro, blan|co, ne|gro, blan|co. ¡To|das i|gua|les! «¿Ma|má?», chi|lló. En|ton|ces vio u|na ra|ya que se re|tor|cí|a co|mo un a|rro|yo y o|tra cur|va|da co|mo u|na son|ri|sa. Ca|da ce|bra tie|ne sus pro|pias ra|yas. Y e|sas las co|no|cí|a. «¡Ma|má!». Su ma|má le to|có el ho|ci|co con el su|yo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_conejo_mago_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "El pequeño mago",
+      "body": "El conejito Tito quería ser el mejor mago del bosque. Se puso una capa negra y un sombrero de copa. El público se sentó en la hierba: un tejón, un zorrito, unas ardillas y unos pájaros. «¡Abracadabra!», exclamó Tito, agitando la varita. Del sombrero tenía que salir una paloma. Salió… una rana. «¿Croac?». Tito lo intentó otra vez. Salió una lluvia de flores. ¡Otra vez! Y salió una bufanda de rayas larga, larguísima. Y otra. Y otra más. Tito se puso rojo hasta la punta de las orejas. Pero el público aplaudió tanto que temblaron las ramas. «¡Más!», gritó el zorrito. «¡Haz otra vez lo de la rana!».",
+      "syllable_body": "El co|ne|ji|to Ti|to que|rí|a ser el me|jor ma|go del bos|que. Se pu|so u|na ca|pa ne|gra y un som|bre|ro de co|pa. El pú|bli|co se sen|tó en la hier|ba: un te|jón, un zo|rri|to, u|nas ar|di|llas y u|nos pá|ja|ros. «¡A|bra|ca|da|bra!», ex|cla|mó Ti|to, a|gi|tan|do la va|ri|ta. Del som|bre|ro te|ní|a que sa|lir u|na pa|lo|ma. Sa|lió… u|na ra|na. «¿Cro|ac?». Ti|to lo in|ten|tó o|tra vez. Sa|lió u|na llu|via de flo|res. ¡O|tra vez! Y sa|lió u|na bu|fan|da de ra|yas lar|ga, lar|guí|si|ma. Y o|tra. Y o|tra más. Ti|to se pu|so ro|jo has|ta la pun|ta de las o|re|jas. Pe|ro el pú|bli|co a|plau|dió tan|to que tem|bla|ron las ra|mas. «¡Más!», gri|tó el zo|rri|to. «¡Haz o|tra vez lo de la ra|na!».",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ratoncito_perez_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "El ratoncito Pérez",
+      "body": "La conejita Lila había perdido su primer diente. Ahora tenía un huequito entre los dientes de delante. Cuando sonreía, un vientecito silbaba por él. Por la noche, puso el diente debajo de la almohada. «¿De verdad vendrá?», le preguntó a su mamá. Lila escuchó mucho rato y se durmió. Cuando todo quedó en silencio, una lucecita brilló debajo de la almohada. El ratoncito Pérez salió de puntillas. Guardó el diente con cuidado en su saco. En su lugar dejó una avellana envuelta en papel dorado. Por la mañana, Lila la encontró. La avellana brillaba como el sol. Lila sonrió tanto que el vientecito volvió a silbar por el huequito.",
+      "syllable_body": "La co|ne|ji|ta Li|la ha|bí|a per|di|do su pri|mer dien|te. A|ho|ra te|ní|a un hue|qui|to en|tre los dien|tes de de|lan|te. Cuan|do son|re|í|a, un vien|te|ci|to sil|ba|ba por él. Por la no|che, pu|so el dien|te de|ba|jo de la al|mo|ha|da. «¿De ver|dad ven|drá?», le pre|gun|tó a su ma|má. Li|la es|cu|chó mu|cho ra|to y se dur|mió. Cuan|do to|do que|dó en si|len|cio, u|na lu|ce|ci|ta bri|lló de|ba|jo de la al|mo|ha|da. El ra|ton|ci|to Pé|rez sa|lió de pun|ti|llas. Guar|dó el dien|te con cui|da|do en su sa|co. En su lu|gar de|jó u|na a|ve|lla|na en|vuel|ta en pa|pel do|ra|do. Por la ma|ña|na, Li|la la en|con|tró. La a|ve|lla|na bri|lla|ba co|mo el sol. Li|la son|rió tan|to que el vien|te|ci|to vol|vió a sil|bar por el hue|qui|to.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ardilla_olvidadiza_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "La ardilla olvidadiza",
+      "body": "En otoño, la ardilla Avellana enterraba frutos secos. Uno bajo una raíz. Otro detrás de una piedra. Otro bajo una seta roja. «Me acordaré», dijo, dándose golpecitos en la frente. Todo el invierno nevó. Avellana dormía en su nido calentito y soñaba con avellanas. En primavera saltó al suelo con la barriga rugiendo. Pero ¿dónde estaban los frutos? La raíz seguía allí, y la piedra también. Pero la seta había desaparecido. Avellana cavó y cavó. Encontró uno. Y otro. Pero la mayoría, no. Todo el bosque estaba distinto, lleno de brotes verdes diminutos. Avellana se sentó, triste. Entonces vio una cáscara rota al pie de un brote. «¡Pero si eres mi avellana!», chilló. Es verdad: de los frutos que las ardillas olvidan crecen árboles nuevos. Avellana miró todos esos arbolitos. «Bueno», dijo, «entonces soy jardinera».",
+      "syllable_body": "En o|to|ño, la ar|di|lla A|ve|lla|na en|te|rra|ba fru|tos se|cos. U|no ba|jo u|na ra|íz. O|tro de|trás de u|na pie|dra. O|tro ba|jo u|na se|ta ro|ja. «Me a|cor|da|ré», di|jo, dán|do|se gol|pe|ci|tos en la fren|te. To|do el in|vier|no ne|vó. A|ve|lla|na dor|mí|a en su ni|do ca|len|ti|to y so|ña|ba con a|ve|lla|nas. En pri|ma|ve|ra sal|tó al sue|lo con la ba|rri|ga ru|gien|do. Pe|ro ¿dón|de es|ta|ban los fru|tos? La ra|íz se|guí|a a|llí, y la pie|dra tam|bién. Pe|ro la se|ta ha|bí|a de|sa|pa|re|ci|do. A|ve|lla|na ca|vó y ca|vó. En|con|tró u|no. Y o|tro. Pe|ro la ma|yo|rí|a, no. To|do el bos|que es|ta|ba dis|tin|to, lle|no de bro|tes ver|des di|mi|nu|tos. A|ve|lla|na se sen|tó, tris|te. En|ton|ces vio u|na cás|ca|ra ro|ta al pie de un bro|te. «¡Pe|ro si e|res mi a|ve|lla|na!», chi|lló. Es ver|dad: de los fru|tos que las ar|di|llas ol|vi|dan cre|cen ár|bo|les nue|vos. A|ve|lla|na mi|ró to|dos e|sos ar|bo|li|tos. «Bue|no», di|jo, «en|ton|ces soy jar|di|ne|ra».",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hipopotamo_nadar_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "El hipopótamo que no sabía nadar",
+      "body": "El pequeño hipopótamo Pipo vivía en el río. Los peces iban como flechas de aquí para allá, el pato remaba con sus patitas y la tortuga nadaba como si volara. Pero Pipo no sabía nadar. Pataleó y ¡chof!, se hundió hasta el fondo. «¡Pero si soy un hipopótamo!», se quejó a su mamá. «¿Por qué no sé nadar?». Su mamá se rio tanto que se formaron círculos en el agua. «Ninguno de nosotros sabe nadar, cariño. Pesamos demasiado. Nosotros caminamos por el fondo». Pipo tomó aire, infló los mofletes y se sumergió. En el fondo, se impulsó. ¡Hop! Dio un salto y bajó despacito otra vez, como un globo. ¡Hop! ¡Hop! A cada salto se levantaba una nubecita de arena. Los peces se quedaron quietos. Nunca habían visto nada igual. Pronto saltaban detrás de él, en una larga fila brillante. Pipo sigue sin saber nadar. Pero sabe bailar.",
+      "syllable_body": "El pe|que|ño hi|po|pó|ta|mo Pi|po vi|ví|a en el rí|o. Los pe|ces i|ban co|mo fle|chas de a|quí pa|ra a|llá, el pa|to re|ma|ba con sus pa|ti|tas y la tor|tu|ga na|da|ba co|mo si vo|la|ra. Pe|ro Pi|po no sa|bí|a na|dar. Pa|ta|le|ó y ¡chof!, se hun|dió has|ta el fon|do. «¡Pe|ro si soy un hi|po|pó|ta|mo!», se que|jó a su ma|má. «¿Por qué no sé na|dar?». Su ma|má se rio tan|to que se for|ma|ron cír|cu|los en el a|gua. «Nin|gu|no de no|so|tros sa|be na|dar, ca|ri|ño. Pe|sa|mos de|ma|sia|do. No|so|tros ca|mi|na|mos por el fon|do». Pi|po to|mó ai|re, in|fló los mo|fle|tes y se su|mer|gió. En el fon|do, se im|pul|só. ¡Hop! Dio un sal|to y ba|jó des|pa|ci|to o|tra vez, co|mo un glo|bo. ¡Hop! ¡Hop! A ca|da sal|to se le|van|ta|ba u|na nu|be|ci|ta de a|re|na. Los pe|ces se que|da|ron quie|tos. Nun|ca ha|bí|an vis|to na|da i|gual. Pron|to sal|ta|ban de|trás de él, en u|na lar|ga fi|la bri|llan|te. Pi|po si|gue sin sa|ber na|dar. Pe|ro sa|be bai|lar.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pajaro_azul_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "El pájaro que amaba el azul",
+      "body": "En Australia hay pájaros que montan una auténtica exposición delante de su casa. Uno de ellos se llamaba Añil. Tenía las plumas azul oscuro y brillantes, y los ojos morados como ciruelas. Con palitos se construyó un cenador: dos filas, rectas como una valla. Delante colocó su tesoro. Una pluma azul. Una baya azul. Una flor azul. Un botón azul que alguien había perdido. Todo azul, y cada cosa en su sitio. Cada día colocaba algo mejor. La pluma un poco a la izquierda, la baya un poco a la derecha. Una mañana, una avecilla marrón se posó en la rama sobre el cenador. Añil se quedó quieto. Rápidamente cogió la flor azul y se la ofreció con el pico. Ella miró el cenador. Miró el tesoro. Miró a Añil. Y bajó volando a su lado. Añil suspiró aliviado. Luego volvió a dejar la flor con cuidado, justo en su sitio.",
+      "syllable_body": "En Aus|tra|lia hay pá|ja|ros que mon|tan u|na au|tén|ti|ca ex|po|si|ción de|lan|te de su ca|sa. U|no de e|llos se lla|ma|ba A|ñil. Te|ní|a las plu|mas a|zul os|cu|ro y bri|llan|tes, y los o|jos mo|ra|dos co|mo ci|rue|las. Con pa|li|tos se cons|tru|yó un ce|na|dor: dos fi|las, rec|tas co|mo u|na va|lla. De|lan|te co|lo|có su te|so|ro. U|na plu|ma a|zul. U|na ba|ya a|zul. U|na flor a|zul. Un bo|tón a|zul que al|guien ha|bí|a per|di|do. To|do a|zul, y ca|da co|sa en su si|tio. Ca|da dí|a co|lo|ca|ba al|go me|jor. La plu|ma un po|co a la iz|quier|da, la ba|ya un po|co a la de|re|cha. U|na ma|ña|na, u|na a|ve|ci|lla ma|rrón se po|só en la ra|ma so|bre el ce|na|dor. A|ñil se que|dó quie|to. Rá|pi|da|men|te co|gió la flor a|zul y se la o|fre|ció con el pi|co. E|lla mi|ró el ce|na|dor. Mi|ró el te|so|ro. Mi|ró a A|ñil. Y ba|jó vo|lan|do a su la|do. A|ñil sus|pi|ró a|li|via|do. Lue|go vol|vió a de|jar la flor con cui|da|do, jus|to en su si|tio.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fenec_orejas_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Orejas grandes",
+      "body": "En el desierto vivía un pequeño fénec llamado Feni. Era pequeño como un gatito, pero tenía las orejas grandes como dos hojas. «Eh, Feni, ¿vas a navegar con esas velas?», se burlaban los ratones del desierto. Feni bajaba las orejas. Con ellas podía oír hasta los escarabajos que caminaban bajo la arena. Una noche, las estrellas brillaban tanto que la arena relucía como la plata. Muy lejos, detrás de la duna, Feni oyó a alguien llorar bajito. Detrás de la duna había un camellito, perdido del todo. «¿Dónde está mi mamá?», sollozó. Feni levantó las orejas y las giró. A la izquierda. A la derecha. ¡Allí! A lo lejos, una mamá camello llamaba a su cría. «Sígueme», dijo Feni. Cruzaron una duna, y otra más. En lo alto de la tercera, a la luz de la luna, estaba la mamá camello. Y Feni se quedó en la duna con las orejas bien altas. Esta vez no las bajó.",
+      "syllable_body": "En el de|sier|to vi|ví|a un pe|que|ño fé|nec lla|ma|do Fe|ni. E|ra pe|que|ño co|mo un ga|ti|to, pe|ro te|ní|a las o|re|jas gran|des co|mo dos ho|jas. «Eh, Fe|ni, ¿vas a na|ve|gar con e|sas ve|las?», se bur|la|ban los ra|to|nes del de|sier|to. Fe|ni ba|ja|ba las o|re|jas. Con e|llas po|dí|a o|ír has|ta los es|ca|ra|ba|jos que ca|mi|na|ban ba|jo la a|re|na. U|na no|che, las es|tre|llas bri|lla|ban tan|to que la a|re|na re|lu|cí|a co|mo la pla|ta. Muy le|jos, de|trás de la du|na, Fe|ni o|yó a al|guien llo|rar ba|ji|to. De|trás de la du|na ha|bí|a un ca|me|lli|to, per|di|do del to|do. «¿Dón|de es|tá mi ma|má?», so|llo|zó. Fe|ni le|van|tó las o|re|jas y las gi|ró. A la iz|quier|da. A la de|re|cha. ¡A|llí! A lo le|jos, u|na ma|má ca|me|llo lla|ma|ba a su crí|a. «Sí|gue|me», di|jo Fe|ni. Cru|za|ron u|na du|na, y o|tra más. En lo al|to de la ter|ce|ra, a la luz de la lu|na, es|ta|ba la ma|má ca|me|llo. Y Fe|ni se que|dó en la du|na con las o|re|jas bien al|tas. Es|ta vez no las ba|jó.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fantasma_oscuridad_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "El fantasmita que tenía miedo a la oscuridad",
+      "body": "En un viejo desván vivía un fantasmita llamado Bu. Era blanco y suave como una nubecita. Los fantasmas tienen que asustar por la noche, pero Bu tenía miedo a la oscuridad. Cuando se apagaba la última luz de la casa, se escondía detrás de un baúl viejo. El caballito de balancín hacía una sombra larga. «Uuuh», gimió Bu. No para asustar. Porque estaba asustado. De pronto, en un rincón se encendió una lucecita. Luego otra. Y otra más. Unas luciérnagas habían entrado por la ventana redonda. «¿Quién llora por aquí?», preguntó la más grande. Las luciérnagas se posaron a su alrededor y brillaron como lamparitas. Ahora el caballito de balancín volvía a ser solo un caballito. «¿Podéis quedaros?», susurró Bu. «¿Todas las noches?». Todavía hoy se dice que en el viejo desván hay fantasmas. Pero no los hay. Solo hay un fantasmita que duerme con la luz encendida.",
+      "syllable_body": "En un vie|jo des|ván vi|ví|a un fan|tas|mi|ta lla|ma|do Bu. E|ra blan|co y sua|ve co|mo u|na nu|be|ci|ta. Los fan|tas|mas tie|nen que a|sus|tar por la no|che, pe|ro Bu te|ní|a mie|do a la os|cu|ri|dad. Cuan|do se a|pa|ga|ba la úl|ti|ma luz de la ca|sa, se es|con|dí|a de|trás de un ba|úl vie|jo. El ca|ba|lli|to de ba|lan|cín ha|cí|a u|na som|bra lar|ga. «Uuuh», gi|mió Bu. No pa|ra a|sus|tar. Por|que es|ta|ba a|sus|ta|do. De pron|to, en un rin|cón se en|cen|dió u|na lu|ce|ci|ta. Lue|go o|tra. Y o|tra más. U|nas lu|ciér|na|gas ha|bí|an en|tra|do por la ven|ta|na re|don|da. «¿Quién llo|ra por a|quí?», pre|gun|tó la más gran|de. Las lu|ciér|na|gas se po|sa|ron a su al|re|de|dor y bri|lla|ron co|mo lam|pa|ri|tas. A|ho|ra el ca|ba|lli|to de ba|lan|cín vol|ví|a a ser so|lo un ca|ba|lli|to. «¿Po|déis que|da|ros?», su|su|rró Bu. «¿To|das las no|ches?». To|da|ví|a hoy se di|ce que en el vie|jo des|ván hay fan|tas|mas. Pe|ro no los hay. So|lo hay un fan|tas|mi|ta que duer|me con la luz en|cen|di|da.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_duende_casa_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "El duende de la casa",
+      "body": "En una vieja casa de campo vivía un duende de la casa llamado Zurcido. Era pequeño como una taza, con la barba gris y un chaleco lleno de remiendos. Pero de noche, cuando toda la casa dormía y solo el gato ronroneaba junto a la estufa, Zurcido se sentaba en un dedal y zurcía calcetines. Los grises del abuelo. Los verdes de la abuela. Y un calcetín pequeño de rayas que cada noche tenía un agujero nuevo. «Este niño crece más deprisa que una judía», refunfuñaba Zurcido mientras enhebraba la aguja. Cada noche le dejaban un cuenco de leche y una miga de pan. Pero una noche, junto a la leche, había también un dibujo. Era un duende diminuto sentado en un dedal, con una aguja en la mano. Zurcido lo miró durante mucho rato. Luego cogió el calcetín de rayas. Esta vez no tapó el agujero con un remiendo normal. Lo cosió con una estrellita.",
+      "syllable_body": "En u|na vie|ja ca|sa de cam|po vi|ví|a un duen|de de la ca|sa lla|ma|do Zur|ci|do. E|ra pe|que|ño co|mo u|na ta|za, con la bar|ba gris y un cha|le|co lle|no de re|mien|dos. Pe|ro de no|che, cuan|do to|da la ca|sa dor|mí|a y so|lo el ga|to ron|ro|ne|a|ba jun|to a la es|tu|fa, Zur|ci|do se sen|ta|ba en un de|dal y zur|cí|a cal|ce|ti|nes. Los gri|ses del a|bue|lo. Los ver|des de la a|bue|la. Y un cal|ce|tín pe|que|ño de ra|yas que ca|da no|che te|ní|a un a|gu|je|ro nue|vo. «Es|te ni|ño cre|ce más de|pri|sa que u|na ju|dí|a», re|fun|fu|ña|ba Zur|ci|do mien|tras en|he|bra|ba la a|gu|ja. Ca|da no|che le de|ja|ban un cuen|co de le|che y u|na mi|ga de pan. Pe|ro u|na no|che, jun|to a la le|che, ha|bí|a tam|bién un di|bu|jo. E|ra un duen|de di|mi|nu|to sen|ta|do en un de|dal, con u|na a|gu|ja en la ma|no. Zur|ci|do lo mi|ró du|ran|te mu|cho ra|to. Lue|go co|gió el cal|ce|tín de ra|yas. Es|ta vez no ta|pó el a|gu|je|ro con un re|mien|do nor|mal. Lo co|sió con u|na es|tre|lli|ta.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_culebra_piel_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Bela cambia de piel",
+      "body": "Junto a la charca vivía una culebra llamada Bela. Tenía dos manchas amarillas detrás de la cabeza, como dos botones, y los ojos más amables de toda la charca. Pero una mañana de primavera le picaba todo. La piel le apretaba como un jersey pequeño, y se le nublaron los ojos, como si mirara a través de la niebla. Se frotó contra una piedra. En el hocico, la piel se abrió, y Bela salió de ella como un pie de un calcetín. Al mirar atrás, se quedó helada. En la hierba había otra Bela. Transparente, fina como el papel y vacía del todo. «¡Ay!», siseó. «¡Me he perdido a mí misma!». Entonces oyó risitas. Dos ratones corrían por dentro de la piel vacía: entraban por un lado y salían por el otro. «¡El mejor túnel del mundo!», chilló el primero. Bela se asomó al agua. La miraba una culebra más brillante y más grande que nunca. Con dos manchas amarillas y ojos amables. «Sigo siendo yo», se asombró. «Solo he crecido». Los ratones salieron del túnel. «¿Harás otro?». Bela sonrió. «La próxima primavera. Prometido».",
+      "syllable_body": "Jun|to a la char|ca vi|ví|a u|na cu|le|bra lla|ma|da Be|la. Te|ní|a dos man|chas a|ma|ri|llas de|trás de la ca|be|za, co|mo dos bo|to|nes, y los o|jos más a|ma|bles de to|da la char|ca. Pe|ro u|na ma|ña|na de pri|ma|ve|ra le pi|ca|ba to|do. La piel le a|pre|ta|ba co|mo un jer|sey pe|que|ño, y se le nu|bla|ron los o|jos, co|mo si mi|ra|ra a tra|vés de la nie|bla. Se fro|tó con|tra u|na pie|dra. En el ho|ci|co, la piel se a|brió, y Be|la sa|lió de e|lla co|mo un pie de un cal|ce|tín. Al mi|rar a|trás, se que|dó he|la|da. En la hier|ba ha|bí|a o|tra Be|la. Trans|pa|ren|te, fi|na co|mo el pa|pel y va|cí|a del to|do. «¡Ay!», si|se|ó. «¡Me he per|di|do a mí mis|ma!». En|ton|ces o|yó ri|si|tas. Dos ra|to|nes co|rrí|an por den|tro de la piel va|cí|a: en|tra|ban por un la|do y sa|lí|an por el o|tro. «¡El me|jor tú|nel del mun|do!», chi|lló el pri|me|ro. Be|la se a|so|mó al a|gua. La mi|ra|ba u|na cu|le|bra más bri|llan|te y más gran|de que nun|ca. Con dos man|chas a|ma|ri|llas y o|jos a|ma|bles. «Si|go sien|do yo», se a|som|bró. «So|lo he cre|ci|do». Los ra|to|nes sa|lie|ron del tú|nel. «¿Ha|rás o|tro?». Be|la son|rió. «La pró|xi|ma pri|ma|ve|ra. Pro|me|ti|do».",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hombre_agua_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "El hombre del agua",
+      "body": "En el fondo del lago vive un hombre del agua. Tiene la piel verdosa, una barba de algas suaves y un sombrero hecho con una hoja de nenúfar. No asusta a nadie. Colecciona. Todo lo que se cae al agua baja hasta él: botas, llaves, barquitos, gafas. Limpia cada cosa con cuidado y la pone en una estantería. Por la noche la devuelve al embarcadero. Solo hay una cosa que nunca devolvió: un viejo osito de peluche con un lazo rojo. Creía que nadie lo echaba de menos. Pero un día de verano, una señora mayor se sentó en el embarcadero con su nieta. «Cuando yo era pequeña como tú», le contó, «se me cayó aquí mismo mi osito al lago. Tenía un lazo rojo». El hombre del agua se quedó mucho rato sentado en su piedra. Luego cogió el osito y le arregló el lazo por última vez. A la mañana siguiente, en el embarcadero había un osito, limpio y seco, con un nenúfar blanco en la pata. La señora lo abrazó mucho rato. Y en una estantería, en el fondo del lago, quedó un hueco vacío, justo del tamaño de un osito.",
+      "syllable_body": "En el fon|do del la|go vi|ve un hom|bre del a|gua. Tie|ne la piel ver|do|sa, u|na bar|ba de al|gas sua|ves y un som|bre|ro he|cho con u|na ho|ja de ne|nú|far. No a|sus|ta a na|die. Co|lec|cio|na. To|do lo que se ca|e al a|gua ba|ja has|ta él: bo|tas, lla|ves, bar|qui|tos, ga|fas. Lim|pia ca|da co|sa con cui|da|do y la po|ne en u|na es|tan|te|rí|a. Por la no|che la de|vuel|ve al em|bar|ca|de|ro. So|lo hay u|na co|sa que nun|ca de|vol|vió: un vie|jo o|si|to de pe|lu|che con un la|zo ro|jo. Cre|í|a que na|die lo e|cha|ba de me|nos. Pe|ro un dí|a de ve|ra|no, u|na se|ño|ra ma|yor se sen|tó en el em|bar|ca|de|ro con su nie|ta. «Cuan|do yo e|ra pe|que|ña co|mo tú», le con|tó, «se me ca|yó a|quí mis|mo mi o|si|to al la|go. Te|ní|a un la|zo ro|jo». El hom|bre del a|gua se que|dó mu|cho ra|to sen|ta|do en su pie|dra. Lue|go co|gió el o|si|to y le a|rre|gló el la|zo por úl|ti|ma vez. A la ma|ña|na si|guien|te, en el em|bar|ca|de|ro ha|bí|a un o|si|to, lim|pio y se|co, con un ne|nú|far blan|co en la pa|ta. La se|ño|ra lo a|bra|zó mu|cho ra|to. Y en u|na es|tan|te|rí|a, en el fon|do del la|go, que|dó un hue|co va|cí|o, jus|to del ta|ma|ño de un o|si|to.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hada_campanillas_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Campanillas de invierno",
+      "body": "Al final del invierno, el bosque aún dormía bajo las últimas manchas de nieve. La primera en despertar fue el hada Alba. Era pequeña como una avellana, con alas finas como la escarcha y un vestido de hojas verdes. Se acercó a las campanillas de invierno. No en vano se llaman así: blancas y delicadas, con la cabecita inclinada como una campana. Alba tocó la primera con el dedo. ¡Tilín! Unos anillos plateados flotaron en el aire. Bajo una hoja, una rana bostezó. ¡Tilín, tilín! En un azafrán, un abejorro se estiró y se frotó los ojos. ¡Tilín, tilín, tilín! Alba tocaba y tocaba, y el bosque despertaba: aquí una pata, allí un ala, más allá un hocico dormido. Solo una campanilla seguía callada. Era muy pequeña y aún estaba tiesa de hielo. Alba la tocó. Nada. Otra vez. Nada. Entonces se la acercó a la mejilla y le echó el aliento, tibio, como cuando soplamos en unos dedos helados. La campanilla se movió. Y sonó, la más bajito y la más bonita de todas. En ese momento, el primer sol tibio brilló entre las ramas.",
+      "syllable_body": "Al fi|nal del in|vier|no, el bos|que a|ún dor|mí|a ba|jo las úl|ti|mas man|chas de nie|ve. La pri|me|ra en des|per|tar fue el ha|da Al|ba. E|ra pe|que|ña co|mo u|na a|ve|lla|na, con a|las fi|nas co|mo la es|car|cha y un ves|ti|do de ho|jas ver|des. Se a|cer|có a las cam|pa|ni|llas de in|vier|no. No en va|no se lla|man a|sí: blan|cas y de|li|ca|das, con la ca|be|ci|ta in|cli|na|da co|mo u|na cam|pa|na. Al|ba to|có la pri|me|ra con el de|do. ¡Ti|lín! U|nos a|ni|llos pla|te|a|dos flo|ta|ron en el ai|re. Ba|jo u|na ho|ja, u|na ra|na bos|te|zó. ¡Ti|lín, ti|lín! En un a|za|frán, un a|be|jo|rro se es|ti|ró y se fro|tó los o|jos. ¡Ti|lín, ti|lín, ti|lín! Al|ba to|ca|ba y to|ca|ba, y el bos|que des|per|ta|ba: a|quí u|na pa|ta, a|llí un a|la, más a|llá un ho|ci|co dor|mi|do. So|lo u|na cam|pa|ni|lla se|guí|a ca|lla|da. E|ra muy pe|que|ña y a|ún es|ta|ba tie|sa de hie|lo. Al|ba la to|có. Na|da. O|tra vez. Na|da. En|ton|ces se la a|cer|có a la me|ji|lla y le e|chó el a|lien|to, ti|bio, co|mo cuan|do so|pla|mos en u|nos de|dos he|la|dos. La cam|pa|ni|lla se mo|vió. Y so|nó, la más ba|ji|to y la más bo|ni|ta de to|das. En e|se mo|men|to, el pri|mer sol ti|bio bri|lló en|tre las ra|mas.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hada_suenos_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "El hada de los sueños",
+      "body": "Cuando el bosque se duerme, llega el hada de los sueños. Lleva una capa azul oscuro, un farolillo y una cesta llena de burbujas brillantes. Dentro de cada burbuja hay un sueño, y el hada sabe lo que más le gusta a cada uno. Al conejo le lleva una zanahoria grande como una casa. El conejo se relame en sueños. A la ardilla, una avellana que nunca se acaba. Luego llega junto a un zorrito. Duerme solo bajo un arbusto, hecho una bola, y gime bajito. El hada rebusca en su cesta. ¿Una burbuja con una pelota? No. ¿Con un montón de hojas? Tampoco. «Mamá», susurra el zorrito en sueños. El hada recoge un poco de luz de luna y sopla una burbuja nueva. Dentro hay dos zorros, uno grande y uno pequeño, acurrucados juntos. Va a ponerla sobre el zorrito cuando algo cruje entre los arbustos. Una zorra llega por el sendero. Sin hacer ruido, se tumba junto a su cría y la envuelve con su cola peluda. El zorrito deja de gemir. El hada sonríe y guarda la burbuja en la cesta. Para alguien que la necesitará esta noche.",
+      "syllable_body": "Cuan|do el bos|que se duer|me, lle|ga el ha|da de los sue|ños. Lle|va u|na ca|pa a|zul os|cu|ro, un fa|ro|li|llo y u|na ces|ta lle|na de bur|bu|jas bri|llan|tes. Den|tro de ca|da bur|bu|ja hay un sue|ño, y el ha|da sa|be lo que más le gus|ta a ca|da u|no. Al co|ne|jo le lle|va u|na za|na|ho|ria gran|de co|mo u|na ca|sa. El co|ne|jo se re|la|me en sue|ños. A la ar|di|lla, u|na a|ve|lla|na que nun|ca se a|ca|ba. Lue|go lle|ga jun|to a un zo|rri|to. Duer|me so|lo ba|jo un ar|bus|to, he|cho u|na bo|la, y gi|me ba|ji|to. El ha|da re|bus|ca en su ces|ta. ¿U|na bur|bu|ja con u|na pe|lo|ta? No. ¿Con un mon|tón de ho|jas? Tam|po|co. «Ma|má», su|su|rra el zo|rri|to en sue|ños. El ha|da re|co|ge un po|co de luz de lu|na y so|pla u|na bur|bu|ja nue|va. Den|tro hay dos zo|rros, u|no gran|de y u|no pe|que|ño, a|cu|rru|ca|dos jun|tos. Va a po|ner|la so|bre el zo|rri|to cuan|do al|go cru|je en|tre los ar|bus|tos. U|na zo|rra lle|ga por el sen|de|ro. Sin ha|cer rui|do, se tum|ba jun|to a su crí|a y la en|vuel|ve con su co|la pe|lu|da. El zo|rri|to de|ja de ge|mir. El ha|da son|rí|e y guar|da la bur|bu|ja en la ces|ta. Pa|ra al|guien que la ne|ce|si|ta|rá es|ta no|che.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_abeto_pequeno_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "El abeto más pequeño",
+      "body": "En medio del bosque, entre los abetos altos, crecía el abeto más pequeño. Los abetos grandes llegaban hasta el cielo y en invierno llevaban gruesos gorros de nieve. Pero el abetito era tan pequeño que ni la nieve se fijaba en él. «Nadie me ve nunca», suspiraba. Entonces llegó la noche más larga del año. Al anochecer, una ardilla cruzó la nieve dando saltos con una piña entre las patas. Y la colgó en el abetito. Llegaron dos camachuelos y pusieron sobre sus ramas una guirnalda de bayas rojas de serbal. Un zorro colocó con cuidado en la punta un carámbano brillante. La liebre trajo un aro de manzana seca. El abetito no sabía qué decir. «¿Por qué yo?», susurró. La ardilla miró hacia arriba, a los abetos altos, que parecían no acabar nunca. «Porque llegamos hasta tu preciosa copa», dijo. Luego los animales se sentaron a su alrededor. La luna salió sobre el bosque. Y entre los abetos altos y oscuros brillaba el abetito, adornado como ningún otro.",
+      "syllable_body": "En me|dio del bos|que, en|tre los a|be|tos al|tos, cre|cí|a el a|be|to más pe|que|ño. Los a|be|tos gran|des lle|ga|ban has|ta el cie|lo y en in|vier|no lle|va|ban grue|sos go|rros de nie|ve. Pe|ro el a|be|ti|to e|ra tan pe|que|ño que ni la nie|ve se fi|ja|ba en él. «Na|die me ve nun|ca», sus|pi|ra|ba. En|ton|ces lle|gó la no|che más lar|ga del a|ño. Al a|no|che|cer, u|na ar|di|lla cru|zó la nie|ve dan|do sal|tos con u|na pi|ña en|tre las pa|tas. Y la col|gó en el a|be|ti|to. Lle|ga|ron dos ca|ma|chue|los y pu|sie|ron so|bre sus ra|mas u|na guir|nal|da de ba|yas ro|jas de ser|bal. Un zo|rro co|lo|có con cui|da|do en la pun|ta un ca|rám|ba|no bri|llan|te. La lie|bre tra|jo un a|ro de man|za|na se|ca. El a|be|ti|to no sa|bí|a qué de|cir. «¿Por qué yo?», su|su|rró. La ar|di|lla mi|ró ha|cia a|rri|ba, a los a|be|tos al|tos, que pa|re|cí|an no a|ca|bar nun|ca. «Por|que lle|ga|mos has|ta tu pre|cio|sa co|pa», di|jo. Lue|go los a|ni|ma|les se sen|ta|ron a su al|re|de|dor. La lu|na sa|lió so|bre el bos|que. Y en|tre los a|be|tos al|tos y os|cu|ros bri|lla|ba el a|be|ti|to, a|dor|na|do co|mo nin|gún o|tro.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_corro_hadas_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "El corro de las hadas",
+      "body": "En el borde del bosque hay un prado, y en el prado crece un círculo de setas diminutas. La gente dice que es un corro de hadas. Y tiene razón. En las noches cálidas de verano, las setas brillan suavemente y las hadas se reúnen dentro del círculo. Se dan la mano y bailan, tan ligeras que no se dobla ni una brizna de hierba. Cada noche, la liebre Saltarina las miraba. Se sentaba en el borde del círculo, con las orejas tiesas, y no se atrevía a acercarse. Tenía las patas tan grandes. Una noche, un hada se acercó flotando y le tendió la mano. «Ven», le dijo. «No puedo», susurró Saltarina. «Os voy a pisar». El hada se rio. «Pues baila como una liebre». Saltarina entró en el círculo. Y saltó. Alto, más alto que nunca. Las hadas se le sentaron en las orejas y en el lomo, riendo. Saltarina saltó, giró y dio coces con las patas traseras hasta que el cielo se puso rosa. Por la mañana, el prado volvía a estar en silencio. Solo el corro de hadas era un poco más ancho que el día anterior. Lo justo para que cupiera una liebre más.",
+      "syllable_body": "En el bor|de del bos|que hay un pra|do, y en el pra|do cre|ce un cír|cu|lo de se|tas di|mi|nu|tas. La gen|te di|ce que es un co|rro de ha|das. Y tie|ne ra|zón. En las no|ches cá|li|das de ve|ra|no, las se|tas bri|llan sua|ve|men|te y las ha|das se re|ú|nen den|tro del cír|cu|lo. Se dan la ma|no y bai|lan, tan li|ge|ras que no se do|bla ni u|na briz|na de hier|ba. Ca|da no|che, la lie|bre Sal|ta|ri|na las mi|ra|ba. Se sen|ta|ba en el bor|de del cír|cu|lo, con las o|re|jas tie|sas, y no se a|tre|ví|a a a|cer|car|se. Te|ní|a las pa|tas tan gran|des. U|na no|che, un ha|da se a|cer|có flo|tan|do y le ten|dió la ma|no. «Ven», le di|jo. «No pue|do», su|su|rró Sal|ta|ri|na. «Os voy a pi|sar». El ha|da se rio. «Pues bai|la co|mo u|na lie|bre». Sal|ta|ri|na en|tró en el cír|cu|lo. Y sal|tó. Al|to, más al|to que nun|ca. Las ha|das se le sen|ta|ron en las o|re|jas y en el lo|mo, rien|do. Sal|ta|ri|na sal|tó, gi|ró y dio co|ces con las pa|tas tra|se|ras has|ta que el cie|lo se pu|so ro|sa. Por la ma|ña|na, el pra|do vol|ví|a a es|tar en si|len|cio. So|lo el co|rro de ha|das e|ra un po|co más an|cho que el dí|a an|te|rior. Lo jus|to pa|ra que cu|pie|ra u|na lie|bre más.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_gnomo_otono_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "El gnomo que pinta el otoño",
+      "body": "Cada otoño, cuando las telarañas amanecen llenas de rocío, el gnomo Pincel abre sus tres botes de pintura: rojo, amarillo y marrón. Luego pinta el bosque, hoja por hoja. El arce de rojo, el haya de marrón y el roble al final, porque el roble siempre es el último. Hace mucho, cuando las ardillas eran grises como ratones, una ardillita lo seguía todo el día. «¿Qué hay en el bote marrón?» «Pintura.» «¿Es dulce?» «No.» «¿Es blandita?» «¡No!» «¿Puedo probarla?» «¡No y no!» Cuando el gnomo se subió al arce, la ardilla se asomó al bote. Se inclinó un poco. Y otro poco. ¡Chof! Salió toda marrón. Nariz marrón, patitas marrones, cola marrón. Chorreaba como un paraguas. El gnomo gimió. No quedaba nada de marrón, y los abedules seguían verdes. ¿Y ahora qué? El gnomo miró el bote amarillo. Luego los abedules. Luego otra vez el bote. Y los pintó de amarillo. Por eso los abedules se ponen amarillos en otoño. Y por eso las ardillas son marrones. Pero aquella ardilla aún sigue al gnomo cada otoño y le pregunta: «¿Y qué hay en el bote amarillo?»",
+      "syllable_body": "Ca|da o|to|ño, cuan|do las te|la|ra|ñas a|ma|ne|cen lle|nas de ro|cí|o, el gno|mo Pin|cel a|bre sus tres bo|tes de pin|tu|ra: ro|jo, a|ma|ri|llo y ma|rrón. Lue|go pin|ta el bos|que, ho|ja por ho|ja. El ar|ce de ro|jo, el ha|ya de ma|rrón y el ro|ble al fi|nal, por|que el ro|ble siem|pre es el úl|ti|mo. Ha|ce mu|cho, cuan|do las ar|di|llas e|ran gri|ses co|mo ra|to|nes, u|na ar|di|lli|ta lo se|guí|a to|do el dí|a. «¿Qué hay en el bo|te ma|rrón?» «Pin|tu|ra.» «¿Es dul|ce?» «No.» «¿Es blan|di|ta?» «¡No!» «¿Pue|do pro|bar|la?» «¡No y no!» Cuan|do el gno|mo se su|bió al ar|ce, la ar|di|lla se a|so|mó al bo|te. Se in|cli|nó un po|co. Y o|tro po|co. ¡Chof! Sa|lió to|da ma|rrón. Na|riz ma|rrón, pa|ti|tas ma|rro|nes, co|la ma|rrón. Cho|rre|a|ba co|mo un pa|ra|guas. El gno|mo gi|mió. No que|da|ba na|da de ma|rrón, y los a|be|du|les se|guí|an ver|des. ¿Y a|ho|ra qué? El gno|mo mi|ró el bo|te a|ma|ri|llo. Lue|go los a|be|du|les. Lue|go o|tra vez el bo|te. Y los pin|tó de a|ma|ri|llo. Por e|so los a|be|du|les se po|nen a|ma|ri|llos en o|to|ño. Y por e|so las ar|di|llas son ma|rro|nes. Pe|ro a|que|lla ar|di|lla a|ún si|gue al gno|mo ca|da o|to|ño y le pre|gun|ta: «¿Y qué hay en el bo|te a|ma|ri|llo?»",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pajarito_nata_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "¿Quién se bebe la nata?",
+      "body": "En el pueblo de los gnomos, cada mañana había una botella de leche delante de cada puerta, con un tapón dorado y una gruesa capa de nata. Una mañana, el gnomo Tito levantó su botella y se quedó helado. El tapón tenía un agujero. ¡La nata había desaparecido! «¡Un ladrón!», gritó, y sacó una lupa. «Quien se ha bebido la nata tiene bigote blanco.» Primero miró al gato. Bigotes grises. Luego al perro. Bigotes marrones y cara de inocente. Luego al abuelo Jacinto. El abuelo Jacinto tenía el bigote blanco. Y la barba blanca. Y las cejas blancas. Siempre había sido así. Aquella noche, Tito esperó detrás de la puerta. Al amanecer, un pajarito de cabeza azul se posó en la botella. ¡Toc, toc, toc! Picoteó el tapón y metió el pico en la nata. Cuando lo levantó, tenía bigote blanco. «¡Ajá!», gritó Tito. El pajarito solo le guiñó un ojo. Al día siguiente, Tito puso junto a la botella un dedal lleno de nata. El tapón quedó intacto. El dedal, vacío. Pero en la valla había siete pajaritos de cabeza azul. Y todos tenían bigote blanco.",
+      "syllable_body": "En el pue|blo de los gno|mos, ca|da ma|ña|na ha|bí|a u|na bo|te|lla de le|che de|lan|te de ca|da puer|ta, con un ta|pón do|ra|do y u|na grue|sa ca|pa de na|ta. U|na ma|ña|na, el gno|mo Ti|to le|van|tó su bo|te|lla y se que|dó he|la|do. El ta|pón te|ní|a un a|gu|je|ro. ¡La na|ta ha|bí|a de|sa|pa|re|ci|do! «¡Un la|drón!», gri|tó, y sa|có u|na lu|pa. «Quien se ha be|bi|do la na|ta tie|ne bi|go|te blan|co.» Pri|me|ro mi|ró al ga|to. Bi|go|tes gri|ses. Lue|go al pe|rro. Bi|go|tes ma|rro|nes y ca|ra de i|no|cen|te. Lue|go al a|bue|lo Ja|cin|to. El a|bue|lo Ja|cin|to te|ní|a el bi|go|te blan|co. Y la bar|ba blan|ca. Y las ce|jas blan|cas. Siem|pre ha|bí|a si|do a|sí. A|que|lla no|che, Ti|to es|pe|ró de|trás de la puer|ta. Al a|ma|ne|cer, un pa|ja|ri|to de ca|be|za a|zul se po|só en la bo|te|lla. ¡Toc, toc, toc! Pi|co|te|ó el ta|pón y me|tió el pi|co en la na|ta. Cuan|do lo le|van|tó, te|ní|a bi|go|te blan|co. «¡A|já!», gri|tó Ti|to. El pa|ja|ri|to so|lo le gui|ñó un o|jo. Al dí|a si|guien|te, Ti|to pu|so jun|to a la bo|te|lla un de|dal lle|no de na|ta. El ta|pón que|dó in|tac|to. El de|dal, va|cí|o. Pe|ro en la va|lla ha|bí|a sie|te pa|ja|ri|tos de ca|be|za a|zul. Y to|dos te|ní|an bi|go|te blan|co.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_abuela_invierno_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "La abuela Invierno",
+      "body": "Eran ya finales de marzo, pero la abuela Invierno seguía sentada en la colina. Con agujas de hielo tejía copos y los sacudía sobre el valle. Las campanillas no podían salir de la nieve y los pájaros tiritaban. El oso rugió tan fuerte que tembló la colina. La abuela siguió tejiendo. Al oso le creció un carámbano en la nariz. El pájaro carpintero tamborileó junto a su oreja. ¡Trrrrr! La abuela solo se arregló el pañuelo. El gallo cantó a pleno pulmón. La abuela bostezó y le salió una nube de copos. El gallo se quedó blanco como una estatua. Entonces asoma un ratoncito con una taza humeante. «Abuela», dice, «¿tienes frío?» La abuela se queda quieta. Nadie se lo ha preguntado nunca. Toma la taza y da un sorbito. El calor le baja por la garganta, por el pecho, hasta los dedos helados. Y la abuela Invierno empieza a sonreír y a gotear. Plic. Plic, plic. Al anochecer, solo quedaba de ella una nubecita blanca. «Gracias por el té», susurró. «¡Hasta noviembre!» Por la mañana, en la colina había una taza vacía. Y en ella florecía una campanilla.",
+      "syllable_body": "E|ran ya fi|na|les de mar|zo, pe|ro la a|bue|la In|vier|no se|guí|a sen|ta|da en la co|li|na. Con a|gu|jas de hie|lo te|jí|a co|pos y los sa|cu|dí|a so|bre el va|lle. Las cam|pa|ni|llas no po|dí|an sa|lir de la nie|ve y los pá|ja|ros ti|ri|ta|ban. El o|so ru|gió tan fuer|te que tem|bló la co|li|na. La a|bue|la si|guió te|jien|do. Al o|so le cre|ció un ca|rám|ba|no en la na|riz. El pá|ja|ro car|pin|te|ro tam|bo|ri|le|ó jun|to a su o|re|ja. ¡Trrrrr! La a|bue|la so|lo se a|rre|gló el pa|ñue|lo. El ga|llo can|tó a ple|no pul|món. La a|bue|la bos|te|zó y le sa|lió u|na nu|be de co|pos. El ga|llo se que|dó blan|co co|mo u|na es|ta|tua. En|ton|ces a|so|ma un ra|ton|ci|to con u|na ta|za hu|me|an|te. «A|bue|la», di|ce, «¿tie|nes frí|o?» La a|bue|la se que|da quie|ta. Na|die se lo ha pre|gun|ta|do nun|ca. To|ma la ta|za y da un sor|bi|to. El ca|lor le ba|ja por la gar|gan|ta, por el pe|cho, has|ta los de|dos he|la|dos. Y la a|bue|la In|vier|no em|pie|za a son|re|ír y a go|te|ar. Plic. Plic, plic. Al a|no|che|cer, so|lo que|da|ba de e|lla u|na nu|be|ci|ta blan|ca. «Gra|cias por el té», su|su|rró. «¡Has|ta no|viem|bre!» Por la ma|ña|na, en la co|li|na ha|bí|a u|na ta|za va|cí|a. Y en e|lla flo|re|cí|a u|na cam|pa|ni|lla.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_semilla_helecho_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "La semilla de helecho",
+      "body": "La noche de San Juan, la más corta del año, el helecho suelta su semilla. Quien la recibe en el zapato entiende a los animales. Eso decía la abuela. A medianoche, la gnoma Dorita se coló entre los helechos. No vio nada. Bostezando, volvió a casa. Entonces algo le hizo cosquillas en el zapato. Y de pronto lo oyó todo. «Otra vez se me ha caído la avellana», refunfuñaba la ardilla. «¡Croac, cuéntalo otra vez!», se reían las ranas. «Moscas, siempre moscas», suspiraba la vaca. El gato de la valla susurraba: «Mañana robo una salchicha.» Dorita se rio tanto que acabó sentada en el musgo. Luego llegó a una granja. Ante la puerta había un perro viejo. Miraba la ventana de un niño dormido y murmuraba bajito: «Buenas noches. Buenas noches. Yo te cuido.» Dorita se quedó mucho rato junto a la valla. Al amanecer, ya le molestaba en el pie. Sacudió el zapato y un granito dorado se perdió en la hierba. Ya no entendía a la ardilla, ni a las ranas. Pero al pasar por la granja, el perro viejo le movió la cola. Eso lo entendió sin ninguna semilla.",
+      "syllable_body": "La no|che de San Juan, la más cor|ta del a|ño, el he|le|cho suel|ta su se|mi|lla. Quien la re|ci|be en el za|pa|to en|tien|de a los a|ni|ma|les. E|so de|cí|a la a|bue|la. A me|dia|no|che, la gno|ma Do|ri|ta se co|ló en|tre los he|le|chos. No vio na|da. Bos|te|zan|do, vol|vió a ca|sa. En|ton|ces al|go le hi|zo cos|qui|llas en el za|pa|to. Y de pron|to lo o|yó to|do. «O|tra vez se me ha ca|í|do la a|ve|lla|na», re|fun|fu|ña|ba la ar|di|lla. «¡Cro|ac, cuén|ta|lo o|tra vez!», se re|í|an las ra|nas. «Mos|cas, siem|pre mos|cas», sus|pi|ra|ba la va|ca. El ga|to de la va|lla su|su|rra|ba: «Ma|ña|na ro|bo u|na sal|chi|cha.» Do|ri|ta se rio tan|to que a|ca|bó sen|ta|da en el mus|go. Lue|go lle|gó a u|na gran|ja. An|te la puer|ta ha|bí|a un pe|rro vie|jo. Mi|ra|ba la ven|ta|na de un ni|ño dor|mi|do y mur|mu|ra|ba ba|ji|to: «Bue|nas no|ches. Bue|nas no|ches. Yo te cui|do.» Do|ri|ta se que|dó mu|cho ra|to jun|to a la va|lla. Al a|ma|ne|cer, ya le mo|les|ta|ba en el pie. Sa|cu|dió el za|pa|to y un gra|ni|to do|ra|do se per|dió en la hier|ba. Ya no en|ten|dí|a a la ar|di|lla, ni a las ra|nas. Pe|ro al pa|sar por la gran|ja, el pe|rro vie|jo le mo|vió la co|la. E|so lo en|ten|dió sin nin|gu|na se|mi|lla.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_gnomo_ecos_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "El gnomo que atrapa ecos",
+      "body": "En lo alto de las montañas, donde ya no crecen abetos, vive un gnomo de barba gris. Su cueva está llena de tarros vacíos. Cuando alguien grita en el valle, el gnomo atrapa la voz en un tarro. Lo cierra, lo agita un poquito y lo vuelve a abrir. Y la voz regresa al valle: «¡Hola… hola… hola!» Por eso el eco siempre llega un poco tarde. Pero las voces más bonitas se las guarda. En su estante tiene un cuco de mayo, un cencerro de agosto y la risa de dos niñas que rodaban por el heno. En invierno no sube nadie. La nieve cae sin ruido. Entonces el gnomo abre un tarro. Solo un poquito, para un único «cucú». Luego lo cierra deprisa, para que quede algo para mañana. Pero aquel año el invierno fue muy largo. Los tarros se fueron vaciando, uno tras otro. Solo quedaba la risa. El gnomo la miró mucho rato. Luego abrió la tapa del todo. La risa rodó por las rocas, por los tejados nevados, hasta el valle. La gente levantó la cabeza. «¿Quién se ríe?» Nadie lo sabía. Así que se rieron todos. Y para la primavera, el gnomo volvió a tener un tarro lleno.",
+      "syllable_body": "En lo al|to de las mon|ta|ñas, don|de ya no cre|cen a|be|tos, vi|ve un gno|mo de bar|ba gris. Su cue|va es|tá lle|na de ta|rros va|cí|os. Cuan|do al|guien gri|ta en el va|lle, el gno|mo a|tra|pa la voz en un ta|rro. Lo cie|rra, lo a|gi|ta un po|qui|to y lo vuel|ve a a|brir. Y la voz re|gre|sa al va|lle: «¡Ho|la… ho|la… ho|la!» Por e|so el e|co siem|pre lle|ga un po|co tar|de. Pe|ro las vo|ces más bo|ni|tas se las guar|da. En su es|tan|te tie|ne un cu|co de ma|yo, un cen|ce|rro de a|gos|to y la ri|sa de dos ni|ñas que ro|da|ban por el he|no. En in|vier|no no su|be na|die. La nie|ve ca|e sin rui|do. En|ton|ces el gno|mo a|bre un ta|rro. So|lo un po|qui|to, pa|ra un ú|ni|co «cu|cú». Lue|go lo cie|rra de|pri|sa, pa|ra que que|de al|go pa|ra ma|ña|na. Pe|ro a|quel a|ño el in|vier|no fue muy lar|go. Los ta|rros se fue|ron va|cian|do, u|no tras o|tro. So|lo que|da|ba la ri|sa. El gno|mo la mi|ró mu|cho ra|to. Lue|go a|brió la ta|pa del to|do. La ri|sa ro|dó por las ro|cas, por los te|ja|dos ne|va|dos, has|ta el va|lle. La gen|te le|van|tó la ca|be|za. «¿Quién se rí|e?» Na|die lo sa|bí|a. A|sí que se rie|ron to|dos. Y pa|ra la pri|ma|ve|ra, el gno|mo vol|vió a te|ner un ta|rro lle|no.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Spanish text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

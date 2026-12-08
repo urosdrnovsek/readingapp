@@ -3028,6 +3028,601 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_krt_piknik_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Krt na pikniku",
+      "body": "Zajec, veverica in miška imajo piknik. Na odeji so jagode in torta. Kar naenkrat se odeja dvigne. Hop! Iz zemlje pokuka krt. Na glavi ima skodelico. »Kje sem?« vpraša krt. Miška se zasmeje: »Na pikniku! Prisedi!«",
+      "syllable_body": "Za|jec, ve|ve|ri|ca in mi|ška i|ma|jo pi|knik. Na o|de|ji so ja|go|de in tor|ta. Kar na|en|krat se o|de|ja dvi|gne. Hop! Iz zem|lje po|ku|ka krt. Na gla|vi i|ma sko|de|li|co. »Kje sem?« vpra|ša krt. Mi|ška se za|sme|je: »Na pi|kni|ku! Pri|se|di!«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pujsek_blato_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Blatna kopel",
+      "body": "Sonce močno pripeka. Pujsek leži v blatu. »Fuj!« reče kokoš. »Blato je umazano.« »Blato je hladno,« reče pujsek. »In varuje pred soncem.« Raca skoči v lužo. Koza tudi. Kokoš pa previdno pomoči samo en krempelj.",
+      "syllable_body": "Son|ce moč|no pri|pe|ka. Puj|sek le|ži v bla|tu. »Fuj!« re|če ko|koš. »Bla|to je u|ma|za|no.« »Bla|to je hlad|no,« re|če puj|sek. »In va|ru|je pred son|cem.« Ra|ca sko|či v lu|žo. Ko|za tu|di. Ko|koš pa pre|vid|no po|mo|či sa|mo en krem|pelj.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_racke_skrat_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Pet račk",
+      "body": "Škrat nabira gobe. Za njim nekaj cepeta. Škrat se ozre. Za njim stoji pet majhnih račk! Ko škrat gre, gredo tudi račke. Ko škrat obstane, obstanejo tudi one. Mislijo, da je škrat njihova mama! Škrat se zasmeje.",
+      "syllable_body": "Škrat na|bi|ra go|be. Za njim ne|kaj ce|pe|ta. Škrat se oz|re. Za njim sto|ji pet maj|hnih račk! Ko škrat gre, gre|do tu|di rač|ke. Ko škrat ob|sta|ne, ob|sta|ne|jo tu|di o|ne. Mi|sli|jo, da je škrat nji|ho|va ma|ma! Škrat se za|sme|je.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_prvi_let_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Prvi let",
+      "body": "Dva ptička že letita. Tretji ptiček pa sedi na veji in miži. »Ne upam si,« zacvrči. Spodaj zajec in miška naložita kup mehkih listov. »Skoči!« zakličeta. Ptiček zamahne s krili. Enkrat, dvakrat … In poleti!",
+      "syllable_body": "Dva ptič|ka že le|ti|ta. Tret|ji pti|ček pa se|di na ve|ji in mi|ži. »Ne u|pam si,« za|cvr|či. Spo|daj za|jec in mi|ška na|lo|ži|ta kup meh|kih li|stov. »Sko|či!« za|kli|če|ta. Pti|ček za|mah|ne s kri|li. En|krat, dva|krat … In po|le|ti!",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_petelin_luna_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Petelin in luna",
+      "body": "Petelin Kiki ne more čakati jutra. Sredi noči skoči na ograjo. »Kikirikiii!« Luna odpre eno oko. »Kdo me budi?« zazeha. Kokoši pokukajo skozi okno. »Kiki, saj je še noč!« Petelin tiho zleze nazaj v kurnik.",
+      "syllable_body": "Pe|te|lin Ki|ki ne mo|re ča|ka|ti ju|tra. Sre|di no|či sko|či na o|gra|jo. »Ki|ki|ri|kiii!« Lu|na od|pre e|no o|ko. »Kdo me bu|di?« za|ze|ha. Ko|ko|ši po|ku|ka|jo sko|zi o|kno. »Ki|ki, saj je še noč!« Pe|te|lin ti|ho zle|ze na|zaj v kur|nik.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zmajevo_jajce_1",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 1,
+      "title": "Čudno jajce",
+      "body": "Kokoš Koka najde veliko pikasto jajce. Sede nanj. Jajce se ziblje. Krc! Iz jajca ne pokuka piščanček. Pokuka majhen zelen zmajček! Puf! Iz nosa mu prileti kolobarček dima. Koka ga ponosno objame s krili.",
+      "syllable_body": "Ko|koš Ko|ka naj|de ve|li|ko pi|ka|sto jaj|ce. Se|de nanj. Jaj|ce se zi|blje. Krc! Iz jaj|ca ne po|ku|ka pi|ščan|ček. Po|ku|ka maj|hen ze|len zmaj|ček! Puf! Iz no|sa mu pri|le|ti ko|lo|bar|ček di|ma. Ko|ka ga po|no|sno ob|ja|me s kri|li.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_rakec_hisica_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Nova hišica",
+      "body": "Rakec samotarec je zrasel. Njegova hišica ga tišči kot premajhen čevelj. Nekega jutra na pesku zagleda veliko, lepo, prazno školjko. »Juhu!« Takoj se preseli vanjo. In glej! Njegovo staro hišico že pomerja drug rakec. Za njim čaka tretji, za tretjim četrti. Vsi stojijo v vrsti, od največjega do najmanjšega. In vsak dobi hišico, ki mu je ravno prav.",
+      "syllable_body": "Ra|kec sa|mo|ta|rec je zra|sel. Nje|go|va hi|ši|ca ga tiš|či kot pre|maj|hen če|velj. Ne|ke|ga ju|tra na pe|sku za|gle|da ve|li|ko, le|po, pra|zno školj|ko. »Ju|hu!« Ta|koj se pre|se|li va|njo. In glej! Nje|go|vo sta|ro hi|ši|co že po|mer|ja drug ra|kec. Za njim ča|ka tret|ji, za tret|jim če|tr|ti. Vsi sto|ji|jo v vr|sti, od naj|več|je|ga do naj|manj|še|ga. In vsak do|bi hi|ši|co, ki mu je rav|no prav.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_napihnjena_ribica_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Sramežljiva Bibi",
+      "body": "Ribica Bibi je zelo sramežljiva. Kadar jo kdo ogovori, se napihne. Puf! In že je okrogla kot žoga, z bodičkami in rdečimi lički. »Živijo, Bibi!« jo pozdravijo ribe. Puf! »Nič ne skrbi,« reče želva. »Kadar me je strah, se jaz skrijem v oklep.« Izza školjke pokuka kozica: »Jaz pa se skrijem kar za školjko.« Bibi se zahihita. Pfff … in spet je majhna ribica.",
+      "syllable_body": "Ri|bi|ca Bi|bi je ze|lo sra|mež|lji|va. Ka|dar jo kdo o|go|vo|ri, se na|pi|hne. Puf! In že je o|kro|gla kot žo|ga, z bo|dič|ka|mi in r|de|či|mi lič|ki. »Ži|vi|jo, Bi|bi!« jo po|zdra|vi|jo ri|be. Puf! »Nič ne skr|bi,« re|če žel|va. »Ka|dar me je strah, se jaz skri|jem v o|klep.« Iz|za školj|ke po|ku|ka ko|zi|ca: »Jaz pa se skri|jem kar za školj|ko.« Bi|bi se za|hi|hi|ta. Pfff … in spet je majh|na ri|bi|ca.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_metuljcek_krila_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Mokra krila",
+      "body": "Iz bube na vejici zleze metuljček. Krila ima mokra in zmečkana kot rjuha po pranju. »Hitro, leti!« kliče kobilica. Metuljček zamahne. Nič. »Počakaj,« reče polž. »Počasi se daleč pride.« Metuljček visi na soncu in čaka. Sonce greje. Krila se počasi razpirajo: rdeča, rumena, modra. Potem pa frrr! Poleti nad vrt.",
+      "syllable_body": "Iz bu|be na ve|ji|ci zle|ze me|tulj|ček. Kri|la i|ma mo|kra in zmeč|ka|na kot r|ju|ha po pra|nju. »Hi|tro, le|ti!« kli|če ko|bi|li|ca. Me|tulj|ček za|mah|ne. Nič. »Po|ča|kaj,« re|če polž. »Po|ča|si se da|leč pri|de.« Me|tulj|ček vi|si na son|cu in ča|ka. Son|ce gre|je. Kri|la se po|ča|si raz|pi|ra|jo: rde|ča, ru|me|na, mo|dra. Po|tem pa fr|rr! Po|le|ti nad vrt.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_vidra_zonglira_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Vidra žonglerka",
+      "body": "Vsak večer se vidra Vida uleže na hrbet, na kamen sredi reke. V tačke vzame tri gladke kamenčke. Hop, hop, hop! Kamenčki letijo v zrak in spet nazaj. Na bregu sedijo žabe, vodomec in mali bober. Gledajo in ne trenejo. Ko Vida konča, bober navdušeno zaploska. Ker pa ploska tudi z repom, so čisto vsi gledalci mokri.",
+      "syllable_body": "Vsak ve|čer se vi|dra Vi|da u|le|že na hr|bet, na ka|men sre|di re|ke. V tač|ke vza|me tri glad|ke ka|men|čke. Hop, hop, hop! Ka|men|čki le|ti|jo v zrak in spet na|zaj. Na bre|gu se|di|jo ža|be, vo|do|mec in ma|li bo|ber. Gle|da|jo in ne tre|ne|jo. Ko Vi|da kon|ča, bo|ber nav|du|še|no za|plos|ka. Ker pa plos|ka tu|di z re|pom, so či|sto vsi gle|dal|ci mo|kri.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sramezljivi_jeti_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Sramežljivi jeti",
+      "body": "Visoko v gorah živi jeti. Velik je kot omara in kosmat kot oblak. In zelo sramežljiv. Ko zasliši korake, se hitro skrije. Danes se je skril za smrečico, tanko kot metla. Dva gamsa in svizec gredo po velikanskih stopinjah v snegu. Stopinje vodijo naravnost do smrečice. »Kje je jeti?« vpraša svizec. Jeti zamiži. Če on ne vidi njih, tudi oni ne vidijo njega. Tako vsaj misli.",
+      "syllable_body": "Vi|so|ko v go|rah ži|vi je|ti. Ve|lik je kot o|ma|ra in ko|smat kot o|blak. In ze|lo sra|mež|ljiv. Ko za|sli|ši ko|ra|ke, se hi|tro skri|je. Da|nes se je skril za smre|či|co, tan|ko kot me|tla. Dva gam|sa in svi|zec gre|do po ve|li|kan|skih sto|pi|njah v sne|gu. Sto|pi|nje vo|di|jo na|rav|nost do smre|či|ce. »Kje je je|ti?« vpra|ša svi|zec. Je|ti za|mi|ži. Če on ne vi|di njih, tu|di o|ni ne vi|di|jo nje|ga. Ta|ko vsaj mi|sli.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_oblacek_puhek_2",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 2,
+      "title": "Oblaček Puhek",
+      "body": "Zajec, jazbec, miška in raca ležijo v travi in gledajo v nebo. Tam plava oblaček Puhek. »Ugani, kaj sem!« zakliče. »Ovca!« reče zajec. »Ne.« »Ladja!« reče raca. »Ne.« Puhek si naredi dolg rilec in dve veliki ušesi. »Slon!« zavpijejo vsi. »Še enkrat!« prosi zajec. In na nebu zrasteta dve dolgi, dolgi ušesi.",
+      "syllable_body": "Za|jec, jaz|bec, mi|ška in ra|ca le|ži|jo v tra|vi in gle|da|jo v ne|bo. Tam pla|va o|bla|ček Pu|hek. »U|ga|ni, kaj sem!« za|kli|če. »Ov|ca!« re|če za|jec. »Ne.« »Lad|ja!« re|če ra|ca. »Ne.« Pu|hek si na|re|di dolg ri|lec in dve ve|li|ki u|še|si. »Slon!« za|vpi|je|jo vsi. »Še en|krat!« pro|si za|jec. In na ne|bu zra|ste|ta dve dol|gi, dol|gi u|še|si.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_lenivec_zabava_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Lenivec gre na zabavo",
+      "body": "Lenivec Leon je dobil povabilo na zabavo. Žabica je imela rojstni dan, čez en teden, na veliki veji. »Bolje, da grem kar takoj,« je rekel Leon. Darilo je zavil v list in se odpravil. Plezal je počasi. Zelo, zelo počasi. Tako počasi, da mu je kožuh čisto ozelenel. Prvi dan je prilezel do prvega lista. Sedmi dan je bil še vedno na poti. Ko je končno prispel, so bile svečke na torti že upihnjene. »Oprostite, zamudil sem,« je zamrmral Leon. Prijatelji so odprli darilo. V listu je bila banana. Ko jo je Leon zavil, je bila še čisto zelena. Zdaj je bila ravno prav zrela.",
+      "syllable_body": "Le|ni|vec Le|on je do|bil po|va|bi|lo na za|ba|vo. Ža|bi|ca je i|me|la roj|stni dan, čez en te|den, na ve|li|ki ve|ji. »Bo|lje, da grem kar ta|koj,« je re|kel Le|on. Da|ri|lo je za|vil v list in se od|pra|vil. Ple|zal je po|ča|si. Ze|lo, ze|lo po|ča|si. Ta|ko po|ča|si, da mu je ko|žuh či|sto o|ze|le|nel. Pr|vi dan je pri|le|zel do pr|ve|ga li|sta. Sed|mi dan je bil še ved|no na po|ti. Ko je konč|no pri|spel, so bi|le sveč|ke na tor|ti že u|pih|nje|ne. »O|pro|sti|te, za|mu|dil sem,« je za|mr|mral Le|on. Pri|ja|te|lji so od|pr|li da|ri|lo. V li|stu je bi|la ba|na|na. Ko jo je Le|on za|vil, je bi|la še či|sto ze|le|na. Zdaj je bi|la rav|no prav zre|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sivi_flamingo_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Sivi flamingček",
+      "body": "V jezeru je stalo toliko flamingov, da je bila voda rožnata. Le en košček je bil siv. Tam je stal Fifi, puhast kot kepica prahu izpod postelje. Vsi flamingi so stali na eni nogi. Fifi je dvignil nogo, se zazibal in čof! je sedel v vodi. »Mama, kdaj bom rožnat?« je zacvilil. »Ko boš dovolj pojedel,« se je nasmehnila mama. Fifi je jedel. In jedel. In se vsako jutro pogledal v vodo. Siv. Siv. Siv. Nekega jutra pa je na repu zagledal pero, rožnato kot jagoda. Eno samo. Fifi je ponosno dvignil nogo. In stal. In stal. In stal. Sivi košček jezera pa je bil tisto jutro malo manj siv.",
+      "syllable_body": "V je|ze|ru je sta|lo to|li|ko fla|min|gov, da je bi|la vo|da rož|na|ta. Le en koš|ček je bil siv. Tam je stal Fi|fi, pu|hast kot ke|pi|ca pra|hu iz|pod po|ste|lje. Vsi fla|min|gi so sta|li na e|ni no|gi. Fi|fi je dvig|nil no|go, se za|zi|bal in čof! je se|del v vo|di. »Ma|ma, kdaj bom rož|nat?« je za|cvi|lil. »Ko boš do|volj po|je|del,« se je na|sme|hni|la ma|ma. Fi|fi je je|del. In je|del. In se vsa|ko ju|tro po|gle|dal v vo|do. Siv. Siv. Siv. Ne|ke|ga ju|tra pa je na re|pu za|gle|dal pe|ro, rož|na|to kot ja|go|da. E|no sa|mo. Fi|fi je po|no|sno dvig|nil no|go. In stal. In stal. In stal. Si|vi koš|ček je|ze|ra pa je bil ti|sto ju|tro ma|lo manj siv.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_rakun_pere_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Rakun pere",
+      "body": "Ob potoku pri škratovski vasi je živel rakun Rudi. Rudi je imel navado: vse je moral namočiti v vodo in podrgniti s tačkami. Jabolko. Kamenček. Celo svoj rep. Nekega jutra je veter škratom odnesel perilo z vrvi. Nogavice, srajčke in kape so pristale naravnost pri potoku. Rudi je bil presrečen. Drgnil je in drgnil, dokler ni bilo vse čisto. Ravno je drgnil rdečo kapo, ko je pritekel škrat Bine, gologlav. »Moja kapa!« je zavpil. Rudi mu jo je ponosno podal, še vso mokro. Bine je pogledal kup opranega perila. Potem je pogledal svoje blatne škornje. In jih tiho postavil na kamen poleg Rudija.",
+      "syllable_body": "Ob po|to|ku pri škra|tovs|ki va|si je ži|vel ra|kun Ru|di. Ru|di je i|mel na|va|do: vse je mo|ral na|mo|či|ti v vo|do in po|drg|ni|ti s tač|ka|mi. Ja|bol|ko. Ka|men|ček. Ce|lo svoj rep. Ne|ke|ga ju|tra je ve|ter škra|tom od|ne|sel pe|ri|lo z vr|vi. No|ga|vi|ce, sraj|čke in ka|pe so pri|sta|le na|rav|nost pri po|to|ku. Ru|di je bil pres|re|čen. Drg|nil je in drg|nil, do|kler ni bi|lo vse či|sto. Rav|no je drg|nil r|de|čo ka|po, ko je pri|te|kel škrat Bi|ne, go|lo|glav. »Mo|ja ka|pa!« je za|vpil. Ru|di mu jo je po|no|sno po|dal, še vso mo|kro. Bi|ne je po|gle|dal kup o|pra|ne|ga pe|ri|la. Po|tem je po|gle|dal svo|je blat|ne škor|nje. In jih ti|ho po|sta|vil na ka|men po|leg Ru|di|ja.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zebrica_crte_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Mamine črte",
+      "body": "Zebrica se je rodila nekega jutra v savani. Ko je prvič vstala na svoje tanke noge, je zagledala mamo: črno, belo, črno, belo. Mama je ves dan ostala ob njej in drugim zebram ni pustila blizu. Zebrica je gledala in gledala njene črte. Popoldne je vsa čreda odšla k vodi. Naenkrat je bilo okrog zebrice sto nog in sto trebuhov. Črno, belo, črno, belo. Vse enako! »Mama?« je zacvilila. Potem je zagledala črto, ki se je vila kot potoček, in drugo, ukrivljeno kot nasmeh. Vsaka zebra ima namreč svoje črte. In te je poznala. »Mama!« Mama je sklonila glavo in se s smrčkom dotaknila njenega smrčka.",
+      "syllable_body": "Ze|bri|ca se je ro|di|la ne|ke|ga ju|tra v sa|va|ni. Ko je pr|vič vsta|la na svo|je tan|ke no|ge, je za|gle|da|la ma|mo: čr|no, be|lo, čr|no, be|lo. Ma|ma je ves dan o|sta|la ob njej in dru|gim ze|bram ni pu|sti|la bli|zu. Ze|bri|ca je gle|da|la in gle|da|la nje|ne čr|te. Po|pold|ne je vsa čre|da od|šla k vo|di. Na|en|krat je bi|lo o|krog ze|bri|ce sto nog in sto tre|bu|hov. Čr|no, be|lo, čr|no, be|lo. Vse e|na|ko! »Ma|ma?« je za|cvi|li|la. Po|tem je za|gle|da|la čr|to, ki se je vi|la kot po|to|ček, in dru|go, u|kriv|lje|no kot na|smeh. Vsa|ka ze|bra i|ma na|mreč svo|je čr|te. In te je po|zna|la. »Ma|ma!« Ma|ma je sklo|ni|la gla|vo in se s smrč|kom do|ta|kni|la nje|ne|ga smrč|ka.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zajcek_carodej_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Zajček čarodej",
+      "body": "Zajček Rok je hotel postati največji čarodej v gozdu. Na štoru je obesil zaveso iz listov, si nadel črn plašč in cilinder. Gledalci so posedli v travo: jazbec, mali lisjaček, veverice in ptički. »Abrakadabra!« je zaklical Rok in zamahnil s čarobno paličico. Iz klobuka naj bi priletel golob. Priskakljala pa je … žaba. »Kvak?« Rok je poskusil še enkrat. Iz klobuka se je usul dež rož. Še enkrat! In iz klobuka je prilezel dolg, dolg progast šal. Pa še en. Pa še en. Rok je zardel do konic ušes. Gledalci pa so ploskali, da so se tresle veje. »Še!« je zaklical lisjaček. »Še enkrat žabo!«",
+      "syllable_body": "Zaj|ček Rok je ho|tel po|sta|ti naj|več|ji ča|ro|dej v go|zdu. Na što|ru je o|be|sil za|ve|so iz li|stov, si na|del črn plašč in ci|lin|der. Gle|dal|ci so po|sed|li v tra|vo: jaz|bec, ma|li lis|ja|ček, ve|ve|ri|ce in ptič|ki. »A|bra|ka|da|bra!« je za|kli|cal Rok in za|mah|nil s ča|rob|no pa|li|či|co. Iz klo|bu|ka naj bi pri|le|tel go|lob. Pris|kak|lja|la pa je … ža|ba. »Kvak?« Rok je pos|ku|sil še en|krat. Iz klo|bu|ka se je u|sul dež rož. Še en|krat! In iz klo|bu|ka je pri|le|zel dolg, dolg pro|gast šal. Pa še en. Pa še en. Rok je zar|del do ko|nic u|šes. Gle|dal|ci pa so plos|ka|li, da so se tre|sle ve|je. »Še!« je za|kli|cal lis|ja|ček. »Še en|krat ža|bo!«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_zobna_miska_3",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 3,
+      "title": "Zobna miška",
+      "body": "Zajčica Lina je izgubila prvi zobek. Med sprednjima zobkoma je imela zdaj majhno luknjico. Kadar se je nasmehnila, je skoznjo zapihal veterček. Zvečer je zobek položila pod blazino. »Bo res prišla?« je vprašala mamo. Lina je dolgo poslušala. Potem je zaspala. Ko je bilo v brlogu čisto tiho, je izpod blazine posvetila drobna svetilka. Zobna miška je stopila na prste. Zobek je previdno spravila v vrečo. Na njegovo mesto pa je položila lešnik v zlatem papirju. Zjutraj ga je Lina našla. Lešnik se je svetil kot sonce. Nasmehnila se je tako široko, da je skozi luknjico spet zapihal veterček.",
+      "syllable_body": "Zaj|či|ca Li|na je iz|gu|bi|la pr|vi zo|bek. Med spred|nji|ma zob|ko|ma je i|me|la zdaj maj|hno lu|knji|co. Ka|dar se je na|sme|hni|la, je skoz|njo za|pi|hal ve|ter|ček. Zve|čer je zo|bek po|lo|ži|la pod bla|zi|no. »Bo res pri|šla?« je vpra|ša|la ma|mo. Li|na je dol|go po|slu|ša|la. Po|tem je za|spa|la. Ko je bi|lo v br|lo|gu či|sto ti|ho, je iz|pod bla|zi|ne po|sve|ti|la drob|na sve|til|ka. Zob|na mi|ška je sto|pi|la na pr|ste. Zo|bek je pre|vid|no spra|vi|la v vre|čo. Na nje|go|vo me|sto pa je po|lo|ži|la leš|nik v zla|tem pa|pir|ju. Zju|traj ga je Li|na na|šla. Leš|nik se je sve|til kot son|ce. Na|sme|hni|la se je ta|ko ši|ro|ko, da je sko|zi lu|knji|co spet za|pi|hal ve|ter|ček.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_pozabljiva_veverica_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Pozabljiva veverica",
+      "body": "Jeseni je veverica Rjavka zakopavala lešnike in orehe. Enega pod korenino. Enega za kamen. Enega pod rdečo gobo. »To si bom zapomnila,« je rekla in se potrkala po čelu. Vso zimo je snežilo. Rjavka je spala v toplem gnezdu in sanjala o lešnikih. Spomladi je skočila na tla in v trebuščku ji je krulilo. Kje pa so lešniki? Korenina je bila tam, kamen tudi. Goba pa je izginila. Rjavka je kopala in kopala. Našla je en lešnik. Pa še enega. Večine pa ne. Ves gozd je bil drugačen, poln drobnih zelenih poganjkov. Rjavka je žalostno sedla. Takrat je ob enem od poganjkov zagledala počeno lupinico. »Saj ti si moj lešnik!« je zacvilila. Res je: iz lešnikov, ki jih veverice pozabijo, zrastejo nova drevesa. Rjavka se je ozrla po vseh teh malih drevescih. »No,« je rekla, »potem sem pa pravzaprav vrtnarka.«",
+      "syllable_body": "Je|se|ni je ve|ve|ri|ca R|jav|ka za|ko|pa|va|la leš|ni|ke in o|re|he. E|ne|ga pod ko|re|ni|no. E|ne|ga za ka|men. E|ne|ga pod r|de|čo go|bo. »To si bom za|pom|ni|la,« je re|kla in se po|tr|ka|la po če|lu. Vso zi|mo je sne|ži|lo. R|jav|ka je spa|la v to|plem gnez|du in sa|nja|la o leš|ni|kih. Spo|mla|di je sko|či|la na tla in v tre|bušč|ku ji je kru|li|lo. Kje pa so leš|ni|ki? Ko|re|ni|na je bi|la tam, ka|men tu|di. Go|ba pa je iz|gi|ni|la. R|jav|ka je ko|pa|la in ko|pa|la. Na|šla je en leš|nik. Pa še e|ne|ga. Ve|či|ne pa ne. Ves gozd je bil dru|ga|čen, poln drob|nih ze|le|nih po|ganj|kov. R|jav|ka je ža|lost|no se|dla. Ta|krat je ob e|nem od po|ganj|kov za|gle|da|la po|če|no lu|pi|ni|co. »Saj ti si moj leš|nik!« je za|cvi|li|la. Res je: iz leš|ni|kov, ki jih ve|ve|ri|ce po|za|bi|jo, zra|ste|jo no|va dre|ve|sa. R|jav|ka se je o|zr|la po vseh teh ma|lih dre|ves|cih. »No,« je re|kla, »po|tem sem pa prav|za|prav vrt|nar|ka.«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_povodni_konj_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Povodni konj, ki ni znal plavati",
+      "body": "Mali povodni konj Bubi je živel v reki. Ribe so švigale sem in tja, raca je veslala s tačkami, želva je plavala, kot bi letela. Bubi pa ni znal plavati. Zamahnil je z nogami in čof! že je bil na dnu. »Saj sem vendar povodni konj,« je potožil mami. »Zakaj ne znam plavati?« Mama se je zasmejala, da so se po vodi zavrteli krogi. »Nihče od nas ne zna plavati, srček. Pretežki smo. Mi hodimo po dnu.« Bubi je zajel sapo, napihnil lička in se spustil pod vodo. Na dnu se je odrinil. Hop! Poskočil je in se počasi, kot balonček, spet spustil na pesek. Hop! Hop! Ob vsakem skoku se je dvignil mehak oblaček peska. Ribe so obstale. Kaj takega še niso videle. Kmalu so poskakovale za njim, v dolgi bleščeči vrsti. Plavati Bubi še zdaj ne zna. Zna pa plesati.",
+      "syllable_body": "Ma|li po|vod|ni konj Bu|bi je ži|vel v re|ki. Ri|be so švi|ga|le sem in tja, ra|ca je ve|sla|la s tač|ka|mi, žel|va je pla|va|la, kot bi le|te|la. Bu|bi pa ni znal pla|va|ti. Za|mah|nil je z no|ga|mi in čof! že je bil na dnu. »Saj sem ven|dar po|vod|ni konj,« je po|to|žil ma|mi. »Za|kaj ne znam pla|va|ti?« Ma|ma se je za|sme|ja|la, da so se po vo|di za|vr|te|li kro|gi. »Nih|če od nas ne zna pla|va|ti, sr|ček. Pre|tež|ki smo. Mi ho|di|mo po dnu.« Bu|bi je za|jel sa|po, na|pih|nil lič|ka in se spu|stil pod vo|do. Na dnu se je o|dri|nil. Hop! Pos|ko|čil je in se po|ča|si, kot ba|lon|ček, spet spu|stil na pe|sek. Hop! Hop! Ob vsa|kem sko|ku se je dvig|nil me|hak o|bla|ček pes|ka. Ri|be so ob|sta|le. Kaj ta|ke|ga še ni|so vi|de|le. Kma|lu so pos|ka|ko|va|le za njim, v dol|gi bleš|če|či vr|sti. Pla|va|ti Bu|bi še zdaj ne zna. Zna pa ple|sa|ti.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_ptic_modro_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Ptič, ki je imel rad modro",
+      "body": "V Avstraliji živijo ptiči, ki si pred domom uredijo pravo razstavo. Eden od njih je bil Modrin. Perje je imel temno modro in sijoče, oči pa vijoličaste kot slive. Iz paličic si je zgradil uto: dve vrsti, ravni kot ograja. Pred njo je zložil svoj zaklad. Modro pero. Modro jagodo. Moder cvet. Moder gumb, ki ga je nekdo izgubil. Vse modro in vse na svojem mestu. Vsak dan je kaj popravil. Pero malo v levo, jagodo malo v desno. »Zakaj pa samo modro?« je vprašala kuščarica. »Ker je modra najlepša,« je rekel Modrin. Nekega jutra je na vejo nad uto sedla rjava ptičica. Modrin je otrpnil. Hitro je pobral moder cvet in ji ga ponudil v kljunu. Ptičica je pogledala uto. Pogledala zaklad. Pogledala Modrina. In sletela k njemu. Modrin si je oddahnil. Potem je cvet previdno položil nazaj, čisto na njegovo mesto.",
+      "syllable_body": "V Av|stra|li|ji ži|vi|jo pti|či, ki si pred do|mom u|re|di|jo pra|vo raz|sta|vo. E|den od njih je bil Mo|drin. Per|je je i|mel tem|no mo|dro in si|jo|če, o|či pa vi|jo|li|ča|ste kot sli|ve. Iz pa|li|čic si je zgra|dil u|to: dve vr|sti, rav|ni kot o|gra|ja. Pred njo je zlo|žil svoj za|klad. Mo|dro pe|ro. Mo|dro ja|go|do. Mo|der cvet. Mo|der gumb, ki ga je nek|do iz|gu|bil. Vse mo|dro in vse na svo|jem me|stu. Vsak dan je kaj po|pra|vil. Pe|ro ma|lo v le|vo, ja|go|do ma|lo v de|sno. »Za|kaj pa sa|mo mo|dro?« je vpra|ša|la kuš|ča|ri|ca. »Ker je mo|dra naj|lep|ša,« je re|kel Mo|drin. Ne|ke|ga ju|tra je na ve|jo nad u|to se|dla rja|va pti|či|ca. Mo|drin je o|trp|nil. Hi|tro je po|bral mo|der cvet in ji ga po|nu|dil v klju|nu. Pti|či|ca je po|gle|da|la u|to. Po|gle|da|la za|klad. Po|gle|da|la Mo|dri|na. In sle|te|la k nje|mu. Mo|drin si je od|dah|nil. Po|tem je cvet pre|vid|no po|lo|žil na|zaj, či|sto na nje|go|vo me|sto.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fenek_usesa_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Velika ušesa",
+      "body": "V puščavi je živel lisjaček Fenko. Majhen je bil kot mucek, ušesa pa je imel velika kot dva lista. »Fenko, kam pa jadraš s tistimi jadri?« so se mu smejale puščavske miši. Fenko je povesil ušesa. S temi ušesi je slišal celo hroščke, ki so lezli pod peskom. A tega ni vedel nihče. Neke noči so zvezde svetile tako močno, da je pesek srebrno žarel. Fenko je zaslišal nekaj, česar ni slišal nihče drug. Daleč za sipino je nekdo tiho jokal. Za sipino je sedel mladiček kamele, čisto izgubljen. »Kje je moja mama?« je zahlipal. Fenko je dvignil ušesa visoko in jih zasukal. Levo. Desno. Tam! Daleč, daleč je mama kamela klicala svojega mladička. »Za mano,« je rekel Fenko. Hodila sta čez eno sipino in čez drugo. Na vrhu tretje je v mesečini stala mama kamela. Fenko pa je stal na sipini, z ušesi visoko v zraku. Tokrat jih ni povesil.",
+      "syllable_body": "V pu|šča|vi je ži|vel lis|ja|ček Fen|ko. Maj|hen je bil kot mu|cek, u|še|sa pa je i|mel ve|li|ka kot dva li|sta. »Fen|ko, kam pa ja|draš s ti|sti|mi ja|dri?« so se mu sme|ja|le puš|čavs|ke mi|ši. Fen|ko je po|ve|sil u|še|sa. S te|mi u|še|si je sli|šal ce|lo hrošč|ke, ki so lez|li pod pes|kom. A te|ga ni ve|del nih|če. Ne|ke no|či so zve|zde sve|ti|le ta|ko moč|no, da je pe|sek sre|br|no ža|rel. Fen|ko je za|sli|šal ne|kaj, če|sar ni sli|šal nih|če drug. Da|leč za si|pi|no je nek|do ti|ho jo|kal. Za si|pi|no je se|del mla|di|ček ka|me|le, či|sto iz|gub|ljen. »Kje je mo|ja ma|ma?« je za|hli|pal. Fen|ko je dvig|nil u|še|sa vi|so|ko in jih za|su|kal. Le|vo. De|sno. Tam! Da|leč, da|leč je ma|ma ka|me|la kli|ca|la svo|je|ga mla|dič|ka. »Za ma|no,« je re|kel Fen|ko. Ho|di|la sta čez e|no si|pi|no in čez dru|go. Na vr|hu tre|tje je v me|se|či|ni sta|la ma|ma ka|me|la. Fen|ko pa je stal na si|pi|ni, z u|še|si vi|so|ko v zra|ku. To|krat jih ni po|ve|sil.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_duhec_tema_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Duhec, ki se je bal teme",
+      "body": "Na starem podstrešju je živel duhec Hu. Bil je bel in mehak kot oblaček. Duhci naj bi ponoči strašili, toda Hu se je bal teme. Ko je v hiši ugasnila zadnja luč, se je skril za staro skrinjo. Konj gugalnik je metal dolgo senco. Stari plašč na kljuki je bil videti kot velikan. »Uuu,« je zacvilil Hu. Ampak ne strašljivo. Prestrašeno. Tedaj se je v kotu prižgala drobna lučka. Pa še ena. Pa še ena. Skozi okroglo okno so priletele kresnice. »Kdo pa tu cvili?« je vprašala največja. Hu je pokukal izza skrinje. Kresnice so se posedle okrog njega in svetile kot majhne svetilke. Zdaj je bil konj gugalnik spet samo konj gugalnik. Plašč je bil samo plašč. »Bi lahko ostale?« je zašepetal Hu. »Kar vsako noč?« Ljudje še danes pravijo, da na starem podstrešju ponoči nekaj sveti in da tam straši. Pa ne straši. Tam samo en duhec spi pri lučki.",
+      "syllable_body": "Na sta|rem pod|stre|šju je ži|vel du|hec Hu. Bil je bel in me|hak kot o|bla|ček. Duh|ci naj bi po|no|či stra|ši|li, to|da Hu se je bal te|me. Ko je v hi|ši u|ga|sni|la zad|nja luč, se je skril za sta|ro skri|njo. Konj gu|gal|nik je me|tal dol|go sen|co. Sta|ri plašč na klju|ki je bil vi|de|ti kot ve|li|kan. »Uuu,« je za|cvi|lil Hu. Am|pak ne stra|šlji|vo. Pre|stra|še|no. Te|daj se je v ko|tu priž|ga|la drob|na luč|ka. Pa še e|na. Pa še e|na. Sko|zi o|kro|glo o|kno so pri|le|te|le kres|ni|ce. »Kdo pa tu cvi|li?« je vpra|ša|la naj|več|ja. Hu je po|ku|kal iz|za skri|nje. Kres|ni|ce so se po|sed|le o|krog nje|ga in sve|ti|le kot majh|ne sve|til|ke. Zdaj je bil konj gu|gal|nik spet sa|mo konj gu|gal|nik. Plašč je bil sa|mo plašč. »Bi lah|ko o|sta|le?« je za|še|pe|tal Hu. »Kar vsa|ko noč?« Lju|dje še da|nes pra|vi|jo, da na sta|rem pod|stre|šju po|no|či ne|kaj sve|ti in da tam stra|ši. Pa ne stra|ši. Tam sa|mo en du|hec spi pri luč|ki.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hisni_skrat_4",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 4,
+      "title": "Hišni škrat",
+      "body": "V stari kmečki hiši je živel hišni škrat Iglič. Velik je bil kot skodelica, brado je imel sivo, telovnik pa ves zakrpan. Podnevi ga ni videl nihče. Ponoči, ko je vsa hiša spala in je na topli peči predla le mačka, pa je Iglič sedel na naprstnik in krpal nogavice. Dedkove sive. Babičine zelene. In malo progasto nogavičko, ki je imela vsako noč novo luknjo. »Ta otrok raste hitreje kot fižol,« je godrnjal Iglič in vdeval nit. Za plačilo so mu na mizi puščali skledico mleka in drobtino kruha. Neke noči pa je poleg mleka ležala še risbica. Na njej je bil majhen škrat z dolgo brado, na naprstniku, z iglo v roki. Iglič jo je dolgo gledal. Potem je vzel progasto nogavičko. Tokrat luknje ni zakrpal z navadno krpico. Zašil jo je z zvezdico.",
+      "syllable_body": "V sta|ri kmeč|ki hi|ši je ži|vel hiš|ni škrat I|glič. Ve|lik je bil kot sko|de|li|ca, bra|do je i|mel si|vo, te|lov|nik pa ves za|kr|pan. Pod|ne|vi ga ni vi|del nih|če. Po|no|či, ko je vsa hi|ša spa|la in je na to|pli pe|či pred|la le mač|ka, pa je I|glič se|del na na|prst|nik in kr|pal no|ga|vi|ce. Ded|ko|ve si|ve. Ba|bi|či|ne ze|le|ne. In ma|lo pro|ga|sto no|ga|vič|ko, ki je i|me|la vsa|ko noč no|vo lu|knjo. »Ta o|trok ra|ste hi|tre|je kot fi|žol,« je go|dr|njal I|glič in vde|val nit. Za pla|či|lo so mu na mi|zi puš|ča|li skle|di|co mle|ka in drob|ti|no kru|ha. Ne|ke no|či pa je po|leg mle|ka le|ža|la še ris|bi|ca. Na njej je bil maj|hen škrat z dol|go bra|do, na na|prst|ni|ku, z i|glo v ro|ki. I|glič jo je dol|go gle|dal. Po|tem je vzel pro|ga|sto no|ga|vič|ko. To|krat lu|knje ni za|kr|pal z na|vad|no kr|pi|co. Za|šil jo je z zvez|di|co.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_belouska_koza_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Belouška Bela",
+      "body": "Ob ribniku je živela belouška Bela. Za glavo je imela dva rumena madeža, kot dva gumba, in najprijaznejše oči v vsem ribniku. Nekega pomladnega jutra pa jo je vse srbelo. Koža jo je tiščala kot pretesen pulover, oči pa so ji postale motne, kot bi gledala skozi meglo. Podrgnila se je ob kamen. Pri smrčku je koža počila in Bela je zlezla iz nje kot noga iz nogavice. Ko se je ozrla, je obstala. V travi je ležala še ena Bela. Prozorna, tanka kot papir in čisto prazna. »Joj!« je zasikala. »Izgubila sem samo sebe!« Takrat je iz trave zaslišala hihitanje. Dve miški sta tekli skozi prazno kožo, noter na eni strani in ven na drugi. »Najboljši predor na svetu!« je zacvilila prva. Bela se je sklonila nad vodo. Iz ribnika jo je pogledala belouška, svetlejša in večja kot kdajkoli. Z dvema rumenima madežema in s prijaznimi očmi. »Saj sem še zmeraj jaz,« se je začudila. »Samo zrasla sem.« Miški sta prilezli iz predora. »Boš naredila še enega?« Bela se je nasmehnila. »Prihodnjo pomlad. Obljubim.«",
+      "syllable_body": "Ob rib|ni|ku je ži|ve|la be|lou|ška Be|la. Za gla|vo je i|me|la dva ru|me|na ma|de|ža, kot dva gum|ba, in naj|pri|ja|znej|še o|či v vsem rib|ni|ku. Ne|ke|ga po|mlad|ne|ga ju|tra pa jo je vse sr|be|lo. Ko|ža jo je tiš|ča|la kot pre|te|sen pu|lo|ver, o|či pa so ji po|sta|le mot|ne, kot bi gle|da|la sko|zi me|glo. Po|drg|ni|la se je ob ka|men. Pri smrč|ku je ko|ža po|či|la in Be|la je zlez|la iz nje kot no|ga iz no|ga|vi|ce. Ko se je o|zr|la, je ob|sta|la. V tra|vi je le|ža|la še e|na Be|la. Pro|zor|na, tan|ka kot pa|pir in či|sto praz|na. »Joj!« je za|si|ka|la. »Iz|gu|bi|la sem sa|mo se|be!« Ta|krat je iz tra|ve za|sli|ša|la hi|hi|ta|nje. Dve mi|ški sta te|kli sko|zi pra|zno ko|žo, no|ter na e|ni stra|ni in ven na dru|gi. »Naj|bolj|ši pre|dor na sve|tu!« je za|cvi|li|la pr|va. Be|la se je sklo|ni|la nad vo|do. Iz rib|ni|ka jo je po|gle|da|la be|lou|ška, sve|tlej|ša in več|ja kot kdaj|ko|li. Z dve|ma ru|me|ni|ma ma|de|že|ma in s pri|ja|zni|mi oč|mi. »Saj sem še zme|raj jaz,« se je za|ču|di|la. »Sa|mo zra|sla sem.« Mi|ški sta pri|lez|li iz pre|do|ra. »Boš na|re|di|la še e|ne|ga?« Be|la se je na|sme|hni|la. »Pri|hod|njo po|mlad. Ob|lju|bim.«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_povodni_moz_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Povodni mož",
+      "body": "Globoko v jezeru živi povodni mož. Ima zelenkasto kožo, brado iz mehkih vodnih trav in klobuk iz lista lokvanja. Nikogar ne straši. Zbira. Vse, kar ljudem pade v vodo, počasi potone k njemu: škorenj, ključ, ladjica, očala. Vsako stvar skrbno očisti in jo postavi na polico. Ponoči pa jo prinese nazaj na pomol, kjer jo lastnik zjutraj najde in se čudi. Samo enega ni nikoli vrnil: starega plišastega medvedka z rdečo pentljo. Mislil je, da ga nihče ne pogreša. Nekega poletnega dne pa je na pomol sedla stara gospa z vnukinjo. »Ko sem bila tako majhna kot ti,« je pripovedovala, »mi je tukaj v jezero padel medvedek. Imel je rdečo pentljo.« Povodni mož je pod vodo dolgo sedel na svojem kamnu. Potem je s police vzel medvedka in mu še zadnjič poravnal pentljo. Naslednje jutro je na pomolu sedel medvedek, suh in čist, z belim lokvanjem v tački. Stara gospa ga je dolgo stiskala k sebi. Na polici globoko v jezeru pa je ostal prazen prostor, ravno prav velik za enega medvedka.",
+      "syllable_body": "Glo|bo|ko v je|ze|ru ži|vi po|vod|ni mož. I|ma ze|len|ka|sto ko|žo, bra|do iz meh|kih vod|nih trav in klo|buk iz li|sta lok|va|nja. Ni|ko|gar ne stra|ši. Zbi|ra. Vse, kar lju|dem pa|de v vo|do, po|ča|si po|to|ne k nje|mu: ško|renj, ključ, lad|ji|ca, o|ča|la. Vsa|ko stvar skrb|no o|či|sti in jo po|sta|vi na po|li|co. Po|no|či pa jo pri|ne|se na|zaj na po|mol, kjer jo last|nik zju|traj naj|de in se ču|di. Sa|mo e|ne|ga ni ni|ko|li vr|nil: sta|re|ga pli|ša|ste|ga me|dved|ka z r|de|čo pen|tljo. Mi|slil je, da ga nih|če ne po|gre|ša. Ne|ke|ga po|let|ne|ga dne pa je na po|mol se|dla sta|ra go|spa z vnu|ki|njo. »Ko sem bi|la ta|ko majh|na kot ti,« je pri|po|ve|do|va|la, »mi je tu|kaj v je|ze|ro pa|del me|dve|dek. I|mel je r|de|čo pen|tljo.« Po|vod|ni mož je pod vo|do dol|go se|del na svo|jem kam|nu. Po|tem je s po|li|ce vzel me|dved|ka in mu še zad|njič po|rav|nal pen|tljo. Na|sled|nje ju|tro je na po|mo|lu se|del me|dve|dek, suh in čist, z be|lim lok|va|njem v tač|ki. Sta|ra go|spa ga je dol|go stis|ka|la k se|bi. Na po|li|ci glo|bo|ko v je|ze|ru pa je o|stal pra|zen pro|stor, rav|no prav ve|lik za e|ne|ga me|dved|ka.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_vila_zvoncki_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Zvončki",
+      "body": "Konec zime je gozd še spal pod zadnjimi krpami snega. Prva se je zbudila vila Zora. Majhna je bila kot lešnik, krila je imela tanka kot ledene rože, obleko pa iz zelenih listov. Stopila je k zvončkom. Ne imenujejo se zaman tako: beli in nežni, z glavicami, sklonjenimi kot majhni zvonci. Zora je s prstom pocukala prvega. Cin! Po zraku so se razlili srebrni krogi. Pod listom je zazehala žaba. Cin, cin! Na žafranu se je pretegnil čmrlj in si z nožico pomel oči. Cin, cin, cin! Zora je zvonila in zvonila in gozd se je prebujal: tu ena tačka, tam eno krilce, tam en zaspan smrček. Le en zvonček je bil tiho. Bil je čisto majhen in še ves trd od ledu. Zora ga je pocukala. Nič. Še enkrat. Nič. Potem si ga je pritisnila k licu in nanj pihnila, toplo, kot se piha v premražene prste. Zvonček se je zganil. In zazvonil, najtiše od vseh in najlepše. Takrat je skozi veje posijalo prvo toplo sonce.",
+      "syllable_body": "Ko|nec zi|me je gozd še spal pod zad|nji|mi kr|pa|mi sne|ga. Pr|va se je zbu|di|la vi|la Zo|ra. Majh|na je bi|la kot leš|nik, kri|la je i|me|la tan|ka kot le|de|ne ro|že, o|ble|ko pa iz ze|le|nih li|stov. Sto|pi|la je k zvon|čkom. Ne i|me|nu|je|jo se za|man ta|ko: be|li in než|ni, z gla|vi|ca|mi, sklo|nje|ni|mi kot majh|ni zvon|ci. Zo|ra je s pr|stom po|cu|ka|la pr|ve|ga. Cin! Po zra|ku so se raz|li|li sre|br|ni kro|gi. Pod li|stom je za|ze|ha|la ža|ba. Cin, cin! Na ža|fra|nu se je pre|teg|nil čmrlj in si z no|ži|co po|mel o|či. Cin, cin, cin! Zo|ra je zvo|ni|la in zvo|ni|la in gozd se je pre|bu|jal: tu e|na tač|ka, tam e|no kril|ce, tam en za|span smr|ček. Le en zvon|ček je bil ti|ho. Bil je či|sto maj|hen in še ves trd od le|du. Zo|ra ga je po|cu|ka|la. Nič. Še en|krat. Nič. Po|tem si ga je pri|ti|sni|la k li|cu in nanj pih|ni|la, to|plo, kot se pi|ha v pre|mra|že|ne pr|ste. Zvon|ček se je zga|nil. In za|zvo|nil, naj|ti|še od vseh in naj|lep|še. Ta|krat je sko|zi ve|je po|si|ja|lo pr|vo to|plo son|ce.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_prinasalka_sanj_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Prinašalka sanj",
+      "body": "Ko gozd zaspi, prileti prinašalka sanj. Ima temno moder plašč, svetilko in košaro, polno svetlečih mehurčkov. V vsakem mehurčku so ene sanje, in prinašalka sanj ve, kaj ima kdo najrajši. Zajčku v duplini položi nad glavo mehurček s korenčkom, velikim kot hiša. Zajček v spanju zamljaska. Veverici prinese sanje o lešniku, ki ga nikoli ne zmanjka. Potem pride do mladega lisjačka. Spi čisto sam pod grmom, zvit v klobčič, in tiho cvili. Prinašalka sanj pobrska po košari. Mehurček z žogo? Ne. Mehurček s kupom listja? Tudi ne. »Mama,« zašepeta lisjaček v spanju. Prinašalka sanj zajame v dlani malo mesečine in iz nje upihne nov mehurček. V njem sta dve lisici, velika in majhna, zviti druga ob drugi. Ravno ga hoče položiti nad lisjačka, ko v grmovju zašumi. Po stezi pride lisica. Tiho se uleže k mladičku in ga ovije s košatim repom. Lisjaček neha cviliti. Prinašalka sanj se nasmehne in mehurček previdno spravi nazaj v košaro. Za nekoga, ki ga bo nocoj še potreboval.",
+      "syllable_body": "Ko gozd za|spi, pri|le|ti pri|na|šal|ka sanj. I|ma tem|no mo|der plašč, sve|til|ko in ko|ša|ro, pol|no sve|tle|čih me|hurč|kov. V vsa|kem me|hurč|ku so e|ne sa|nje, in pri|na|šal|ka sanj ve, kaj i|ma kdo naj|raj|ši. Zaj|čku v du|pli|ni po|lo|ži nad gla|vo me|hur|ček s ko|ren|čkom, ve|li|kim kot hi|ša. Zaj|ček v spa|nju zam|ljas|ka. Ve|ve|ri|ci pri|ne|se sa|nje o leš|ni|ku, ki ga ni|ko|li ne zmanj|ka. Po|tem pri|de do mla|de|ga lis|jač|ka. Spi či|sto sam pod gr|mom, zvit v klob|čič, in ti|ho cvi|li. Pri|na|šal|ka sanj po|brs|ka po ko|ša|ri. Me|hur|ček z žo|go? Ne. Me|hur|ček s ku|pom list|ja? Tu|di ne. »Ma|ma,« za|še|pe|ta lis|ja|ček v spa|nju. Pri|na|šal|ka sanj za|ja|me v dla|ni ma|lo me|se|či|ne in iz nje u|pih|ne nov me|hur|ček. V njem sta dve li|si|ci, ve|li|ka in majh|na, zvi|ti dru|ga ob dru|gi. Rav|no ga ho|če po|lo|ži|ti nad lis|jač|ka, ko v gr|mov|ju za|šu|mi. Po ste|zi pri|de li|si|ca. Ti|ho se u|le|že k mla|dič|ku in ga o|vi|je s ko|ša|tim re|pom. Lis|ja|ček ne|ha cvi|li|ti. Pri|na|šal|ka sanj se na|sme|hne in me|hur|ček pre|vid|no spra|vi na|zaj v ko|ša|ro. Za ne|ko|ga, ki ga bo no|coj še po|tre|bo|val.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_najmanjsa_smrecica_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Najmanjša smrečica",
+      "body": "Sredi gozda je med visokimi smrekami rasla najmanjša smrečica. Velike smreke so segale do neba in pozimi nosile debele snežne kape. Smrečica pa je bila tako majhna, da je še sneg ni opazil. Na visokih vejah so pele ptice, po velikih smrekah so skakale veverice, mimo smrečice pa so vsi samo hiteli. »Mene nihče ne vidi,« je vzdihovala. Potem je prišla najdaljša noč v letu. Ko se je zmračilo, je čez sneg priskakljala veverica s storžem v tačkah. In ga obesila na smrečico. Priletela sta dva kalina in čez njene veje razpela venec iz rdečih jerebik. Prišla je lisica in na vrh previdno položila bleščečo ledeno svečo. Zajec je prinesel jabolčni krhelj. Smrečica ni vedela, kaj bi rekla. »Zakaj pa ravno jaz?« je zašepetala. Veverica je pogledala gor, k visokim smrekam, ki jim ni bilo videti konca. »Ker dosežemo do vrha tvoje prelepe krošnje,« je rekla. Potem so se živali posedle okrog nje. Nad gozdom je vzšla luna. In sredi temnih, visokih smrek je žarela najmanjša smrečica, okrašena kot nobena druga.",
+      "syllable_body": "Sre|di go|zda je med vi|so|ki|mi smre|ka|mi ra|sla naj|manj|ša smre|či|ca. Ve|li|ke smre|ke so se|ga|le do ne|ba in po|zi|mi no|si|le de|be|le snež|ne ka|pe. Smre|či|ca pa je bi|la ta|ko majh|na, da je še sneg ni o|pa|zil. Na vi|so|kih ve|jah so pe|le pti|ce, po ve|li|kih smre|kah so ska|ka|le ve|ve|ri|ce, mi|mo smre|či|ce pa so vsi sa|mo hi|te|li. »Me|ne nih|če ne vi|di,« je vzdi|ho|va|la. Po|tem je pri|šla naj|dalj|ša noč v le|tu. Ko se je zmra|či|lo, je čez sneg pris|kak|lja|la ve|ve|ri|ca s stor|žem v tač|kah. In ga o|be|si|la na smre|či|co. Pri|le|te|la sta dva ka|li|na in čez nje|ne ve|je raz|pe|la ve|nec iz r|de|čih je|re|bik. Pri|šla je li|si|ca in na vrh pre|vid|no po|lo|ži|la bleš|če|čo le|de|no sve|čo. Za|jec je pri|ne|sel ja|bolč|ni kr|helj. Smre|či|ca ni ve|de|la, kaj bi re|kla. »Za|kaj pa rav|no jaz?« je za|še|pe|ta|la. Ve|ve|ri|ca je po|gle|da|la gor, k vi|so|kim smre|kam, ki jim ni bi|lo vi|de|ti kon|ca. »Ker do|se|že|mo do vr|ha tvo|je pre|le|pe kroš|nje,« je re|kla. Po|tem so se ži|va|li po|sed|le o|krog nje. Nad goz|dom je vzšla lu|na. In sre|di tem|nih, vi|so|kih smrek je ža|re|la naj|manj|ša smre|či|ca, o|kra|še|na kot no|be|na dru|ga.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_vilinski_krog_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Vilinski krog",
+      "body": "Na robu gozda je travnik, na travniku pa krog drobnih gob. Ljudje pravijo, da je to vilinski krog. In imajo prav. V toplih poletnih nočeh gobe tiho zažarijo in v krogu se zberejo vile. Primejo se za roke in plešejo, tako lahko, da se pod njimi ne upogne niti bilka. Zajec Skokec jih je gledal vsako noč. Sedel je na robu kroga, z ušesi pokonci, in si ni upal bliže. Imel je tako velike tace. Neke noči je ena od vil priplavala k njemu in mu ponudila roko. »Pridi,« je rekla. »Ne morem,« je zašepetal Skokec. »Pohodil vas bom.« Vila se je zasmejala. »Potem pa pleši po zajčje.« Skokec je stopil v krog. In poskočil. Visoko, više kot kdajkoli. Vile so mu posedle na ušesa in na hrbet in se smejale. Skokec je skakal, se vrtel in brcal z zadnjimi tacami, dokler ni zardelo nebo. Zjutraj je bil travnik spet tih. Le vilinski krog je bil malo širši kot prejšnji dan. Ravno toliko, da je bilo v njem prostora še za enega zajca.",
+      "syllable_body": "Na ro|bu go|zda je trav|nik, na trav|ni|ku pa krog drob|nih gob. Lju|dje pra|vi|jo, da je to vi|lin|ski krog. In i|ma|jo prav. V to|plih po|let|nih no|čeh go|be ti|ho za|ža|ri|jo in v kro|gu se zbe|re|jo vi|le. Pri|me|jo se za ro|ke in ple|še|jo, ta|ko lah|ko, da se pod nji|mi ne u|po|gne ni|ti bil|ka. Za|jec Sko|kec jih je gle|dal vsa|ko noč. Se|del je na ro|bu kro|ga, z u|še|si po|kon|ci, in si ni u|pal bli|že. I|mel je ta|ko ve|li|ke ta|ce. Ne|ke no|či je e|na od vil pri|pla|va|la k nje|mu in mu po|nu|di|la ro|ko. »Pri|di,« je re|kla. »Ne mo|rem,« je za|še|pe|tal Sko|kec. »Po|ho|dil vas bom.« Vi|la se je za|sme|ja|la. »Po|tem pa ple|ši po zajč|je.« Sko|kec je sto|pil v krog. In pos|ko|čil. Vi|so|ko, vi|še kot kdaj|ko|li. Vi|le so mu po|sed|le na u|še|sa in na hr|bet in se sme|ja|le. Sko|kec je ska|kal, se vr|tel in br|cal z zad|nji|mi ta|ca|mi, do|kler ni zar|de|lo ne|bo. Zju|traj je bil trav|nik spet tih. Le vi|lin|ski krog je bil ma|lo šir|ši kot prejš|nji dan. Rav|no to|li|ko, da je bi|lo v njem pro|sto|ra še za e|ne|ga zaj|ca.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_skrat_jesen_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Škrat, ki barva jesen",
+      "body": "Vsako jesen, ko zjutraj pajčevine visijo polne rose, škrat Čopič odpre svoje tri lončke: rdečega, rumenega in rjavega. Potem pobarva gozd, list za listom. Javor rdeče, bukev rjavo, hrast nazadnje, ker je hrast vedno zadnji. Nekoč, ko so bile veverice še sive kot miši, je za škratom ves dan skakala mala veverica. »Kaj je v rjavem lončku?« »Barva.« »Je sladka?« »Ne.« »Je mehka?« »Ne!« »Lahko pokusim?« »Ne in ne!« Ko je škrat splezal na javor, je veverica pokukala v rjavi lonček. Nagnila se je malo. Pa še malo. Čof! Iz lončka je pogledala čisto rjava veverica. Rjav nos, rjave tačke, rjav rep. Kapljalo je z nje kot s strehe. Škrat je zastokal. Rjave barve ni ostalo niti za en list, breze pa so bile še vse zelene. Kaj zdaj? Škrat je pogledal rumeni lonček. Pa breze. Pa spet lonček. In jih je pobarval rumeno, od spodaj do vrha. Zato so breze jeseni rumene. In zato so veverice rjave. Tista prva pa vsako jesen še vedno skače za škratom in sprašuje: »Kaj pa je v rumenem lončku?«",
+      "syllable_body": "Vsa|ko je|sen, ko zju|traj paj|če|vi|ne vi|si|jo pol|ne ro|se, škrat Čo|pič od|pre svo|je tri lon|čke: r|de|če|ga, ru|me|ne|ga in r|ja|ve|ga. Po|tem po|bar|va gozd, list za li|stom. Ja|vor r|de|če, bu|kev r|ja|vo, hrast na|zad|nje, ker je hrast ved|no zad|nji. Ne|koč, ko so bi|le ve|ve|ri|ce še si|ve kot mi|ši, je za škra|tom ves dan ska|ka|la ma|la ve|ve|ri|ca. »Kaj je v r|ja|vem lon|čku?« »Bar|va.« »Je slad|ka?« »Ne.« »Je meh|ka?« »Ne!« »Lah|ko po|ku|sim?« »Ne in ne!« Ko je škrat sple|zal na ja|vor, je ve|ve|ri|ca po|ku|ka|la v rja|vi lon|ček. Nag|ni|la se je ma|lo. Pa še ma|lo. Čof! Iz lon|čka je po|gle|da|la či|sto rja|va ve|ve|ri|ca. R|jav nos, rja|ve tač|ke, r|jav rep. Kap|lja|lo je z nje kot s stre|he. Škrat je za|sto|kal. Rja|ve bar|ve ni o|sta|lo ni|ti za en list, bre|ze pa so bi|le še vse ze|le|ne. Kaj zdaj? Škrat je po|gle|dal ru|me|ni lon|ček. Pa bre|ze. Pa spet lon|ček. In jih je po|bar|val ru|me|no, od spo|daj do vr|ha. Za|to so bre|ze je|se|ni ru|me|ne. In za|to so ve|ve|ri|ce rja|ve. Ti|sta pr|va pa vsa|ko je|sen še ved|no ska|če za škra|tom in spra|šu|je: »Kaj pa je v ru|me|nem lon|čku?«",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sinicka_smetana_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Kdo pije smetano?",
+      "body": "V škratovski vasi je vsako jutro pred vrati stala steklenica mleka. Na vrhu je imela zlato kapico, pod kapico pa debelo plast smetane. Nekega jutra je škrat Mihec dvignil steklenico in obstal. Kapica je bila preluknjana. Smetana je izginila. »Tat!« je zavpil in iz žepa potegnil povečevalno steklo. »Kdor je pil smetano, ima bele brke.« Najprej je pogledal mačko. Mačka je imela sive brke. Potem psa. Pes je imel rjave brke in nedolžen pogled. Potem dedka Jaka. Dedek Jaka je imel bele brke. In belo brado. In bele obrvi. Takšen je bil že od nekdaj. Tisto noč je Mihec čakal za vrati. Ob zori je na steklenico sedla sinička. Tok, tok, tok! je kljuvala skozi zlato kapico in pomočila kljun v smetano. Ko ga je dvignila, je imela bele brke. »Aha!« je zavpil Mihec. Sinička je samo pomežiknila. Naslednje jutro je Mihec ob steklenico postavil naprstnik smetane. Zlata kapica je ostala cela. Naprstnik je bil prazen. Na ograji pa je sedelo sedem siničk. In vse so imele bele brke.",
+      "syllable_body": "V škra|tovs|ki va|si je vsa|ko ju|tro pred vra|ti sta|la ste|kle|ni|ca mle|ka. Na vr|hu je i|me|la zla|to ka|pi|co, pod ka|pi|co pa de|be|lo plast sme|ta|ne. Ne|ke|ga ju|tra je škrat Mi|hec dvig|nil ste|kle|ni|co in ob|stal. Ka|pi|ca je bi|la pre|lu|knja|na. Sme|ta|na je iz|gi|ni|la. »Tat!« je za|vpil in iz že|pa po|teg|nil po|ve|če|val|no ste|klo. »Kdor je pil sme|ta|no, i|ma be|le br|ke.« Naj|prej je po|gle|dal mač|ko. Mač|ka je i|me|la si|ve br|ke. Po|tem psa. Pes je i|mel rja|ve br|ke in ne|dol|žen po|gled. Po|tem ded|ka Ja|ka. De|dek Ja|ka je i|mel be|le br|ke. In be|lo bra|do. In be|le o|br|vi. Tak|šen je bil že od nek|daj. Ti|sto noč je Mi|hec ča|kal za vra|ti. Ob zo|ri je na ste|kle|ni|co se|dla si|nič|ka. Tok, tok, tok! je klju|va|la sko|zi zla|to ka|pi|co in po|mo|či|la kljun v sme|ta|no. Ko ga je dvig|ni|la, je i|me|la be|le br|ke. »A|ha!« je za|vpil Mi|hec. Si|nič|ka je sa|mo po|me|ži|kni|la. Na|sled|nje ju|tro je Mi|hec ob ste|kle|ni|co po|sta|vil na|prst|nik sme|ta|ne. Zla|ta ka|pi|ca je o|sta|la ce|la. Na|prst|nik je bil pra|zen. Na o|gra|ji pa je se|de|lo se|dem si|ničk. In vse so i|me|le be|le br|ke.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_babica_zima_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Babica Zima",
+      "body": "Bil je že konec marca, a na hribu je še vedno sedela babica Zima. Z ledenimi pletilkami je pletla snežinke in jih stresala po dolini. Zvončki niso mogli iz snega, ptice so drgetale na golih vejah. Prvi je prišel medved in zarjovel, da se je stresel ves hrib. Zima je pletla naprej. Medvedu je na nosu zrasla ledena sveča. Detel je bobnal tik ob njenem ušesu. Trrrrr! Zima si je samo popravila ruto. Potem je petelin zakikirikal na vse grlo. Zima je zazehala in iz ust ji je zletel oblak snežink. Petelin je obstal bel kot kipec. Tedaj iz luknje pokuka miška. V tačkah nese skodelico, ki se kadi. »Babica,« reče, »ali vas zebe?« Zima obstane s pletilkami v zraku. Tega je še nihče ni vprašal. Vzame skodelico in srkne. Toplo ji steče v grlo, v prsi, v ledene prste. In babica Zima se začne smehljati in kapljati. Kap. Kap, kap. Zvečer je bil od nje samo še bel oblaček. »Hvala za čaj,« je zašumelo iz njega. »Se vidimo novembra.« Zjutraj je na hribu stala prazna skodelica. V njej pa je cvetel zvonček.",
+      "syllable_body": "Bil je že ko|nec mar|ca, a na hri|bu je še ved|no se|de|la ba|bi|ca Zi|ma. Z le|de|ni|mi ple|til|ka|mi je ple|tla sne|žin|ke in jih stre|sa|la po do|li|ni. Zvon|čki ni|so mo|gli iz sne|ga, pti|ce so dr|ge|ta|le na go|lih ve|jah. Pr|vi je pri|šel me|dved in zar|jo|vel, da se je stre|sel ves hrib. Zi|ma je ple|tla na|prej. Me|dve|du je na no|su zra|sla le|de|na sve|ča. De|tel je bob|nal tik ob nje|nem u|še|su. Tr|rr|rr! Zi|ma si je sa|mo po|pra|vi|la ru|to. Po|tem je pe|te|lin za|ki|ki|ri|kal na vse gr|lo. Zi|ma je za|ze|ha|la in iz ust ji je zle|tel o|blak sne|žink. Pe|te|lin je ob|stal bel kot ki|pec. Te|daj iz lu|knje po|ku|ka mi|ška. V tač|kah ne|se sko|de|li|co, ki se ka|di. »Ba|bi|ca,« re|če, »a|li vas ze|be?« Zi|ma ob|sta|ne s ple|til|ka|mi v zra|ku. Te|ga je še nih|če ni vpra|šal. Vza|me sko|de|li|co in sr|kne. To|plo ji ste|če v gr|lo, v pr|si, v le|de|ne pr|ste. In ba|bi|ca Zi|ma se zač|ne smeh|lja|ti in kap|lja|ti. Kap. Kap, kap. Zve|čer je bil od nje sa|mo še bel o|bla|ček. »Hva|la za čaj,« je za|šu|me|lo iz nje|ga. »Se vi|di|mo no|vem|bra.« Zju|traj je na hri|bu sta|la praz|na sko|de|li|ca. V njej pa je cve|tel zvon|ček.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_praprotno_seme_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Praprotno seme",
+      "body": "Na kresno noč, najkrajšo noč v letu, praprot odvrže seme. Komur se praprotno seme vsuje v čevelj, razume govorico živali. Tako je rekla babica. Palčica Zlatka se je opolnoči splazila med praprot. Ničesar ni videla. Zazehala je in se obrnila proti domu. Tedaj jo je v čevlju nekaj požgečkalo. In naenkrat je slišala. »Spet mi je padel lešnik v luknjo,« je godrnjala veverica. »Kva, kva, povej še enkrat!« so se v luži hahljale žabe. »Muhe, same muhe,« je vzdihovala krava. Maček na ograji pa je šepetal: »Jutri ukradem klobaso.« Zlatka se je smejala, da je morala sesti v mah. Potem je prišla do kmetije. Pred vrati je ležal star pes. Gledal je v okno, kjer je spal deček, in tiho, čisto tiho mrmral: »Lahko noč. Lahko noč. Pazil bom nate.« Zlatka je dolgo stala ob ograji. Ob zori jo je zrnce že pošteno žulilo. Sezula je čevelj in ga stresla. Ven je padlo zlato zrnce in izginilo v travi. Veverice ni razumela več, žab tudi ne. Ko pa je šla mimo kmetije, ji je stari pes pomahal z repom. To je razumela čisto brez semena.",
+      "syllable_body": "Na kre|sno noč, naj|kraj|šo noč v le|tu, pra|prot od|vr|že se|me. Ko|mur se pra|prot|no se|me vsu|je v če|velj, ra|zu|me go|vo|ri|co ži|va|li. Ta|ko je re|kla ba|bi|ca. Pal|či|ca Zlat|ka se je o|pol|no|či spla|zi|la med pra|prot. Ni|če|sar ni vi|de|la. Za|ze|ha|la je in se o|br|ni|la pro|ti do|mu. Te|daj jo je v čev|lju ne|kaj pož|geč|ka|lo. In na|en|krat je sli|ša|la. »Spet mi je pa|del leš|nik v lu|knjo,« je go|dr|nja|la ve|ve|ri|ca. »Kva, kva, po|vej še en|krat!« so se v lu|ži hah|lja|le ža|be. »Mu|he, sa|me mu|he,« je vzdi|ho|va|la kra|va. Ma|ček na o|gra|ji pa je še|pe|tal: »Ju|tri u|kra|dem klo|ba|so.« Zlat|ka se je sme|ja|la, da je mo|ra|la se|sti v mah. Po|tem je pri|šla do kme|ti|je. Pred vra|ti je le|žal star pes. Gle|dal je v o|kno, kjer je spal de|ček, in ti|ho, či|sto ti|ho mr|mral: »Lah|ko noč. Lah|ko noč. Pa|zil bom na|te.« Zlat|ka je dol|go sta|la ob o|gra|ji. Ob zo|ri jo je zrn|ce že po|šte|no žu|li|lo. Se|zu|la je če|velj in ga stre|sla. Ven je pad|lo zla|to zrn|ce in iz|gi|ni|lo v tra|vi. Ve|ve|ri|ce ni ra|zu|me|la več, žab tu|di ne. Ko pa je šla mi|mo kme|ti|je, ji je sta|ri pes po|ma|hal z re|pom. To je ra|zu|me|la či|sto brez se|me|na.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_skrat_odmev_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Škrat, ki lovi odmeve",
+      "body": "Visoko v gorah, kjer nehajo rasti smreke, živi škrat z dolgo sivo brado. V votlini ima polno praznih kozarcev. Kadar kdo v dolini zavriska, škrat glas ujame v kozarec. Hitro ga zapre, malo potrese in spet odpre. In glas se vrne v dolino: »Hoj … hoj … hoj!« Zato odmev vedno malo zamudi. Najlepše glasove pa si škrat obdrži. Na polici ima kukavico iz maja, kravji zvonec iz avgusta in smeh dveh deklic, ki sta se kotalili po senu. Pozimi v gorah ni nikogar. Sneg pada brez glasu. Takrat škrat vzame s police kozarec in odpre pokrovček. Le malo, za eno samo »ku-ku«. Potem hitro zapre, da bo ostalo še za jutri. Tisto leto pa je bila zima zelo dolga. Kozarci so se praznili, eden za drugim. Ostal je samo še smeh. Škrat ga je dolgo gledal. Potem je odprl pokrovček na stežaj. Smeh se je zakotalil čez skale, čez zasnežene strehe, dol v dolino. Ljudje so dvignili glave. »Kdo se smeje?« Nihče ni vedel. Zato so se kar smejali vsi. In do pomladi je imel škrat spet poln kozarec.",
+      "syllable_body": "Vi|so|ko v go|rah, kjer ne|ha|jo ra|sti smre|ke, ži|vi škrat z dol|go si|vo bra|do. V vo|tli|ni i|ma pol|no pra|znih ko|zar|cev. Ka|dar kdo v do|li|ni za|vris|ka, škrat glas u|ja|me v ko|za|rec. Hi|tro ga za|pre, ma|lo po|tre|se in spet od|pre. In glas se vr|ne v do|li|no: »Hoj … hoj … hoj!« Za|to od|mev ved|no ma|lo za|mu|di. Naj|lep|še gla|so|ve pa si škrat ob|dr|ži. Na po|li|ci i|ma ku|ka|vi|co iz ma|ja, krav|ji zvo|nec iz av|gu|sta in smeh dveh de|klic, ki sta se ko|ta|li|li po se|nu. Po|zi|mi v go|rah ni ni|ko|gar. Sneg pa|da brez gla|su. Ta|krat škrat vza|me s po|li|ce ko|za|rec in od|pre po|krov|ček. Le ma|lo, za e|no sa|mo »ku-ku«. Po|tem hi|tro za|pre, da bo o|sta|lo še za ju|tri. Ti|sto le|to pa je bi|la zi|ma ze|lo dol|ga. Ko|zar|ci so se pra|zni|li, e|den za dru|gim. O|stal je sa|mo še smeh. Škrat ga je dol|go gle|dal. Po|tem je od|prl po|krov|ček na ste|žaj. Smeh se je za|ko|ta|lil čez ska|le, čez za|sne|že|ne stre|he, dol v do|li|no. Lju|dje so dvig|ni|li gla|ve. »Kdo se sme|je?« Nih|če ni ve|del. Za|to so se kar sme|ja|li vsi. In do po|mla|di je i|mel škrat spet poln ko|za|rec.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovene text, not a native speaker; syllable breaks by the pack's conventions); read and approved by the project owner, a Slovene speaker, 2026-12-08",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }
