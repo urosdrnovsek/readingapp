@@ -260,10 +260,14 @@ select, .search-input input, .extra-letter input {
 .reading-metrics dd { margin: 0; font-size: 1.22rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .timed-reading-hint, .timing-not-started { margin: .25rem 0 .75rem; font-size: .88rem; }
 .ink-paper:has(.is-tracking) { touch-action: pan-y pinch-zoom; -webkit-user-select: none; user-select: none; }
+/* Extend the touch area below the last line without shifting the drawing canvas. */
+.ink-paper:has(.is-tracking)::after {
+  content: ''; position: absolute; inset-block-start: 100%; inset-inline: 0; block-size: 1.25rem;
+}
 .is-tracking:focus-visible { outline: 2px solid #416c44; outline-offset: .3rem; }
 .is-tracking [data-word] { cursor: pointer; border-radius: .2em; box-decoration-break: clone; scroll-margin-block: 5rem 4rem; }
 .is-tracking [data-word="0"]:not(.tracked-word) { background: #f7e8b3; }
-.tracked-word { background: #d7edce; }
+.tracked-word { background: rgb(98 162 89 / 12%); }
 .next-story.button {
   max-width: 100%; padding: .42rem .65rem .42rem .42rem; text-align: start; background: var(--soft); border-color: var(--line);
 }

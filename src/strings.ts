@@ -97,7 +97,7 @@ export const strings = {
   finished: ['You finished the passage!', 'Besedilo je prebrano!'],
   teacherOptions: ['Teacher options', 'Možnosti za učitelje'],
   timedReading: ['Word count and timer', 'Štetje besed in merjenje časa'],
-  timedReadingHint: ['Start on or just below the first word. Follow the line with your finger.', 'Začni na prvi besedi ali tik pod njo. S prstom sledi vrstici.'],
+  timedReadingHint: ['Start with your finger under the first word, then slide it under the words as you read.', 'Položi prst pod prvo besedo in ga med branjem pomikaj pod besedami.'],
   timedReadingKeyboard: ['With a keyboard, press the right arrow to count the next word.', 'Na tipkovnici pritisni desno puščico, da označiš naslednjo besedo.'],
   timedReadingReadMode: ['Switch to Read to follow words.', 'Za sledenje besedam izberi Beri.'],
   timedReadingCloseListen: ['Close Listen to follow words.', 'Za sledenje besedam zapri Poslušaj.'],

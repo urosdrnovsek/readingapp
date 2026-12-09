@@ -59,8 +59,11 @@ export function createReadingTracker(onChange: () => void) {
 
   function begin(event: PointerEvent, passage: HTMLElement) {
     const point = pointAt(event);
-    const fontSize = parseFloat(getComputedStyle(passage).fontSize);
-    const reachBelow = Math.max(8, Math.min(16, fontSize / 3));
+    const lineHeight = parseFloat(getComputedStyle(passage).lineHeight);
+    const firstWord = passage.querySelector('[data-word="0"]');
+    const wordHeight = firstWord?.getClientRects()[0]?.height ?? lineHeight;
+    // Shift toward the space below each line while keeping word centers tappable.
+    const reachBelow = Math.min(28, Math.floor(Math.min(lineHeight, wordHeight) / 2) - 1);
     const startWord = wordNear(passage, point, reachBelow);
     const timestamp = performance.now();
     trace = {
