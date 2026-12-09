@@ -100,6 +100,8 @@ export const strings = {
   timedReadingHint: ['Touch the first word to start the timer. Follow the words with your finger.', 'Dotakni se prve besede, da začneš meriti čas. S prstom sledi besedam.'],
   timedReadingKeyboard: ['With a keyboard, press the right arrow to count the next word.', 'Na tipkovnici pritisni desno puščico, da označiš naslednjo besedo.'],
   timedReadingReadMode: ['Switch to Read to follow words.', 'Za sledenje besedam izberi Beri.'],
+  timedReadingCloseListen: ['Close Listen to follow words.', 'Za sledenje besedam zapri Poslušaj.'],
+  timedReadingNotStarted: ['The timer didn’t start. Choose Read again to try a timed read.', 'Merjenje časa se ni začelo. Za nov poskus izberi Preberi še enkrat.'],
   totalWords: ['Total words', 'Besed v besedilu'],
   trackedWords: ['Words followed', 'Besede, ki si jim sledil/-a'],
   readingTime: ['Time', 'Čas'],

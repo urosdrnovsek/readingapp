@@ -8,7 +8,8 @@ import { createSpeech, speechRates, type SpeechRate, type SpeechStatus } from '.
 import { appendInkPoint, renderInkCanvas, type InkColour, type InkStroke, type InkSurface } from './drawing';
 import pictureData from './passage-pictures.json';
 import { storyPrompts } from './prompts';
-import { createSequence } from './sequence';
+import { createReadingTracker, formatReadingTime } from './reading-tracker';
+import { createSentenceAssignment } from './sentence-assignment';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const PAGE_SIZE = 12;
@@ -34,12 +35,6 @@ let current: Passage | undefined;
 let structure: ReturnType<typeof readStructure> | undefined;
 let sentence = 0;
 let completed = false;
-let sequence: ReturnType<typeof createSequence>;
-let sequenceResult: Message | undefined;
-let timingStarted: number | undefined;
-let timingTick: number | undefined;
-const timedWords = new Set<number>();
-let wordTrace: { pointer: number; x: number; y: number } | undefined;
 let guide = false;
 let toolsOpen = false;
 let highlighting: 'word' | 'range' | undefined;
@@ -86,6 +81,8 @@ const readingHistory = () => guestData ? { readingGuest: true } : null;
 const interfaceLanguage = () => activeData().interfaceLanguage ?? 'en';
 const defaultPassageLanguage = () => activeData().passageLanguage ?? interfaceLanguage();
 const t = (message: Message) => strings[message][interfaceLanguage() === 'sl' ? 1 : 0];
+const readingTracker = createReadingTracker(refreshReadingTimer);
+const sentenceTask = createSentenceAssignment(t);
 const passagePlurals = { en: new Intl.PluralRules('en'), sl: new Intl.PluralRules('sl') };
 const passageForms: Partial<Record<Intl.LDMLPluralRule, Message>> = {
   one: 'passageOne', two: 'passageTwo', few: 'passageFew', other: 'passageOther',
@@ -187,9 +184,8 @@ function showRoute(sessionChanged = false) {
   current = route();
   structure = current && readStructure(current);
   completed = !!current && isCompleted(current);
-  sequence = current && createSequence(current.body, current.id);
-  sequenceResult = undefined;
-  resetReadingTimer();
+  sentenceTask.reset(current);
+  readingTracker.reset();
   guide = toolsOpen = awaitingEnd = false;
   highlighting = undefined;
   paintOpen = !!current && !preferences.plain;
@@ -229,6 +225,7 @@ function showRoute(sessionChanged = false) {
 function render() {
   measureDock.disconnect();
   measureInk.disconnect();
+  readingTracker.cancel();
   stroke = undefined;
   document.documentElement.lang = interfaceLanguage();
   document.title = current ? `${current.title} · ${t('brand')}` : t('brand');
@@ -468,9 +465,9 @@ function renderReader(passage: Passage) {
             <div><dt>${t('trackedWords')}</dt><dd id="tracked-words">0</dd></div>
             <div><dt>${t('readingTime')}</dt><dd id="reading-timer" role="timer">0:00</dd></div>
           </dl>
-          <p id="timed-reading-hint"></p>
           <p class="sr-only" id="timed-reading-keyboard">${t('timedReadingKeyboard')}</p>
         </section>
+        <p id="timed-reading-hint" class="timed-reading-hint" hidden></p>
         <div class="ink-paper">
           <p class="passage-body" id="passage" lang="${passage.language}"></p>
           <canvas class="ink-layer" data-ink-surface="text" aria-hidden="true"></canvas>
@@ -495,126 +492,21 @@ function canTrackWords() {
   return preferences.timedReading && !completed && !drawingEnabled && !highlighting && !listenOpen && !!structure?.words.length;
 }
 
-function readingElapsed() {
-  return timingStarted === undefined ? 0 : performance.now() - timingStarted;
-}
-
-function formatReadingTime(elapsedMs: number) {
-  const seconds = Math.floor(elapsedMs / 1000);
-  return Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
-}
-
-function resetReadingTimer() {
-  window.clearInterval(timingTick);
-  timingTick = timingStarted = undefined;
-  wordTrace = undefined;
-  timedWords.clear();
-}
-
 function refreshReadingTimer() {
   const panel = app.querySelector<HTMLElement>('#timed-reading');
   if (!panel) return;
-  panel.hidden = !preferences.timedReading || completed;
+  const hint = app.querySelector<HTMLElement>('#timed-reading-hint')!;
+  panel.hidden = hint.hidden = !preferences.timedReading || completed;
   if (panel.hidden) return;
-  for (const [selector, value] of [
-    ['#tracked-words', String(timedWords.size)],
-    ['#reading-timer', formatReadingTime(readingElapsed())],
-    ['#timed-reading-hint', t(canTrackWords() ? 'timedReadingHint' : 'timedReadingReadMode')],
-  ]) {
-    const text = panel.querySelector(selector)!;
-    if (text.textContent !== value) text.textContent = value;
-  }
-}
-
-function recordReadingWord(target: Element | null) {
-  const word = target?.closest<HTMLElement>('#passage [data-word]');
-  if (!word) return;
-  const index = Number(word.dataset.word);
-  if (timingStarted === undefined) {
-    if (index !== 0) return;
-    timingStarted = performance.now();
-    timingTick = window.setInterval(refreshReadingTimer, 250);
-  }
-  if (timedWords.has(index)) return;
-  timedWords.add(index);
-  word.classList.add('tracked-word');
-}
-
-function traceWords(event: PointerEvent) {
-  if (wordTrace?.pointer !== event.pointerId) return false;
-  const samples = event.getCoalescedEvents?.() ?? [];
-  for (const { clientX, clientY } of [...samples, event]) {
-    const dx = clientX - wordTrace.x;
-    const dy = clientY - wordTrace.y;
-    // Sample the path between events without guessing skipped words across a line break.
-    const steps = Math.max(1, Math.min(96, Math.ceil(Math.hypot(dx, dy) / 6)));
-    for (let step = 1; step <= steps; step++) {
-      recordReadingWord(document.elementFromPoint(wordTrace.x + dx * step / steps, wordTrace.y + dy * step / steps));
-    }
-    wordTrace.x = clientX;
-    wordTrace.y = clientY;
-  }
-  refreshReadingTimer();
-  return true;
-}
-
-function renderSequenceCards() {
-  if (!current || !sequence) return;
-  const { order, spans } = sequence;
-  const dialog = app.querySelector<HTMLDialogElement>('#sequence-dialog')!;
-  const items = dialog.querySelector('#sequence-items')!;
-  items.innerHTML = order.map((index, position) => {
-    const excerpt = passageExcerpt(current!, spans[index]);
-    const text = passageMarkup(excerpt, readStructure(excerpt), { preferences, marks: [], wordTargets: false, guide: -1 });
-    const move = (offset: number, label: Message) =>
-      `<button type="button" class="button sequence-arrow" data-action="sequence-move" data-index="${index}" data-offset="${offset}"
-        aria-label="${t(label).replace('{position}', String(position + 1))}"${order[position + offset] === undefined ? ' disabled' : ''}>${icon('arrow')}</button>`;
-    return `<li><div class="sequence-card">
-      <p class="sequence-sentence" lang="${excerpt.language}">${text}</p>
-      <div class="sequence-moves">${move(-1, 'sequenceUp')}${move(1, 'sequenceDown')}</div>
-    </div></li>`;
-  }).join('');
-  dialog.querySelector('#sequence-feedback')!.textContent = sequenceResult ? t(sequenceResult) : '';
-}
-
-function openSequence() {
-  if (!preferences.sentenceAssignment || !completed || !sequence) return;
-  const dialog = app.querySelector<HTMLDialogElement>('#sequence-dialog')!;
-  dialog.innerHTML = `<h2 id="sequence-title" tabindex="-1">${t('sequenceTitle')}</h2>
-    <p class="sequence-instruction">${t('sequenceHint')}</p>
-    <ol id="sequence-items" class="sequence-items"></ol>
-    <p id="sequence-feedback" role="status"></p>
-    <div class="inline-actions sequence-actions">${button('sequence-check', 'sequenceCheck', 'button primary')}${button('close', 'returnToPassage')}</div>`;
-  dialog.dataset.font = preferences.font;
-  const reader = app.querySelector<HTMLElement>('#reader')!;
-  for (const name of ['--reading-size', '--line-height', '--letter-spacing', '--word-spacing']) {
-    dialog.style.setProperty(name, reader.style.getPropertyValue(name));
-  }
-  renderSequenceCards();
-  dialog.showModal();
-  dialog.querySelector<HTMLElement>('h2')?.focus();
-}
-
-function moveSequenceSentence(index: number, offset: number) {
-  if (!sequence || Math.abs(offset) !== 1) return;
-  const position = sequence.order.indexOf(index);
-  const next = position + offset;
-  if (position < 0 || sequence.order[next] === undefined) return;
-  [sequence.order[position], sequence.order[next]] = [sequence.order[next], sequence.order[position]];
-  sequenceResult = undefined;
-  renderSequenceCards();
-  const selectors = `#sequence-items [data-index="${index}"]`;
-  const button = app.querySelector<HTMLButtonElement>(`${selectors}[data-offset="${offset}"]:enabled`)
-    ?? app.querySelector<HTMLButtonElement>(`${selectors}:enabled`);
-  button?.focus({ preventScroll: true });
-  button?.scrollIntoView({ block: 'nearest' });
-}
-
-function checkSequence() {
-  if (!sequence) return;
-  const { sentences, order } = sequence;
-  sequenceResult = order.every((index, position) => sentences[index] === sentences[position]) ? 'sequenceCorrect' : 'sequenceRetry';
-  app.querySelector('#sequence-feedback')!.textContent = t(sequenceResult);
+  const timing = readingTracker.snapshot();
+  const count = panel.querySelector('#tracked-words')!;
+  const clock = panel.querySelector('#reading-timer')!;
+  const words = String(timing?.words ?? 0);
+  const time = formatReadingTime(timing?.elapsedMs ?? 0);
+  const instruction = t(listenOpen ? 'timedReadingCloseListen' : canTrackWords() ? 'timedReadingHint' : 'timedReadingReadMode');
+  if (count.textContent !== words) count.textContent = words;
+  if (clock.textContent !== time) clock.textContent = time;
+  if (hint.textContent !== instruction) hint.textContent = instruction;
 }
 
 function renderReadingEnd(passage: Passage) {
@@ -628,9 +520,9 @@ function renderReadingEnd(passage: Passage) {
     ${preferences.timedReading && timing?.version === passage.version ? `<dl class="reading-metrics reading-result">
       <div><dt>${t('trackedWords')}</dt><dd>${timing.words} / ${structure!.words.length}</dd></div>
       <div><dt>${t('readingTime')}</dt><dd>${formatReadingTime(timing.elapsedMs)}</dd></div>
-    </dl>` : ''}
+    </dl>` : preferences.timedReading ? `<p class="timing-not-started">${t('timedReadingNotStarted')}</p>` : ''}
     <div class="inline-actions reading-next-actions">
-      ${preferences.sentenceAssignment && sequence ? button('sequence-open', 'sequenceTitle') : ''}
+      ${preferences.sentenceAssignment && sentenceTask.available ? button('sequence-open', 'sequenceTitle') : ''}
       ${next ? `<button type="button" class="button next-story" data-action="open" data-key="${escape(next.key)}">
         <img src="${thumbnail(next)}" width="144" height="144" loading="lazy" alt="">
         <span class="next-story-copy"><span>${t('readAnother')}</span><strong lang="${next.language}">${escape(next.title)}</strong></span>
@@ -648,10 +540,9 @@ async function finishReading() {
   if (activeData().bookmark?.key === current.key) {
     delete activeData().bookmark;
   }
-  if (preferences.timedReading) {
-    (activeData().timings ??= {})[passage.key] = { version: passage.version, words: timedWords.size, elapsedMs: readingElapsed() };
-  }
-  resetReadingTimer();
+  const timing = readingTracker.snapshot();
+  if (preferences.timedReading && timing) (activeData().timings ??= {})[passage.key] = { version: passage.version, ...timing };
+  readingTracker.reset();
   const saved = persist();
   speech.stop();
   drawingEnabled = listenOpen = quickListening = false;
@@ -704,15 +595,13 @@ function refreshPassage() {
   } else {
     body.removeAttribute('tabindex');
     body.removeAttribute('aria-describedby');
-    wordTrace = undefined;
+    readingTracker.cancel();
   }
   body.innerHTML = passageMarkup(current, structure, {
     preferences, wordTargets: tracking || !!highlighting || (listenOpen && listenMode === 'word'), marks: marksOnPage,
     pending: highlighting === 'range' ? wordRange(startWord, endWord) : undefined, guide: guide && !preferences.plain ? sentence : -1,
   });
-  if (tracking) {
-    for (const word of timedWords) body.querySelector(`[data-word="${word}"]`)?.classList.add('tracked-word');
-  }
+  if (tracking) readingTracker.markWords(body);
   refreshReadingTimer();
   const drawing = paintOpen && drawingEnabled && !preferences.plain;
   reader.dataset.drawing = String(drawing);
@@ -1323,11 +1212,10 @@ app.addEventListener('pointerdown', event => {
   if (!event.isPrimary || event.button !== 0) return;
   handledDockTap = false;
   const target = event.target as Element;
-  if (canTrackWords() && target.closest('#passage')) {
-    wordTrace = { pointer: event.pointerId, x: event.clientX, y: event.clientY };
+  const passage = target.closest<HTMLElement>('#passage');
+  if (passage && canTrackWords()) {
     app.setPointerCapture(event.pointerId);
-    recordReadingWord(target);
-    refreshReadingTimer();
+    readingTracker.begin(event, passage);
     return;
   }
   if (!paintOpen) return;
@@ -1348,7 +1236,7 @@ app.addEventListener('pointerdown', event => {
 });
 
 app.addEventListener('pointermove', event => {
-  if (traceWords(event)) return;
+  if (readingTracker.move(event)) return;
   if (stroke?.pointer !== event.pointerId) return;
   const bounds = stroke.canvas.getBoundingClientRect();
   for (const sample of event.getCoalescedEvents?.() ?? []) appendInkPoint(stroke.ink, sample, bounds);
@@ -1357,10 +1245,7 @@ app.addEventListener('pointermove', event => {
 });
 
 app.addEventListener('pointerup', event => {
-  if (traceWords(event)) {
-    wordTrace = undefined;
-    return;
-  }
+  if (readingTracker.end(event)) return;
   if (dockTap?.pointer === event.pointerId) {
     const { control } = dockTap;
     dockTap = undefined;
@@ -1383,7 +1268,7 @@ app.addEventListener('pointerup', event => {
 });
 
 function cancelStroke(event: PointerEvent) {
-  if (wordTrace?.pointer === event.pointerId) wordTrace = undefined;
+  readingTracker.cancel(event.pointerId);
   if (dockTap?.pointer === event.pointerId) dockTap = undefined;
   if (stroke?.pointer !== event.pointerId) return;
   stroke = undefined;
@@ -1396,12 +1281,7 @@ app.addEventListener('keydown', event => {
   const passage = event.target as HTMLElement;
   if (event.key !== 'ArrowRight' || passage.id !== 'passage' || !canTrackWords()) return;
   event.preventDefault();
-  const next = structure!.words.findIndex((_, index) => !timedWords.has(index));
-  if (next < 0) return;
-  const word = passage.querySelector(`[data-word="${next}"]`);
-  recordReadingWord(word);
-  word?.scrollIntoView({ block: 'nearest' });
-  refreshReadingTimer();
+  readingTracker.nextWord(passage, structure!.words.length);
 });
 
 function newSession(guest: boolean) {
@@ -1495,9 +1375,11 @@ app.addEventListener('click', event => {
       app.querySelector<HTMLElement>('#library-filters')!.hidden = !filtersOpen;
       break;
     case 'finish': void finishReading(); break;
-    case 'sequence-open': openSequence(); break;
-    case 'sequence-move': moveSequenceSentence(Number(control.dataset.index), Number(control.dataset.offset)); break;
-    case 'sequence-check': checkSequence(); break;
+    case 'sequence-open':
+      if (current && completed && preferences.sentenceAssignment) {
+        sentenceTask.open(app.querySelector<HTMLDialogElement>('#sequence-dialog')!, current, preferences);
+      }
+      break;
     case 'read-again': {
       const read = activeData().completed;
       if (current && read) {
@@ -1739,7 +1621,7 @@ app.addEventListener('change', event => {
           const letters = input.checked ? [...preferences.letters, letter] : preferences.letters.filter(value => value !== letter);
           setPreferences({ ...preferences, letters });
         } else if (key) {
-          if (key === 'timedReading' && !input.checked) resetReadingTimer();
+          if (key === 'timedReading' && !input.checked) readingTracker.reset();
           setPreferences({ ...preferences, [key]: input.checked });
           if (current && completed && (key === 'timedReading' || key === 'sentenceAssignment')) {
             app.querySelector('#reading-end')!.innerHTML = renderReadingEnd(current);
