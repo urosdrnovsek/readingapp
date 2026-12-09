@@ -6,6 +6,8 @@ const paths = {
   listen: '<path d="M3 9v6h4l5 4V5L7 9H3Zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',
   book: '<path d="M12 6c-3-3-7-3-10-2v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-3-1-7-1-10 2v15"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
+  chevronUp: '<path d="m6 15 6-6 6 6"/>',
+  grip: '<path d="M9 5h.01M15 5h.01M9 12h.01M15 12h.01M9 19h.01M15 19h.01" stroke-width="3"/>',
   back: '<path d="M20 12H5m6-6-6 6 6 6"/>',
   settings: '<path d="M4 7h16M4 17h16"/><circle cx="8" cy="7" r="2" fill="currentColor"/><circle cx="16" cy="17" r="2" fill="currentColor"/>',
   search: '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 4 4"/>',

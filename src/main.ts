@@ -1212,7 +1212,7 @@ app.addEventListener('pointerdown', event => {
   if (!event.isPrimary || event.button !== 0) return;
   handledDockTap = false;
   const target = event.target as Element;
-  const passage = target.closest<HTMLElement>('#passage');
+  const passage = target.closest('.ink-paper')?.querySelector<HTMLElement>('#passage');
   if (passage && canTrackWords()) {
     app.setPointerCapture(event.pointerId);
     readingTracker.begin(event, passage);

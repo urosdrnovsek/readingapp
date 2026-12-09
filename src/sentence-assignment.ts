@@ -2,6 +2,7 @@ import type { Passage } from './content';
 import { icon } from './icons';
 import { passageExcerpt, passageMarkup, readStructure, type Preferences } from './reading';
 import { createSequence } from './sequence';
+import { enableSentenceDrag } from './sentence-drag';
 import type { Message } from './strings';
 
 export function createSentenceAssignment(t: (message: Message) => string) {
@@ -35,19 +36,31 @@ export function createSentenceAssignment(t: (message: Message) => string) {
           <button type="button" class="button" data-action="close">${t('returnToPassage')}</button>
         </div>
       </div>`;
-    const items = dialog.querySelector('#sequence-items')!;
+    const items = dialog.querySelector<HTMLOListElement>('#sequence-items')!;
     const status = dialog.querySelector('#sequence-feedback')!;
 
     function renderCards() {
       items.innerHTML = order.map((index, position) => {
         const move = (offset: -1 | 1, label: Message) =>
           `<button type="button" class="button sequence-arrow" data-index="${index}" data-offset="${offset}"
-            aria-label="${t(label).replace('{position}', String(position + 1))}"${order[position + offset] === undefined ? ' disabled' : ''}>${icon('arrow')}</button>`;
-        return `<li><div class="sequence-card">
+            aria-label="${t(label).replace('{position}', String(position + 1))}"${order[position + offset] === undefined ? ' disabled' : ''}>${icon('chevronUp')}</button>`;
+        return `<li data-sequence-row="${index}"><div class="sequence-card">
           <p class="sequence-sentence" lang="${passage.language}">${markup[index]}</p>
-          <div class="sequence-moves">${move(-1, 'sequenceUp')}${move(1, 'sequenceDown')}</div>
+          <div class="sequence-controls">
+            <span class="sequence-grip" aria-hidden="true">${icon('grip')}</span>
+            <div class="sequence-moves">${move(-1, 'sequenceUp')}${move(1, 'sequenceDown')}</div>
+          </div>
         </div></li>`;
       }).join('');
+    }
+
+    function moveCard(from: number, to: number) {
+      if (from === to || order[from] === undefined || order[to] === undefined) return;
+      const [moved] = order.splice(from, 1);
+      order.splice(to, 0, moved);
+      feedback = undefined;
+      status.textContent = '';
+      renderCards();
     }
 
     items.addEventListener('click', event => {
@@ -58,16 +71,14 @@ export function createSentenceAssignment(t: (message: Message) => string) {
       const step = Number(offset);
       const next = position + step;
       if (position < 0 || Math.abs(step) !== 1 || order[next] === undefined) return;
-      [order[position], order[next]] = [order[next], order[position]];
-      feedback = undefined;
-      status.textContent = '';
-      renderCards();
+      moveCard(position, next);
       const selector = `[data-index="${index}"]`;
       const focused = items.querySelector<HTMLButtonElement>(`${selector}[data-offset="${offset}"]:enabled`)
         ?? items.querySelector<HTMLButtonElement>(`${selector}:enabled`);
       focused?.focus({ preventScroll: true });
       focused?.scrollIntoView({ block: 'nearest' });
     });
+    enableSentenceDrag(dialog, items, moveCard);
     dialog.querySelector('.sequence-check')!.addEventListener('click', () => {
       feedback = order.every((index, position) => sentences[index] === sentences[position]) ? 'sequenceCorrect' : 'sequenceRetry';
       status.textContent = t(feedback);
