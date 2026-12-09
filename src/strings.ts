@@ -114,7 +114,7 @@ export const strings = {
   sequenceDown: ['Move sentence {position} down', 'Premakni poved {position} navzdol'],
   sequenceCheck: ['Check order', 'Preveri vrstni red'],
   sequenceRetry: ['Some sentences are still out of order. Try again.', 'Nekatere povedi še niso na pravem mestu. Poskusi znova.'],
-  sequenceCorrect: ['You put the sentences in the right order!', 'Povedi so v pravem vrstnem redu!'],
+  sequenceCorrect: ['Well done! You put the sentences in the right order!', 'Bravo! Povedi so v pravem vrstnem redu.'],
   returnToPassage: ['Back to passage', 'Nazaj k besedilu'],
   readAgain: ['Read again', 'Preberi še enkrat'],
   readAnother: ['Another story like this', 'Preberi podobno besedilo'],

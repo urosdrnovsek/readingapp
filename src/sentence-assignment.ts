@@ -81,8 +81,12 @@ export function createSentenceAssignment(t: (message: Message) => string) {
     }
 
     function renderFeedback() {
+      const solved = feedback === 'sequenceCorrect';
+      dialog.classList.toggle('sequence-solved', solved);
       status.textContent = feedback ? t(feedback) : '';
-      if (!timer || feedback !== 'sequenceCorrect' || !timerFinished) return;
+      if (!solved) return;
+      status.insertAdjacentHTML('afterbegin', icon('check'));
+      if (!timer || !timerFinished) return;
       const accessibleTime = document.createElement('span');
       accessibleTime.className = 'sr-only';
       accessibleTime.textContent = ' ' + t('sequenceFinishedTime').replace('{time}', formatElapsedTime(elapsedMs));
@@ -110,7 +114,7 @@ export function createSentenceAssignment(t: (message: Message) => string) {
       const [moved] = order.splice(from, 1);
       order.splice(to, 0, moved);
       feedback = undefined;
-      status.textContent = '';
+      renderFeedback();
       renderCards();
     }
 

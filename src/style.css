@@ -468,6 +468,7 @@ dialog h2 { margin-bottom: 1rem; }
   display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
   gap: .45rem; border: 1px solid var(--line); border-radius: 12px; padding: .5rem; background: #f7f0fc;
 }
+.sequence-solved .sequence-card { background: #eef7ea; border-color: #c9dfc4; }
 .sequence-sentence {
   margin: 0; font-family: var(--reading-font, Andika), sans-serif; font-size: var(--reading-size, 1.5rem);
   line-height: var(--line-height, 1.6); letter-spacing: var(--letter-spacing, 0); word-spacing: var(--word-spacing, 0);
@@ -503,6 +504,11 @@ dialog h2 { margin-bottom: 1rem; }
 }
 #sequence-feedback { font-weight: 700; margin: .4rem 0 0; }
 #sequence-feedback:empty { margin: 0; }
+.sequence-solved #sequence-feedback {
+  display: flex; align-items: center; gap: .45rem; padding: .4rem .6rem;
+  border-radius: 10px; color: #285139; background: #e5f2df; line-height: 1.35;
+}
+.sequence-solved #sequence-feedback svg { width: 1.25rem; height: 1.25rem; flex: none; }
 .sequence-actions { padding-top: .45rem; }
 @media (max-height: 500px) and (orientation: landscape) {
   #sequence-dialog { max-height: calc(100dvh - 1rem); padding: .55rem .65rem; }
