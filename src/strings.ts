@@ -106,6 +106,8 @@ export const strings = {
   trackedWords: ['Words followed', 'Besede, ki si jim sledil/-a'],
   readingTime: ['Time', 'Čas'],
   sentenceAssignment: ['Sentence-order task after reading', 'Razvrščanje povedi po branju'],
+  timedSentenceAssignment: ['Sentence-order timer', 'Merjenje časa pri razvrščanju povedi'],
+  sequenceFinishedTime: ['Completed in {time}.', 'Čas reševanja {time}.'],
   sequenceTitle: ['Put the sentences in order', 'Razvrsti povedi'],
   sequenceHint: ['Drag the handles or use the arrows to match the order in the text.', 'Povleci za ročaje ali uporabi puščice. Povedi razvrsti po vrstnem redu iz besedila.'],
   sequenceUp: ['Move sentence {position} up', 'Premakni poved {position} navzgor'],

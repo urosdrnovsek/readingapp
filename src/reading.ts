@@ -26,13 +26,14 @@ export type Preferences = {
   speechRate: SpeechRate;
   timedReading: boolean;
   sentenceAssignment: boolean;
+  timedSentenceAssignment: boolean;
 };
 
 export const defaults: Preferences = {
   syllables: false, ticks: false, letters: [], extra: '', uppercase: false, underline: false,
   font: 'Andika', fontSize: 24, lineHeight: 1.6, letterSpacing: 0, wordSpacing: 0,
   tint: 'paper', plain: false, speechRate: 0.8,
-  timedReading: false, sentenceAssignment: false,
+  timedReading: false, sentenceAssignment: false, timedSentenceAssignment: false,
 };
 
 export function makeAnchor(passage: Passage, range: Span): Anchor {

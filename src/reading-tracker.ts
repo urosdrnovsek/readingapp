@@ -22,11 +22,6 @@ function wordNear(passage: HTMLElement, { x, y }: Point, reachBelow: number) {
   return directWord && passage.contains(directWord) ? directWord : null;
 }
 
-export function formatReadingTime(elapsedMs: number) {
-  const seconds = Math.floor(elapsedMs / 1000);
-  return Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
-}
-
 export function createReadingTracker(onChange: () => void) {
   const words = new Set<number>();
   let startedAt: number | undefined;

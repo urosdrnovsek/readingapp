@@ -445,8 +445,18 @@ dialog h2 { margin-bottom: 1rem; }
 #sequence-dialog { max-width: min(94vw, 42rem); }
 #sequence-dialog[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; overflow: hidden; }
 #sequence-dialog::backdrop { background: #e8e2ee; }
-#sequence-dialog h2 { margin-bottom: .35rem; }
+.sequence-heading {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: .55rem;
+  margin-bottom: .35rem;
+}
+#sequence-dialog h2 { margin: 0; }
 #sequence-dialog h2:focus { outline: none; }
+.sequence-clock {
+  display: inline-flex; align-items: center; gap: .25rem; flex: none;
+  padding: .2rem .5rem; border-radius: 999px; background: #eaf3e5; color: var(--pine);
+  font-size: .88rem; font-variant-numeric: tabular-nums; font-weight: 700;
+}
+.sequence-clock svg { width: 1rem; height: 1rem; }
 .sequence-instruction { margin: 0 0 .55rem; }
 .sequence-items {
   display: grid; align-content: start; gap: .55rem; margin: 0; padding-inline: 1.55rem .18rem;

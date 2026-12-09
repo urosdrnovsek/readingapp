@@ -8,6 +8,7 @@ const paths = {
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
   chevronUp: '<path d="m6 15 6-6 6 6"/>',
   grip: '<path d="M9 5h.01M15 5h.01M9 12h.01M15 12h.01M9 19h.01M15 19h.01" stroke-width="3"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   back: '<path d="M20 12H5m6-6-6 6 6 6"/>',
   settings: '<path d="M4 7h16M4 17h16"/><circle cx="8" cy="7" r="2" fill="currentColor"/><circle cx="16" cy="17" r="2" fill="currentColor"/>',
   search: '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 4 4"/>',

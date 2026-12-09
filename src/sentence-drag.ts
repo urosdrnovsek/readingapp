@@ -12,6 +12,7 @@ export function enableSentenceDrag(
   dialog: HTMLDialogElement,
   list: HTMLOListElement,
   onMove: (from: number, to: number) => void,
+  onStart: () => void,
 ) {
   let drag: Drag | undefined;
   let indicator: HTMLElement | undefined;
@@ -82,6 +83,7 @@ export function enableSentenceDrag(
     if (!drag || event.pointerId !== drag.pointer) return;
     drag.y = event.clientY;
     if (drag.preview || Math.abs(drag.y - drag.startY) < 6) return;
+    onStart();
     const sentence = drag.item.querySelector<HTMLElement>('.sequence-sentence')!;
     const bounds = drag.item.getBoundingClientRect();
     const preview = document.createElement('span');

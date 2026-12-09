@@ -1,4 +1,5 @@
 import type { Passage } from './content';
+import { formatElapsedTime } from './elapsed-time';
 import { icon } from './icons';
 import { passageExcerpt, passageMarkup, readStructure, type Preferences } from './reading';
 import { createSequence } from './sequence';
@@ -8,10 +9,28 @@ import type { Message } from './strings';
 export function createSentenceAssignment(t: (message: Message) => string) {
   let model: ReturnType<typeof createSequence>;
   let feedback: 'sequenceCorrect' | 'sequenceRetry' | undefined;
+  let elapsedMs = 0;
+  let startedAt: number | undefined;
+  let tick: number | undefined;
+  let timerFinished = false;
+
+  function pauseTimer() {
+    if (startedAt !== undefined) elapsedMs += performance.now() - startedAt;
+    startedAt = undefined;
+    window.clearInterval(tick);
+    tick = undefined;
+  }
+
+  function resetTimer() {
+    pauseTimer();
+    elapsedMs = 0;
+    timerFinished = false;
+  }
 
   function reset(passage?: Passage) {
     model = passage && createSequence(passage.body, passage.id);
     feedback = undefined;
+    resetTimer();
   }
 
   function open(dialog: HTMLDialogElement, passage: Passage, preferences: Preferences) {
@@ -26,11 +45,16 @@ export function createSentenceAssignment(t: (message: Message) => string) {
     dialog.style.setProperty('--line-height', String(preferences.lineHeight));
     dialog.style.setProperty('--letter-spacing', `${preferences.letterSpacing}em`);
     dialog.style.setProperty('--word-spacing', `${preferences.wordSpacing}em`);
-    dialog.innerHTML = `<h2 id="sequence-title" tabindex="-1">${t('sequenceTitle')}</h2>
+    dialog.innerHTML = `<div class="sequence-heading">
+        <h2 id="sequence-title" tabindex="-1">${t('sequenceTitle')}</h2>
+        ${preferences.timedSentenceAssignment ? `<span class="sequence-clock">${icon('clock')}
+          <span id="sequence-timer" role="timer" aria-label="${t('readingTime')}">${formatElapsedTime(elapsedMs)}</span>
+        </span>` : ''}
+      </div>
       <p class="sequence-instruction">${t('sequenceHint')}</p>
       <ol id="sequence-items" class="sequence-items"></ol>
       <div class="sequence-footer">
-        <p id="sequence-feedback" role="status">${feedback ? t(feedback) : ''}</p>
+        <p id="sequence-feedback" role="status"></p>
         <div class="inline-actions sequence-actions">
           <button type="button" class="button primary sequence-check">${t('sequenceCheck')}</button>
           <button type="button" class="button" data-action="close">${t('returnToPassage')}</button>
@@ -38,6 +62,32 @@ export function createSentenceAssignment(t: (message: Message) => string) {
       </div>`;
     const items = dialog.querySelector<HTMLOListElement>('#sequence-items')!;
     const status = dialog.querySelector('#sequence-feedback')!;
+    const timer = dialog.querySelector('#sequence-timer');
+
+    function refreshTimer() {
+      if (!timer) return;
+      const currentMs = startedAt === undefined ? 0 : performance.now() - startedAt;
+      const time = formatElapsedTime(elapsedMs + currentMs);
+      if (timer.textContent !== time) timer.textContent = time;
+    }
+
+    function startTimer() {
+      if (!timer || startedAt !== undefined || timerFinished) return;
+      startedAt = performance.now();
+      tick = window.setInterval(() => {
+        if (dialog.open && dialog.isConnected) refreshTimer();
+        else pauseTimer();
+      }, 250);
+    }
+
+    function renderFeedback() {
+      status.textContent = feedback ? t(feedback) : '';
+      if (!timer || feedback !== 'sequenceCorrect' || !timerFinished) return;
+      const accessibleTime = document.createElement('span');
+      accessibleTime.className = 'sr-only';
+      accessibleTime.textContent = ' ' + t('sequenceFinishedTime').replace('{time}', formatElapsedTime(elapsedMs));
+      status.append(accessibleTime);
+    }
 
     function renderCards() {
       items.innerHTML = order.map((index, position) => {
@@ -56,6 +106,7 @@ export function createSentenceAssignment(t: (message: Message) => string) {
 
     function moveCard(from: number, to: number) {
       if (from === to || order[from] === undefined || order[to] === undefined) return;
+      startTimer();
       const [moved] = order.splice(from, 1);
       order.splice(to, 0, moved);
       feedback = undefined;
@@ -78,15 +129,30 @@ export function createSentenceAssignment(t: (message: Message) => string) {
       focused?.focus({ preventScroll: true });
       focused?.scrollIntoView({ block: 'nearest' });
     });
-    enableSentenceDrag(dialog, items, moveCard);
+    enableSentenceDrag(dialog, items, moveCard, startTimer);
     dialog.querySelector('.sequence-check')!.addEventListener('click', () => {
       feedback = order.every((index, position) => sentences[index] === sentences[position]) ? 'sequenceCorrect' : 'sequenceRetry';
-      status.textContent = t(feedback);
+      if (feedback === 'sequenceCorrect' && startedAt !== undefined) {
+        pauseTimer();
+        timerFinished = true;
+        refreshTimer();
+      }
+      renderFeedback();
     });
+    if (timer) {
+      dialog.querySelector('[data-action="close"]')!.addEventListener('click', () => {
+        pauseTimer();
+        refreshTimer();
+      });
+      dialog.addEventListener('cancel', pauseTimer, { once: true });
+      dialog.addEventListener('close', pauseTimer, { once: true });
+    }
     renderCards();
+    renderFeedback();
     dialog.showModal();
+    if (elapsedMs > 0) startTimer();
     dialog.querySelector<HTMLElement>('h2')?.focus();
   }
 
-  return { reset, open, get available() { return model !== undefined; } };
+  return { reset, resetTimer, open, get available() { return model !== undefined; } };
 }

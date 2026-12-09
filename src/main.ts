@@ -8,7 +8,8 @@ import { createSpeech, speechRates, type SpeechRate, type SpeechStatus } from '.
 import { appendInkPoint, renderInkCanvas, type InkColour, type InkStroke, type InkSurface } from './drawing';
 import pictureData from './passage-pictures.json';
 import { storyPrompts } from './prompts';
-import { createReadingTracker, formatReadingTime } from './reading-tracker';
+import { createReadingTracker } from './reading-tracker';
+import { formatElapsedTime } from './elapsed-time';
 import { createSentenceAssignment } from './sentence-assignment';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
@@ -502,7 +503,7 @@ function refreshReadingTimer() {
   const count = panel.querySelector('#tracked-words')!;
   const clock = panel.querySelector('#reading-timer')!;
   const words = String(timing?.words ?? 0);
-  const time = formatReadingTime(timing?.elapsedMs ?? 0);
+  const time = formatElapsedTime(timing?.elapsedMs ?? 0);
   const instruction = t(listenOpen ? 'timedReadingCloseListen' : canTrackWords() ? 'timedReadingHint' : 'timedReadingReadMode');
   if (count.textContent !== words) count.textContent = words;
   if (clock.textContent !== time) clock.textContent = time;
@@ -519,7 +520,7 @@ function renderReadingEnd(passage: Passage) {
   return `<h2 tabindex="-1">${t('finished')}</h2>
     ${preferences.timedReading && timing?.version === passage.version ? `<dl class="reading-metrics reading-result">
       <div><dt>${t('trackedWords')}</dt><dd>${timing.words} / ${structure!.words.length}</dd></div>
-      <div><dt>${t('readingTime')}</dt><dd>${formatReadingTime(timing.elapsedMs)}</dd></div>
+      <div><dt>${t('readingTime')}</dt><dd>${formatElapsedTime(timing.elapsedMs)}</dd></div>
     </dl>` : preferences.timedReading ? `<p class="timing-not-started">${t('timedReadingNotStarted')}</p>` : ''}
     <div class="inline-actions reading-next-actions">
       ${preferences.sentenceAssignment && sentenceTask.available ? button('sequence-open', 'sequenceTitle') : ''}
@@ -1194,6 +1195,7 @@ function showSettings() {
     <fieldset><legend>${t('teacherOptions')}</legend>
       ${checkbox('timedReading', 'timedReading', preferences.timedReading)}
       ${checkbox('sentenceAssignment', 'sentenceAssignment', preferences.sentenceAssignment)}
+      ${checkbox('timedSentenceAssignment', 'timedSentenceAssignment', preferences.timedSentenceAssignment)}
     </fieldset>
     <div class="settings-actions">${guestData ? button('endGuest', 'endGuest') : button('guest', 'guest')}
       ${guestData ? '' : button('clearData', 'clearData')}</div>
@@ -1622,6 +1624,7 @@ app.addEventListener('change', event => {
           setPreferences({ ...preferences, letters });
         } else if (key) {
           if (key === 'timedReading' && !input.checked) readingTracker.reset();
+          if (key === 'timedSentenceAssignment' && !input.checked) sentenceTask.resetTimer();
           setPreferences({ ...preferences, [key]: input.checked });
           if (current && completed && (key === 'timedReading' || key === 'sentenceAssignment')) {
             app.querySelector('#reading-end')!.innerHTML = renderReadingEnd(current);
