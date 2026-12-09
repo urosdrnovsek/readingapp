@@ -3,10 +3,12 @@ import type { Language } from './content';
 import type { InkStroke } from './drawing';
 
 export type Bookmark = { key: string; sentence: Anchor };
+export type ReadingTiming = { version: number; words: number; elapsedMs: number };
 export type ReadingData = {
   preferences?: Preferences;
   bookmark?: Bookmark;
   completed?: Record<string, number>;
+  timings?: Record<string, ReadingTiming>;
   highlights: Record<string, Highlight[]>;
   ink?: Record<string, InkStroke[]>;
   favourites?: string[];
