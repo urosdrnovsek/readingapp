@@ -1,6 +1,6 @@
 # Reading app
 
-A tablet and web reader for children. Its library contains 1,922 reviewed passages in eight languages from Text Generator, including 65 illustrated fairy tales in every language.
+A tablet and web reader for children. Its library contains 1,978 reviewed passages in eight languages from Text Generator, including 72 illustrated fairy tales in every language.
 
 [Deploy Reading Room (bralna soba) to urosedu.com](DEPLOY.md)
 

@@ -38,23 +38,23 @@ The passage flows when the tablet rotates, the browser zooms or the child enlarg
 
 ## Which texts belong in the library
 
-Use the entries that meet **both** conditions at the same Text Generator revision. The language is registered and its pack is bundled from `content/<language>.json`. The entry carries `review.status == "reviewed"`. This makes “accepted and used” reproducible when the library is refreshed. Source revision `72651b7` contains 1,922 reviewed passages and 50 Slovenian drafts. [Text Generator snapshot](https://github.com/urosdrnovsek/textgenerator/tree/72651b75ee26254502a20b5b34dc037d1180f933/content) · [Upstream review status definitions](https://github.com/urosdrnovsek/textgenerator/blob/72651b75ee26254502a20b5b34dc037d1180f933/docs/content-guide.md#review-provenance)
+Use the entries that meet **both** conditions at the same Text Generator revision. The language is registered and its pack is bundled from `content/<language>.json`. The entry carries `review.status == "reviewed"`. This makes “accepted and used” reproducible when the library is refreshed. Source revision `7871305` contains 1,978 reviewed passages and 50 Slovenian drafts. [Text Generator snapshot](https://github.com/urosdrnovsek/textgenerator/tree/78713050ff174b30e0cf3940887907cc5bdab45c/content) · [Upstream review status definitions](https://github.com/urosdrnovsek/textgenerator/blob/78713050ff174b30e0cf3940887907cc5bdab45c/docs/content-guide.md#review-provenance)
 
 | Passage language | Pack | Accepted passages |
 | --- | --- | ---: |
-| Croatian | hr | 238 |
-| English | en | 281 |
-| French | fr | 238 |
-| German | de | 238 |
-| Romanian | ro | 238 |
-| Slovak | sk | 238 |
-| Slovenian | sl | 213 |
-| Spanish | es | 238 |
-| **Total** | | **1,922** |
+| Croatian | hr | 245 |
+| English | en | 288 |
+| French | fr | 245 |
+| German | de | 245 |
+| Romanian | ro | 245 |
+| Slovak | sk | 245 |
+| Slovenian | sl | 220 |
+| Spanish | es | 245 |
+| **Total** | | **1,978** |
 
-Each language covers five levels across stories, fairy tales, animal facts, around the world, amazing science, and nature and seasons. Fairy tales have 12 illustrated passages at each of levels 1–4 and 17 at level 5 in each language. Keep the source order, IDs, versions, titles, text, syllable boundaries and review records. The raw `Texts collection/` is an upstream authoring pool and falls outside the bundled library.
+Each language covers five levels across stories, fairy tales, animal facts, around the world, amazing science, and nature and seasons. Fairy tales have 12 illustrated passages at each of levels 1–4 and 24 at level 5 in each language. Keep the source order, IDs, versions, titles, text, syllable boundaries and review records. The raw `Texts collection/` is an upstream authoring pool and falls outside the bundled library.
 
-All 1,922 marked-up passages reproduce their plain text exactly when `|` is stripped. Text Generator records a separate syllable review for 1,872. The 50 earlier Slovenian passages carry authored divisions with `syllablesReviewed: false`. Use those divisions when the reader enables syllables, and make their review status available in the adult-facing tools. [Passage packs](../content/)
+All 1,978 marked-up passages reproduce their plain text exactly when `|` is stripped. Text Generator records a separate syllable review for 1,928. The 50 earlier Slovenian passages carry authored divisions with `syllablesReviewed: false`. Use those divisions when the reader enables syllables, and make their review status available in the adult-facing tools. [Passage packs](../content/)
 
 ## Implementation design
 

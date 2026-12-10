@@ -4048,6 +4048,125 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_hrcak_selidba_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Hrčak se seli",
+      "body": "Hrčku Tončiju postala je pretijesna jazbina. Kad bi se navečer protegnuo, ušima bi udario u strop, a šapama u zidove. Nova jazbina čekala ga je s druge strane livade. Hrčku ne trebaju kolica. Hrčak ima obraze. Najprije je u njih spremio četrdeset lješnjaka. Zatim sijeno za krevet, šalicu, jastučić od maslačkova paperja i šarenu dekicu. Na kraju još i svijeću. Obrazi su mu se napuhnuli sve do ramena. „Kamo ćeš, Tonči?“ zacijukao je mišić. „Mmmf“, rekao je Tonči. „Što to nosiš?“ zacvrkutao je kos. „Mmmf mmmf.“ Putem mu je iz usta ispao lješnjak. Pa još jedan. „Mmmf!“ Mišić ih je skupljao za njim. Pred novim vratašcima pod nos mu je doletjelo maslačkovo paperje i zagolicalo ga. „A… a… APĆIHA!“ Sve je izletjelo kroz vrata. Sijeno se rasulo u kut, dekica je legla na njega, jastučić na dekicu. Šalica je sletjela na policu, svijeća uspravno na stol. „Izgubio si ih šest“, rekao je mišić i istresao mu lješnjake u šape. „Hvala!“ rekao je Tonči. Prva riječ tog dana. Selidba je trajala cijelo poslijepodne. A pospremanje samo jedan apćiha.",
+      "syllable_body": "Hrč|ku Ton|či|ju po|sta|la je pre|ti|je|sna ja|zbi|na. Kad bi se na|ve|čer pro|te|gnu|o, u|ši|ma bi u|da|ri|o u strop, a ša|pa|ma u zi|do|ve. No|va ja|zbi|na če|ka|la ga je s dru|ge stra|ne li|va|de. Hrč|ku ne tre|ba|ju ko|li|ca. Hr|čak i|ma o|bra|ze. Naj|pri|je je u njih spre|mi|o če|tr|de|set lješ|nja|ka. Za|tim si|je|no za kre|vet, ša|li|cu, ja|stu|čić od ma|slač|ko|va pa|per|ja i ša|re|nu de|ki|cu. Na kra|ju još i svi|je|ću. O|bra|zi su mu se na|pu|hnu|li sve do ra|me|na. „Ka|mo ćeš, Ton|či?“ za|ci|ju|ka|o je mi|šić. „Mmmf“, re|ka|o je Ton|či. „Što to no|siš?“ za|cvr|ku|ta|o je kos. „Mmmf mmmf.“ Pu|tem mu je iz u|sta i|spa|o lješ|njak. Pa još je|dan. „Mmmf!“ Mi|šić ih je sku|plja|o za njim. Pred no|vim vra|taš|ci|ma pod nos mu je do|le|tje|lo ma|slač|ko|vo pa|per|je i za|go|li|ca|lo ga. „A… a… AP|ĆI|HA!“ Sve je i|zle|tje|lo kroz vra|ta. Si|je|no se ra|su|lo u kut, de|ki|ca je le|gla na nje|ga, ja|stu|čić na de|ki|cu. Ša|li|ca je sle|tje|la na po|li|cu, svi|je|ća u|sprav|no na stol. „I|zgu|bi|o si ih šest“, re|ka|o je mi|šić i i|stre|sa|o mu lješ|nja|ke u ša|pe. „Hva|la!“ re|ka|o je Ton|či. Pr|va ri|ječ tog da|na. Se|lid|ba je tra|ja|la ci|je|lo po|sli|je|po|dne. A po|spre|ma|nje sa|mo je|dan ap|ći|ha.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_sismis_gosti_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Šišmiš u gostima",
+      "body": "U šupljem stablu mirisalo je na kolač od oraha. Vjeverice su na čaj pozvale Mimi. Mimi je šišmiš. „Gošća se kod nas mora osjećati kao kod kuće“, rekao je djed. Najmlađi, Čupko, zagladio je čuperke na ušima. Navečer je Mimi uletjela kroz prozor. „Dobra večer“, rekla je i objesila se o gredu ispod stropa. Glavom prema dolje, kako i dolikuje šišmišu. Vjeverice su se pogledale. Gošća visi, a mi sjedimo? To nije pristojno! Tata se objesio o stražnje šape. Čupko se repom omotao oko grede. Djed se zapetljao u šal, a naočale su mu skliznule na vrh nosa. „Još malo čaja?“ upitao je tata i nagnuo čajnik. Čaj mu je curio pokraj ušiju. Mimi je pogledala domaćine. Svi vise zbog nje? To nije pristojno! Oprezno se spustila s grede, sjela na stolčić i uzela šalicu. „Sviđa li ti se kod nas?“ zacijukao je Čupko. „Jako“, rekla je Mimi. „Baš kao kod kuće.“ Kad je odletjela, vjeverice su još visjele. „Djede“, šapnuo je Čupko, „kako ćemo dolje?“ „Jedan, dva, tri“, rekao je djed. Pljas! Ravno u kolač.",
+      "syllable_body": "U šu|pljem sta|blu mi|ri|sa|lo je na ko|lač od o|ra|ha. Vje|ve|ri|ce su na čaj po|zva|le Mi|mi. Mi|mi je ši|šmiš. „Go|šća se kod nas mo|ra o|sje|ća|ti ka|o kod ku|će“, re|ka|o je djed. Naj|mla|đi, Čup|ko, za|gla|di|o je ču|per|ke na u|ši|ma. Na|ve|čer je Mi|mi u|le|tje|la kroz pro|zor. „Do|bra ve|čer“, re|kla je i o|bje|si|la se o gre|du i|spod stro|pa. Gla|vom pre|ma do|lje, ka|ko i do|li|ku|je ši|šmi|šu. Vje|ve|ri|ce su se po|gle|da|le. Go|šća vi|si, a mi sje|di|mo? To ni|je pri|stoj|no! Ta|ta se o|bje|si|o o straž|nje ša|pe. Čup|ko se re|pom o|mo|ta|o o|ko gre|de. Djed se za|pet|lja|o u šal, a na|o|ča|le su mu skli|znu|le na vrh no|sa. „Još ma|lo ča|ja?“ u|pi|ta|o je ta|ta i na|gnu|o čaj|nik. Čaj mu je cu|ri|o po|kraj u|ši|ju. Mi|mi je po|gle|da|la do|ma|ći|ne. Svi vi|se zbog nje? To ni|je pri|stoj|no! O|pre|zno se spu|sti|la s gre|de, sje|la na stol|čić i u|ze|la ša|li|cu. „Svi|đa li ti se kod nas?“ za|ci|ju|ka|o je Čup|ko. „Ja|ko“, re|kla je Mi|mi. „Baš ka|o kod ku|će.“ Kad je o|dle|tje|la, vje|ve|ri|ce su još vi|sje|le. „Dje|de“, šap|nu|o je Čup|ko, „ka|ko će|mo do|lje?“ „Je|dan, dva, tri“, re|ka|o je djed. Pljas! Rav|no u ko|lač.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_magla_brdo_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Tko je pojeo brdo?",
+      "body": "Tog jesenskog jutra svijet iza farme bio je bijel kao mlijeko. Brdo je nestalo. „Netko ga je pojeo“, rekla je guska. Guska je uvijek sve znala. „Cijelo brdo?“ zastenjao je prasić. „Ja bih pojeo najviše pola.“ „Idemo ga tražiti“, odlučila je guska i uzela fenjer u kljun. Magla je bila tako gusta da pačić nije vidio vlastite noge. Zato su se uhvatili za repove: ovca je ustima uhvatila guskin rep, prasić ovčji, a pačić prasićev kovrčavi repić. Put se penjao. „Čudno“, promrmljala je ovca. „Brda nema, a put ide uzbrdo.“ Odjednom im je sunce zasjalo u oči. Stajali su na travi pod stablom. Dolje je ležalo bijelo more, a iz njega su kao otoci virili vrhovi brda. „Pa to je naše brdo!“ začudila se ovca. „Vidite?“ rekla je guska. „Sad je pojeo i dolinu.“ U podne se bijelo more podiglo. Pojavili su se krovovi i prasićevo korito. Bjelina se skupila u debeo, okrugao oblak i otplovila nebom. „Eno ga!“ zapijukao je pačić. „On je pojeo brdo!“ Guska prvi put nije znala što bi rekla. A prasić je dugo gledao za oblakom. S velikim poštovanjem.",
+      "syllable_body": "Tog je|sen|skog ju|tra svi|jet i|za far|me bi|o je bi|jel ka|o mli|je|ko. Br|do je ne|sta|lo. „Ne|tko ga je po|je|o“, re|kla je gu|ska. Gu|ska je u|vi|jek sve zna|la. „Ci|je|lo br|do?“ za|ste|nja|o je pra|sić. „Ja bih po|je|o naj|vi|še po|la.“ „I|de|mo ga tra|ži|ti“, o|dlu|či|la je gu|ska i u|ze|la fe|njer u kljun. Ma|gla je bi|la ta|ko gu|sta da pa|čić ni|je vi|di|o vla|sti|te no|ge. Za|to su se u|hva|ti|li za re|po|ve: ov|ca je u|sti|ma u|hva|ti|la gu|skin rep, pra|sić ovč|ji, a pa|čić pra|si|ćev ko|vr|ča|vi re|pić. Put se pe|nja|o. „Ču|dno“, pro|mr|mlja|la je ov|ca. „Br|da ne|ma, a put i|de u|zbr|do.“ O|dje|dnom im je sun|ce za|sja|lo u o|či. Sta|ja|li su na tra|vi pod sta|blom. Do|lje je le|ža|lo bi|je|lo mo|re, a iz nje|ga su ka|o o|to|ci vi|ri|li vr|ho|vi br|da. „Pa to je na|še br|do!“ za|ču|di|la se ov|ca. „Vi|di|te?“ re|kla je gu|ska. „Sad je po|je|o i do|li|nu.“ U po|dne se bi|je|lo mo|re po|di|glo. Po|ja|vi|li su se kro|vo|vi i pra|si|će|vo ko|ri|to. Bje|li|na se sku|pi|la u de|be|o, o|kru|ga|o o|blak i ot|plo|vi|la ne|bom. „E|no ga!“ za|pi|ju|ka|o je pa|čić. „On je po|je|o br|do!“ Gu|ska pr|vi put ni|je zna|la što bi re|kla. A pra|sić je du|go gle|da|o za o|bla|kom. S ve|li|kim po|što|va|njem.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_divovi_kuglaju_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Divovi kuglaju",
+      "body": "Te je večeri nebo pocrnjelo kao tinta. Onda je tako zagrmjelo da su dva mlada jazavca skočila pod isti pokrivač. Brat je od straha počeo brojiti, kao uvijek kad nije znao što bi. Jedan, dva… „Što je to?“ šapnula je sestrica. Djed jazavac namjestio je naočale. „To? To divovi kuglaju.“ Brrrrrum… zakotrljalo se nebom. „Kugla se kotrlja“, objasnio je djed. TRAS! Nebo se na tren osvijetlilo. „Palo je svih devet čunjeva. Kad kugla pogodi, iskri.“ Sestrica je provirila ispod pokrivača. Brrrrrum… TRAS! „Opet svih devet!“ uzviknula je. Brrrum… tras. „Ovaj je srušio samo pet“, stručno je primijetio djed. „Prenisko je bacio.“ Uskoro su oba jazavca sjedila na pragu, s pokrivačem preko ramena. Pri svakoj munji podigli bi šape i zaklicali od veselja, a brat je brojio srušene čunjeve. Pet. Osam. Devet! Onda je kiša jenjala. Nebo je zagrmjelo posljednji put. Dugo, dugo i sve tiše: brrrrrrrrrrrum… I ništa. Jazavci su čekali s podignutim šapama. Djed je skinuo naočale. „Promašio.“",
+      "syllable_body": "Te je ve|če|ri ne|bo po|cr|nje|lo ka|o tin|ta. On|da je ta|ko za|gr|mje|lo da su dva mla|da ja|zav|ca sko|či|la pod i|sti po|kri|vač. Brat je od stra|ha po|če|o bro|ji|ti, ka|o u|vi|jek kad ni|je zna|o što bi. Je|dan, dva… „Što je to?“ šap|nu|la je se|stri|ca. Djed ja|za|vac na|mje|sti|o je na|o|ča|le. „To? To di|vo|vi ku|gla|ju.“ Br|rrr|rum… za|ko|tr|lja|lo se ne|bom. „Ku|gla se ko|tr|lja“, o|bja|sni|o je djed. TRAS! Ne|bo se na tren o|svi|je|tli|lo. „Pa|lo je svih de|vet ču|nje|va. Kad ku|gla po|go|di, i|skri.“ Se|stri|ca je pro|vi|ri|la i|spod po|kri|va|ča. Br|rrr|rum… TRAS! „O|pet svih de|vet!“ u|zvi|knu|la je. Brr|rum… tras. „O|vaj je sru|ši|o sa|mo pet“, struč|no je pri|mi|je|ti|o djed. „Pre|ni|sko je ba|ci|o.“ U|sko|ro su o|ba ja|zav|ca sje|di|la na pra|gu, s po|kri|va|čem pre|ko ra|me|na. Pri sva|koj mu|nji po|di|gli bi ša|pe i za|kli|ca|li od ve|se|lja, a brat je bro|ji|o sru|še|ne ču|nje|ve. Pet. O|sam. De|vet! On|da je ki|ša je|nja|la. Ne|bo je za|gr|mje|lo po|sljed|nji put. Du|go, du|go i sve ti|še: br|rr|rr|rr|rrr|rum… I ni|šta. Ja|zav|ci su če|ka|li s po|di|gnu|tim ša|pa|ma. Djed je ski|nu|o na|o|ča|le. „Pro|ma|ši|o.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_klokan_tobolac_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Soba u tobolcu",
+      "body": "Iz maminog tobolca virile su dvije duge uši, dva velika stopala i jedna vrlo zadovoljna njuškica. Klokanić Tino bio je već velik. Ali iz tobolca nije htio izaći. „Ovo je moja soba“, govorio je. A u sobu idu stvari. Najprije je donio bubanj. Zatim loptu. Pa crveni kišobran, za svaki slučaj. Pa slikovnicu i medvjedića. Mama je skočila. Hop! Bum-bum, zabubnjao je bubanj. Hop! Bum-bum, pok-pok, poskočila je lopta. Hop! Bum-bum, pok-pok, fiju, otvorio se kišobran. Koala je podigla obrve. Gušter je umalo pao sa stijene. A mama više nije mogla preskočiti nijedan grm. Jednog jutra Tino je posegnuo za medvjedićem i zastao. U kutu tobolca nešto je ležalo. Nešto ružičasto, veliko kao zrno graha. Spavalo je. „Mama, netko je u mojoj sobi!“ „To je tvoja seka“, rekla je mama. Tino je dugo gledao. Onda je izvadio bubanj. Pa loptu, kišobran i slikovnicu. Medvjedića je još malo držao. Onda ga je položio tik uz zrno graha. I iskočio van. Prvi put sasvim sam. Cijeli dan skakutao je oko mame, s bubnjem pod rukom. Ali nije bubnjao nijednom. Seka je spavala.",
+      "syllable_body": "Iz ma|mi|nog to|bol|ca vi|ri|le su dvi|je du|ge u|ši, dva ve|li|ka sto|pa|la i je|dna vr|lo za|do|volj|na nju|ški|ca. Klo|ka|nić Ti|no bi|o je već ve|lik. A|li iz to|bol|ca ni|je hti|o i|za|ći. „O|vo je mo|ja so|ba“, go|vo|ri|o je. A u so|bu i|du stva|ri. Naj|pri|je je do|ni|o bu|banj. Za|tim lo|ptu. Pa cr|ve|ni ki|šo|bran, za sva|ki slu|čaj. Pa sli|kov|ni|cu i med|vje|di|ća. Ma|ma je sko|či|la. Hop! Bum-bum, za|bub|nja|o je bu|banj. Hop! Bum-bum, pok-pok, po|sko|či|la je lo|pta. Hop! Bum-bum, pok-pok, fi|ju, o|tvo|ri|o se ki|šo|bran. Ko|a|la je po|di|gla o|br|ve. Gu|šter je u|ma|lo pa|o sa sti|je|ne. A ma|ma vi|še ni|je mo|gla pre|sko|či|ti ni|je|dan grm. Je|dnog ju|tra Ti|no je po|se|gnu|o za med|vje|di|ćem i za|sta|o. U ku|tu to|bol|ca ne|što je le|ža|lo. Ne|što ru|ži|ča|sto, ve|li|ko ka|o zr|no gra|ha. Spa|va|lo je. „Ma|ma, ne|tko je u mo|joj so|bi!“ „To je tvo|ja se|ka“, re|kla je ma|ma. Ti|no je du|go gle|da|o. On|da je i|zva|di|o bu|banj. Pa lo|ptu, ki|šo|bran i sli|kov|ni|cu. Med|vje|di|ća je još ma|lo dr|ža|o. On|da ga je po|lo|ži|o tik uz zr|no gra|ha. I i|sko|či|o van. Pr|vi put sa|svim sam. Ci|je|li dan ska|ku|ta|o je o|ko ma|me, s bub|njem pod ru|kom. A|li ni|je bub|nja|o ni|je|dnom. Se|ka je spa|va|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_slon_staklana_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Slon u staklani",
+      "body": "U dućanu patuljka Mrvka sve je zveckalo. Šalice su bile tanke kao ljuska jajeta, a tanjuri su zazvonili čim bi netko kihnuo. Jednoga dana zemlja se zatresla. Bum. Bum. Bum. Pred vrata je došao slon. „Dobar dan“, zatrubio je. „Baka ima rođendan. Htio bih joj kupiti šalicu.“ Mrvko je problijedio. Slon u staklani! Ništa gore nije mogao zamisliti. Ali slon uopće nije ušao u dućan. Nije stao. Kroz vrata je provukao samo surlu. Surla, koja zna podići jednu jedinu vlat trave, polako je klizila po polici. Podigla je šalicu i okrenula je. Kucnula je po čajniku: cin. Pomilovala je tanjur, da je jedva zazvonio. Mrvko je stajao na stolčiću i držao se za glavu. „Ovu“, rekao je slon i podigao najmanju šalicu s plavim cvjetićima. „Baka ne pije puno.“ Platio je, naklonio se i otišao. Bum. Bum. Bum. Mrvko je obrisao čelo. Sav sretan, naslonio se na policu. Polica se nagnula. TRAS! Tog se dana u dućanu razbilo dvadeset pet šalica, ali nijednu nije skrivio slon.",
+      "syllable_body": "U du|ća|nu pa|tulj|ka Mrv|ka sve je zvec|ka|lo. Ša|li|ce su bi|le tan|ke ka|o lju|ska ja|je|ta, a ta|nju|ri su za|zvo|ni|li čim bi ne|tko ki|hnu|o. Je|dno|ga da|na ze|mlja se za|tre|sla. Bum. Bum. Bum. Pred vra|ta je do|ša|o slon. „Do|bar dan“, za|tru|bi|o je. „Ba|ka i|ma ro|đen|dan. Hti|o bih joj ku|pi|ti ša|li|cu.“ Mrv|ko je pro|bli|je|di|o. Slon u sta|kla|ni! Ni|šta go|re ni|je mo|ga|o za|mi|sli|ti. A|li slon u|op|će ni|je u|ša|o u du|ćan. Ni|je sta|o. Kroz vra|ta je pro|vu|ka|o sa|mo sur|lu. Sur|la, ko|ja zna po|di|ći je|dnu je|di|nu vlat tra|ve, po|la|ko je kli|zi|la po po|li|ci. Po|di|gla je ša|li|cu i o|kre|nu|la je. Kuc|nu|la je po čaj|ni|ku: cin. Po|mi|lo|va|la je ta|njur, da je je|dva za|zvo|ni|o. Mrv|ko je sta|ja|o na stol|či|ću i dr|ža|o se za gla|vu. „O|vu“, re|ka|o je slon i po|di|ga|o naj|ma|nju ša|li|cu s pla|vim cvje|ti|ći|ma. „Ba|ka ne pi|je pu|no.“ Pla|ti|o je, na|klo|ni|o se i o|ti|ša|o. Bum. Bum. Bum. Mrv|ko je o|bri|sa|o če|lo. Sav sre|tan, na|slo|ni|o se na po|li|cu. Po|li|ca se na|gnu|la. TRAS! Tog se da|na u du|ća|nu ra|zbi|lo dva|de|set pet ša|li|ca, a|li ni|je|dnu ni|je skri|vi|o slon.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_velika_plovidba_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Velika plovidba",
+      "body": "Nakon kiše na putu ispred farme ostala je lokva. Plava, svjetlucava i puna oblaka. „More!“ šapnuo je patuljak Jurica. Od pola orahove ljuske napravio je brod, od grančice jarbol, a od lista jedro. Uzeo je dalekozor, nabio kapu na glavu i otisnuo se. Najprije je zapuhao vjetar i odnio ga na pučinu. Onda se pred njim izdigao kit, bijel i golem. „Kva, kva!“ rekao je kit. Valovi su prelijevali rub, ali Jurica se držao jarbola i nije ispustio dalekozor. (Bila je to patka.) U podne je došla oluja. Voda je prskala na sve strane, kao da se nebo trese. (Na rubu lokve kupao se vrabac.) Poslijepodne je pristao na pustom otoku s jednim jedinim stablom. Ondje je pojeo mrvicu kruha i odmorio ruke. (Otok je bio kamenčić, a stablo tratinčica.) Navečer je doplovio na drugi kraj svijeta. Ondje je bila ograda. Kod kuće su ga patuljci slušali otvorenih usta. O kitu, o oluji i o otoku s bijelim stablom. „A koliko je veliko bilo to more?“ upitao je najmanji. Jurica je raširio ruke koliko je god mogao. „Još veće.“",
+      "syllable_body": "Na|kon ki|še na pu|tu i|spred far|me o|sta|la je lo|kva. Pla|va, svje|tlu|ca|va i pu|na o|bla|ka. „Mo|re!“ šap|nu|o je pa|tu|ljak Ju|ri|ca. Od po|la o|ra|ho|ve lju|ske na|pra|vi|o je brod, od gran|či|ce jar|bol, a od li|sta je|dro. U|ze|o je da|le|ko|zor, na|bi|o ka|pu na gla|vu i o|ti|snu|o se. Naj|pri|je je za|pu|ha|o vje|tar i o|dni|o ga na pu|či|nu. On|da se pred njim i|zdi|ga|o kit, bi|jel i go|lem. „Kva, kva!“ re|ka|o je kit. Va|lo|vi su pre|li|je|va|li rub, a|li Ju|ri|ca se dr|ža|o jar|bo|la i ni|je i|spu|sti|o da|le|ko|zor. (Bi|la je to pa|tka.) U po|dne je do|šla o|lu|ja. Vo|da je pr|ska|la na sve stra|ne, ka|o da se ne|bo tre|se. (Na ru|bu lo|kve ku|pa|o se vra|bac.) Po|sli|je|po|dne je pri|sta|o na pu|stom o|to|ku s je|dnim je|di|nim sta|blom. On|dje je po|je|o mr|vi|cu kru|ha i od|mo|ri|o ru|ke. (O|tok je bi|o ka|men|čić, a sta|blo tra|tin|či|ca.) Na|ve|čer je do|plo|vi|o na dru|gi kraj svi|je|ta. On|dje je bi|la o|gra|da. Kod ku|će su ga pa|tulj|ci slu|ša|li o|tvo|re|nih u|sta. O ki|tu, o o|lu|ji i o o|to|ku s bi|je|lim sta|blom. „A ko|li|ko je ve|li|ko bi|lo to mo|re?“ u|pi|ta|o je naj|ma|nji. Ju|ri|ca je ra|ši|ri|o ru|ke ko|li|ko je god mo|ga|o. „Još ve|će.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Croatian text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

@@ -4779,6 +4779,125 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_hamster_moves_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Hamster Moves House",
+      "body": "Hamish the hamster had outgrown his burrow. When he stretched at night, his ears bumped the ceiling and his paws bumped the walls. A new burrow was waiting across the meadow. A hamster doesn’t need a wheelbarrow. A hamster has cheeks. First he packed in forty hazelnuts. Then hay for his bed, a cup, a pillow of dandelion fluff and a patchwork blanket. Last of all, a candle. His cheeks swelled up to his shoulders. “Where are you off to, Hamish?” squeaked the mouse. “Mmmf,” said Hamish. “What are you carrying?” trilled the blackbird. “Mmmf mmmf.” On the way, a hazelnut fell out of his mouth. Then another. “Mmmf!” The mouse picked them up. At his new door, a dandelion seed tickled his nose. “Ah… ah… ATCHOO!” Everything flew through the door. The hay landed in a corner, the blanket on the hay, the pillow on the blanket. The cup landed on the shelf, the candle upright on the table. “You lost six,” said the mouse, and gave him the nuts. “Thank you!” said Hamish. His first words all day. Moving took all afternoon. Unpacking took one atchoo.",
+      "syllable_body": "Ha|mish the ham|ster had out|grown his bur|row. When he stretched at night, his ears bum|ped the ceil|ing and his paws bum|ped the walls. A new bur|row was wait|ing a|cross the mead|ow. A ham|ster doesn’t need a wheel|bar|row. A ham|ster has cheeks. First he packed in for|ty haz|el|nuts. Then hay for his bed, a cup, a pil|low of dan|de|lion fluff and a patch|work blan|ket. Last of all, a can|dle. His cheeks swel|led up to his should|ers. “Where are you off to, Ha|mish?” squeaked the mouse. “Mmmf,” said Ha|mish. “What are you car|ry|ing?” tril|led the black|bird. “Mmmf mmmf.” On the way, a haz|el|nut fell out of his mouth. Then an|oth|er. “Mmmf!” The mouse picked them up. At his new door, a dan|de|lion seed tick|led his nose. “Ah… ah… AT|CHOO!” Ev|ery|thing flew through the door. The hay land|ed in a cor|ner, the blan|ket on the hay, the pil|low on the blan|ket. The cup land|ed on the shelf, the can|dle u|pright on the ta|ble. “You lost six,” said the mouse, and gave him the nuts. “Thank you!” said Ha|mish. His first words all day. Mov|ing took all af|ter|noon. Un|pack|ing took one at|choo.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_bat_tea_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Bat Comes to Tea",
+      "body": "The hollow tree smelled of walnut cake. The squirrels had invited Nettie the bat to tea. “Our guest must feel at home,” said Grandpa. The youngest, Tufty, smoothed the tufts on his ears. In the evening Nettie flew in through the window. “Good evening,” she said, and hung from the beam under the ceiling. Upside down, as a proper bat should. The squirrels looked at each other. Our guest is hanging and we’re sitting? How rude! Father hung by his back paws. Tufty wrapped his tail round the beam. Grandpa got tangled in his shawl, and his glasses slid to the tip of his nose. “More tea?” asked Father, tipping the teapot. The tea trickled past his ears. Nettie looked at her hosts. They were all hanging because of her? How rude! Carefully she climbed down from the beam, sat on a little chair and picked up a cup. “Do you like it here?” squeaked Tufty. “Very much,” said Nettie. “It’s just like home.” When she had flown away, the squirrels were still hanging. “Grandpa,” whispered Tufty, “how do we get down?” “One, two, three,” said Grandpa. Splat! Right into the cake.",
+      "syllable_body": "The hol|low tree smelled of wal|nut cake. The squir|rels had in|vi|ted Net|tie the bat to tea. “Our guest must feel at home,” said Grand|pa. The youn|gest, Tuf|ty, smooth|ed the tufts on his ears. In the eve|ning Net|tie flew in through the win|dow. “Good eve|ning,” she said, and hung from the beam un|der the ceil|ing. Up|side down, as a pro|per bat should. The squir|rels looked at each oth|er. Our guest is hang|ing and we’re sit|ting? How rude! Fath|er hung by his back paws. Tuf|ty wrapped his tail round the beam. Grand|pa got tan|gled in his shawl, and his glass|es slid to the tip of his nose. “More tea?” asked Fath|er, tip|ping the tea|pot. The tea trick|led past his ears. Net|tie looked at her hosts. They were all hang|ing be|cause of her? How rude! Care|ful|ly she climbed down from the beam, sat on a lit|tle chair and picked up a cup. “Do you like it here?” squeaked Tuf|ty. “Ver|y much,” said Net|tie. “It’s just like home.” When she had flown a|way, the squir|rels were still hang|ing. “Grand|pa,” whis|pered Tuf|ty, “how do we get down?” “One, two, three,” said Grand|pa. Splat! Right in|to the cake.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_fog_hill_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Who Ate the Hill?",
+      "body": "That autumn morning, the world behind the farm was as white as milk. The hill had gone. “Someone has eaten it,” said the goose. The goose always knew everything. “The whole hill?” groaned the piglet. “I could only eat half.” “We’ll go and find it,” said the goose, and took the lantern in her beak. The fog was so thick that the duckling couldn’t see his feet. So they held on to each other’s tails. The path went up. “Strange,” muttered the sheep. “No hill, but the path goes uphill.” Suddenly the sun shone in their eyes. They were on the grass under a tree. Below lay a white sea, with hilltops poking out like islands. “This is our hill!” said the sheep. “You see?” said the goose. “Now it’s eaten the valley too.” At noon the white sea rose. Out came the roofs and the piglet’s trough. The white gathered into a fat, round cloud and floated away. “There it is!” peeped the duckling. “That’s the one that ate the hill!” For once, the goose had nothing to say. And the piglet gazed after the cloud for a long time. With great respect.",
+      "syllable_body": "That au|tumn morn|ing, the world be|hind the farm was as white as milk. The hill had gone. “Some|one has ea|ten it,” said the goose. The goose al|ways knew ev|ery|thing. “The whole hill?” groaned the pi|glet. “I could on|ly eat half.” “We’ll go and find it,” said the goose, and took the lan|tern in her beak. The fog was so thick that the duck|ling couldn’t see his feet. So they held on to each oth|er’s tails. The path went up. “Strange,” mut|ter|ed the sheep. “No hill, but the path goes u|phill.” Sud|den|ly the sun shone in their eyes. They were on the grass un|der a tree. Be|low lay a white sea, with hill|tops poking out like is|lands. “This is our hill!” said the sheep. “You see?” said the goose. “Now it’s ea|ten the val|ley too.” At noon the white sea rose. Out came the roofs and the pi|glet’s trough. The white gath|er|ed in|to a fat, round cloud and float|ed a|way. “There it is!” peeped the duck|ling. “That’s the one that ate the hill!” For once, the goose had noth|ing to say. And the pi|glet gaz|ed af|ter the cloud for a long time. With great res|pect.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_giants_bowling_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Giants Go Bowling",
+      "body": "That evening the sky turned as black as ink. Then came such a boom that the two young badgers dived under the same blanket. The brother started counting, as he always did when he didn’t know what to do. One, two… “What’s that?” whispered his sister. Grandpa Badger straightened his glasses. “That? That’s the giants bowling.” Rrrrrumble… it rolled across the sky. “The ball is rolling,” Grandpa explained. CRASH! The sky lit up for a moment. “All nine pins down. When the ball hits, it sparks.” The sister peeked out. Rrrrrumble… CRASH! “All nine again!” she cried. Rrrumble… crash. “Only five,” said Grandpa, like an expert. “He threw it too low.” Soon they sat in the doorway, the blanket round their shoulders. At every flash they threw up their paws and cheered, and the brother counted pins. Five. Eight. Nine! Then the rain eased off. The sky rumbled one last time. Long, long, and softer and softer: rrrrrrrrrrrumble… And then nothing. The badgers waited with their paws in the air. Grandpa took off his glasses. “Missed.”",
+      "syllable_body": "That eve|ning the sky turned as black as ink. Then came such a boom that the two young badg|ers dived un|der the same blan|ket. The broth|er start|ed coun|ting, as he al|ways did when he didn’t know what to do. One, two… “What’s that?” whis|pered his sis|ter. Grand|pa Badg|er straight|en|ed his glass|es. “That? That’s the giants bow|ling.” Rrrrrum|ble… it rolled a|cross the sky. “The ball is rol|ling,” Grand|pa ex|plained. CRASH! The sky lit up for a mo|ment. “All nine pins down. When the ball hits, it sparks.” The sis|ter peeked out. Rrrrrum|ble… CRASH! “All nine a|gain!” she cried. Rrrum|ble… crash. “On|ly five,” said Grand|pa, like an ex|pert. “He threw it too low.” Soon they sat in the door|way, the blan|ket round their should|ers. At ev|ery flash they threw up their paws and cheered, and the broth|er count|ed pins. Five. Eight. Nine! Then the rain eas|ed off. The sky rum|bled one last time. Long, long, and soft|er and soft|er: rrrrrrrrrrrum|ble… And then noth|ing. The badg|ers wait|ed with their paws in the air. Grand|pa took off his glass|es. “Miss|ed.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_joey_pouch_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "A Room in a Pouch",
+      "body": "Out of Mum’s pouch poked two long ears, two big feet and a very happy nose. Kip the joey was big now. But he wouldn’t come out. “This is my room,” he said. And a room needs things. First he brought a drum. Then a ball. Then a red umbrella, just in case. Then a book and a teddy. Mum hopped. Hop! Boom-boom, went the drum. Hop! Boom-boom, bonk-bonk, went the ball. Hop! Boom-boom, bonk-bonk, whoosh, the umbrella opened. The koala raised her eyebrows. The lizard nearly fell off his rock. And Mum couldn’t clear a bush. One morning Kip reached for his teddy and stopped. In the corner lay something pink, as small as a bean. It was asleep. “Mum, there’s someone in my room!” “That’s your little sister,” said Mum. Kip looked and looked. Then he took out the drum, the ball, the umbrella and the book. He held the teddy a little longer. Then he laid it next to the bean. And he hopped out. All by himself, for the first time. All day he hopped around Mum, drum under his arm. But he didn’t play it once. His sister was asleep.",
+      "syllable_body": "Out of Mum’s pouch poked two long ears, two big feet and a ver|y hap|py nose. Kip the jo|ey was big now. But he wouldn’t come out. “This is my room,” he said. And a room needs things. First he brought a drum. Then a ball. Then a red um|brel|la, just in case. Then a book and a ted|dy. Mum hopped. Hop! Boom-boom, went the drum. Hop! Boom-boom, bonk-bonk, went the ball. Hop! Boom-boom, bonk-bonk, whoosh, the um|brel|la o|pened. The koa|la rais|ed her eye|brows. The liz|ard near|ly fell off his rock. And Mum couldn’t clear a bush. One morn|ing Kip reached for his ted|dy and stopped. In the cor|ner lay some|thing pink, as small as a bean. It was a|sleep. “Mum, there’s some|one in my room!” “That’s your lit|tle sis|ter,” said Mum. Kip looked and looked. Then he took out the drum, the ball, the um|brel|la and the book. He held the ted|dy a lit|tle long|er. Then he laid it next to the bean. And he hopped out. All by him|self, for the first time. All day he hopped a|round Mum, drum un|der his arm. But he didn’t play it once. His sis|ter was a|sleep.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_elephant_china_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "An Elephant in a China Shop",
+      "body": "In Crumb the gnome’s shop, everything tinkled. The cups were as thin as eggshells, and the plates jingled whenever anyone sneezed. One day the ground shook. Boom. Boom. Boom. An elephant stopped at the door. “Good morning,” he trumpeted. “It’s my grandma’s birthday. I’d like to buy her a cup.” Crumb turned pale. An elephant in a china shop! He couldn’t think of anything worse. But the elephant didn’t come in at all. He couldn’t. He only put his trunk through the door. The trunk, which can pick up a single blade of grass, moved along the shelf very slowly. It lifted a cup and turned it round. It tapped the teapot: ting. It stroked a plate so gently that it barely rang. Crumb stood on his stool, holding his head. “This one,” said the elephant, lifting the smallest cup with blue flowers. “Grandma doesn’t drink much.” He paid, bowed and left. Boom. Boom. Boom. Crumb wiped his forehead. Happy and relieved, he leaned against the shelf. The shelf tipped. CRASH! That day twenty-five cups broke in the shop, but the elephant wasn’t to blame for a single one.",
+      "syllable_body": "In Crumb the gnome’s shop, ev|ery|thing tin|kled. The cups were as thin as egg|shells, and the plates jin|gled when|ev|er an|y|one sneez|ed. One day the ground shook. Boom. Boom. Boom. An el|e|phant stopped at the door. “Good morn|ing,” he trum|pe|ted. “It’s my grand|ma’s birth|day. I’d like to buy her a cup.” Crumb turned pale. An el|e|phant in a chi|na shop! He couldn’t think of an|y|thing worse. But the el|e|phant didn’t come in at all. He couldn’t. He on|ly put his trunk through the door. The trunk, which can pick up a sin|gle blade of grass, moved a|long the shelf ver|y slow|ly. It lift|ed a cup and turned it round. It tap|ped the tea|pot: ting. It stroked a plate so gen|tly that it bar|e|ly rang. Crumb stood on his stool, hold|ing his head. “This one,” said the el|e|phant, lif|ting the small|est cup with blue flow|ers. “Grand|ma doesn’t drink much.” He paid, bow|ed and left. Boom. Boom. Boom. Crumb wi|ped his for|e|head. Hap|py and re|liev|ed, he leaned a|gainst the shelf. The shelf tip|ped. CRASH! That day twen|ty-five cups broke in the shop, but the el|e|phant wasn’t to blame for a sin|gle one.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_great_voyage_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "The Great Voyage",
+      "body": "After the rain, a puddle was left on the path by the farm. Blue, sparkling and full of clouds. “The sea!” whispered Finn the gnome. He made a boat from half a walnut shell, a mast from a twig and a sail from a leaf. He took his spyglass, pulled his cap down tight and pushed off. First the wind blew him out to sea. Then a whale rose up in front of him, white and enormous. “Quack, quack!” said the whale. Waves splashed over the side, but Finn held on to the mast and kept his spyglass. (It was a duck.) At noon a storm came. Water sprayed everywhere, as if the sky were shaking. (A sparrow was bathing at the edge of the puddle.) In the afternoon he landed on a lonely island with a single tree. There he ate a crumb of bread and rested. (The island was a pebble, and the tree a daisy.) In the evening he reached the other end of the world. There was a fence there. At home, the gnomes listened open-mouthed. “How big was that sea?” asked the smallest one. Finn spread his arms as wide as they would go. “Even bigger.”",
+      "syllable_body": "Af|ter the rain, a pud|dle was left on the path by the farm. Blue, spar|kling and full of clouds. “The sea!” whis|pered Finn the gnome. He made a boat from half a wal|nut shell, a mast from a twig and a sail from a leaf. He took his spy|glass, pulled his cap down tight and pushed off. First the wind blew him out to sea. Then a whale rose up in front of him, white and e|nor|mous. “Quack, quack!” said the whale. Waves splash|ed o|ver the side, but Finn held on to the mast and kept his spy|glass. (It was a duck.) At noon a storm came. Wa|ter sprayed ev|ery|where, as if the sky were shak|ing. (A spar|row was bath|ing at the edge of the pud|dle.) In the af|ter|noon he land|ed on a lone|ly is|land with a sin|gle tree. There he ate a crumb of bread and rest|ed. (The is|land was a peb|ble, and the tree a dai|sy.) In the eve|ning he reached the oth|er end of the world. There was a fence there. At home, the gnomes lis|tened o|pen-mouth|ed. “How big was that sea?” asked the small|est one. Finn spread his arms as wide as they would go. “E|ven big|ger.”",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original English text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }

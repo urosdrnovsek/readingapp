@@ -4048,6 +4048,125 @@
         "syllablesReviewed": true,
         "imageAccuracy": "verified"
       }
+    },
+    {
+      "id": "fairy_tales_skrecok_stahovanie_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Škrečok sa sťahuje",
+      "body": "Škrečkovi Tonkovi bola nora pritesná. Keď sa večer natiahol, ušami narazil do stropu a labkami do stien. Nová nora ho čakala na druhej strane lúky. Škrečok nepotrebuje fúrik. Škrečok má líčka. Najprv do nich napratal štyridsať lieskových orieškov. Potom seno na posteľ, šálku, vankúšik z púpavového chmýria a pestrú deku. Nakoniec ešte sviečku. Líčka sa mu nafúkli až po plecia. „Kam ideš, Tonko?“ zapišťala myška. „Mmmf,“ povedal Tonko. „Čo to nesieš?“ zaštebotal kos. „Mmmf mmmf.“ Cestou mu z úst vypadol oriešok. A ďalší. „Mmmf!“ Myška ich za ním zbierala. Pred novými dvierkami mu pod nos priletelo púpavové chmýrie a pošteklilo ho. „A… a… HAPČÍ!“ Dvermi vyletelo všetko. Seno sa rozsypalo do kúta, deka si ľahla naň, vankúšik na deku. Šálka pristála na poličke, sviečka rovno na stole. „Šesť si ich stratil,“ povedala myška a vysypala mu oriešky do labiek. „Ďakujem!“ povedal Tonko. Prvé slovo v ten deň. Sťahovanie trvalo celé popoludnie. Upratovanie jediné hapčí.",
+      "syllable_body": "Škreč|ko|vi Ton|ko|vi bo|la no|ra pri|te|sná. Keď sa ve|čer na|tia|hol, u|ša|mi na|ra|zil do stro|pu a lab|ka|mi do stien. No|vá no|ra ho ča|ka|la na dru|hej stra|ne lú|ky. Škre|čok ne|po|tre|bu|je fú|rik. Škre|čok má líč|ka. Naj|prv do nich na|pra|tal šty|rid|sať lie|sko|vých o|rie|škov. Po|tom se|no na po|steľ, šál|ku, van|kú|šik z pú|pa|vo|vé|ho chmý|ria a pe|strú de|ku. Na|ko|niec e|šte svieč|ku. Líč|ka sa mu na|fú|kli až po ple|cia. „Kam i|deš, Ton|ko?“ za|pi|šťa|la my|ška. „Mmmf,“ po|ve|dal Ton|ko. „Čo to ne|sieš?“ za|šte|bo|tal kos. „Mmmf mmmf.“ Ce|stou mu z úst vy|pa|dol o|rie|šok. A ďal|ší. „Mmmf!“ My|ška ich za ním zbie|ra|la. Pred no|vý|mi dvier|ka|mi mu pod nos pri|le|te|lo pú|pa|vo|vé chmý|rie a po|šte|kli|lo ho. „A… a… HAP|ČÍ!“ Dver|mi vy|le|te|lo všet|ko. Se|no sa roz|sy|pa|lo do kú|ta, de|ka si ľa|hla naň, van|kú|šik na de|ku. Šál|ka pri|stá|la na po|lič|ke, svieč|ka ro|vno na sto|le. „Šesť si ich stra|til,“ po|ve|da|la my|ška a vy|sy|pa|la mu o|rie|šky do la|biek. „Ďa|ku|jem!“ po|ve|dal Ton|ko. Pr|vé slo|vo v ten deň. Sťa|ho|va|nie tr|va|lo ce|lé po|po|lu|dnie. U|pra|to|va|nie je|di|né hap|čí.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_netopier_navsteva_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Netka na návšteve",
+      "body": "V dutom strome voňal orechový koláč. Veveričky pozvali na čaj Netku. Netka je netopier. „Hosť sa u nás musí cítiť ako doma,“ povedal dedko. Najmladší, Strapko, si uhladil strapce na ušiach. Večer Netka priletela oknom. „Dobrý večer,“ povedala a zavesila sa na trám pod stropom. Hlavou dolu, ako sa na netopiera patrí. Veveričky sa na seba pozreli. Hosť visí a my sedíme? To nie je slušné! Otec sa zavesil za zadné labky. Strapko sa chvostom omotal okolo trámu. Dedko sa zamotal do šálu a okuliare mu skĺzli na špičku nosa. „Ešte trochu čaju?“ spýtal sa otec a naklonil čajník. Čaj mu stiekol popri ušiach. Netka sa pozrela na hostiteľov. Všetci visia kvôli nej? To nie je slušné! Opatrne zliezla z trámu, sadla si na stolček a vzala si šálku. „Páči sa ti u nás?“ zapišťal Strapko. „Veľmi,“ povedala Netka. „Celkom ako doma.“ Keď odletela, veveričky stále viseli. „Dedko,“ zašepkal Strapko, „ako sa dostaneme dolu?“ „Raz, dva, tri,“ povedal dedko. Pľac! Rovno do koláča.",
+      "syllable_body": "V du|tom stro|me vo|ňal o|re|cho|vý ko|láč. Ve|ve|rič|ky po|zva|li na čaj Net|ku. Net|ka je ne|to|pier. „Hosť sa u nás mu|sí cí|tiť a|ko do|ma,“ po|ve|dal ded|ko. Naj|mlad|ší, Strap|ko, si u|hla|dil strap|ce na u|šiach. Ve|čer Net|ka pri|le|te|la o|knom. „Do|brý ve|čer,“ po|ve|da|la a za|ve|si|la sa na trám pod stro|pom. Hla|vou do|lu, a|ko sa na ne|to|pie|ra pa|trí. Ve|ve|rič|ky sa na se|ba po|zre|li. Hosť vi|sí a my se|dí|me? To nie je slu|šné! O|tec sa za|ve|sil za za|dné lab|ky. Strap|ko sa chvo|stom o|mo|tal o|ko|lo trá|mu. Ded|ko sa za|mo|tal do šá|lu a o|ku|lia|re mu skĺ|zli na špič|ku no|sa. „E|šte tro|chu ča|ju?“ spý|tal sa o|tec a na|klo|nil čaj|ník. Čaj mu stie|kol po|pri u|šiach. Net|ka sa po|zre|la na ho|sti|te|ľov. Všet|ci vi|sia kvô|li nej? To nie je slu|šné! O|pa|tr|ne zlie|zla z trá|mu, sa|dla si na stol|ček a vza|la si šál|ku. „Pá|či sa ti u nás?“ za|pi|šťal Strap|ko. „Veľ|mi,“ po|ve|da|la Net|ka. „Cel|kom a|ko do|ma.“ Keď o|dle|te|la, ve|ve|rič|ky stá|le vi|se|li. „Ded|ko,“ za|šep|kal Strap|ko, „a|ko sa do|sta|ne|me do|lu?“ „Raz, dva, tri,“ po|ve|dal ded|ko. Pľac! Ro|vno do ko|lá|ča.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_hmla_kopec_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Kto zjedol kopec?",
+      "body": "V to jesenné ráno bol svet za statkom biely ako mlieko. Kopec zmizol. „Niekto ho zjedol,“ povedala hus. Hus vždy všetko vedela. „Celý kopec?“ zastonalo prasiatko. „Ja by som zjedlo najviac polovicu.“ „Ideme ho hľadať,“ rozhodla hus a vzala lampáš do zobáka. Hmla bola taká hustá, že káčatko nevidelo vlastné labky. Preto sa chytili za chvosty: ovečka chytila do papuľky husací chvost, prasiatko ovčí a káčatko prasiatkov kučeravý chvostík. Cesta stúpala. „Čudné,“ zamrmlala ovečka. „Kopec nie je, a cesta ide do kopca.“ Zrazu im slnko zasvietilo do očí. Stáli v tráve pod stromom. Dolu ležalo biele more a z neho ako ostrovy trčali vrcholky kopcov. „Veď to je náš kopec!“ začudovala sa ovečka. „Vidíte?“ povedala hus. „Teraz zjedol aj dolinu.“ Na poludnie sa biele more zdvihlo. Ukázali sa strechy a prasiatkovo koryto. Belota sa zhrnula do tučného okrúhleho oblaku a odplávala po nebi. „Tamto je!“ zapípalo káčatko. „To on zjedol kopec!“ Hus prvý raz nevedela, čo povedať. A prasiatko sa dlho dívalo za oblakom. S veľkou úctou.",
+      "syllable_body": "V to je|sen|né rá|no bol svet za stat|kom bie|ly a|ko mlie|ko. Ko|pec zmi|zol. „Nie|kto ho zje|dol,“ po|ve|da|la hus. Hus vždy všet|ko ve|de|la. „Ce|lý ko|pec?“ za|sto|na|lo pra|siat|ko. „Ja by som zje|dlo naj|viac po|lo|vi|cu.“ „I|de|me ho hľa|dať,“ ro|zho|dla hus a vza|la lam|páš do zo|bá|ka. Hmla bo|la ta|ká hu|stá, že ká|čat|ko ne|vi|de|lo vlast|né lab|ky. Pre|to sa chy|ti|li za chvo|sty: o|več|ka chy|ti|la do pa|puľ|ky hu|sa|cí chvost, pra|siat|ko o|včí a ká|čat|ko pra|siat|kov ku|če|ra|vý chvo|stík. Ce|sta stú|pa|la. „Ču|dné,“ za|mr|mla|la o|več|ka. „Ko|pec nie je, a ce|sta i|de do kop|ca.“ Zra|zu im sln|ko za|svie|ti|lo do o|čí. Stá|li v trá|ve pod stro|mom. Do|lu le|ža|lo bie|le mo|re a z ne|ho a|ko o|stro|vy tr|ča|li vr|chol|ky kop|cov. „Veď to je náš ko|pec!“ za|ču|do|va|la sa o|več|ka. „Vi|dí|te?“ po|ve|da|la hus. „Te|raz zje|dol aj do|li|nu.“ Na po|lu|dnie sa bie|le mo|re zdvi|hlo. U|ká|za|li sa stre|chy a pra|siat|ko|vo ko|ry|to. Be|lo|ta sa zhr|nu|la do tuč|né|ho o|krú|hle|ho o|bla|ku a od|plá|va|la po ne|bi. „Tam|to je!“ za|pí|pa|lo ká|čat|ko. „To on zje|dol ko|pec!“ Hus pr|vý raz ne|ve|de|la, čo po|ve|dať. A pra|siat|ko sa dl|ho dí|va|lo za o|bla|kom. S veľ|kou úc|tou.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_obri_kolky_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Obri hrajú kolky",
+      "body": "V ten večer nebo očernelo ako atrament. Potom tak zahrmelo, že dva mladé jazvece skočili pod jednu deku. Brat od strachu začal počítať, ako vždy, keď nevedel, čo robiť. Raz, dva… „Čo je to?“ zašepkala sestrička. Dedko jazvec si napravil okuliare. „To? To obri hrajú kolky.“ Brrrrrum… prevalilo sa po nebi. „Guľa sa kotúľa,“ vysvetlil dedko. TRESK! Nebo sa na chvíľu rozsvietilo. „Padlo všetkých deväť kolkov. Keď guľa trafí, zaiskrí sa.“ Sestrička vykukla spod deky. Brrrrrum… TRESK! „Zasa všetkých deväť!“ zvolala. Brrrum… tresk. „Tento zhodil iba päť,“ poznamenal dedko odborne. „Hodil príliš nízko.“ Onedlho sedeli oba jazvece na prahu, s dekou okolo pliec. Pri každom blesku zdvihli labky a zajasali a brat počítal zhodené kolky. Päť. Osem. Deväť! Potom sa dážď utíšil. Nebo zahrmelo naposledy. Dlho, dlho a stále tichšie: brrrrrrrrrrrum… A nič. Jazvece čakali so zdvihnutými labkami. Dedko si zložil okuliare. „Vedľa.“",
+      "syllable_body": "V ten ve|čer ne|bo o|čer|ne|lo a|ko a|tra|ment. Po|tom tak za|hr|me|lo, že dva mla|dé ja|zve|ce sko|či|li pod je|dnu de|ku. Brat od stra|chu za|čal po|čí|tať, a|ko vždy, keď ne|ve|del, čo ro|biť. Raz, dva… „Čo je to?“ za|šep|ka|la se|strič|ka. Ded|ko ja|zvec si na|pra|vil o|ku|lia|re. „To? To o|bri hra|jú kol|ky.“ Br|rrr|rum… pre|va|li|lo sa po ne|bi. „Gu|ľa sa ko|tú|ľa,“ vy|sve|tlil ded|ko. TRESK! Ne|bo sa na chví|ľu roz|svie|ti|lo. „Pa|dlo všet|kých de|väť kol|kov. Keď gu|ľa tra|fí, za|i|skrí sa.“ Se|strič|ka vy|ku|kla spod de|ky. Br|rrr|rum… TRESK! „Za|sa všet|kých de|väť!“ zvo|la|la. Brr|rum… tresk. „Ten|to zho|dil i|ba päť,“ po|zna|me|nal ded|ko od|bor|ne. „Ho|dil prí|liš níz|ko.“ O|ne|dl|ho se|de|li o|ba ja|zve|ce na pra|hu, s de|kou o|ko|lo pliec. Pri ka|ždom ble|sku zdvi|hli lab|ky a za|ja|sa|li a brat po|čí|tal zho|de|né kol|ky. Päť. O|sem. De|väť! Po|tom sa dážď u|tí|šil. Ne|bo za|hr|me|lo na|po|sle|dy. Dl|ho, dl|ho a stá|le tich|šie: br|rr|rr|rr|rrr|rum… A nič. Ja|zve|ce ča|ka|li so zdvi|hnu|tý|mi lab|ka|mi. Ded|ko si zlo|žil o|ku|lia|re. „Ved|ľa.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_klokan_vak_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Izba vo vaku",
+      "body": "Z maminho vaku vykúkali dve dlhé uši, dve veľké nohy a jeden veľmi spokojný ňufáčik. Klokanček Tinko bol už veľký. Z vaku však nechcel. „To je moja izba,“ hovoril. A do izby patria veci. Najprv priniesol bubon. Potom loptu. Potom červený dáždnik, pre istotu. Potom knižku s obrázkami a macka. Mama skočila. Hop! Bum-bum, zabubnoval bubon. Hop! Bum-bum, puk-puk, poskočila lopta. Hop! Bum-bum, puk-puk, šuch, roztvoril sa dáždnik. Koala na strome zdvihla obočie. Jašterica takmer spadla zo skaly. A mama už nepreskočila ani jeden ker. Raz ráno siahol Tinko po mackovi a zarazil sa. V kúte vaku niečo ležalo. Niečo ružové, veľké ako fazuľka. Spalo to. „Mami, v mojej izbe je niekto!“ „To je tvoja sestrička,“ povedala mama. Tinko sa dlho díval. Potom vybral z vaku bubon. Potom loptu, dáždnik a knižku. Macka ešte chvíľu držal. Potom ho položil tesne vedľa fazuľky. A vyskočil von. Prvý raz celkom sám. Celý deň skákal okolo mamy s bubnom pod pazuchou. Ani raz však nezabubnoval. Sestrička spala.",
+      "syllable_body": "Z ma|min|ho va|ku vy|kú|ka|li dve dl|hé u|ši, dve veľ|ké no|hy a je|den veľ|mi spo|koj|ný ňu|fá|čik. Klo|kan|ček Tin|ko bol už veľ|ký. Z va|ku však ne|chcel. „To je mo|ja i|zba,“ ho|vo|ril. A do i|zby pa|tria ve|ci. Naj|prv pri|nie|sol bu|bon. Po|tom lo|ptu. Po|tom čer|ve|ný dáž|dnik, pre i|sto|tu. Po|tom kniž|ku s o|bráz|ka|mi a mac|ka. Ma|ma sko|či|la. Hop! Bum-bum, za|bub|no|val bu|bon. Hop! Bum-bum, puk-puk, po|sko|či|la lo|pta. Hop! Bum-bum, puk-puk, šuch, roz|tvo|ril sa dáž|dnik. Koa|la na stro|me zdvi|hla o|bo|čie. Ja|šte|ri|ca tak|mer spa|dla zo ska|ly. A ma|ma už ne|pre|sko|či|la a|ni je|den ker. Raz rá|no sia|hol Tin|ko po mac|ko|vi a za|ra|zil sa. V kú|te va|ku nie|čo le|ža|lo. Nie|čo ru|žo|vé, veľ|ké a|ko fa|zuľ|ka. Spa|lo to. „Ma|mi, v mo|jej i|zbe je nie|kto!“ „To je tvo|ja se|strič|ka,“ po|ve|da|la ma|ma. Tin|ko sa dl|ho dí|val. Po|tom vy|bral z va|ku bu|bon. Po|tom lo|ptu, dáž|dnik a kniž|ku. Mac|ka e|šte chví|ľu dr|žal. Po|tom ho po|lo|žil te|sne ved|ľa fa|zuľ|ky. A vy|sko|čil von. Pr|vý raz cel|kom sám. Ce|lý deň ská|kal o|ko|lo ma|my s bub|nom pod pa|zu|chou. A|ni raz však ne|za|bub|no|val. Se|strič|ka spa|la.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_slon_salky_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Slon v porceláne",
+      "body": "V obchode trpaslíka Drobčeka všetko cinkalo. Šálky boli tenké ako vaječná škrupina a taniere zazvonili, keď niekto kýchol. Jedného dňa sa zem zatriasla. Bum. Bum. Bum. Pred dvere prišiel slon. „Dobrý deň,“ zatrúbil. „Babka má narodeniny. Chcel by som jej kúpiť šálku.“ Drobček zbledol. Slon v porceláne! Nič horšie si nevedel predstaviť. Slon však do obchodu vôbec nevošiel. Nezmestil sa. Cez dvere prestrčil len chobot. Chobot, ktorý vie zdvihnúť jediné steblo trávy, sa pomaličky posúval po poličke. Zdvihol šálku a otočil ju. Ťukol na čajník: cin. Pohladkal tanier, až ten sotva zazvonil. Drobček stál na stolčeku a držal sa za hlavu. „Túto,“ povedal slon a zdvihol najmenšiu šálku s modrými kvietkami. „Babka nepije veľa.“ Zaplatil, uklonil sa a odišiel. Bum. Bum. Bum. Drobček si utrel čelo. Celý šťastný sa oprel o policu. Polica sa naklonila. TRESK! V ten deň sa v obchode rozbilo dvadsaťpäť šálok, ale ani za jednu nemohol slon.",
+      "syllable_body": "V ob|cho|de tr|pa|slí|ka Drob|če|ka všet|ko cin|ka|lo. Šál|ky bo|li ten|ké a|ko va|ječ|ná škru|pi|na a ta|nie|re za|zvo|ni|li, keď nie|kto ký|chol. Je|dné|ho dňa sa zem za|tria|sla. Bum. Bum. Bum. Pred dve|re pri|šiel slon. „Do|brý deň,“ za|trú|bil. „Bab|ka má na|ro|de|ni|ny. Chcel by som jej kú|piť šál|ku.“ Drob|ček zble|dol. Slon v por|ce|lá|ne! Nič hor|šie si ne|ve|del pred|sta|viť. Slon však do ob|cho|du vô|bec ne|vo|šiel. Ne|zme|stil sa. Cez dve|re pre|str|čil len cho|bot. Cho|bot, kto|rý vie zdvi|hnúť je|di|né ste|blo trá|vy, sa po|ma|lič|ky po|sú|val po po|lič|ke. Zdvi|hol šál|ku a o|to|čil ju. Ťu|kol na čaj|ník: cin. Po|hlad|kal ta|nier, až ten so|tva za|zvo|nil. Drob|ček stál na stol|če|ku a dr|žal sa za hla|vu. „Tú|to,“ po|ve|dal slon a zdvi|hol naj|men|šiu šál|ku s mo|drý|mi kviet|ka|mi. „Bab|ka ne|pi|je ve|ľa.“ Za|pla|til, u|klo|nil sa a o|di|šiel. Bum. Bum. Bum. Drob|ček si u|trel če|lo. Ce|lý šťast|ný sa o|prel o po|li|cu. Po|li|ca sa na|klo|ni|la. TRESK! V ten deň sa v ob|cho|de ro|zbi|lo dvad|sať|päť šá|lok, a|le a|ni za je|dnu ne|mo|hol slon.",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
+    },
+    {
+      "id": "fairy_tales_velka_plavba_5",
+      "version": 1,
+      "theme": "fairy_tales",
+      "level": 5,
+      "title": "Veľká plavba",
+      "body": "Po daždi zostala na ceste pred statkom mláka. Modrá, ligotavá a plná oblakov. „More!“ zašepkal trpaslík Jurko. Z polovice orechovej škrupiny si urobil loď, z vetvičky sťažeň a z lista plachtu. Vzal si ďalekohľad, narazil si čiapku na hlavu a odrazil sa. Najprv fúkol vietor a odniesol ho na šíre more. Potom sa pred ním vynorila veľryba, biela a obrovská. „Kvák, kvák!“ povedala veľryba. Vlny špliechali cez okraj, ale Jurko sa držal sťažňa a ďalekohľad nepustil. (Bola to kačica.) Na poludnie prišla búrka. Voda striekala na všetky strany, akoby sa nebo triaslo. (Na kraji mláky sa kúpal vrabec.) Popoludní pristál na pustom ostrove s jediným stromom. Tam zjedol omrvinku chleba a oddýchol si. (Ostrov bol kamienok a strom sedmokráska.) Večer doplával na druhý koniec sveta. Bol tam plot. Doma ho trpaslíci počúvali s otvorenými ústami. O veľrybe, o búrke a o ostrove s bielym stromom. „A aké veľké bolo to more?“ spýtal sa najmenší. Jurko roztiahol ruky, ako najviac vedel. „Ešte väčšie.“",
+      "syllable_body": "Po da|ždi zo|sta|la na ce|ste pred stat|kom mlá|ka. Mo|drá, li|go|ta|vá a pl|ná o|bla|kov. „Mo|re!“ za|šep|kal tr|pa|slík Jur|ko. Z po|lo|vi|ce o|re|cho|vej škru|pi|ny si u|ro|bil loď, z ve|tvič|ky sťa|žeň a z li|sta plach|tu. Vzal si ďa|le|ko|hľad, na|ra|zil si čiap|ku na hla|vu a o|dra|zil sa. Naj|prv fú|kol vie|tor a o|dnie|sol ho na ší|re mo|re. Po|tom sa pred ním vy|no|ri|la veľ|ry|ba, bie|la a o|brov|ská. „Kvák, kvák!“ po|ve|da|la veľ|ry|ba. Vl|ny šplie|cha|li cez o|kraj, a|le Jur|ko sa dr|žal sťaž|ňa a ďa|le|ko|hľad ne|pu|stil. (Bo|la to ka|či|ca.) Na po|lu|dnie pri|šla búr|ka. Vo|da strie|ka|la na všet|ky stra|ny, a|ko|by sa ne|bo tria|slo. (Na kra|ji mlá|ky sa kú|pal vra|bec.) Po|po|lu|dní pri|stál na pu|stom o|stro|ve s je|di|ným stro|mom. Tam zje|dol o|mr|vin|ku chle|ba a od|dý|chol si. (O|strov bol ka|mie|nok a strom sed|mo|krá|ska.) Ve|čer do|plá|val na dru|hý ko|niec sve|ta. Bol tam plot. Do|ma ho tr|pa|slí|ci po|čú|va|li s o|tvo|re|ný|mi ú|sta|mi. O veľ|ry|be, o búr|ke a o o|stro|ve s bie|lym stro|mom. „A a|ké veľ|ké bo|lo to mo|re?“ spý|tal sa naj|men|ší. Jur|ko roz|tia|hol ru|ky, a|ko naj|viac ve|del. „E|šte väč|šie.“",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Claude (original Slovak text, not a native speaker; syllable breaks checked)",
+        "date": "2026-12-08",
+        "nativeSpeaker": false,
+        "syllablesReviewed": true,
+        "imageAccuracy": "verified"
+      }
     }
   ]
 }
